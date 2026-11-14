@@ -1,0 +1,45 @@
+{
+  "tbl_menu_pause_00002_415A66": {
+    "en": "Pokémon",
+    "ru": "Покемоны"
+  },
+  "tbl_menu_pause_00003_415A6E": {
+    "en": "New Game",
+    "ru": "Новая игра"
+  },
+  "tbl_menu_pause_00004_415A77": {
+    "en": "Continue",
+    "ru": "Продолжить"
+  },
+  "tbl_menu_pause_00000_41627D": {
+    "en": "Pokédex",
+    "ru": "Покедекс"
+  },
+  "tbl_menu_pause_00001_416285": {
+    "en": "Bag",
+    "ru": "Сумка"
+  },
+  "tbl_menu_pause_00006_41628E": {
+    "en": "[player]"
+  },
+  "tbl_menu_pause_00007_416291": {
+    "en": "Save",
+    "ru": "Сохранить"
+  },
+  "tbl_menu_pause_00008_416296": {
+    "en": "Option",
+    "ru": "Опция"
+  },
+  "tbl_menu_pause_00009_41629D": {
+    "en": "Exit",
+    "ru": "Выход"
+  },
+  "tbl_menu_pause_00010_4162A2": {
+    "en": "Retire",
+    "ru": "Уйти"
+  },
+  "tbl_menu_pause_00005_800FC0": {
+    "en": "Cube",
+    "ru": "Куб"
+  }
+}

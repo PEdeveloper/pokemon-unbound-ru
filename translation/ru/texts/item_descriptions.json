@@ -1,0 +1,2835 @@
+{
+  "tbl_item_descriptions_00493_236632": {
+    "en": "These goggles protect the holder \nfrom both weather-related damage\nand powder.",
+    "ru": "Эти очки защитят держателя от\nповреждений, связанных с погодой,\nи порошка."
+  },
+  "tbl_item_descriptions_00496_236C40": {
+    "en": "An item to be held by a Pokémon. It\nis a stone tablet that boosts the\npower of Fighting-type moves.",
+    "ru": "Носимый предмет. Каменная\nтабличка усиливает боевые приёмы."
+  },
+  "tbl_item_descriptions_00497_236CA4": {
+    "en": "An item to be held by a Pokémon. It\nis a stone tablet that boosts the\npower of Flying-type moves.",
+    "ru": "Предмет, который держит покемон.\nЭто каменная табличка,\nусиливающая мощь атак типа Полёт."
+  },
+  "tbl_item_descriptions_00498_236D06": {
+    "en": "An item to be held by a Pokémon. It\nis a stone tablet that boosts the\npower of Poison-type moves.",
+    "ru": "Предмет, который держит покемон.\nЭто каменная табличка,\nусиливающая мощь атак типа Яд."
+  },
+  "tbl_item_descriptions_00499_236D68": {
+    "en": "An item to be held by a Pokémon. It\nis a stone tablet that boosts the\npower of Ground-type moves.",
+    "ru": "Предмет, который держит покемон.\nЭто каменная табличка,\nусиливающая мощь атак типа Земля."
+  },
+  "tbl_item_descriptions_00500_236DCA": {
+    "en": "An item to be held by a Pokémon. It\nis a stone tablet that boosts the\npower of Rock-type moves.",
+    "ru": "Предмет для покемона. Каменная\nтабличка, усиливающая мощь атак\nтипа Камень."
+  },
+  "tbl_item_descriptions_00501_236E2A": {
+    "en": "An item to be held by a Pokémon. It\nis a stone tablet that boosts the\npower of Bug-type moves.",
+    "ru": "Предмет для удержания покемоном.\nКаменная табличка, усиливающая\nмощь атак насекомого типа."
+  },
+  "tbl_item_descriptions_00502_236E89": {
+    "en": "An item to be held by a Pokémon. It\nis a stone tablet that boosts the\npower of Ghost-type moves.",
+    "ru": "Носимый предмет. Каменная\nтабличка усиливает призрачные\nприёмы."
+  },
+  "tbl_item_descriptions_00503_236EEA": {
+    "en": "An item to be held by a Pokémon. It\nis a stone tablet that boosts the\npower of Steel-type moves.",
+    "ru": "Носимый предмет. Каменная\nтабличка усиливает стальные\nприёмы."
+  },
+  "tbl_item_descriptions_00504_236F4B": {
+    "en": "An item to be held by a Pokémon. It\nis a stone tablet that boosts the\npower of Fire-type moves.",
+    "ru": "Предмет для покемона. Каменная\nтабличка, усиливающая мощь атак\nтипа Огонь."
+  },
+  "tbl_item_descriptions_00505_236FAB": {
+    "en": "An item to be held by a Pokémon. It\nis a stone tablet that boosts the\npower of Water-type moves.",
+    "ru": "Носимый предмет. Каменная\nтабличка усиливает водные приёмы."
+  },
+  "tbl_item_descriptions_00507_23706B": {
+    "en": "An item to be held by a Pokémon. It\nis a stone tablet that boosts the\npower of Electric-type moves.",
+    "ru": "Носимый предмет. Каменная\nтабличка усиливает электрические\nприёмы."
+  },
+  "tbl_item_descriptions_00508_2370CF": {
+    "en": "An item to be held by a Pokémon. It\nis a stone tablet that boosts the\npower of Psychic-type moves.",
+    "ru": "Предмет, удерживаемый покемоном.\nКаменная табличка, усиливающая\nмощь атак психического типа."
+  },
+  "tbl_item_descriptions_00509_237132": {
+    "en": "An item to be held by a Pokémon. It\nis a stone tablet that boosts the\npower of Ice-type moves.",
+    "ru": "Предмет для удержания покемоном.\nКаменная табличка, усиливающая\nмощь атак ледяного типа."
+  },
+  "tbl_item_descriptions_00510_237191": {
+    "en": "An item to be held by a Pokémon. It\nis a stone tablet that boosts the\npower of Dragon-type moves.",
+    "ru": "Носимый предмет. Каменная\nтабличка усиливает драконьи\nприёмы."
+  },
+  "tbl_item_descriptions_00511_2371F3": {
+    "en": "An item to be held by a Pokémon. It\nis a stone tablet that boosts the\npower of Dark-type moves.",
+    "ru": "Предмет для покемона. Каменная\nтабличка, усиливающая мощь атак\nтипа Тьма."
+  },
+  "tbl_item_descriptions_00512_237253": {
+    "en": "An item to be held by a Pokémon. It\nis a stone tablet that boosts the\npower of Fairy-type moves.",
+    "ru": "Предмет для удержания покемоном.\nЭто каменная табличка,\nусиливающая мощь атак феи."
+  },
+  "tbl_item_descriptions_00001_3D4ECC": {
+    "en": "The best Ball with the ultimate\nperformance. It will catch any wild\nPokémon without fail.",
+    "ru": "Лучший Покебол с наивысшими\nхарактеристиками. Он без промаха\nпоймает любого дикого покемона."
+  },
+  "tbl_item_descriptions_00002_3D4F26": {
+    "en": "A very high-grade Ball that offers\na higher Pokémon catch rate than\na Great Ball.",
+    "ru": "Очень качественный Покебол,\nкоторый даёт более высокий шанс\nпоимки покемона, чем Супербол."
+  },
+  "tbl_item_descriptions_00003_3D4F78": {
+    "en": "A good, quality Ball that offers\na higher Pokémon catch rate than\na standard Poké Ball.",
+    "ru": "Хороший покебол: шанс поимки\nвыше, чем у обычного Покебола."
+  },
+  "tbl_item_descriptions_00004_3D4FD0": {
+    "en": "A ball thrown to catch a wild\nPokémon. It is designed in a\ncapsule style.",
+    "ru": "Шар, брошенный, чтобы поймать\nдикого покемона. Он спроектирован\nв виде капсулы."
+  },
+  "tbl_item_descriptions_00005_3D501A": {
+    "en": "A special ball that is used only in\nthe Safari Zone. It is finished in\na camouflage pattern.",
+    "ru": "Особый шар, который используется\nтолько в Сафари-зоне. Он выполнен\nв камуфляжном узоре."
+  },
+  "tbl_item_descriptions_00006_3D5077": {
+    "en": "A somewhat different Ball that\nworks especially well on Water- and\nBug-type Pokémon.",
+    "ru": "Особый покебол: особенно хорош\nпротив покемонов типов Вода и\nЖук."
+  },
+  "tbl_item_descriptions_00007_3D50CC": {
+    "en": "A somewhat different Ball that\nworks especially well on Pokémon\ndeep in the sea.",
+    "ru": "Несколько иной Покебол, который\nособенно хорошо действует на\nпокемонов глубоко в море."
+  },
+  "tbl_item_descriptions_00008_3D511D": {
+    "en": "A somewhat different Ball that\nworks especially well on weaker\nPokémon.",
+    "ru": "Несколько необычный Покебол,\nкоторый особенно хорошо действует\nна слабых покемонов."
+  },
+  "tbl_item_descriptions_00009_3D5165": {
+    "en": "A somewhat different Ball that\nworks especially well on Pokémon\ncaught before.",
+    "ru": "Немного другой Покебол, который\nработает особенно хорошо на\nпокемонах, пойманных ранее."
+  },
+  "tbl_item_descriptions_00010_3D51B4": {
+    "en": "A somewhat different Ball that\nbecomes progressively better the\nmore turns there are in a battle.",
+    "ru": "Несколько иной Покебол, который\nстановится всё лучше с каждым\nходом в битве."
+  },
+  "tbl_item_descriptions_00011_3D5216": {
+    "en": "A comfortable Ball that makes a\ncaptured wild Pokémon quickly grow\nfriendly.",
+    "ru": "Удобный Покебол, который помогает\nпойманному дикому покемону быстро\nподружиться с тренером."
+  },
+  "tbl_item_descriptions_00012_3D5263": {
+    "en": "A rare Ball that has been\nspecially made to commemorate an\nevent of some sort.",
+    "ru": "Редкий Покебол, который был\nспециально сделан, чтобы отметить\nкакое-то событие."
+  },
+  "tbl_item_descriptions_00013_3D52B2": {
+    "en": "A spray-type wound medicine.\nIt restores the HP of one Pokémon\nby 20 points.",
+    "ru": "Лекарство-спрей от ран. Он\nвосстанавливает ОЗ одного\nпокемона на 20 очков."
+  },
+  "tbl_item_descriptions_00014_3D52FF": {
+    "en": "A spray-type medicine.\nIt heals one Pokémon from a\npoisoning.",
+    "ru": "Лекарство-спрей. Он лечит одного\nпокемона от отравления."
+  },
+  "tbl_item_descriptions_00015_3D533D": {
+    "en": "A spray-type medicine.\nIt heals one Pokémon of a burn.",
+    "ru": "Лекарство-спрей. Излечивает ожог\nодного покемона."
+  },
+  "tbl_item_descriptions_00000_3D5374": {
+    "en": "A spray-type medicine.\nIt defrosts a frozen Pokémon.",
+    "ru": "Лекарство-спрей. Размораживает\nзамороженного покемона."
+  },
+  "tbl_item_descriptions_00017_3D53A9": {
+    "en": "A spray-type medicine.\nIt awakens a sleeping Pokémon.",
+    "ru": "Лекарство-спрей. Пробуждает\nспящего покемона."
+  },
+  "tbl_item_descriptions_00018_3D53DF": {
+    "en": "A spray-type medicine.\nIt heals one Pokémon from\nparalysis.",
+    "ru": "Лекарство в виде спрея.\nВылечивает одного покемона от\nпаралича."
+  },
+  "tbl_item_descriptions_00019_3D541B": {
+    "en": "A medicine that fully restores the\nHP and heals any status problems\nof one Pokémon.",
+    "ru": "Полностью восстанавливает ОЗ\nодного покемона и лечит любые\nпроблемы со статусом."
+  },
+  "tbl_item_descriptions_00020_3D546F": {
+    "en": "A spray-type wound medicine.\nIt fully restores the HP of one\nPokémon.",
+    "ru": "Лекарство-спрей от ран. Полностью\nвосстанавливает ОЗ одного\nпокемона."
+  },
+  "tbl_item_descriptions_00021_3D54B5": {
+    "en": "A spray-type wound medicine.\nIt restores the HP of one Pokémon\nby 200 points.",
+    "ru": "Лекарство-спрей от ран. Он\nвосстанавливает 200 ОЗ одному\nПокемону."
+  },
+  "tbl_item_descriptions_00022_3D5503": {
+    "en": "A spray-type wound medicine.\nIt restores the HP of one Pokémon\nby 50 points.",
+    "ru": "Лекарство-спрей от ран. Он\nвосстанавливает ОЗ одного\nпокемона на 50 очков."
+  },
+  "tbl_item_descriptions_00023_3D5550": {
+    "en": "A spray-type medicine.\nIt heals all the status problems of\none Pokémon.",
+    "ru": "Лекарство-спрей. Он лечит все\nстатусные проблемы одного\nпокемона."
+  },
+  "tbl_item_descriptions_00024_3D5598": {
+    "en": "A medicine that revives a fainted\nPokémon, restoring HP by half the\nmaximum amount.",
+    "ru": "Оживляет покемона без сознания и\nвосстанавливает половину его ОЗ."
+  },
+  "tbl_item_descriptions_00025_3D55EC": {
+    "en": "A medicine that revives a fainted\nPokémon, restoring HP fully.",
+    "ru": "Лекарство, которое оживляет\nпадшего покемона, полностью\nвосстанавливая ОЗ."
+  },
+  "tbl_item_descriptions_00026_3D562B": {
+    "en": "Water with a high mineral content.\nIt restores the HP of one Pokémon\nby 50 points.",
+    "ru": "Вода с высоким содержанием\nминералов. Восстанавливает 50 ОЗ\nодного покемона."
+  },
+  "tbl_item_descriptions_00027_3D567E": {
+    "en": "A fizzy soda drink.\nIt restores the HP of one Pokémon\nby 60 points.",
+    "ru": "Газированный напиток. Он\nвосстанавливает 60 ОЗ одному\nПокемону."
+  },
+  "tbl_item_descriptions_00028_3D56C2": {
+    "en": "A very sweet drink.\nIt restores the HP of one Pokémon\nby 80 points.",
+    "ru": "Очень сладкий напиток. Он\nвосстанавливает 80 ОЗ одному\nПокемону."
+  },
+  "tbl_item_descriptions_00029_3D5706": {
+    "en": "Highly nutritious milk.\nIt restores the HP of one Pokémon\nby 100 points.",
+    "ru": "Очень питательное молоко.\nВосстанавливает 100 ОЗ одного\nпокемона."
+  },
+  "tbl_item_descriptions_00030_3D574F": {
+    "en": "A very bitter medicine powder.\nIt restores the HP of one Pokémon\nby 50 points.",
+    "ru": "Очень горький лекарственный\nпорошок. Восстанавливает 50 очков\nОЗ одного покемона."
+  },
+  "tbl_item_descriptions_00031_3D579E": {
+    "en": "A very bitter root.\nIt restores the HP of one Pokémon\nby 200 points.",
+    "ru": "Очень горький корень. Он\nвосстанавливает 200 ОЗ одному\nпокемону."
+  },
+  "tbl_item_descriptions_00032_3D57E3": {
+    "en": "A very bitter medicine powder.\nIt heals all the status problems of\none Pokémon.",
+    "ru": "Очень горький лекарственный\nпорошок. Вылечивает все проблемы\nсо статусом одного покемона."
+  },
+  "tbl_item_descriptions_00033_3D5833": {
+    "en": "A very bitter medicinal herb.\nIt revives a fainted Pokémon,\nrestoring HP fully.",
+    "ru": "Очень горькая лекарственная\nтрава. Оживляет покемона,\nполностью восстанавливая его ОЗ."
+  },
+  "tbl_item_descriptions_00034_3D5883": {
+    "en": "Restores a selected move’s PP by\n10 points for one Pokémon.",
+    "ru": "Восстанавливает 10 очков РР\nвыбранного приёма одного\nпокемона."
+  },
+  "tbl_item_descriptions_00035_3D58BF": {
+    "en": "Fully restores a selected move’s PP\nfor one Pokémon.",
+    "ru": "Полностью восстанавливает РР\nвыбранного приёма для одного\nпокемона."
+  },
+  "tbl_item_descriptions_00036_3D58F4": {
+    "en": "Restores the PP of all moves for\none Pokémon by 10 points each.",
+    "ru": "Восстанавливает 10 очков РР всех\nприёмов для одного покемона."
+  },
+  "tbl_item_descriptions_00037_3D5934": {
+    "en": "Fully restores the PP of all moves\nfor one Pokémon.",
+    "ru": "Полностью восстанавливает РР всех\nприёмов для одного покемона."
+  },
+  "tbl_item_descriptions_00038_3D5968": {
+    "en": "Lavaridge Town’s local specialty.\nIt heals all the status problems of\none Pokémon.",
+    "ru": "Местный деликатес Лаваридж-Сити.\nИзлечивает все проблемы со\nстатусом одного покемона."
+  },
+  "tbl_item_descriptions_00039_3D59BB": {
+    "en": "A blue glass flute that awakens\na sleeping Pokémon.",
+    "ru": "Синяя стеклянная флейта, которая\nпробуждает спящего покемона."
+  },
+  "tbl_item_descriptions_00040_3D59EF": {
+    "en": "A yellow glass flute that snaps one\nPokémon out of confusion.",
+    "ru": "Желтая стеклянная флейта, которая\nвыводит одного покемона из\nсостояния замешательства."
+  },
+  "tbl_item_descriptions_00041_3D5A2D": {
+    "en": "A red glass flute that snaps one\nPokémon out of infatuation.",
+    "ru": "Красная стеклянная флейта,\nкоторый выводит одного покемона\nиз влюблённости."
+  },
+  "tbl_item_descriptions_00042_3D5A6A": {
+    "en": "A black glass flute.\nWhen blown, it makes wild Pokémon\nlevels higher.",
+    "ru": "Черный стеклянный флейта. Когда\nего дуют, он повышает уровень\nдиких покемонов."
+  },
+  "tbl_item_descriptions_00001_3D5AB0": {
+    "en": "appear.",
+    "ru": "появляются.",
+    "ru_fixed": "появл."
+  },
+  "tbl_item_descriptions_00043_3D5AB8": {
+    "en": "A white glass flute.\nWhen blown, it makes wild Pokémon\nlevels lower.",
+    "ru": "Белая стеклянная флейта. Когда ее\nдуют, она снижает уровень диких\nпокемонов."
+  },
+  "tbl_item_descriptions_00002_3D5AFD": {
+    "en": " appear.",
+    "ru": "появляются.",
+    "ru_fixed": "появл."
+  },
+  "tbl_item_descriptions_00044_3D5B06": {
+    "en": "A 100% pure juice.\nIt restores the HP of one Pokémon\nby 20 points.",
+    "ru": "100% чистый сок. Он\nвосстанавливает ОЗ одного\nпокемона на 20 очков."
+  },
+  "tbl_item_descriptions_00045_3D5B49": {
+    "en": "Revives all fainted Pokémon,\nrestoring HP fully.",
+    "ru": "Восстанавливает все падшие\nПокемоны, полностью\nвосстанавливая ОЗ."
+  },
+  "tbl_item_descriptions_00046_3D5B7A": {
+    "en": "Pure salt obtained underwater.\nIt is extremely salty.",
+    "ru": "Чистая соль, добытая под водой.\nОчень солёная."
+  },
+  "tbl_item_descriptions_00047_3D5BC5": {
+    "en": "A pretty seashell found underwater.\nIt is striped in blue and white.",
+    "ru": "Красивая ракушка, найденная под\nводой. Она имеет синюю и белую\nполосу."
+  },
+  "tbl_item_descriptions_00048_3D5C1A": {
+    "en": "A small red shard.\nIt appears to be from some sort of\na tool made long ago.",
+    "ru": "Маленький красный осколок.\nПохоже, от какого-то древнего\nинструмента."
+  },
+  "tbl_item_descriptions_00049_3D5C66": {
+    "en": "A small blue shard.\nIt appears to be from some sort of\na tool made long ago.",
+    "ru": "Маленький синий осколок. Похоже,\nон от какого-то инструмента,\nсделанного давным-давно."
+  },
+  "tbl_item_descriptions_00050_3D5CB3": {
+    "en": "A small yellow shard.\nIt appears to be from some sort of\na tool made long ago.",
+    "ru": "Маленький жёлтый осколок. Похоже,\nон от какого-то инструмента,\nсозданного давным-давно."
+  },
+  "tbl_item_descriptions_00051_3D5D02": {
+    "en": "A small green shard.\nIt appears to be from some sort of\na tool made long ago.",
+    "ru": "Маленький зелёный осколок.\nПохоже, от какого-то древнего\nинструмента."
+  },
+  "tbl_item_descriptions_00063_3D5D50": {
+    "en": "A nutritious drink for Pokémon.\nIt raises the base HP of one\nPokémon.",
+    "ru": "Питательный напиток для\nпокемонов. Повышает базовое\nзначение ОЗ одного покемона."
+  },
+  "tbl_item_descriptions_00064_3D5D96": {
+    "en": "A nutritious drink for Pokémon.\nIt raises the base Attack stat of\none Pokémon.",
+    "ru": "Питательный напиток для\nпокемонов. Повышает базовую Атаку\nодного покемона."
+  },
+  "tbl_item_descriptions_00065_3D5DE5": {
+    "en": "A nutritious drink for Pokémon.\nIt raises the base Defense stat of\none Pokémon.",
+    "ru": "Питательный напиток. Повышает\nбазовую Защиту одного покемона."
+  },
+  "tbl_item_descriptions_00066_3D5E35": {
+    "en": "A nutritious drink for Pokémon.\nIt raises the base Speed stat of\none Pokémon.",
+    "ru": "Питательный напиток. Повышает\nбазовую Скорость одного покемона."
+  },
+  "tbl_item_descriptions_00067_3D5E83": {
+    "en": "A nutritious drink for Pokémon.\nIt raises the base Sp. Atk stat\nof one Pokémon.",
+    "ru": "Питательный напиток. Повышает\nбазовую Спец. Атаку одного\nпокемона."
+  },
+  "tbl_item_descriptions_00068_3D5ED3": {
+    "en": "A candy that is packed with energy.\nIt raises the level of a Pokémon\nby one.",
+    "ru": "Конфета, наполненная энергией.\nОна повышает уровень покемона на\nодин."
+  },
+  "tbl_item_descriptions_00069_3D5F20": {
+    "en": "Slightly raises the maximum PP of\na selected move for one Pokémon.",
+    "ru": "Немного увеличивает максимальное\nколичество РР выбранного приёма\nдля одного покемона."
+  },
+  "tbl_item_descriptions_00070_3D5F63": {
+    "en": "A nutritious drink for Pokémon.\nIt raises the base Sp. Def stat\nof one Pokémon.",
+    "ru": "Питательный напиток для\nпокемонов. Повышает базовую Спец.\nЗащиту одного покемона."
+  },
+  "tbl_item_descriptions_00071_3D5FB3": {
+    "en": "Raises the PP of a selected move\nto its maximum level for one\nPokémon.",
+    "ru": "Повышает количество РР выбранного\nприёма до его максимального\nуровня для одного покемона."
+  },
+  "tbl_item_descriptions_00073_3D5FFA": {
+    "en": "An item that prevents stat reduction\namong party Pokémon for five turns\nafter use.",
+    "ru": "На пять ходов защищает\nхарактеристики покемонов команды\nот понижения."
+  },
+  "tbl_item_descriptions_00074_3D604D": {
+    "en": "Raises the critical-hit ratio of\nPokémon in battle. Wears off if the\nPokémon is withdrawn.",
+    "ru": "Повышает вероятность критического\nудара покемона в бою. Эффект\nисчезает, если покемона заменить."
+  },
+  "tbl_item_descriptions_00003_3D60A8": {
+    "en": "Raises the Attack stat of Pokémon\nin battle. Wears off if the Pokémon\nis withdrawn.",
+    "ru": "Повышает Атаку покемона в бою.\nЭффект пропадает, если покемона\nотозвать."
+  },
+  "tbl_item_descriptions_00004_3D60FC": {
+    "en": "Raises the Defense stat of Pokémon\nin battle. Wears off if the Pokémon\nis withdrawn.",
+    "ru": "Повышает \\qoЗащиту\\qc покемонов в\nбою. Действие пропадает, если\nпокемон покидает бой."
+  },
+  "tbl_item_descriptions_00005_3D6151": {
+    "en": "Raises the Speed stat of Pokémon\nin battle. Wears off if the Pokémon\nis withdrawn.",
+    "ru": "Повышает показатель скорости\nпокемона в бою. Эффект исчезает,\nесли покемона заменить."
+  },
+  "tbl_item_descriptions_00006_3D61A4": {
+    "en": "Raises the accuracy stat of\nPokémon in battle. Wears off if the\nPokémon is withdrawn.",
+    "ru": "Повышает Точность покемона в бою.\nЭффект пропадает, если покемона\nотозвать."
+  },
+  "tbl_item_descriptions_00007_3D61FA": {
+    "en": "Raises the Sp. Atk stat of\nPokémon in battle. Wears off if the\nPokémon is withdrawn.",
+    "ru": "Повышает показатель Сп. Атаки\nпокемона в бою. Действие\nисчезает, если покемона заменить."
+  },
+  "tbl_item_descriptions_00080_3D624F": {
+    "en": "An attractive doll.\nUse it to flee from any battle with\na wild Pokémon.",
+    "ru": "Притягивающая кукла. Используйте\nее, чтобы сбежать из любого боя с\nдиким покемоном."
+  },
+  "tbl_item_descriptions_00081_3D6297": {
+    "en": "An attractive item.\nUse it to flee from any battle with\na wild Pokémon.",
+    "ru": "Притягивающий предмет.\nИспользуйте его, чтобы сбежать из\nлюбого боя с диким покемоном."
+  },
+  "tbl_item_descriptions_00083_3D62DF": {
+    "en": "Prevents weak wild Pokémon from\nappearing for 200 steps.",
+    "ru": "Предотвращает появление слабых\nдиких покемонов в течение 200\nшагов."
+  },
+  "tbl_item_descriptions_00084_3D6318": {
+    "en": "Prevents weak wild Pokémon from\nappearing for 250 steps.",
+    "ru": "Предотвращает появление слабых\nдиких покемонов в течение 250\nшагов."
+  },
+  "tbl_item_descriptions_00085_3D6351": {
+    "en": "A long, durable rope.\nUse it to escape instantly from a\ncave or a dungeon.",
+    "ru": "Длинный, прочный канат.\nИспользуйте его, чтобы мгновенно\nсбежать из пещеры или подземелья."
+  },
+  "tbl_item_descriptions_00086_3D639C": {
+    "en": "Prevents weak wild Pokémon from\nappearing for 100 steps.",
+    "ru": "Предотвращает появление слабых\nдиких покемонов в течение 100\nшагов."
+  },
+  "tbl_item_descriptions_00093_3D63D5": {
+    "en": "A peculiar stone that makes certain\nspecies of Pokémon evolve.\nIt is as red as the sun.",
+    "ru": "Необычный камень, вызывающий\nэволюцию некоторых покемонов.\nКрасный, как солнце."
+  },
+  "tbl_item_descriptions_00094_3D642D": {
+    "en": "A peculiar stone that makes certain\nspecies of Pokémon evolve.\nIt is as black as the night sky.",
+    "ru": "Необычный камень, вызывающий\nэволюцию некоторых покемонов.\nЧёрный, как ночное небо."
+  },
+  "tbl_item_descriptions_00095_3D648D": {
+    "en": "A peculiar stone that makes certain\nspecies of Pokémon evolve.\nIt is colored orange.",
+    "ru": "Необычный камень, вызывающий\nэволюцию некоторых покемонов.\nОранжевого цвета."
+  },
+  "tbl_item_descriptions_00096_3D64E2": {
+    "en": "A peculiar stone that makes certain\nspecies of Pokémon evolve.\nIt has a thunderbolt pattern.",
+    "ru": "Необычный камень, вызывающий\nэволюцию некоторых покемонов. С\nузором молнии."
+  },
+  "tbl_item_descriptions_00097_3D653F": {
+    "en": "A peculiar stone that makes certain\nspecies of Pokémon evolve.\nIt is a clear light blue.",
+    "ru": "Необычный камень, вызывающий\nэволюцию некоторых покемонов.\nПрозрачно-голубой."
+  },
+  "tbl_item_descriptions_00098_3D6598": {
+    "en": "A peculiar stone that makes certain\nspecies of Pokémon evolve.\nIt has a leaf pattern.",
+    "ru": "Необычный камень, вызывающий\nэволюцию некоторых покемонов. С\nузором листа."
+  },
+  "tbl_item_descriptions_00103_3D65EE": {
+    "en": "A small and rare mushroom.\nIt is quite popular among certain\npeople.",
+    "ru": "Маленький и редкий гриб. Он\nдовольно популярен среди\nопределённых людей."
+  },
+  "tbl_item_descriptions_00104_3D6633": {
+    "en": "A large and rare mushroom.\nIt is very popular among certain\npeople.",
+    "ru": "Большой и редкий гриб. Он очень\nпопулярен среди определённых\nлюдей."
+  },
+  "tbl_item_descriptions_00106_3D6677": {
+    "en": "A relatively small pearl that\nsparkles in a pretty silver color.\nIt can be sold cheaply.",
+    "ru": "Небольшая жемчужина с красивым\nсеребристым блеском. Продаётся\nдёшево."
+  },
+  "tbl_item_descriptions_00107_3D66D0": {
+    "en": "A quite-large pearl that sparkles\nin a pretty silver color.\nIt can be sold at a high price.",
+    "ru": "Крупная жемчужина с красивым\nсеребристым блеском. Продаётся\nдорого."
+  },
+  "tbl_item_descriptions_00108_3D672C": {
+    "en": "A pretty red sand with a loose,\nsilky feel.\nIt can be sold at a high price.",
+    "ru": "Красный песок с рыхлой,\nшелковистой текстурой. Его можно\nпродать по высокой цене."
+  },
+  "tbl_item_descriptions_00109_3D6778": {
+    "en": "A shard of a pretty gem that\nsparkles in a red color.\nIt can be sold at a high price.",
+    "ru": "Осколок красивого самоцвета,\nсверкающего красным цветом. Его\nможно продать по высокой цене."
+  },
+  "tbl_item_descriptions_00110_3D67CE": {
+    "en": "A nugget of pure gold that gives\noff a lustrous gleam.\nIt can be sold at a high price.",
+    "ru": "Самородок чистого золота, который\nизлучает блестящий свет. Его\nможно продать по высокой цене."
+  },
+  "tbl_item_descriptions_00111_3D6825": {
+    "en": "A pretty, heart-shaped scale that\nis extremely rare. It glows faintly\nin the colors of a rainbow.",
+    "ru": "Красивая чешуйка в форме сердца,\nкоторая чрезвычайно редка. Она\nслабо светится цветами радуги."
+  },
+  "tbl_item_descriptions_00121_3D6887": {
+    "en": "A piece of Mail featuring a cute\nZigzagoon print.\nIt is to be held by a Pokémon.",
+    "ru": "Отрывок почты с милым\nизображением Зигзагуна. Он должен\nнаходиться у покемона."
+  },
+  "tbl_item_descriptions_00122_3D68D8": {
+    "en": "A piece of Mail featuring a cute\nWingull print.\nIt is to be held by a Pokémon.",
+    "ru": "Письмо с милым рисунком Вингалла.\nЕго должен держать покемон."
+  },
+  "tbl_item_descriptions_00123_3D6927": {
+    "en": "A piece of Mail featuring a cute\nPikachu print.\nIt is to be held by a Pokémon.",
+    "ru": "Письмо с милым рисунком Пикачу.\nЕго должен держать покемон."
+  },
+  "tbl_item_descriptions_00124_3D6976": {
+    "en": "A piece of Mail featuring a cute\nMagnemite print.\nIt is to be held by a Pokémon.",
+    "ru": "Отрывок почты с милым\nизображением Магнемайта. Он\nдолжен находиться у покемона."
+  },
+  "tbl_item_descriptions_00125_3D69C7": {
+    "en": "A piece of Mail featuring a cute\nSlakoth print.\nIt is to be held by a Pokémon.",
+    "ru": "Письмо с милым изображением\nСлакота. Его должен держать\nпокемон."
+  },
+  "tbl_item_descriptions_00126_3D6A16": {
+    "en": "A piece of Mail featuring a cute\nWailmer print.\nIt is to be held by a Pokémon.",
+    "ru": "Письмо с милым изображением\nВейлмера. Его должен держать\nпокемон."
+  },
+  "tbl_item_descriptions_00127_3D6A65": {
+    "en": "A piece of Mail to be held by a\nPokémon. It will bear the print of\nthe Pokémon holding it.",
+    "ru": "Письмо, которое носит покемон. На\nнём будет отпечаток владельца."
+  },
+  "tbl_item_descriptions_00128_3D6AC0": {
+    "en": "A piece of Mail featuring a cute\nDuskull print.\nIt is to be held by a Pokémon.",
+    "ru": "Письмо с милым изображением\nДасклла. Его должен держать\nпокемон."
+  },
+  "tbl_item_descriptions_00129_3D6B0F": {
+    "en": "A piece of Mail featuring a cute\nBellossom print.\nIt is to be held by a Pokémon.",
+    "ru": "Отрывок почты с милым\nизображением Беллоссома. Он\nдолжен быть держан покемоном."
+  },
+  "tbl_item_descriptions_00130_3D6B60": {
+    "en": "A piece of Mail to be held by a\nPokémon. It will bear the print of\nthe Pokémon holding it.",
+    "ru": "Письмо, которое носит покемон. На\nнём будет отпечаток владельца."
+  },
+  "tbl_item_descriptions_00131_3D6BBB": {
+    "en": "A piece of Mail featuring a\ngorgeous, extravagant print.\nIt is to be held by a Pokémon.",
+    "ru": "Письмо с красивым, роскошным\nизображением. Предмет для\nпокемона."
+  },
+  "tbl_item_descriptions_00132_3D6C13": {
+    "en": "A piece of Mail featuring a print\nof three cute Pokémon.\nIt is to be held by a Pokémon.",
+    "ru": "Письмо с изображением трёх милых\nпокемонов. Предмет для покемона."
+  },
+  "tbl_item_descriptions_00133_3D6C6B": {
+    "en": "When held by a Pokémon, it will be\nused in battle to heal paralysis.",
+    "ru": "Если покемон держит это,\nв бою предмет сам вылечит\nпаралич."
+  },
+  "tbl_item_descriptions_00134_3D6CB0": {
+    "en": "When held by a Pokémon, it will be\nused in battle to wake up.",
+    "ru": "Если покемон держит это,\nв бою предмет сам разбудит\nего."
+  },
+  "tbl_item_descriptions_00135_3D6CEE": {
+    "en": "When held by a Pokémon, it will be\nused in battle to cure poison.",
+    "ru": "Если покемон держит это,\nв бою предмет сам вылечит\nотравление."
+  },
+  "tbl_item_descriptions_00136_3D6D30": {
+    "en": "When held by a Pokémon, it will be\nused in battle to heal a burn.",
+    "ru": "Если покемон держит это,\nв бою предмет сам вылечит\nожог."
+  },
+  "tbl_item_descriptions_00008_3D6D72": {
+    "en": "When held by a Pokémon, it will be\nused in battle for defrosting.",
+    "ru": "Если покемон держит это,\nв бою предмет сам\nразморозит покемона."
+  },
+  "tbl_item_descriptions_00138_3D6DB4": {
+    "en": "When held by a Pokémon, it will be\nused in battle to restore 10 PP.",
+    "ru": "Если покемон держит это,\nв бою предмет сам\nвосстановит 10 РР."
+  },
+  "tbl_item_descriptions_00139_3D6DF8": {
+    "en": "When held by a Pokémon, it will be\nused in battle to restore 10 HP.",
+    "ru": "Если покемон держит это,\nв бою предмет сам\nвосстановит 10 ОЗ."
+  },
+  "tbl_item_descriptions_00140_3D6E3C": {
+    "en": "When held by a Pokémon, it will be\nused in battle to lift confusion.",
+    "ru": "Если покемон держит это,\nв бою предмет сам снимет\nзамешательство."
+  },
+  "tbl_item_descriptions_00141_3D6E81": {
+    "en": "When held by a Pokémon, it will be\nused in battle to heal any problem.",
+    "ru": "Если покемон держит это,\nв бою предмет сам вылечит\nлюбой статус."
+  },
+  "tbl_item_descriptions_00009_3D6EC8": {
+    "en": "When held by a Pokémon, it will be\nused in battle to restore 30 HP.",
+    "ru": "Если покемон держит это,\nв бою предмет сам\nвосстановит 30 ОЗ."
+  },
+  "tbl_item_descriptions_00143_3D6F0C": {
+    "en": "A held item that restores HP but\nmay cause confusion when used.",
+    "ru": "Предмет, который восстанавливает\nОЗ, но может вызвать\nзамешательство при использовании."
+  },
+  "tbl_item_descriptions_00144_3D6F4C": {
+    "en": "A held item that restores HP but\nmay cause confusion when used.",
+    "ru": "Предмет, который восстанавливает\nОЗ, но может вызвать\nзамешательство при использовании."
+  },
+  "tbl_item_descriptions_00145_3D6F8C": {
+    "en": "A held item that restores HP but\nmay cause confusion when used.",
+    "ru": "Предмет, который восстанавливает\nОЗ, но может вызвать\nзамешательство при использовании."
+  },
+  "tbl_item_descriptions_00146_3D6FCC": {
+    "en": "A held item that restores HP but\nmay cause confusion when used.",
+    "ru": "Предмет, который восстанавливает\nОЗ, но может вызвать\nзамешательство при использовании."
+  },
+  "tbl_item_descriptions_00147_3D700C": {
+    "en": "A held item that restores HP but\nmay cause confusion when used.",
+    "ru": "Предмет, который восстанавливает\nОЗ, но может вызвать\nзамешательство при использовании."
+  },
+  "tbl_item_descriptions_00010_3D704C": {
+    "en": "Can be ground up into a powder as\nan ingredient for medicine.",
+    "ru": "Может быть измельчен в порошок в\nкачестве ингредиента для\nлекарства."
+  },
+  "tbl_item_descriptions_00011_3D708A": {
+    "en": "Can be ground up into a powder as\nan ingredient for medicine.",
+    "ru": "Может быть измельчен в порошок в\nкачестве ингредиента для\nмедицины."
+  },
+  "tbl_item_descriptions_00012_3D70C8": {
+    "en": "Can be ground up into a powder as\nan ingredient for medicine.",
+    "ru": "Может быть измельчен в порошок в\nкачестве ингредиента для\nмедицины."
+  },
+  "tbl_item_descriptions_00013_3D7106": {
+    "en": "Can be ground up into a powder as\nan ingredient for medicine.",
+    "ru": "Может быть измельчен в порошок в\nкачестве ингредиента для\nмедицины."
+  },
+  "tbl_item_descriptions_00014_3D7144": {
+    "en": "Can be ground up into a powder as\nan ingredient for medicine.",
+    "ru": "Может быть измельчен в порошок в\nкачестве ингредиента для\nмедицины."
+  },
+  "tbl_item_descriptions_00015_3D7182": {
+    "en": "Can be ground up into a powder as\nan ingredient for medicine.",
+    "ru": "Может быть измельчен в порошок в\nкачестве ингредиента для\nмедицины."
+  },
+  "tbl_item_descriptions_00016_3D71C0": {
+    "en": "Can be ground up into a powder as\nan ingredient for medicine.",
+    "ru": "Может быть измельчен в порошок в\nкачестве ингредиента для\nмедицины."
+  },
+  "tbl_item_descriptions_00017_3D71FE": {
+    "en": "Can be ground up into a powder as\nan ingredient for medicine.",
+    "ru": "Может быть измельчен в порошок в\nкачестве ингредиента для\nмедицины."
+  },
+  "tbl_item_descriptions_00018_3D723C": {
+    "en": "Can be ground up into a powder as\nan ingredient for medicine.",
+    "ru": "Может быть измельчен в порошок в\nкачестве ингредиента для\nмедицины."
+  },
+  "tbl_item_descriptions_00019_3D727A": {
+    "en": "Can be ground up into a powder as\nan ingredient for medicine.",
+    "ru": "Может быть измельчен в порошок в\nкачестве ингредиента для\nмедицины."
+  },
+  "tbl_item_descriptions_00020_3D72B8": {
+    "en": "Can be ground up into a powder as\nan ingredient for medicine.",
+    "ru": "Может быть измельчен в порошок в\nкачестве ингредиента для\nмедицины."
+  },
+  "tbl_item_descriptions_00021_3D72F6": {
+    "en": "Can be ground up into a powder as\nan ingredient for medicine.",
+    "ru": "Может быть измельчен в порошок в\nкачестве ингредиента для\nмедицины."
+  },
+  "tbl_item_descriptions_00022_3D7334": {
+    "en": "Can be ground up into a powder as\nan ingredient for medicine.",
+    "ru": "Может быть измельчен в порошок в\nкачестве ингредиента для\nмедицины."
+  },
+  "tbl_item_descriptions_00023_3D7372": {
+    "en": "Can be ground up into a powder as\nan ingredient for medicine.",
+    "ru": "Может быть измельчен в порошок в\nкачестве ингредиента для\nмедицины."
+  },
+  "tbl_item_descriptions_00024_3D73B0": {
+    "en": "Can be ground up into a powder as\nan ingredient for medicine.",
+    "ru": "Может быть измельчен в порошок в\nкачестве ингредиента для\nмедицины."
+  },
+  "tbl_item_descriptions_00025_3D73EE": {
+    "en": "Can be ground up into a powder as\nan ingredient for medicine.",
+    "ru": "Может быть измельчен в порошок в\nкачестве ингредиента для\nмедицины."
+  },
+  "tbl_item_descriptions_00026_3D742C": {
+    "en": "Can be ground up into a powder as\nan ingredient for medicine.",
+    "ru": "Может быть измельчен в порошок в\nкачестве ингредиента для\nмедицины."
+  },
+  "tbl_item_descriptions_00027_3D746A": {
+    "en": "Can be ground up into a powder as\nan ingredient for medicine.",
+    "ru": "Может быть измельчен в порошок в\nкачестве ингредиента для\nмедицины."
+  },
+  "tbl_item_descriptions_00028_3D74A8": {
+    "en": "Can be ground up into a powder as\nan ingredient for medicine.",
+    "ru": "Может быть измельчен в порошок в\nкачестве ингредиента для\nмедицины."
+  },
+  "tbl_item_descriptions_00029_3D74E6": {
+    "en": "Can be ground up into a powder as\nan ingredient for medicine.",
+    "ru": "Может быть измельчен в порошок в\nкачестве ингредиента для\nмедицины."
+  },
+  "tbl_item_descriptions_00168_3D7524": {
+    "en": "When held by a Pokémon, it raises\nthe Attack stat in a pinch.",
+    "ru": "В критический момент\nавтоматически повышает\nАтаку покемона."
+  },
+  "tbl_item_descriptions_00169_3D7562": {
+    "en": "When held by a Pokémon, it raises\nthe Defense stat in a pinch.",
+    "ru": "В критический момент\nавтоматически повышает\nЗащиту покемона."
+  },
+  "tbl_item_descriptions_00170_3D75A1": {
+    "en": "When held by a Pokémon, it raises\nthe Speed stat in a pinch.",
+    "ru": "В критический момент\nавтоматически повышает\nСкорость покемона."
+  },
+  "tbl_item_descriptions_00171_3D75DE": {
+    "en": "When held by a Pokémon, it raises\nthe Sp. Atk stat in a pinch.",
+    "ru": "В критический момент\nавтоматически повышает\nСпец. Атаку покемона."
+  },
+  "tbl_item_descriptions_00172_3D761D": {
+    "en": "When held by a Pokémon, it raises\nthe Sp. Def stat in a pinch.",
+    "ru": "В критический момент\nавтоматически повышает\nСпец. Защиту покемона."
+  },
+  "tbl_item_descriptions_00173_3D765C": {
+    "en": "When held by a Pokémon, it raises\nthe critical-hit ratio in a pinch.",
+    "ru": "В критический момент\nавтоматически повышает\nшанс крит. удара."
+  },
+  "tbl_item_descriptions_00174_3D76A1": {
+    "en": "When held by a Pokémon, it sharply\nraises one stat in a pinch.",
+    "ru": "В критический момент\nрезко повышает одну из\nхарактеристик."
+  },
+  "tbl_item_descriptions_00175_3D76E0": {
+    "en": "Can be ground up into a powder as\nan ingredient for medicine.",
+    "ru": "Может быть измельчен в порошок в\nкачестве ингредиента для\nмедицины."
+  },
+  "tbl_item_descriptions_00179_3D771E": {
+    "en": "An item to be held by a Pokémon.\nIt casts a tricky glare that lowers\nthe opponent’s accuracy.",
+    "ru": "Предмет для покемона. Он создаёт\nхитрый блеск, который снижает\nточность противника."
+  },
+  "tbl_item_descriptions_00180_3D777C": {
+    "en": "An item to be held by a Pokémon.\nIt restores any lowered stat in\nbattle. It can be used only once.",
+    "ru": "Носимый предмет. Один раз\nвосстанавливает в бою понижённые\nхарактеристики."
+  },
+  "tbl_item_descriptions_00181_3D77DF": {
+    "en": "An item to be held by a Pokémon.\nIt promotes strong growth but\nlowers Speed while it is held.",
+    "ru": "Носимый предмет. Ускоряет рост,\nно, пока надет, снижает Скорость."
+  },
+  "tbl_item_descriptions_00182_3D783D": {
+    "en": "Turning this on will allow all the\nPokémon on your team to receive\nExp. Points from battles.     ",
+    "ru": "Включение этого позволяет всем\nпокемонам в вашей команде\nполучать очки опыта из сражений. "
+  },
+  "tbl_item_descriptions_00183_3D789F": {
+    "en": "An item to be held by a Pokémon.\nA light and sharp claw. The holder\nmay be able to strike first.",
+    "ru": "Предмет для покемона. Лёгкий и\nострый коготь. Владелец может\nатаковать первым."
+  },
+  "tbl_item_descriptions_00184_3D7900": {
+    "en": "An item to be held by a Pokémon.\nA bell with a comforting chime that\nmakes the holder calm and friendly.",
+    "ru": "Носимый предмет. Колокольчик, чей\nзвон делает владельца спокойным и\nдружелюбным."
+  },
+  "tbl_item_descriptions_00185_3D7969": {
+    "en": "An item to be held by a Pokémon.\nIt snaps the holder out of\ninfatuation. It can be used once.",
+    "ru": "Носимый предмет. Один раз снимает\nс владельца влюблённость."
+  },
+  "tbl_item_descriptions_00186_3D79C7": {
+    "en": "An item to be held by a Pokémon.\nIt powers up one move, which\nbecomes the only usable one.",
+    "ru": "Носимый предмет. Усиливает один\nприём, но доступен остаётся лишь\nон."
+  },
+  "tbl_item_descriptions_00187_3D7A22": {
+    "en": "An item to be held by a Pokémon.\nIt may cause the foe to flinch\nupon taking damage.",
+    "ru": "Предмет для покемона. Он может\nзаставить противника дрогнуть при\nполучении урона."
+  },
+  "tbl_item_descriptions_00188_3D7A76": {
+    "en": "An item to be held by a Pokémon.\nA shiny silver powder that boosts\nthe power of Bug-type moves.",
+    "ru": "Носимый предмет. Блестящий\nсеребряный порошок усиливает\nжучиные приёмы."
+  },
+  "tbl_item_descriptions_00030_3D7AD6": {
+    "en": "An item to be held by a Pokémon.\nIt doubles the battle money if the\nholding Pokémon takes part.",
+    "ru": "Носимый предмет. Удваивает\nпризовые деньги, если владелец\nучаствует в бою."
+  },
+  "tbl_item_descriptions_00190_3D7B36": {
+    "en": "An item to be held by a Pokémon.\nIt repels wild Pokémon if the\nholder is first in the party.",
+    "ru": "Предмет для покемона. Он\nотпугивает диких покемонов, если\nдержатель стоит первым в партии."
+  },
+  "tbl_item_descriptions_00031_3D7B93": {
+    "en": "An orb to be held by a Latios or\nLatias. It raises the Sp. Atk\nand Sp. Def stats.",
+    "ru": "Шар для Латиоса или Латиас.\nПовышает Спец. Атаку и Спец.\nЗащиту."
+  },
+  "tbl_item_descriptions_00192_3D7BE5": {
+    "en": "An item to be held by Clamperl.\nA fang that gleams a sharp silver.\nIt raises the Sp. Atk stat. ",
+    "ru": "Предмет для удержания Кламперлом.\nКлык, сверкающий острым серебром.\nПовышает показатель Сп. Атаки."
+  },
+  "tbl_item_descriptions_00193_3D7C45": {
+    "en": "An item to be held by Clamperl.\nA scale that shines a faint pink.\nIt raises the Sp. Def stat. ",
+    "ru": "Предмет для Кламперла. Чешуя с\nбледно-розовым блеском. Повышает\nСпец. Защиту."
+  },
+  "tbl_item_descriptions_00194_3D7CA4": {
+    "en": "An item to be held by a Pokémon.\nThe holding Pokémon can flee from\nany wild Pokémon for sure.",
+    "ru": "Предмет для удержания. Носитель\nгарантированно сбежит от любого\nдикого покемона."
+  },
+  "tbl_item_descriptions_00195_3D7D02": {
+    "en": "An item to be held by a Pokémon.\nThe holding Pokémon is prevented\nfrom evolving.",
+    "ru": "Предмет для покемона. Покемон,\nдержащий этот предмет, не может\nэволюционировать."
+  },
+  "tbl_item_descriptions_00196_3D7D53": {
+    "en": "An item to be held by a Pokémon.\nThe holding Pokémon may endure an\nattack, leaving just 1 HP.",
+    "ru": "Предмет для покемона. Держащий\nПокемон может выдержать атаку,\nоставив только 1 ОЗ."
+  },
+  "tbl_item_descriptions_00197_3D7DB1": {
+    "en": "An item to be held by a Pokémon.\nAn egg filled with happiness that\nearns extra Exp. points in battle.",
+    "ru": "Носимый предмет. Яйцо счастья:\nвладелец получает в бою больше\nопыта."
+  },
+  "tbl_item_descriptions_00198_3D7E17": {
+    "en": "An item to be held by a Pokémon.\nA lens that boosts the critical-hit\nratio of the holding Pokémon.",
+    "ru": "Носимый предмет. Линза,\nповышающая шанс критического\nудара владельца."
+  },
+  "tbl_item_descriptions_00199_3D7E7A": {
+    "en": "An item to be held by a Pokémon.\nA special metallic film that boosts\nthe power of Steel-type moves.",
+    "ru": "Носимый предмет. Особая\nметаллическая плёнка усиливает\nстальные приёмы."
+  },
+  "tbl_item_descriptions_00200_3D7EDE": {
+    "en": "An item to be held by a Pokémon.\nThe holding Pokémon gradually\nregains HP during battle.",
+    "ru": "Носимый предмет. Владелец\nпонемногу восстанавливает ОЗ в\nбою."
+  },
+  "tbl_item_descriptions_00201_3D7F37": {
+    "en": "A thick and tough scale.\nA Dragon-type Pokémon may be\nholding it.",
+    "ru": "Толстая и жесткая чешуя. Ее может\nвладеть драконоподобный Покемон."
+  },
+  "tbl_item_descriptions_00202_3D7F79": {
+    "en": "An orb to be held by Pikachu\nthat boosts the attacking stats.\nTouching it may cause shocks.",
+    "ru": "Шар для Пикачу: повышает\nатакующие характеристики. Может\nударить током."
+  },
+  "tbl_item_descriptions_00203_3D7FD5": {
+    "en": "An item to be held by a Pokémon.\nA loose, silky sand that boosts the\npower of Ground-type moves.",
+    "ru": "Предмет для покемона. Рыхлый,\nшелковистый песок, повышающий\nсилу атак наземного типа."
+  },
+  "tbl_item_descriptions_00204_3D8036": {
+    "en": "An item to be held by a Pokémon.\nAn unbreakable stone that boosts\nthe power of Rock-type moves.",
+    "ru": "Предмет, который держит покемон.\nНесокрушимый камень, повышающий\nсилу атак типа Камень."
+  },
+  "tbl_item_descriptions_00205_3D8096": {
+    "en": "An item to be held by a Pokémon.\nA seed imbued with life that boosts\nthe power of Grass-type moves.",
+    "ru": "Носимый предмет. Семя, полное\nжизни, усиливает травяные приёмы."
+  },
+  "tbl_item_descriptions_00206_3D80FA": {
+    "en": "An item to be held by a Pokémon.\nA shady-looking pair of glasses\nthat boosts Dark-type moves.",
+    "ru": "Носимый предмет. Подозрительные\nтёмные очки усиливают тёмные\nприёмы."
+  },
+  "tbl_item_descriptions_00207_3D8158": {
+    "en": "An item to be held by a Pokémon.\nA belt that boosts determination\nand Fighting-type moves.",
+    "ru": "Предмет, который держит покемон.\nПояс, повышающий решимость и силу\nатак боевого типа."
+  },
+  "tbl_item_descriptions_00208_3D81B3": {
+    "en": "An item to be held by a Pokémon.\nA powerful magnet that boosts the\npower of Electric-type moves.",
+    "ru": "Предмет для покемона. Мощный\nмагнит, повышающий силу атак\nэлектрического типа."
+  },
+  "tbl_item_descriptions_00209_3D8214": {
+    "en": "An item to be held by a Pokémon.\nA teardrop-shaped gem that boosts\nthe power of Water-type moves.",
+    "ru": "Носимый предмет. Самоцвет в форме\nслезы усиливает водные приёмы."
+  },
+  "tbl_item_descriptions_00210_3D8276": {
+    "en": "An item to be held by a Pokémon.\nA long, sharp beak that boosts the\npower of Flying-type moves.",
+    "ru": "Предмет, который держит покемон.\nДлинный острый клюв, повышающий\nсилу атак типа Полёт."
+  },
+  "tbl_item_descriptions_00211_3D82D6": {
+    "en": "An item to be held by a Pokémon.\nA small, poisonous barb that boosts\nthe power of Poison-type moves.",
+    "ru": "Предмет, который держит покемон.\nМаленькое ядовитое шип,\nусиливающее мощь атак типа Яд."
+  },
+  "tbl_item_descriptions_00212_3D833B": {
+    "en": "An item to be held by a Pokémon.\nA piece of ice that repels heat\nand boosts Ice-type moves.",
+    "ru": "Предмет для покемона. кусок льда,\nотталкивающий тепло и\nувеличивающий силу атак типа Лед."
+  },
+  "tbl_item_descriptions_00213_3D8397": {
+    "en": "An item to be held by a Pokémon.\nA sinister, eerie tag that boosts\nGhost-type moves.",
+    "ru": "Носимый предмет. Зловещий жуткий\nталисман усиливает призрачные\nприёмы."
+  },
+  "tbl_item_descriptions_00214_3D83EC": {
+    "en": "An item to be held by a Pokémon.\nA spoon imbued with telekinetic\npower boosts Psychic-type moves.",
+    "ru": "Носимый предмет. Ложка с\nтелекинетической силой усиливает\nпсихические приёмы."
+  },
+  "tbl_item_descriptions_00215_3D844E": {
+    "en": "An item to be held by a Pokémon.\nA combustible fuel that boosts the\npower of Fire-type moves.",
+    "ru": "Предмет для покемона. Горючее\nтопливо, которое увеличивает\nмощность атак типа Огонь."
+  },
+  "tbl_item_descriptions_00216_3D84AC": {
+    "en": "An item to be held by a Pokémon.\nA hard and sharp fang that boosts\nthe power of Dragon-type moves.",
+    "ru": "Носимый предмет. Твёрдый острый\nклык усиливает драконьи приёмы."
+  },
+  "tbl_item_descriptions_00217_3D850F": {
+    "en": "An item to be held by a Pokémon.\nA sumptuous scarf that boosts the\npower of Normal-type moves.",
+    "ru": "Предмет для удержания покемоном.\nРоскошный шарф, усиливающий мощь\nатак нормального типа."
+  },
+  "tbl_item_descriptions_00218_3D856E": {
+    "en": "A transparent device filled with all\nsorts of data.\nIt is made by Silph Co.",
+    "ru": "Прозрачное устройство,\nзаполненное всеми видами данных.\nЕго производит компания Силф Ко."
+  },
+  "tbl_item_descriptions_00219_3D85BA": {
+    "en": "An item to be held by a Pokémon.\nThe holding Pokémon regains some\nHP upon striking the foe.",
+    "ru": "Предмет для удержания. Ударяя\nпротивника, держащий покемон\nвосстанавливает часть ОЗ."
+  },
+  "tbl_item_descriptions_00220_3D8616": {
+    "en": "An item to be held by a Pokémon.\nIt slightly boosts the power of\nWater-type moves.",
+    "ru": "Предмет для покемона. Он немного\nувеличивает мощность атак типа\nВода."
+  },
+  "tbl_item_descriptions_00221_3D8669": {
+    "en": "An item to be held by a Pokémon.\nIts tricky aroma slightly reduces\nthe foe’s accuracy.",
+    "ru": "Предмет для покемона. Его хитрый\nаромат слегка снижает точность\nпротивника."
+  },
+  "tbl_item_descriptions_00222_3D86C0": {
+    "en": "A glove to be held by a Chansey.\nIt raises Chansey’s critical-hit\nratio.",
+    "ru": "Перчатка для Ченси. Повышает\nвероятность критического удара\nЧенси."
+  },
+  "tbl_item_descriptions_00223_3D8709": {
+    "en": "A fine, hard powder to be held by\na Ditto.\nIt raises Ditto’s Defense stat.",
+    "ru": "Хорошая, твердая пудра, которую\nдолжен держать Дитто. Она\nповышает показатель защиты Дитто."
+  },
+  "tbl_item_descriptions_00224_3D8754": {
+    "en": "A hard bone of some sort to be\nheld by a Cubone or Marowak.\nIt raises the Attack stat.",
+    "ru": "Твердая кость, которую должен\nдержать Кубон или Мароваак. Она\nувеличивает показатель Атаки."
+  },
+  "tbl_item_descriptions_00225_3D87AB": {
+    "en": "A stick of leek to be held by a\nFarfetch’d. It raises Farfetch’d’s\ncritical-hit ratio.",
+    "ru": "Стебель лука для Фарфетчда.\nПовышает шанс его критического\nудара."
+  },
+  "tbl_item_descriptions_00032_3D8802": {
+    "en": "An item to be held by a Pokémon.\nIt boosts the holding Pokémon’s\nCOOL condition in CONTESTS.",
+    "ru": "Предмет, который держит покемон.\nПовышает показатель КРУТОСТИ\nпокемона в КОНКУРСАХ."
+  },
+  "tbl_item_descriptions_00033_3D885F": {
+    "en": "An item to be held by a Pokémon.\nIt boosts the holding Pokémon’s\nBEAUTY condition in CONTESTS.",
+    "ru": "Предмет, который держит покемон.\nПовышает показатель КРАСОТЫ\nдержателю в КОНКУРСАХ."
+  },
+  "tbl_item_descriptions_00034_3D88BE": {
+    "en": "An item to be held by a Pokémon.\nIt boosts the holding Pokémon’s\nCUTE condition in CONTESTS.",
+    "ru": "Предмет, который держит покемон.\nПовышает показатель МИЛОТЫ\nпокемона в КОНКУРСАХ."
+  },
+  "tbl_item_descriptions_00035_3D891B": {
+    "en": "An item to be held by a Pokémon.\nIt boosts the holding Pokémon’s\nSMART condition in CONTESTS.",
+    "ru": "Предмет для покемона. Он повышает\nсостояние УМА держащего покемона\nв КОНКУРСАХ."
+  },
+  "tbl_item_descriptions_00036_3D8979": {
+    "en": "An item to be held by a Pokémon.\nIt boosts the holding Pokémon’s\nTOUGH condition in CONTESTS.",
+    "ru": "Предмет для покемона. Он повышает\nсостояние КРЕПОСТИ держащего\nпокемона в КОНКУРСАХ."
+  },
+  "tbl_item_descriptions_00259_3D89D7": {
+    "en": "A folding bicycle that is at least\ntwice as fast as walking.",
+    "ru": "Складной велосипед, который как\nминимум в два раза быстрее\nходьбы."
+  },
+  "tbl_item_descriptions_00037_3D8A14": {
+    "en": "A case for holding Coins obtained\nat the Game Corner.\nIt holds up to 9,999 Coins.",
+    "ru": "Кейс для хранения Монет,\nполученных в Игровом Уголке. Он\nможет хранить до 9,999 Монет."
+  },
+  "tbl_item_descriptions_00038_3D8A66": {
+    "en": "A device used for finding items.\nIf there is a hidden item nearby\nwhen it is used, it emits a signal.",
+    "ru": "Прибор для поиска предметов.\nПодаёт сигнал, если рядом спрятан\nпредмет."
+  },
+  "tbl_item_descriptions_00262_3D8ACC": {
+    "en": "An old and beat-up fishing rod.\nUse it by any body of water to \nfish for wild Pokémon.",
+    "ru": "Старая и потрепанная удочка.\nИспользуйте её у любого водоема,\nчтобы ловить диких покемонов."
+  },
+  "tbl_item_descriptions_00263_3D8B23": {
+    "en": "A new, good-quality fishing rod.\nUse it by any body of water to \nfish for wild Pokémon.",
+    "ru": "Новая качественная удочка.\nИспользуйте её у любого водоёма,\nчтобы ловить диких покемонов."
+  },
+  "tbl_item_descriptions_00264_3D8B7B": {
+    "en": "An awesome, high-tech fishing rod.\nUse it by any body of water to fish\nfor wild Pokémon.",
+    "ru": "Отличная удочка новейшей модели.\nЛови ею диких покемонов в любом\nводоёме."
+  },
+  "tbl_item_descriptions_00265_3D8BD4": {
+    "en": "A ticket required for sailing\nbetween West and East Borrius.\nIt has a drawing of a ship. ",
+    "ru": "Билет на рейс между Западным и\nВосточным Борриусом. На нём\nнарисован корабль."
+  },
+  "tbl_item_descriptions_00039_3D8C2E": {
+    "en": "The pass required for entering\nPokémon CONTESTS. It has a\ndrawing of an award ribbon on it.",
+    "ru": "Пропуск, необходимый для участия\nв ПОКОЕМОН КОНКУРСАХ. На нём\nизображена наградная лента."
+  },
+  "tbl_item_descriptions_00268_3D8C8A": {
+    "en": "A nifty watering pail.\nUse it to promote strong growth in\nBERRIES planted in soft soil.",
+    "ru": "Удобный лей для полива.\nИспользуйте его, сильному росту\nЯГОД, посаженных в мягкую почву.",
+    "ru_fixed": "Удобная лейка для полива.\nСпособствует росту ЯГОД в мягкой\nпочве."
+  },
+  "tbl_item_descriptions_00040_3D8CE2": {
+    "en": "A package that contains mechanical\nparts of some sort made by the\nDEVON CORPORATION.",
+    "ru": "Посылка, содержащая механические\nдетали, изготовленные КОРПОРАЦИЕЙ\nДЕВОН."
+  },
+  "tbl_item_descriptions_00270_3D8D37": {
+    "en": "A sack used to collect volcanic\nash automatically during walks\nover deep ash.",
+    "ru": "Мешок, сам собирающий\nвулканический пепел на прогулках\nпо глубокому пеплу."
+  },
+  "tbl_item_descriptions_00271_3D8D85": {
+    "en": "The key to NEW MAUVILLE, which\nwas constructed beneath MAUVILLE\nCITY.",
+    "ru": "Ключ к НОВОМУ МО-ВИЛЛЮ, который\nбыл построен под городом\nМО-ВИЛЛЬ."
+  },
+  "tbl_item_descriptions_00041_3D8DCB": {
+    "en": "A folding bicycle that is capable\nof stunts like jumps and wheelies.",
+    "ru": "Складной велосипед, способный\nвыполнять трюки, такие как прыжки\nи колесные упражнения."
+  },
+  "tbl_item_descriptions_00042_3D8E10": {
+    "en": "A case for holding \\Po\\Ke\\Bl\\Lo\\CkS made\nwith a BERRY BLENDER. It releases\none \\Po\\Ke\\Bl\\Lo\\Ck when shaken.",
+    "ru": "Футляр для \\Po\\Ke\\Bl\\Lo\\Ck из блендера.\nПри встряхивании выпадает один\n\\Po\\Ke\\Bl\\Lo\\Ck."
+  },
+  "tbl_item_descriptions_00274_3D8E68": {
+    "en": "An extremely important letter to\nSTEVEN from the PRESIDENT of the\nDEVON CORPORATION.",
+    "ru": "Чрезвычайно важное письмо для\nСТИВЕНА от ПРЕЗИДЕНТА КОРПОРАЦИИ\nДЕВОН."
+  },
+  "tbl_item_descriptions_00275_3D8EBD": {
+    "en": "The ticket required for sailing on a\nferry to a distant southern island.\nIt features a drawing of an island.",
+    "ru": "Билет на паром до далёкого южного\nострова. На нём нарисован остров."
+  },
+  "tbl_item_descriptions_00276_3D8F2A": {
+    "en": "An orb that glows red.\nIt is said to contain an incredible\npower from ancient times.",
+    "ru": "Сфера, светящаяся красным.\nГоворят, что она содержит\nневероятную силу древних времён."
+  },
+  "tbl_item_descriptions_00277_3D8F7F": {
+    "en": "An orb that glows blue.\nIt is said to contain an incredible\npower from ancient times.",
+    "ru": "Сфера, светящаяся синим. Говорят,\nона содержит невероятную силу\nдревних времен."
+  },
+  "tbl_item_descriptions_00043_3D8FD5": {
+    "en": "A device used to search for\nlife-forms in water.\nIt looks too difficult to use.",
+    "ru": "Устройство для поиска живых\nсуществ в воде. Выглядит слишком\nсложным в использовании."
+  },
+  "tbl_item_descriptions_00279_3D9025": {
+    "en": "A pair of protective goggles.\nThey enable a Trainer to travel\nthrough even desert sandstorms.",
+    "ru": "Защитные очки. С ними тренер\nпройдёт даже сквозь песчаную бурю\nв пустыне."
+  },
+  "tbl_item_descriptions_00280_3D9083": {
+    "en": "A piece of the meteorite that fell\nfrom space onto Crater Town\nlong ago.\n          ",
+    "ru": "Кусочек метеорита, упавшего из\nкосмоса на город Крейтер\nдавным-давно. "
+  },
+  "tbl_item_descriptions_00281_3D90D7": {
+    "en": "A key that disengages the \nShadows’ electric barrier in\nThundercap Mt.",
+    "ru": "Ключ, отключающий электрический\nбарьер Тени в Гора Тандеркап."
+  },
+  "tbl_item_descriptions_00282_3D9139": {
+    "en": "A card-type key that unlocks doors\nwith a clearance level of 2 in the\nShadows’ base.",
+    "ru": "Карта-ключ, открывающая двери с\nуровнем допуска 2 в базе Тени."
+  },
+  "tbl_item_descriptions_00283_3D919B": {
+    "en": "A card-type key that unlocks doors\nwith a clearance level of 3 in the\nShadows’ base.",
+    "ru": "Карточный ключ, открывающий двери\nс уровнем допуска 3 на базе Тени."
+  },
+  "tbl_item_descriptions_00355_3D91FD": {
+    "en": "A card-type key that unlocks doors\nwith a clearance level of 1 in the\nShadows’ base.",
+    "ru": "Карточный ключ, открывающий двери\nс уровнем допуска 1 на базе Тени."
+  },
+  "tbl_item_descriptions_00285_3D925F": {
+    "en": "A key that opens the storage hold\ninside the ABANDONED SHIP.\nIt is old and looks easily broken.",
+    "ru": "Ключ от трюма ЗАБРОШЕННОГО\nКОРАБЛЯ. Старый, на вид легко\nсломается."
+  },
+  "tbl_item_descriptions_00286_3D92BF": {
+    "en": "A fossil of an ancient, seafloor-\ndwelling Pokémon. It appears to be\npart of a plant root.",
+    "ru": "Окаменелость древнего покемона,\nобитавшего на морском дне.\nПохоже, это часть корня растения."
+  },
+  "tbl_item_descriptions_00287_3D931A": {
+    "en": "A fossil of an ancient, seafloor-\ndwelling Pokémon. It appears to be\npart of a claw.",
+    "ru": "Окаменелость древнего,\nглубоководного покемона. Похоже,\nэто часть когтя."
+  },
+  "tbl_item_descriptions_00288_3D936F": {
+    "en": "A scope that signals the presence\nof any unseeable Pokémon.\nIt is made by the Devon Corp.",
+    "ru": "Сканер, обнаруживающий невидимых\nпокемонов. Сделан корпорацией\nДевон."
+  },
+  "tbl_item_descriptions_00044_3D93C9": {
+    "en": "An extremely powerful attack.\nHowever, if the user is hit before\nusing the move, they will flinch.",
+    "ru": "Чрезвычайно мощная атака. Однако,\nесли покемон будет поражен до\nиспользования атаки, он дрогнет."
+  },
+  "tbl_item_descriptions_00045_3D942C": {
+    "en": "Sharp, huge claws hook and slash\nthe foe quickly and with great\npower.",
+    "ru": "Острые огромные когти быстро и с\nбольшой силой цепляют и рассекают\nврага.",
+    "ru_fixed": "Огромные острые когти быстро\nрассекают врага с большой силой."
+  },
+  "tbl_item_descriptions_00046_3D9473": {
+    "en": "The foe is hit with a pulsing blast\nof water. It may also confuse the\ntarget.",
+    "ru": "Противник получает удар\nпульсирующей струёй воды. Может\nтакже сбить цель с толку.",
+    "ru_fixed": "Врага бьёт пульсирующая струя\nводы. Может сбить цель с толку."
+  },
+  "tbl_item_descriptions_00047_3D94C1": {
+    "en": "The user calms its spirit and\nfocuses its mind to raise its\nSp. Atk and Sp. Def stats.",
+    "ru": "Атакующий успокаивает дух и чтобы\nповысить свои показатели Спец.\nАтаки и Спец. Защиты."
+  },
+  "tbl_item_descriptions_00048_3D9518": {
+    "en": "A savage roar that causes the foe\nto switch out of battle. In the\nwild, ROAR ends the battle.",
+    "ru": "Дикий рёв, заставляющий\nпротивника покинуть бой. В дикой\nприроде РЁВ завершает битву."
+  },
+  "tbl_item_descriptions_00049_3D9576": {
+    "en": "A move that leaves the foe badly\npoisoned. Its poison damage worsens\nevery turn.",
+    "ru": "Атака, которая сильно отравляет\nврага. Урон от яда усиливается\nкаждый ход."
+  },
+  "tbl_item_descriptions_00050_3D95C7": {
+    "en": "Summons a hailstorm that lasts for\nfive turns. The hailstorm damages\nall types except the ICE type.",
+    "ru": "Вызывает град, который длится\nпять ходов. Град наносит урон\nвсем типам, кроме типа ИСЕ."
+  },
+  "tbl_item_descriptions_00051_3D962B": {
+    "en": "The user tightens all its muscles\nand bulks up, boosting both its\nAttack and Defense stats.",
+    "ru": "Покемон напрягает все мышцы и\nнакачивается, повышая и Атаку, и\nЗащиту."
+  },
+  "tbl_item_descriptions_00052_3D9687": {
+    "en": "The user shoots seeds at the foe\nin rapid succession. Two to five\nseeds are shot at once.",
+    "ru": "Покемон быстро выпускает семена в\nпротивника. Выпускается от двух\nдо пяти семян за раз."
+  },
+  "tbl_item_descriptions_00053_3D96E1": {
+    "en": "A variable move that changes type\nand power depending on the Pokémon\nusing it.",
+    "ru": "Переменная атака, которая меняет\nтип и силу в зависимости от\nпокемона, использующего её.",
+    "ru_fixed": "Атака, меняющая тип и силу в\nзависимости от покемона."
+  },
+  "tbl_item_descriptions_00054_3D9730": {
+    "en": "The weather is turned sunny for\nfive turns. Over that time, FIRE-\ntype moves are powered up.",
+    "ru": "Погода становится солнечной на В\nэто время атаки ОГНЕННОГО типа\nстановятся сильнее."
+  },
+  "tbl_item_descriptions_00055_3D978D": {
+    "en": "A taunted foe may become enraged.\nIt will then only be able to use\nattack moves.",
+    "ru": "Провоцируемый враг может прийти в\nярость. После этого он только\nатакующие атаки."
+  },
+  "tbl_item_descriptions_00056_3D97DE": {
+    "en": "An icy-cold beam is shot at the\nfoe. It may leave the target\nfrozen.",
+    "ru": "Ледяной луч обрушивается на\nврага. Может заморозить цель."
+  },
+  "tbl_item_descriptions_00057_3D9823": {
+    "en": "A vicious snow-and-wind attack that\nstrikes all foes in battle. It may\ncause freezing.",
+    "ru": "Жестокая атака снегом и ветром,\nпоражающая всех противников в\nбою. Может вызвать заморозку.",
+    "ru_fixed": "Жестокая атака снегом и ветром по\nвсем врагам. Может заморозить."
+  },
+  "tbl_item_descriptions_00058_3D987A": {
+    "en": "A harsh attack that inflicts severe\ndamage on the foe. However, the\nuser must rest the next turn.",
+    "ru": "Суровая атака, наносящая\nсерьёзный урон на следующем ходу\nпокемон должен отдохнуть."
+  },
+  "tbl_item_descriptions_00059_3D98DC": {
+    "en": "A wall of light is created over\nfive turns. It reduces damage from\nSp. Atk attacks.",
+    "ru": "Создаётся стена света на пять\nходов. Снижает урон от атак Спец.\nАтаки."
+  },
+  "tbl_item_descriptions_00060_3D9930": {
+    "en": "The user is completely protected\nfrom attack in the turn it is used.\nIt may fail if used in succession.",
+    "ru": "В ход использования покемон от\nатак. Может не сработать при\nиспользовании подряд."
+  },
+  "tbl_item_descriptions_00061_3D9998": {
+    "en": "A heavy rain is summoned for five\nturns. Over that time, WATER-type\nmoves are powered up.",
+    "ru": "На пять ходов призывается сильный\nдождь. В это время усиливаются\nприёмы типа ВОДА."
+  },
+  "tbl_item_descriptions_00062_3D99F2": {
+    "en": "The user strikes the foe with\ntentacles or roots, stealing the\ntarget’s HP and healing itself.",
+    "ru": "Атакующий бьёт противника\nщупальцами или корнями, крадя его\nОЗ и исцеляя себя."
+  },
+  "tbl_item_descriptions_00063_3D9A51": {
+    "en": "Protects the party with a shield\nagainst all status problems over\nfive turns.",
+    "ru": "Защищает всю команду щитом от\nвсех проблем со статусом на пять\nходов."
+  },
+  "tbl_item_descriptions_00064_3D9A9F": {
+    "en": "This attack move grows more\npowerful the more the Pokémon\ndislikes its Trainer.",
+    "ru": "Эта атакующая атака становится\nмощнее, чем больше покемон\nнедолюбливает своего тренера.",
+    "ru_fixed": "Атака мощнее, чем сильнее покемон\nне любит тренера."
+  },
+  "tbl_item_descriptions_00065_3D9AEF": {
+    "en": "A 2-turn attack that uses the first\nturn for absorbing sunlight, then\nblasting the foe in the next turn.",
+    "ru": "Атака на 2 хода: в первый ход\nпокемон свет, а в следующий —\nобрушивает его на противника."
+  },
+  "tbl_item_descriptions_00066_3D9B58": {
+    "en": "The foe is slammed with a sturdy\ntail of steel. It may lower the\ntarget’s Defense stat.",
+    "ru": "Противника бьют крепким стальным\nхвостом. Может понизить Защиту\nцели."
+  },
+  "tbl_item_descriptions_00067_3D9BB0": {
+    "en": "A massive jolt of electricity is\nlaunched at the foe. It may cause\nparalysis.",
+    "ru": "Огромный разряд электричества\nобрушивается на противника. Может\nвызвать паралич.",
+    "ru_fixed": "Огромный разряд электричества по\nврагу. Может парализовать."
+  },
+  "tbl_item_descriptions_00068_3D9BFE": {
+    "en": "Strikes the foe with a huge\nthunderbolt. It may cause\nparalysis.",
+    "ru": "Поражает врага огромной молнией.\nМожет вызвать паралич."
+  },
+  "tbl_item_descriptions_00069_3D9C3F": {
+    "en": "Causes an earthquake that strikes\nall Pokémon in battle, excluding\nthe user.",
+    "ru": "Вызывает землетрясение, которое\nпоражает всех покемонов в бою,\nкроме покемона.",
+    "ru_fixed": "Землетрясение по всем покемонам в\nбою, кроме атакующего."
+  },
+  "tbl_item_descriptions_00070_3D9C8C": {
+    "en": "This attack move grows more\npowerful the more the Pokémon\nlikes its Trainer.",
+    "ru": "Сила этой атакующей техники\nрастёт тем больше, чем сильнее\nпокемон любит своего тренера.",
+    "ru_fixed": "Атака мощнее, чем сильнее покемон\nлюбит тренера."
+  },
+  "tbl_item_descriptions_00071_3D9CD9": {
+    "en": "A 2-turn attack in which the user\ndigs underground, then strikes.\nIt can be used to exit dungeons.",
+    "ru": "Атака на 2 хода, в под землю, а\nзатем бьёт. Её можно использовать\nдля выхода из подземелий."
+  },
+  "tbl_item_descriptions_00072_3D9D3C": {
+    "en": "A powerful blast of telekinetic\nenergy strikes the foe. It may\nlower the target’s Sp. Def stat.",
+    "ru": "Мощный удар телекинетической\nэнергией поражает Может снизить\nпоказатель Спец. Защиты цели."
+  },
+  "tbl_item_descriptions_00073_3D9D9C": {
+    "en": "The foe is attacked with a shadowy\nlump. It may lower the target’s\nSp. Def stat.",
+    "ru": "Врага атакуют тёмным сгустком.\nМожет снизить показатель Спец.\nЗащиты цели."
+  },
+  "tbl_item_descriptions_00074_3D9DED": {
+    "en": "Strikes the foe with a rock-hard\nfist, etc. It shatters barriers such\nas REFLECT and LIGHT SCREEN.",
+    "ru": "Бьёт противника кулаком, твёрдым\nкак камень, и т.п. барьеры, такие\nкак Отражение и Световой экран."
+  },
+  "tbl_item_descriptions_00075_3D9E50": {
+    "en": "The user begins moving so quickly\nthat it creates illusory copies to\nraise its evasiveness.",
+    "ru": "Покемон начинает двигаться так\nбыстро, что создаёт иллюзорные\nкопии, повышая свою увёртливость.",
+    "ru_fixed": "Быстрое движение создаёт\nиллюзорные копии, повышая\nувёртливость."
+  },
+  "tbl_item_descriptions_00076_3D9EAC": {
+    "en": "A tough barrier is put up over five\nturns. It reduces damage from\nphysical attacks over that time.",
+    "ru": "На пять ходов ставит прочный\nбарьер, ослабляющий физические\nатаки."
+  },
+  "tbl_item_descriptions_00077_3D9F0F": {
+    "en": "A rapid jolt of electricity strikes\nthe foe. This attack is impossible\nto evade.",
+    "ru": "Быстрый разряд электричества\nпоражает врага. Эту атаку\nневозможно избежать."
+  },
+  "tbl_item_descriptions_00078_3D9F60": {
+    "en": "The foe is roasted with a heavy\nblast of fire. It may leave the\ntarget with a burn.",
+    "ru": "Противник обжигается мощным\nпотоком огня. Может обжечь цель."
+  },
+  "tbl_item_descriptions_00079_3D9FB4": {
+    "en": "Toxic sludge is hurled at the foe\nwith great force. It may also\npoison the target.",
+    "ru": "В противника с силой бросается\nтоксичный ил. Может также\nотравить цель."
+  },
+  "tbl_item_descriptions_00080_3DA007": {
+    "en": "Summons a sandstorm that lasts for\nfive turns. It damages all types\nexcept ROCK, GROUND, and STEEL.",
+    "ru": "Вызывает песчаную бурю, которая\nдлится пять ходов. Она урон всем\nтипам, кроме РОК, ГРАУНД и СТИЛ."
+  },
+  "tbl_item_descriptions_00081_3DA06B": {
+    "en": "The foe is incinerated with an\nintense flame. It may leave the\ntarget with a burn.",
+    "ru": "Противник сжигается мощным\nпламенем. Может обжечь цель."
+  },
+  "tbl_item_descriptions_00082_3DA0BE": {
+    "en": "Boulders are hurled at the foe.\nIt also lowers the target’s Speed\nstat if it hits.",
+    "ru": "По противнику бросаются валуны.\nПри попадании также снижает\nСкорость цели."
+  },
+  "tbl_item_descriptions_00083_3DA111": {
+    "en": "An extremely fast attack against\none target. It is impossible to\nevade.",
+    "ru": "Чрезвычайно быстрая атака по\nодной цели. Уклониться от неё\nневозможно."
+  },
+  "tbl_item_descriptions_00084_3DA159": {
+    "en": "If enraged by this move, the target\nbecomes incapable of using the same\nmove twice in a row.",
+    "ru": "Если цель разъярена этой атакой,\nона не сможет использовать одну и\nту же атаку два раза подряд.",
+    "ru_fixed": "Разъярённая цель не сможет дважды\nподряд использовать ту же атаку."
+  },
+  "tbl_item_descriptions_00085_3DA1B6": {
+    "en": "An attack move that becomes very\npowerful if the user is poisoned,\nburned, or paralyzed.",
+    "ru": "Атакующий приём, становящийся\nочень если покемон отравлен,\nобожжён или парализован."
+  },
+  "tbl_item_descriptions_00086_3DA20F": {
+    "en": "An attack move that may have an\nadditional effect depending on the\nbattle terrain.",
+    "ru": "Атакующая атака, которая может\nиметь дополнительный эффект в\nзависимости от поля боя.",
+    "ru_fixed": "Атака с доп. эффектом в\nзависимости от поля боя."
+  },
+  "tbl_item_descriptions_00087_3DA262": {
+    "en": "A move that makes the user fall\nasleep over two turns to restore HP\nand heal any status problems.",
+    "ru": "Атака, из-за которой покемон\nзасыпает на два и вылечить любые\nпроблемы со статусом."
+  },
+  "tbl_item_descriptions_00088_3DA2C4": {
+    "en": "The foe, if it is the opposite\ngender as the user, becomes\ninfatuated and may not attack.",
+    "ru": "Противник противоположного пола\nвлюбляется в покемона и может не\nатаковать."
+  },
+  "tbl_item_descriptions_00089_3DA31E": {
+    "en": "An attack that gives the user an\nopportunity to steal the foe’s hold\nitem.",
+    "ru": "Атака, дающая покемону\nвозможность украсть у противника\nего удерживаемый предмет.",
+    "ru_fixed": "Атака, дающая шанс украсть\nудерживаемый предмет врага."
+  },
+  "tbl_item_descriptions_00090_3DA369": {
+    "en": "The foe is struck with steel-hard\nwings. It may also raise the user’s\nDefense stat.",
+    "ru": "Противника поражают крыльями,\nтвёрдыми как сталь. Может также\nповысить Защиту атакующего.",
+    "ru_fixed": "Врага бьют стальные крылья. Может\nповысить Защиту атакующего."
+  },
+  "tbl_item_descriptions_00091_3DA3BD": {
+    "en": "A special power is transmitted to\nthe foe, causing it to switch\nabilities with the user.",
+    "ru": "На противника передаётся особая\nсила, заставляющая его обменяться\nспособностями с пользователем.",
+    "ru_fixed": "Особая сила передаётся врагу,\nменяя способности местами."
+  },
+  "tbl_item_descriptions_00092_3DA416": {
+    "en": "A move that steals the effects of\nany status-changing or healing move\nthat the foe tries to use.",
+    "ru": "Атака, крадущая эффекты любой\nатаки, изменяющей статус или\nпытается использовать противник."
+  },
+  "tbl_item_descriptions_00093_3DA477": {
+    "en": "A maximum-power attack of great\nferocity, but one that also sharply\nreduces the user’s Sp. Atk stat.",
+    "ru": "Атака максимальной мощи и\nневероятной свирепости, но она\nрезко понижает Сп. Атк покемона."
+  },
+  "tbl_item_descriptions_00094_3DA4DC": {
+    "en": "Attacks the foe with sharp blades\nor claws. It can also cut down thin\ntrees and grass outside of battle.",
+    "ru": "Бьёт врага острыми когтями или\nлезвиями. Вне боя срезает тонкие\nдеревья и траву."
+  },
+  "tbl_item_descriptions_00095_3DA545": {
+    "en": "The user flies up on the first turn,\nthen attacks next turn. It can be\nused to fly to any known town.",
+    "ru": "В первый ход покемон взлетает, а\nна следующем атакует. Позволяет\nлететь в любой известный город."
+  },
+  "tbl_item_descriptions_00096_3DA5AB": {
+    "en": "Creates a huge wave, then crashes\nit down on the foe. It can be used\nfor traveling on water.",
+    "ru": "Создаёт огромную волну, на\nпротивника. Можно использовать\nдля передвижения по воде."
+  },
+  "tbl_item_descriptions_00097_3DA608": {
+    "en": "The user builds enormous power,\nthen slams the foe. It can be used\nfor moving large, round boulders.",
+    "ru": "Покемон накапливает огромную\nмощь, а затем для перемещения\nбольших круглых валунов."
+  },
+  "tbl_item_descriptions_00098_3DA66D": {
+    "en": "Looses a powerful blast of light\nthat reduces the foe’s accuracy.\nIt also lights up dark caves.",
+    "ru": "Выпускает мощный луч света,\nснижающий точность противника.\nТакже освещает тёмные пещеры."
+  },
+  "tbl_item_descriptions_00099_3DA6CD": {
+    "en": "Hits the foe with a rock-crushingly\ntough attack. It can smash cracked\nboulders.",
+    "ru": "Наносит врагу сокрушительно\nмощную атаку. Может разбить\nпотрескавшиеся валуны."
+  },
+  "tbl_item_descriptions_00100_3DA71E": {
+    "en": "A powerful charge attack. It can\nbe used for climbing a torrential\nwaterfall.",
+    "ru": "Мощная атакующая техника. Её\nможно использовать для подъёма по\nбурному водопаду.",
+    "ru_fixed": "Мощная атакующая техника. Можно\nподняться по водопаду."
+  },
+  "tbl_item_descriptions_00101_3DA76C": {
+    "en": "A 2-turn attack in which the user\ndives underwater on the first turn,\nthen strikes in the next turn.",
+    "ru": "Атака на 2 хода: в первый ход\nпокемон ныряет под воду, а в\nследующий — бьёт."
+  },
+  "tbl_item_descriptions_00349_3DA7D1": {
+    "en": "A parcel to be delivered to Prof.\nLog from Bellin Town’s Pokémon\nMart.  ",
+    "ru": "Посылка, которую нужно доставить\nПроф. Лог от магазина покемонов\nгород Беллин."
+  },
+  "tbl_item_descriptions_00102_3DA81A": {
+    "en": "A flute that is said to instantly\nawaken any Pokémon. It has a\nlovely tone.",
+    "ru": "Флейта, которая, как говорят,\nмгновенно пробуждает любого\nпокемона. У нее прекрасный тон."
+  },
+  "tbl_item_descriptions_00351_3DA866": {
+    "en": "A pair of grimy socks found in the\nAntisis City Sewers.                      ",
+    "ru": "Пара грязных носков, найденная в\nканализации города Антисис."
+  },
+  "tbl_item_descriptions_00352_3DA8B4": {
+    "en": "A package containing a Pokédex\nfor your rival.",
+    "ru": "Пакет, содержащий Покедекс для\nвашего соперника."
+  },
+  "tbl_item_descriptions_00527_3DA907": {
+    "en": "A ring which enables Pokémon\nholding a Mega Stone\nto Mega Evolve in battle.       ",
+    "ru": "Кольцо, которое позволяет\nпокемонам, держащим Мега-Камень,\nпревращаться в Мега-форму в бою."
+  },
+  "tbl_item_descriptions_00354_3DA95A": {
+    "en": "A piece of amber that contains\nthe genes of an ancient Pokémon.\nIt is clear with a reddish tint.",
+    "ru": "Кусок янтаря, содержащий гены\nдревнего покемона. Он прозрачный\nс красноватым оттенком."
+  },
+  "tbl_item_descriptions_00284_3DA9BB": {
+    "en": "A card-type key that unlocks doors\nwith a clearance level of 1 in The Shadow. ",
+    "ru": "Карточный ключ, открывающий двери\nс уровнем допуска 1 в Тень. "
+  },
+  "tbl_item_descriptions_00103_3DAA0A": {
+    "en": "A key that operates the elevator\nin TEAM ROCKET’s HIDEOUT.\nIt bears the TEAM ROCKET logo.",
+    "ru": "Ключ от лифта в УБЕЖИЩЕ КОМАНДЫ\nР. На нём эмблема КОМАНДЫ Р."
+  },
+  "tbl_item_descriptions_00357_3DAA64": {
+    "en": "A fossil of an ancient, seafloor-\ndwelling Pokémon. It appears to be\npart of a seashell.",
+    "ru": "Окаменелость древнего покемона с\nморского дна. Похоже, часть\nраковины."
+  },
+  "tbl_item_descriptions_00358_3DAABD": {
+    "en": "A fossil of an ancient, seafloor-\ndwelling Pokémon. It appears to be\npart of a shell.",
+    "ru": "Окаменелость древнего покемона,\nобитающего на морском дне.\nПохоже, это часть панциря."
+  },
+  "tbl_item_descriptions_00104_3DAB13": {
+    "en": "A scope that makes unseeable\nPokémon visible.\nIt is made by SILPH CO.",
+    "ru": "Прицел, делающий невидимых\nпокемонов видимыми. Изготовлен\nкомпанией СИЛФ КО."
+  },
+  "tbl_item_descriptions_00105_3DAB59": {
+    "en": "A folding bicycle that allows\nfaster movement than the RUNNING\nSHOES.",
+    "ru": "Складной велосипед, который\nпозволяет двигаться быстрее, чем\nБЕГОВЫЕ ТУФЛИ."
+  },
+  "tbl_item_descriptions_00361_3DAB9F": {
+    "en": "A very convenient map that can be\nviewed anytime. It even shows your \npresent location.",
+    "ru": "Удобная карта, которую можно\nоткрыть в любой момент.\nПоказывает, где ты сейчас."
+  },
+  "tbl_item_descriptions_00362_3DABF7": {
+    "en": "A device that indicates Trainers\nwho want to battle. The battery\ncharges while traveling.",
+    "ru": "Прибор, указывающий на тренеров,\nжелающих сразиться. Заряжается в\nпути."
+  },
+  "tbl_item_descriptions_00106_3DAC51": {
+    "en": "A device that enables you to\nrecall what you’ve heard and seen\nabout famous people.",
+    "ru": "Устройство, которое позволяет вам\nвспомнить то, что вы слышали и\nвидели о знаменитых людях."
+  },
+  "tbl_item_descriptions_00364_3DACA5": {
+    "en": "A case that holds TMs and HMs.\nIt is placed in the Cube’s\nsector for important items.",
+    "ru": "Футляр для ТМ и ПМ. Он помещается\nв сектор Куба для важных\nпредметов."
+  },
+  "tbl_item_descriptions_00365_3DAD01": {
+    "en": "A pouch for carrying Berries.\nIt is placed in the Cube’s\nsector for important items.",
+    "ru": "Сумка для переноски ягод. Она\nнаходится в секторе Куба для\nважных предметов."
+  },
+  "tbl_item_descriptions_00107_3DAD5C": {
+    "en": "A television set that is tuned to\na program with useful tips for\nnovice Trainers.",
+    "ru": "Телевизор, настроенный на\nпрограмму с полезными советами\nдля начинающих Тренеров."
+  },
+  "tbl_item_descriptions_00108_3DADAE": {
+    "en": "A pass for ferries between ONE,\nTWO, and THREE ISLAND.\nIt has a drawing of three islands.",
+    "ru": "Пропуск на паромы между ОСТРОВОМ\nОДИН, ДВА и ТРИ. На нём\nизображены три острова."
+  },
+  "tbl_item_descriptions_00109_3DAE08": {
+    "en": "A pass for ferries between\nVERMILION and the SEVII ISLANDS.\nIt features a drawing of a rainbow.",
+    "ru": "Проездной на паромы между\nВЕРМИЛИОНОМ и ОСТРОВАМИ СЕВИИ. На\nнём изображена радуга."
+  },
+  "tbl_item_descriptions_00110_3DAE68": {
+    "en": "An aromatic tea prepared by an old\nlady. It will slake even the worst\nthirst.",
+    "ru": "Ароматный чай, приготовленный\nстарой леди. Он утолит даже самый\nсильный жажду."
+  },
+  "tbl_item_descriptions_00111_3DAEB6": {
+    "en": "A ticket required to board the ship\nto NAVEL ROCK.\nIt glows with a mystic light.",
+    "ru": "Билет, необходимый для посадки на\nкорабль в Навель-Рок. Он светится\nмистическим светом."
+  },
+  "tbl_item_descriptions_00112_3DAF07": {
+    "en": "A ticket required to board the ship\nto BIRTH ISLAND.\nIt glows beautifully.",
+    "ru": "Билет, необходимый для посадки на\nкорабль на ОСТРОВ РОЖДЕНИЯ. Он\nкрасиво светится."
+  },
+  "tbl_item_descriptions_00372_3DAF52": {
+    "en": "A jar for storing BERRY POWDER\nmade using a BERRY CRUSHER.",
+    "ru": "Банка для хранения ЯГОДНОГО\nПОРОШКА, полученного с помощью\nИЗМЕЛЬЧИТЕЛЯ ЯГОД."
+  },
+  "tbl_item_descriptions_00113_3DAF8D": {
+    "en": "An exquisitely beautiful gem that\nhas a red glow.\nIt symbolizes passion.",
+    "ru": "Изысканно красивый самоцвет с\nкрасным свечением. Символизирует\nстрасть."
+  },
+  "tbl_item_descriptions_00114_3DAFD6": {
+    "en": "An exquisitely beautiful gem that\nhas a blue glow.\nIt symbolizes honesty.",
+    "ru": "Изысканный самоцвет с синим\nсиянием. Символизирует честность."
+  },
+  "tbl_item_descriptions_00000_3DB020": {
+    "en": "     "
+  },
+  "tbl_item_descriptions_00101_728430": {
+    "en": "A peculiar stone that makes certain\nspecies of Pokémon evolve.\nIt shines with a dazzling light.",
+    "ru": "Необычный камень, вызывающий\nэволюцию некоторых покемонов.\nСияет ослепительно."
+  },
+  "tbl_item_descriptions_00100_781279": {
+    "en": "A peculiar stone that makes certain\nspecies of Pokémon evolve.\nIt sparkles like eyes.",
+    "ru": "Необычный камень, вызывающий\nэволюцию некоторых покемонов.\nСверкает, как глаза."
+  },
+  "tbl_item_descriptions_00105_7812CF": {
+    "en": "A peculiar stone that makes certain\nspecies of Pokémon evolve. It has \nan unmistakable snowflake pattern.  ",
+    "ru": "Необычный камень, вызывающий\nэволюцию некоторых покемонов. С\nузором снежинки."
+  },
+  "tbl_item_descriptions_00091_78133B": {
+    "en": "A peculiar item that makes certain\nspecies of Pokémon evolve. ",
+    "ru": "Странный предмет, который\nзаставляет определенные виды\nпокемонов эволюционировать."
+  },
+  "tbl_item_descriptions_00113_78137A": {
+    "en": "A box packed with a tremendous\namount of magma energy. It is\nloved by a certain Pokémon. ",
+    "ru": "Коробка, полная магматической\nэнергии. Её очень любит один\nпокемон."
+  },
+  "tbl_item_descriptions_00053_7B3BEA": {
+    "en": "A rare Poké Ball that has been\nspecially crafted to commemorate\nan occasion of some sort.",
+    "ru": "Редкий Покебол, специально\nсозданный в честь какого-либо\nсобытия."
+  },
+  "tbl_item_descriptions_00052_7B3C44": {
+    "en": "A special Poké Ball for the\nPal Park.",
+    "ru": "Особый Покебол для Парка дружбы."
+  },
+  "tbl_item_descriptions_00055_7B3C6A": {
+    "en": "An item to be held by a Pokémon.\nIt boosts the power of moves, at\nthe cost of some HP on each hit.",
+    "ru": "Предмет, который держит покемон.\nОн повышает силу атак, но за\nкаждый удар отнимает немного ОЗ."
+  },
+  "tbl_item_descriptions_00056_7B3CCD": {
+    "en": "An item to be held by a Pokémon.\nIt is a bizarre orb that badly\npoisons the holder in battle.",
+    "ru": "Носимый предмет. Странная сфера,\nтяжело отравляющая владельца в\nбою."
+  },
+  "tbl_item_descriptions_00057_7B3D2B": {
+    "en": "An item to be held by a Pokémon.\nIt is a bizarre orb that inflicts a\nburn on the holder in battle.",
+    "ru": "Предмет, который держит покемон.\nЭто странная сфера, которая\nнаносит ожог владельцу в бою."
+  },
+  "tbl_item_descriptions_00058_7B3D8E": {
+    "en": "An item to be held by a Pokémon.\nPoison-type Pokémon regain HP,\nbut it damages any other type.",
+    "ru": "Предмет для удержания. Покемонам\nядовитого типа он восстанавливает\nОЗ, но остальных ранит."
+  },
+  "tbl_item_descriptions_00060_7B3DED": {
+    "en": "A unique Poké Ball that makes it\neasier to catch wild Pokémon at\nnight or in dark places like caves.",
+    "ru": "Покебол, которым легче ловить\nдиких покемонов ночью и в тёмных\nместах вроде пещер."
+  },
+  "tbl_item_descriptions_00061_7B3E52": {
+    "en": "A remedial Poké Ball that restores\nthe caught Pokémon’s HP and\neliminates any status problem.",
+    "ru": "Лечебный покебол: восстанавливает\nОЗ пойманного покемона и снимает\nлюбой статус."
+  },
+  "tbl_item_descriptions_00062_7B3EB0": {
+    "en": "A unique Poké Ball that provides a\nbetter catch rate if it is used at\nthe start of a wild encounter.",
+    "ru": "Покебол с повышенным шансом\nпоимки, если бросить его в самом\nначале встречи."
+  },
+  "tbl_item_descriptions_00072_7B3F15": {
+    "en": "A sweet honey with a lush aroma. It\nattracts Pokémon when it is used in\ngrass, caves, or on special trees.",
+    "ru": "Душистый сладкий мёд. В траве,\nпещерах и на особых деревьях\nпривлекает покемонов."
+  },
+  "tbl_item_descriptions_00090_7B3F80": {
+    "en": "A hold item that extends the\nduration of moves like Reflect and\nLight Screen used by the holder.",
+    "ru": "Носимый предмет. Продлевает\nдействие Отражения и Свет. экрана\nвладельца."
+  },
+  "tbl_item_descriptions_00099_7B3FE1": {
+    "en": "A peculiar stone that makes certain\nspecies of Pokémon evolve. It is as\ndark as dark can be.",
+    "ru": "Необычный камень, вызывающий\nэволюцию некоторых покемонов.\nТемнее некуда."
+  },
+  "tbl_item_descriptions_00102_7B403E": {
+    "en": "A peculiar stone that makes certain\nspecies of Pokémon evolve. It is\nshaped like an egg.",
+    "ru": "Необычный камень, вызывающий\nэволюцию некоторых покемонов.\nФормой похож на яйцо."
+  },
+  "tbl_item_descriptions_00112_7B4097": {
+    "en": "A protective item of some sort. It\nis extremely stiff and heavy. It is\nloved by a certain Pokémon.",
+    "ru": "Защитный предмет. Он чрезвычайно\nжёсткий и тяжёлый. Его любит один\nопределённый покемон."
+  },
+  "tbl_item_descriptions_00114_7B40FA": {
+    "en": "A bone that is extremely valuable\nfor Pokémon archeology. It can be\nsold for a high price to shops.",
+    "ru": "Кость, очень ценная для\nпокемон-археологии. В магазинах\nеё купят дорого."
+  },
+  "tbl_item_descriptions_00116_7B4170": {
+    "en": "A sachet filled with fragrant but\noverwhelming perfume loved by\ncertain Pokémon.",
+    "ru": "Саше, наполненное душистым, но\nподавляющим парфюмом, который\nлюбят определенные Покемоны."
+  },
+  "tbl_item_descriptions_00117_7B41C1": {
+    "en": "A soft and sweet treat made of\nfluffy, puffy, whipped and whirled\ncream loved by a certain Pokémon.",
+    "ru": "Мягкая сладость из пышных взбитых\nсливок. Её обожает один покемон."
+  },
+  "tbl_item_descriptions_00115_7B4225": {
+    "en": "A mysterious scale that evolves\ncertain Pokémon. It shines in\nrainbow colors.",
+    "ru": "Загадочная чешуя, вызывающая\nэволюцию некоторых покемонов.\nПереливается радугой."
+  },
+  "tbl_item_descriptions_00176_7B4273": {
+    "en": "An item to be held by a Pokémon.\nThis headband ups Attack, but\nallows the use of only one move.",
+    "ru": "Носимый предмет. Повязка повышает\nАтаку, но оставляет лишь один\nприём."
+  },
+  "tbl_item_descriptions_00177_7B42D3": {
+    "en": "An item to be held by a Pokémon.\nThese glasses raise Sp. Atk, but\nallows the use of only one move.",
+    "ru": "Носимый предмет. Очки повышают\nСпец. Атаку, но оставляют лишь\nодин приём."
+  },
+  "tbl_item_descriptions_00178_7B4336": {
+    "en": "An item to be held by a Pokémon.\nThis scarf boosts Speed, but\nallows the use of only one move.",
+    "ru": "Предмет для удержания. Этот шарф\nповышает Скорость, но позволяет\nиспользовать лишь один приём."
+  },
+  "tbl_item_descriptions_00227_7B4395": {
+    "en": "An item to be held by a Pokémon. \nAtk and Sp. Atk. increase if it is\nhit with a move it’s weak to.              ",
+    "ru": "Носимый предмет. Удар, к которому\nвладелец уязвим, повышает его\nАтаку и Спец. Атаку."
+  },
+  "tbl_item_descriptions_00228_7B4406": {
+    "en": "Very large pearls that sparkle in a\npretty silver color. A maniac will\nbuy them for a high price.",
+    "ru": "Очень крупные жемчужины с\nсеребристым блеском. Коллекционер\nкупит их дорого."
+  },
+  "tbl_item_descriptions_00229_7B4468": {
+    "en": "A big nugget of pure gold that\ngives off a lustrous gleam. A\nmaniac will buy it for a high price.",
+    "ru": "Большой самородок чистого золота,\nиздающий блестящий отблеск.\nМаньяк купит его за высокую цену."
+  },
+  "tbl_item_descriptions_00260_EB1AA0": {
+    "en": "A case for holding Coins obtained\nat the Game Corner.\nIt holds up to 999,999,999 Coins.",
+    "ru": "Футляр для монет из Игрового\nуголка. Вмещает до 999 999 999\nмонет."
+  },
+  "tbl_item_descriptions_00261_EB1AF8": {
+    "en": "It checks for unseen items in the\narea and makes noise and lights\nwhen it finds something.",
+    "ru": "Проверяет область на наличие\nскрытых предметов и издаёт звуки\nи свет, когда что-то находит."
+  },
+  "tbl_item_descriptions_00272_EB1B53": {
+    "en": "A card that lists the Battle\nPoints you have earned and battle\nfacility prints you have received.",
+    "ru": "Карта с заработанными Боевыми\nочками и отметками боевых\nобъектов."
+  },
+  "tbl_item_descriptions_00266_EB1BB5": {
+    "en": "A handkerchief dropped by a\nregular at the Magnolia Café.\nIt smells faintly like a Pokémon.",
+    "ru": "Носовой платок, оброненный\nзавсегдатаем в Кафе \\qoМагнолия\\qc.\nСлабо пахнет покемоном."
+  },
+  "tbl_item_descriptions_00360_EB1C11": {
+    "en": "A motorbike with pedals that allows\nfaster movement than the Running\nShoes.",
+    "ru": "Мотоцикл с педалями, который\nпозволяет двигаться быстрее, чем\nбеговые туфли."
+  },
+  "tbl_item_descriptions_00363_EB1C5D": {
+    "en": "Rare leaves with a horrible smell.\nThey are very popular among\ncertain groups of people.",
+    "ru": "Редкие листья с ужасным запахом.\nОни очень популярны среди\nнекоторых групп людей."
+  },
+  "tbl_item_descriptions_00366_EB1CB6": {
+    "en": "A machine that can be used in place\nof HMs. It also mines underwater or\nin the KBT Expressway (uses \\btn03).",
+    "ru": "Машина, заменяющая ПМ. Ещё\nдобывает руду под водой и на\nШоссе КБТ (\\btn03)."
+  },
+  "tbl_item_descriptions_00371_EB1D1F": {
+    "en": "Holding it is said to increase the\nchance of getting a critical catch.\nCuriously, it doesn’t shake much.",
+    "ru": "Говорят, повышает шанс\nкритической поимки. Странно, но\nпочти не трясётся."
+  },
+  "tbl_item_descriptions_00373_EB1D88": {
+    "en": "A feather that glows like the moon.\nIt is said to possess the power to\ndispel nightmares.",
+    "ru": "Перо, светящееся, как луна.\nГоворят, оно обладает силой\nразгонять кошмары."
+  },
+  "tbl_item_descriptions_00374_EB1DE2": {
+    "en": "A card needed for entering the inn\nin Tarmigan Town. Oddly, the last\ndate marked on it was 30 years ago.",
+    "ru": "Карта для входа в гостиницу\nТармигана. Странно: последняя\nотметка — 30 лет назад."
+  },
+  "tbl_item_descriptions_00092_EB1E4B": {
+    "en": "A stone formed by hardened boulders\nthat melted in intensely hot magma.\nIt also helps Eggs hatch quicker.",
+    "ru": "Камень из застывшей раскалённой\nмагмы. Помогает яйцам вылупляться\nбыстрее."
+  },
+  "tbl_item_descriptions_00350_EB1EB5": {
+    "en": "A shiny green orb that is said to\nhave a legend and has a deep\nconnection with the Hoenn region.",
+    "ru": "Блестящий зелёный шар из легенды,\nглубоко связанный с регионом\nХоэнн."
+  },
+  "tbl_item_descriptions_00370_EB1F16": {
+    "en": "A ticket required to board the ship\nto Glimmer Isle.\nIt sparkles in the moonlight.",
+    "ru": "Билет, необходимый для посадки на\nкорабль до Мерцающий Остров. Он\nмерцает в лунном свете."
+  },
+  "tbl_item_descriptions_00278_EB1F69": {
+    "en": "A device used to view the hidden\nstats and movesets of Pokémon.\nIt is not for the average Trainer.",
+    "ru": "Прибор для просмотра скрытых\nхарактеристик и приёмов. Не для\nобычных тренеров."
+  },
+  "tbl_item_descriptions_00359_EB1FCC": {
+    "en": "A device used to check on the\nstatus of Pokémon at the Route 5\nPokémon Day Care.",
+    "ru": "Прибор для проверки покемонов в\nДетском саду на Маршруте 5."
+  },
+  "tbl_item_descriptions_00269_EB201D": {
+    "en": "A device used to read an ancient\ndialect known as \\qoBraille.\\qc It has\nnot been spoken in over 1000 years.",
+    "ru": "Прибор для чтения древнего\nнаречия \\qoБрайль.\\qc На нём не\nговорят уже 1000 лет."
+  },
+  "tbl_item_descriptions_00369_EB2085": {
+    "en": "A device used to find Trainers\neager for battle in Borrius. It\nalso keeps a record of their teams.",
+    "ru": "Прибор для поиска тренеров\nБорриуса, жаждущих боя. Хранит\nзаписи их команд."
+  },
+  "tbl_item_descriptions_00367_EB20E8": {
+    "en": "A notebook containing research on\nPokémon moves. Inside it’s marked\n\\qoProperty of Prof. Log’s Aide\\qc.",
+    "ru": "Блокнот об исследовании приёмов.\nВнутри: \\qoСобств. помощника Проф.\nЛога\\qc."
+  },
+  "tbl_item_descriptions_00368_EB214C": {
+    "en": "A device that allows you to access\nthe Pokémon storage system. There\nare some places where it won’t work.",
+    "ru": "Прибор для доступа к хранилищу\nпокемонов. В некоторых местах не\nработает."
+  },
+  "tbl_item_descriptions_00356_EB21B6": {
+    "en": "A strange device that allows you to\ndistort the fabric of time. AM times\nbecome PM times and vice versa.",
+    "ru": "Странный прибор, искажающий ткань\nвремени. ДП и ПП меняются\nместами."
+  },
+  "tbl_item_descriptions_00353_EB221F": {
+    "en": "A ring which enables Pokémon\nholding a Mega Stone to\nMega Evolve in battle.",
+    "ru": "Кольцо, которое позволяет\nпокемонам, держащим Мега-Камень,\nпревращаться в Мега-форму в бою."
+  },
+  "tbl_item_descriptions_00528_EB226B": {
+    "en": "A charm which enables Pokémon\nholding a Mega Stone to\nMega Evolve in battle.",
+    "ru": "Талисман, позволяющий покемону с\nмега-камнем пройти Мега-эволюцию\nв бою."
+  },
+  "tbl_item_descriptions_00529_EB22B8": {
+    "en": "A bracelet which enables Pokémon\nholding a Mega Stone to\nMega Evolve in battle.",
+    "ru": "Браслет, позволяющий покемонам с\nМега-камнем совершать\nМега-эволюцию в бою."
+  },
+  "tbl_item_descriptions_00119_EB2308": {
+    "en": "A cuff which enables Pokémon\nholding a Mega Stone to\nMega Evolve in battle.",
+    "ru": "Наручник, который позволяет\nпокемонам, держащим Камень Мега,\nпревращаться в Мега-форму в бою."
+  },
+  "tbl_item_descriptions_00348_EB2354": {
+    "en": "A convenient container for storing\noutfits. Use it to change clothes,\nas well as certain colours.",
+    "ru": "Удобный контейнер для нарядов.\nПозволяет сменить одежду и\nнекоторые цвета."
+  },
+  "tbl_item_descriptions_00016_EB23B6": {
+    "en": "A spray-type medicine.\nIt heals one Pokémon of\nfrostbite.",
+    "ru": "Лекарство-спрей. Лечит одного\nпокемона от обморожения."
+  },
+  "tbl_item_descriptions_00075_EB23F0": {
+    "en": "Raises the Attack stat sharply of\nPokémon in battle. Wears off if\nthe Pokémon is withdrawn.",
+    "ru": "Резко повышает показатель Атаки\nпокемонов в бою. Эффект исчезает,\nесли покемона заменить."
+  },
+  "tbl_item_descriptions_00076_EB244C": {
+    "en": "Raises the Defense stat sharply of\nPokémon in battle. Wears off if\nthe Pokémon is withdrawn.",
+    "ru": "Резко повышает защиту покемонов в\nбою. Эффект исчезает, если\nпокемона убрать."
+  },
+  "tbl_item_descriptions_00077_EB24A9": {
+    "en": "Raises the Speed stat sharply of\nPokémon in battle. Wears off if\nthe Pokémon is withdrawn.",
+    "ru": "Резко повышает показатель\nСкорости покемона в бою. Эффект\nисчезает, если покемона заменить."
+  },
+  "tbl_item_descriptions_00079_EB2504": {
+    "en": "Raises the Sp. Atk stat sharply of\nPokémon in battle. Wears off if\nthe Pokémon is withdrawn.",
+    "ru": "Резко повышает Спец. Атаку\nпокемона в бою. Эффект пропадает,\nесли его отозвать."
+  },
+  "tbl_item_descriptions_00082_EB2561": {
+    "en": "Raises the Sp. Def stat sharply of\nPokémon in battle. Wears off if\nthe Pokémon is withdrawn.",
+    "ru": "Резко повышает Спец. Защиту\nпокемона в бою. Эффект пропадает,\nесли его отозвать."
+  },
+  "tbl_item_descriptions_00078_EB25BE": {
+    "en": "Raises the Accuracy stat sharply of\nPokémon in battle. Wears off if\nthe Pokémon is withdrawn.",
+    "ru": "Резко повышает Точность покемона\nв бою. Эффект пропадает, если его\nотозвать."
+  },
+  "tbl_item_descriptions_00608_EB261C": {
+    "en": "A capsule that allows a Pokémon\nwith two Abilities to switch\nbetween these Abilities when used.",
+    "ru": "Капсула: покемон с двумя\nспособностями переключается на\nдругую из них."
+  },
+  "tbl_item_descriptions_00089_EB267C": {
+    "en": "Capsulized mist that allows a\nPokémon to switch to its Hidden\nAbility when used.",
+    "ru": "Капсулированный туман,\nпозволяющий покемону сменить\nспособность на Скрытую."
+  },
+  "tbl_item_descriptions_00059_EB26CD": {
+    "en": "A powder that can give or remove\nthe Gigantamax factor from certain\nspecies of Pokémon.",
+    "ru": "Пудра, которая может дать или\nудалить фактор Гигантамакса у\nопределённых видов покемонов."
+  },
+  "tbl_item_descriptions_00609_EB2725": {
+    "en": "An item for use on a Pokémon. It\nslightly increases the base HP of a\nsingle Pokémon.",
+    "ru": "Применяется на покемоне. Немного\nповышает базовые ОЗ одного\nпокемона."
+  },
+  "tbl_item_descriptions_00610_EB277A": {
+    "en": "An item for use on a Pokémon. It\nslightly increases the base Attack\nstat of a single Pokémon.",
+    "ru": "Предмет для использования на\nпокемоне. Слегка повышает базовую\nатаку одного покемона."
+  },
+  "tbl_item_descriptions_00611_EB27D8": {
+    "en": "An item for use on a Pokémon. It\nslightly increases the base Defense\nstat of a single Pokémon.",
+    "ru": "Предмет для использования на\nпокемоне. Слегка повышает базовую\nЗащиту одного покемона."
+  },
+  "tbl_item_descriptions_00612_EB2837": {
+    "en": "An item for use on a Pokémon. It\nslightly increases the base Sp. Atk\nstat of a single Pokémon.",
+    "ru": "Применяется на покемоне. Немного\nповышает базовую Спец. Атаку\nодного покемона."
+  },
+  "tbl_item_descriptions_00613_EB2896": {
+    "en": "An item for use on a Pokémon. It\nslightly increases the base Sp. Def\nstat of a single Pokémon.",
+    "ru": "Применяется на покемоне. Немного\nповышает базовую Спец. Защиту\nодного покемона."
+  },
+  "tbl_item_descriptions_00614_EB28F5": {
+    "en": "An item for use on a Pokémon. It\nslightly increases the base Speed\nstat of a single Pokémon.",
+    "ru": "Применяется на покемоне. Немного\nповышает базовую Скорость одного\nпокемона."
+  },
+  "tbl_item_descriptions_00615_EB2952": {
+    "en": "Though this feather is beautiful,\nit’s just a regular feather and\nhas no effect on Pokémon.",
+    "ru": "Хотя это перо красиво, это просто\nобычное перо и не имеет никакого\nэффекта на покемонов."
+  },
+  "tbl_item_descriptions_00622_EB29AE": {
+    "en": "A Poké Ball that makes it easier\nto catch Pokémon that have a\nhigh base Speed stat.",
+    "ru": "Покебол, который облегчает поимку\nпокемонов с высоким базовым\nпоказателем Скорости."
+  },
+  "tbl_item_descriptions_00623_EB2A02": {
+    "en": "A Poké Ball that makes it easier\nto catch Pokémon that are at a\nlower level than your own Pokémon.",
+    "ru": "Покебол, который облегчает поимку\nпокемонов, уровень которых ниже,\nчем у вашего покемона."
+  },
+  "tbl_item_descriptions_00624_EB2A65": {
+    "en": "A Poké Ball that is good for\ncatching Pokémon that you reel in\nwith a Rod while out fishing.",
+    "ru": "Покебол, который хорошо подходит\nдля поимки покемонов, пойманных\nна удочку во время рыбалки."
+  },
+  "tbl_item_descriptions_00625_EB2AC2": {
+    "en": "A Poké Ball that is better than\nusual at catching very heavy\nPokémon.",
+    "ru": "Покебол, который лучше обычного\nловит очень тяжёлых покемонов."
+  },
+  "tbl_item_descriptions_00626_EB2B08": {
+    "en": "A Poké Ball that works best when\ncatching a Pokémon that is of the\nopposite gender of your Pokémon.",
+    "ru": "Покебол, лучше всего ловящий\nпокемонов пола, противоположного\nполу твоего покемона."
+  },
+  "tbl_item_descriptions_00627_EB2B6C": {
+    "en": "A strange Poké Ball that will make\nthe wild Pokémon caught with it\nmore friendly toward you instantly.",
+    "ru": "Странный покебол: пойманный им\nдикий покемон сразу становится\nдружелюбнее."
+  },
+  "tbl_item_descriptions_00628_EB2BD3": {
+    "en": "A Poké Ball that will make it\neasier to catch Pokémon that can\nevolve using a Moon Stone.",
+    "ru": "Покебол, которым легче ловить\nпокемонов, эволюционирующих от\nЛунного камня."
+  },
+  "tbl_item_descriptions_00629_EB2C2D": {
+    "en": "A special Poké Ball that is used\nduring sporting events.",
+    "ru": "Особый Покебол, используемый во\nвремя спортивных мероприятий."
+  },
+  "tbl_item_descriptions_00631_EB2C66": {
+    "en": "A Poké Ball that makes it easier\nto catch Pokémon that are asleep.\nIt also bestows a Hidden Ability.",
+    "ru": "Покебол, которым легче ловить\nспящих покемонов. Также дарует\nСкрытую Способность."
+  },
+  "tbl_item_descriptions_00630_EB2CCB": {
+    "en": "A special Poké Ball designed to\ncatch Ultra Beasts. It has a low\nsuccess rate for catching others.",
+    "ru": "Особый покебол для поимки\nУльтра-Зверей. Других покемонов\nловит плохо."
+  },
+  "tbl_item_descriptions_00137_EB2D2E": {
+    "en": "When held by a Pokémon, it will be\nused in battle to heal frostbite.",
+    "ru": "Если покемон держит это,\nв бою предмет сам вылечит\nобморожение."
+  },
+  "tbl_item_descriptions_00142_EB2D73": {
+    "en": "When held by a Pokémon, it will be\nused in battle to restore 1/4 HP.",
+    "ru": "Если покемон держит это,\nв бою предмет сам\nвосстановит четверть ОЗ."
+  },
+  "tbl_item_descriptions_00153_EB2DB8": {
+    "en": "Using it on a Pokémon makes it\nfriendlier, but also lowers HP.",
+    "ru": "Делает покемона дружелюбнее,\nно снижает ОЗ."
+  },
+  "tbl_item_descriptions_00154_EB2DF7": {
+    "en": "Using it on a Pokémon makes it\nfriendlier, but also lowers Attack.",
+    "ru": "Делает покемона дружелюбнее,\nно снижает Атаку."
+  },
+  "tbl_item_descriptions_00155_EB2E3A": {
+    "en": "Using it on a Pokémon makes it\nfriendlier, but also lowers Defense.",
+    "ru": "Делает покемона дружелюбнее,\nно снижает Защиту."
+  },
+  "tbl_item_descriptions_00156_EB2E7E": {
+    "en": "Using it on a Pokémon makes it\nfriendlier, but also lowers Sp. Atk.",
+    "ru": "Делает покемона дружелюбнее,\nно снижает Спец. Атаку."
+  },
+  "tbl_item_descriptions_00157_EB2EC2": {
+    "en": "Using it on a Pokémon makes it\nfriendlier, but also lowers Sp. Def.",
+    "ru": "Делает покемона дружелюбнее,\nно снижает Спец. Защиту."
+  },
+  "tbl_item_descriptions_00158_EB2F06": {
+    "en": "Using it on a Pokémon makes it\nfriendlier, but also lowers Speed.",
+    "ru": "Делает покемона дружелюбнее,\nно снижает Скорость."
+  },
+  "tbl_item_descriptions_00148_EB2F48": {
+    "en": "Makes a Pokémon slightly easier to\ncapture in the Safari Zone.",
+    "ru": "Делает покемона немного легче\nпоймать в зоне сафари."
+  },
+  "tbl_item_descriptions_00150_EB2F87": {
+    "en": "Two of these make a Pokémon move\nless often in the Safari Zone.",
+    "ru": "Два этих предмета делают покемона\nменее склонным к движению в зоне\nСафари."
+  },
+  "tbl_item_descriptions_00149_EB2FC7": {
+    "en": "Makes a Pokémon faster and easier\nto capture in the Safari Zone.",
+    "ru": "Делает покемона быстрее и легче\nпоймать в зоне Сафари."
+  },
+  "tbl_item_descriptions_00151_EB3008": {
+    "en": "Reduces the movement area of a\nPokémon in the Safari Zone.",
+    "ru": "Уменьшает область передвижения\nпокемона в Сафари-зоне."
+  },
+  "tbl_item_descriptions_00152_EB3043": {
+    "en": "Makes a Pokémon more likely to hold\nan item in the Safari Zone.",
+    "ru": "Делает покемона более склонным к\nудержанию предмета в зоне Сафари."
+  },
+  "tbl_item_descriptions_00159_EB3083": {
+    "en": "No practical use other than for\nthe move Natural Gift.",
+    "ru": "Нет практического применения,\nкроме как для атаки Натурал\nДжифт."
+  },
+  "tbl_item_descriptions_00118_EB30BA": {
+    "en": "If held, restores HP when hit by a\nsuper effective move.",
+    "ru": "Если держать, восстанавливает ОЗ\nпри попадании суперэффективного\nприёма."
+  },
+  "tbl_item_descriptions_00539_EB30F3": {
+    "en": "If held, reduces damage taken from\none super effective Fire-move.",
+    "ru": "Если им владеют, уменьшает урон\nот одного суперэффективного\nогненного приёма."
+  },
+  "tbl_item_descriptions_00540_EB3135": {
+    "en": "If held, reduces damage taken from\none super effective Water-move.",
+    "ru": "Если держать, уменьшает урон от\nодного суперэффективного приёма\nтипа Вода."
+  },
+  "tbl_item_descriptions_00541_EB3178": {
+    "en": "If held, reduces damage taken from\none super effective Electric-move.",
+    "ru": "Если держать, уменьшает урон от\nодного суперэффективного приёма\nтипа Электричество."
+  },
+  "tbl_item_descriptions_00542_EB31BE": {
+    "en": "If held, reduces damage taken from\none super effective Grass-move.",
+    "ru": "Если держать, уменьшает урон от\nодного суперэффективного приёма\nтипа Трава."
+  },
+  "tbl_item_descriptions_00543_EB3201": {
+    "en": "If held, reduces damage taken from\none super effective Ice-move.",
+    "ru": "Если держать, уменьшает урон от\nодного суперэффективного атаки\nтипа Лед."
+  },
+  "tbl_item_descriptions_00544_EB3242": {
+    "en": "If held, reduces damage taken from\none super effective Fighting-move.",
+    "ru": "Если держать, уменьшает урон от\nодного суперэффективного приёма\nтипа Бой."
+  },
+  "tbl_item_descriptions_00545_EB3288": {
+    "en": "If held, reduces damage taken from\none super effective Poison-move.",
+    "ru": "Если держать, уменьшает урон от\nодного суперэффективного атаки\nтипа Яд."
+  },
+  "tbl_item_descriptions_00546_EB32CC": {
+    "en": "If held, reduces damage taken from\none super effective Ground-move.",
+    "ru": "Если держать, уменьшает урон от\nодного суперэффективного атаки\nтипа Земля."
+  },
+  "tbl_item_descriptions_00547_EB3310": {
+    "en": "If held, reduces damage taken from\none super effective Flying-move.",
+    "ru": "Если держать, уменьшает урон от\nодного суперэффективного\nлетающего-атаки."
+  },
+  "tbl_item_descriptions_00548_EB3354": {
+    "en": "If held, reduces damage taken from\none super effective Psychic-move.",
+    "ru": "Если держать, уменьшает урон от\nодного суперэффективного\nпсихического приёма."
+  },
+  "tbl_item_descriptions_00549_EB3399": {
+    "en": "If held, reduces damage taken from\none super effective Bug-move.",
+    "ru": "Если держать, уменьшает урон от\nодного суперэффективного атаки\nтипа Жук."
+  },
+  "tbl_item_descriptions_00550_EB33DA": {
+    "en": "If held, reduces damage taken from\none super effective Rock-move.",
+    "ru": "Если им владеют, уменьшает урон\nот одного суперэффективного\nкаменного приёма."
+  },
+  "tbl_item_descriptions_00551_EB341C": {
+    "en": "If held, reduces damage taken from\none super effective Ghost-move.",
+    "ru": "Если держать, уменьшает урон от\nодного суперэффективного приёма\nтипа Призрак."
+  },
+  "tbl_item_descriptions_00552_EB345F": {
+    "en": "If held, reduces damage taken from\none super effective Dragon-move.",
+    "ru": "Если держать, уменьшает урон от\nодного суперэффективного\nдракон-атаки."
+  },
+  "tbl_item_descriptions_00553_EB34A3": {
+    "en": "If held, reduces damage taken from\none super effective Dark-move.",
+    "ru": "Если им владеют, уменьшает урон\nот одного суперэффективного\nтемного приёма."
+  },
+  "tbl_item_descriptions_00554_EB34E5": {
+    "en": "If held, reduces damage taken from\none super effective Steel-move.",
+    "ru": "Если держать, уменьшает урон от\nодного суперэффективного приёма\nтипа Стил."
+  },
+  "tbl_item_descriptions_00555_EB3528": {
+    "en": "If held, reduces damage taken from\none Normal-move.",
+    "ru": "Если держать, уменьшает урон от\nодного приёма типа Нормал."
+  },
+  "tbl_item_descriptions_00556_EB355C": {
+    "en": "If held by a Pokémon, it increases\nAccuracy just once in a pinch.",
+    "ru": "Если им владеет Покемон, он\nувеличивает точность только один\nраз в критической ситуации."
+  },
+  "tbl_item_descriptions_00557_EB359E": {
+    "en": "If held by a Pokémon, it gets to\nmove first just once in a pinch.",
+    "ru": "Если им владеет покемон, он может\nсделать первый ход только один\nраз в критической ситуации."
+  },
+  "tbl_item_descriptions_00558_EB35E0": {
+    "en": "When the holder is hit with a\nphysical move, the attacker is hurt.",
+    "ru": "Когда держатель попадает под\nфизическую атаку, нападавший\nполучает урон."
+  },
+  "tbl_item_descriptions_00559_EB3623": {
+    "en": "When the holder is hit with a\nspecial move, the attacker is hurt.",
+    "ru": "Когда держатель получает\nспециальный удар, атакующий\nполучает урон."
+  },
+  "tbl_item_descriptions_00560_EB3665": {
+    "en": "If held, reduces damage taken from\none super effective Fairy-move.",
+    "ru": "Если держать, уменьшает урон от\nодного суперэффективного приёма\nтипа Фея."
+  },
+  "tbl_item_descriptions_00561_EB36A8": {
+    "en": "When the holder is hit by a physical\nattack, its Defense will increase.",
+    "ru": "Когда владелец подвергается\nфизической атаке, его Защита\nувеличивается."
+  },
+  "tbl_item_descriptions_00562_EB36F0": {
+    "en": "When the holder is hit by a special\nattack, its Sp. Def will increase.",
+    "ru": "Когда держатель попадает под\nспециальную атаку, его Спец.\nЗащита увеличивается."
+  },
+  "tbl_item_descriptions_00632_EB3737": {
+    "en": "An oval charm said to increase the\nchance of Pokémon Eggs being found\nat the Day Care.",
+    "ru": "Овальный талисман: говорят, в\nДетском саду чаще находят яйца\nпокемонов."
+  },
+  "tbl_item_descriptions_00633_EB378E": {
+    "en": "A shiny charm said to increase the\nchance of finding a Shiny Pokémon\nwhen one is obtained.",
+    "ru": "Блеск-амулет. Говорят, он\nповышает шанс встретить\nблестящего покемона."
+  },
+  "tbl_item_descriptions_00250_EB37E9": {
+    "en": "An item to be held by a Pokémon.\nThe amount of HP recovered from\nHP-stealing moves is boosted.",
+    "ru": "Носимый предмет. Приёмы, крадущие\nОЗ, восстанавливают владельцу\nбольше ОЗ."
+  },
+  "tbl_item_descriptions_00495_EB3848": {
+    "en": "A mysterious evolutionary lump.\nIt raises the Defense and Sp. Def\nof a Pokémon that can evolve.",
+    "ru": "Загадочный эволюционный камень.\nПовышает обе Защиты покемона,\nспособного к эволюции."
+  },
+  "tbl_item_descriptions_00226_EB38A8": {
+    "en": "An item to be held by a Pokémon.\nIf the holder is hit, the attacker\nwill also be damaged upon contact.",
+    "ru": "Носимый предмет. Если владельца\nударят контактной атакой,\nнападающий тоже получит урон."
+  },
+  "tbl_item_descriptions_00494_EB390F": {
+    "en": "An item to be held by a Pokémon.\nThis vest raises Sp. Def but\nprevents the use of status moves.",
+    "ru": "Носимый предмет. Жилет повышает\nСпец. Защиту, но запрещает\nстатусные приёмы."
+  },
+  "tbl_item_descriptions_00506_EB396F": {
+    "en": "An item to be held by a Pokémon. It\nis a stone tablet that boosts the\npower of Grass-type moves.",
+    "ru": "Носимый предмет. Каменная\nтабличка усиливает травяные\nприёмы."
+  },
+  "tbl_item_descriptions_00575_EB39D0": {
+    "en": "An item to be held by Ditto.\nExtremely fine yet hard, this odd\npowder boosts the Speed stat.",
+    "ru": "Предмет для Дитто. Тончайший, но\nтвёрдый странный порошок повышает\nСкорость."
+  },
+  "tbl_item_descriptions_00235_EB3A2D": {
+    "en": "An item to be held by a Pokémon.\nIt’s a well-worn belt that boosts\nthe power of super effective moves.",
+    "ru": "Предмет, который держит покемон.\nЭто потёртый пояс, усиливающий\nмощь эффективных атак."
+  },
+  "tbl_item_descriptions_00236_EB3A94": {
+    "en": "A single-use item to be held by a\nPokémon. It allows a charging move\non the first turn immediate usage.",
+    "ru": "Одноразовый носимый предмет.\nПозволяет провести заряжаемый\nприём сразу, в первый ход."
+  },
+  "tbl_item_descriptions_00237_EB3AFC": {
+    "en": "An item to be held by a Pokémon.\nIt is a magnifying lens that boosts\nthe accuracy of moves.         ",
+    "ru": "Предмет для покемона. Это линза,\nувеличивающая точность атак. "
+  },
+  "tbl_item_descriptions_00238_EB3B61": {
+    "en": "An item to be held by a Pokémon.\nIf the holder moves after the foe,\nits accuracy will be boosted.",
+    "ru": "Носимый предмет. Если владелец\nходит после врага, его Точность\nповышается."
+  },
+  "tbl_item_descriptions_00239_EB3BC3": {
+    "en": "An item to be held by a Pokémon.\nIf the holder becomes infatuated,\nthe opposing Pokémon will be, too.",
+    "ru": "Носимый предмет. Если владелец\nвлюбится, его враг тоже влюбится."
+  },
+  "tbl_item_descriptions_00240_EB3C29": {
+    "en": "An item to be held by a Pokémon.\nIt extends the duration of the move\nSandstorm when used by the holder.",
+    "ru": "Носимый предмет. Продлевает\nдействие Песчаной бури, вызванной\nвладельцем."
+  },
+  "tbl_item_descriptions_00241_EB3C91": {
+    "en": "An item to be held by a Pokémon.\nIt extends the duration of the move\nRain Dance when used by the holder.",
+    "ru": "Носимый предмет. Продлевает\nдействие Танца Дождя, вызванного\nвладельцем."
+  },
+  "tbl_item_descriptions_00242_EB3CFA": {
+    "en": "An item to be held by a Pokémon.\nIt extends the duration of the move\nSunny Day when used by the holder.",
+    "ru": "Носимый предмет. Продлевает\nдействие Солнечного дня,\nвызванного владельцем."
+  },
+  "tbl_item_descriptions_00243_EB3D62": {
+    "en": "An item to be held by a Pokémon.\nIt extends the duration of the move\nHail when used by the holder.",
+    "ru": "Носимый предмет. Продлевает\nдействие Града, вызванного\nвладельцем."
+  },
+  "tbl_item_descriptions_00563_EB3DC5": {
+    "en": "An item to be held by a Pokémon.\nIt boosts Sp. Atk if hit with a\nWater-type attack once.",
+    "ru": "Предмет для удержания. Повышает\nСпец. Атаку, если владельца один\nраз ударили водной атакой."
+  },
+  "tbl_item_descriptions_00564_EB3E1E": {
+    "en": "An item to be held by a Pokémon.\nThe holder floats in the air until\nhit. Once hit, this item will burst.",
+    "ru": "Предмет для удержания. Носитель\nпарит в воздухе, пока его не\nударят, — тогда шар лопнет."
+  },
+  "tbl_item_descriptions_00565_EB3E87": {
+    "en": "An item to be held by a Pokémon.\nIt boosts Speed if the holder is\nintimidated.",
+    "ru": "Предмет для покемона. Он\nувеличивает Скорость, если\nдержатель запуган."
+  },
+  "tbl_item_descriptions_00566_EB3ED6": {
+    "en": "An item to be held by a Pokémon. A\nband that increases the power of\nbinding moves used by the holder.",
+    "ru": "Носимый предмет. Лента усиливает\nсковывающие приёмы владельца."
+  },
+  "tbl_item_descriptions_00567_EB3F3C": {
+    "en": "An item to be held by a Pokémon.\nIt boosts Attack if hit with an\nElectric-type attack once.",
+    "ru": "Носимый предмет. Один раз\nповышает Атаку, если владельца\nударит электрическая атака."
+  },
+  "tbl_item_descriptions_00568_EB3F98": {
+    "en": "An item to be held by a Pokémon.\nIf the holder is hit by an attack,\nit will be switched out of battle.",
+    "ru": "Предмет, который держит покемон.\nЕсли носитель получает удар\nатакой, он будет заменён в бою."
+  },
+  "tbl_item_descriptions_00569_EB3FFF": {
+    "en": "An item to be held by a Pokémon.\nThis very light stone reduces the\nweight of a Pokémon when held.",
+    "ru": "Носимый предмет. Очень лёгкий\nкамень уменьшает вес владельца."
+  },
+  "tbl_item_descriptions_00570_EB4061": {
+    "en": "An item to be held by a Pokémon.\nIf holder has full HP, it will\nendure a KO attack with 1 HP.",
+    "ru": "Предмет для удержания. При полных\nОЗ носитель переживёт смертельный\nудар, сохранив 1 ОЗ."
+  },
+  "tbl_item_descriptions_00571_EB40BF": {
+    "en": "An item to be held by a Pokémon.\nIt extends the duration of multi-\nturn attacks like Bind or Wrap.",
+    "ru": "Носимый предмет. Продлевает\nмногоходовые приёмы вроде\nСвязывания или Обхвата."
+  },
+  "tbl_item_descriptions_00572_EB4122": {
+    "en": "A Pokémon held item that cuts\nSpeed. It allows Ground-type moves\nto hit Flying and levitating Pokémon.",
+    "ru": "Носимый предмет. Снижает\nСкорость. Земляные приёмы бьют по\nлетающим и парящим."
+  },
+  "tbl_item_descriptions_00573_EB4189": {
+    "en": "An item to be held by a Pokémon.\nIt is tremendously heavy and makes\nthe holder move slower than usual.",
+    "ru": "Носимый предмет. Невероятно\nтяжёлый: владелец ходит позже\nобычного."
+  },
+  "tbl_item_descriptions_00574_EB41F0": {
+    "en": "An item to be held by a Pokémon.\nIt boosts Sp. Def if hit with a\nWater-type attack once.",
+    "ru": "Предмет для удержания. Повышает\nСпец. Защиту, если владельца один\nраз ударили водной атакой."
+  },
+  "tbl_item_descriptions_00576_EB4249": {
+    "en": "An item to be held by a Pokémon.\nIt boosts moves used consecutively\nuntil a different move is used.",
+    "ru": "Носимый предмет. Усиливает приём,\nприменяемый подряд, пока его не\nсменят."
+  },
+  "tbl_item_descriptions_00577_EB42AD": {
+    "en": "An item to be held by a Pokémon.\nIt is a headband that slightly\nboosts the power of physical moves.",
+    "ru": "Носимый предмет. Повязка на\nголову немного усиливает\nфизические приёмы."
+  },
+  "tbl_item_descriptions_00578_EB4311": {
+    "en": "A Pokémon held item that protects\nthe holder from effects caused by\nmaking contact with the enemy.",
+    "ru": "Носимый предмет. Защищает\nвладельца от эффектов контакта с\nврагом."
+  },
+  "tbl_item_descriptions_00579_EB4374": {
+    "en": "An item to be held by a Pokémon.\nIf the holder is hit by an attack,\nthe attacker is removed from battle.",
+    "ru": "Носимый предмет. Если владельца\nударят атакой, атакующий\nудаляется из боя."
+  },
+  "tbl_item_descriptions_00580_EB43DD": {
+    "en": "An item to be held by a Pokémon.\nMoves that normally have no effect\nwill land on a Pokémon holding it.",
+    "ru": "Носимый предмет. Приёмы, которые\nобычно не действуют, попадут по\nвладельцу."
+  },
+  "tbl_item_descriptions_00581_EB4444": {
+    "en": "An item to be held by a Pokémon.\nThis carapace enables the holder to\nswitch out of battle without fail.",
+    "ru": "Предмет для удержания покемоном.\nЭтот панцирь позволяет владельцу\nбезотказно покидать бой."
+  },
+  "tbl_item_descriptions_00582_EB44AC": {
+    "en": "An item to be held by a Pokémon.\nIt boosts Attack if hit with an\nIce-type attack once.",
+    "ru": "Предмет для покемона. Повышает\nАтаку, если покемон получил урон\nатакой типа Лёд один раз."
+  },
+  "tbl_item_descriptions_00583_EB4503": {
+    "en": "A Pokémon held item that damages\nthe holder every turn and latches\non to Pokémon that touch it.",
+    "ru": "Предмет, который каждый ход ранит\nвладельца и прицепляется к\nпокемонам, что его касаются."
+  },
+  "tbl_item_descriptions_00584_EB4563": {
+    "en": "An item to be held by a Pokémon.\nIt extends the terrain duration of\nthe holder’s move or ability.       ",
+    "ru": "Предмет, который держит покемон.\nУвеличивает длительность поля от\nатаки или способности держащего. "
+  },
+  "tbl_item_descriptions_00585_EB45CC": {
+    "en": "An item to be held by a Pokémon.\nThis thick pair of glasses slightly\nboosts the power of special moves.",
+    "ru": "Предмет для удержания покемоном.\nЭти толстые очки слегка усиливают\nмощь особых атак."
+  },
+  "tbl_item_descriptions_00586_EB4634": {
+    "en": "An item to be held by a Pokémon.\nIt boosts Defense on Electric\nTerrain. It can only be used once.",
+    "ru": "Носимый предмет. Один раз\nповышает Защиту на Электрическом\nполе."
+  },
+  "tbl_item_descriptions_00587_EB4696": {
+    "en": "An item to be held by a Pokémon.\nIt boosts Defense on Grassy\nTerrain. It can only be used once.",
+    "ru": "Носимый предмет. Один раз\nповышает Защиту на Травяном поле."
+  },
+  "tbl_item_descriptions_00588_EB46F6": {
+    "en": "An item to be held by a Pokémon.\nIt boosts Sp. Defense on Misty\nTerrain. It can only be used once.",
+    "ru": "Предмет для удержания. Повышает\nСпец. Защиту на Туманном поле.\nДействует один раз."
+  },
+  "tbl_item_descriptions_00589_EB4759": {
+    "en": "An item to be held by a Pokémon.\nIt boosts Sp. Defense on Psychic\nTerrain. It can only be used once.",
+    "ru": "Носимый предмет. Один раз\nповышает Спец. Защиту на\nПсихическом поле."
+  },
+  "tbl_item_descriptions_00532_EB47BE": {
+    "en": "A rare orb to be held by Dialga.\nIt boosts the power of Dragon- and\nSteel-type moves when held.",
+    "ru": "Редкий шар для Диалги. Усиливает\nмощь атак Драконьего и Стального\nтипов, когда покемон держит его."
+  },
+  "tbl_item_descriptions_00533_EB481E": {
+    "en": "A rare orb to be held by Palkia.\nIt boosts the power of Dragon- and\nWater-type moves when held.",
+    "ru": "Редкий шар для Палкии. Усиливает\nмощь атак Драконьего и Водяного\nтипов, когда покемон держит его."
+  },
+  "tbl_item_descriptions_00534_EB487E": {
+    "en": "A rare orb to be held by Giratina.\nIt boosts the power of Dragon- and\nGhost-type moves when held.",
+    "ru": "Редкая сфера для Гиратины.\nУсиливает её драконьи и\nпризрачные приёмы."
+  },
+  "tbl_item_descriptions_00191_EB48E0": {
+    "en": "A wondrous orb to be held by Latios\nor Latias. It raises the power of\nPsychic- and Dragon-type moves.",
+    "ru": "Чудесная сфера для Латиоса или\nЛатиас. Повышает силу психических\nи драконьих атак."
+  },
+  "tbl_item_descriptions_00590_EB4946": {
+    "en": "A gem with an ordinary essence.\nWhen held, it strengthens the power\nof a Normal-type move once.",
+    "ru": "Самоцвет с обычной сущностью. При\nудержании он один раз усиливает\nмощь атаки обычного типа."
+  },
+  "tbl_item_descriptions_00591_EB49A6": {
+    "en": "A gem with an essence of combat.\nWhen held, it strengthens the power\nof a Fighting-type move once.",
+    "ru": "Самоцвет с сущностью боя. При\nудержании он один раз усиливает\nмощь атаки типа Борьба."
+  },
+  "tbl_item_descriptions_00592_EB4A09": {
+    "en": "A gem with an essence of air. When\nheld, it strengthens the power of\na Flying-type move once.",
+    "ru": "Самоцвет с воздушной сущностью.\nПри удержании один раз усиливает\nсилу атаки летающего типа."
+  },
+  "tbl_item_descriptions_00593_EB4A67": {
+    "en": "A gem with an essence of poison.\nWhen held, it strengthens the power\nof a Poison-type move once.",
+    "ru": "Самоцвет с сущностью яда. При\nудержании усиливает мощь атаки\nядовитого типа один раз."
+  },
+  "tbl_item_descriptions_00594_EB4AC8": {
+    "en": "A gem with an essence of land.\nWhen held, it strengthens the power\nof a Ground-type move once.",
+    "ru": "Самоцвет с сущностью земли. При\nудержании один раз усиливает мощь\nатак наземного типа."
+  },
+  "tbl_item_descriptions_00595_EB4B27": {
+    "en": "A gem with an essence of rock.\nWhen held, it strengthens the power\nof a Rock-type move once.",
+    "ru": "Самоцвет с сущностью камня. При\nудержании один раз усиливает мощь\nатаки типа Камень."
+  },
+  "tbl_item_descriptions_00596_EB4B84": {
+    "en": "A gem with an insect-like essence.\nWhen held, it strengthens the\npower of a Bug-type move once.",
+    "ru": "Самоцвет с сущностью насекомого.\nОдин раз усиливает жучиный приём."
+  },
+  "tbl_item_descriptions_00597_EB4BE4": {
+    "en": "A gem with a spectral essence.\nWhen held, it strengthens the power\nof a Ghost-type move once.",
+    "ru": "Самоцвет с призрачной сущностью.\nПри удержании один раз усиливает\nсилу атаки призрачного типа."
+  },
+  "tbl_item_descriptions_00598_EB4C42": {
+    "en": "A gem with an essence of steel.\nWhen held, it strengthens the power\nof a Steel-type move once.",
+    "ru": "Самоцвет со стальной сущностью.\nПри удержании один раз усиливает\nмощь атаки типа Сталь."
+  },
+  "tbl_item_descriptions_00599_EB4CA1": {
+    "en": "A gem with an essence of fire.\nWhen held, it strengthens the power\nof a Fire-type move once.",
+    "ru": "Самоцвет с сущностью огня. При\nудержании один раз усиливает мощь\nатаки типа Огонь."
+  },
+  "tbl_item_descriptions_00600_EB4CFE": {
+    "en": "A gem with an essence of water.\nWhen held, it strengthens the power\nof a Water-type move once.",
+    "ru": "Самоцвет с водной сущностью. При\nудержании один раз усиливает мощь\nатаки Водяного типа."
+  },
+  "tbl_item_descriptions_00601_EB4D5D": {
+    "en": "A gem with an essence of nature.\nWhen held, it strengthens the power\nof a Grass-type move once.",
+    "ru": "Самоцвет с сущностью природы. При\nудержании он один раз усиливает\nмощь атаки травяного типа."
+  },
+  "tbl_item_descriptions_00602_EB4DBD": {
+    "en": "A gem with an essence of electricity.\nWhen held, it strengthens the power\nof an Electric-type move once.",
+    "ru": "Самоцвет с сущностью\nэлектричества. Один раз усиливает\nэлектрический приём."
+  },
+  "tbl_item_descriptions_00603_EB4E26": {
+    "en": "A gem with an essence of the mind.\nWhen held, it strengthens the\npower of a Psychic-type move once.",
+    "ru": "Самоцвет с сущностью разума. При\nудержании он один раз усиливает\nмощь атак психического типа."
+  },
+  "tbl_item_descriptions_00604_EB4E8A": {
+    "en": "A gem with an essence of ice. When\nheld, it strengthens the power of\nan Ice-type move once.",
+    "ru": "Самоцвет с сущностью льда. Когда\nего держат, он усиливает силу\nатаки типа Лед один раз."
+  },
+  "tbl_item_descriptions_00605_EB4EE6": {
+    "en": "A gem with a draconic essence.\nWhen held, it strengthens the power\nof a Dragon-type move once.",
+    "ru": "Самоцвет с драконьей сущностью.\nПри удержании один раз усиливает\nмощь атаки типа Дракон."
+  },
+  "tbl_item_descriptions_00606_EB4F45": {
+    "en": "A gem with an essence of darkness.\nWhen held, it strengthens the\npower of a Dark-type move once.",
+    "ru": "Самоцвет с сущностью тьмы. При\nудержании усиливает мощь атаки\nтёмного типа один раз."
+  },
+  "tbl_item_descriptions_00607_EB4FA6": {
+    "en": "A gem with an essence of the fey.\nWhen held, it strengthens the\npower of a Fairy-type move once.",
+    "ru": "Самоцвет с сущностью фей. При\nудержании он один раз усиливает\nмощь атаки типа Фея."
+  },
+  "tbl_item_descriptions_00634_EB5007": {
+    "en": "A cassette to be held by Genesect.\nIt changes Techno Blast to a\nFire-type move.",
+    "ru": "Кассета для Дженосекта. Меняет\nТехно-Удар на атаку типа Огонь."
+  },
+  "tbl_item_descriptions_00635_EB5057": {
+    "en": "A cassette to be held by Genesect.\nIt changes Techno Blast to a\nWater-type move.",
+    "ru": "Кассета, которую должен держать\nГенесект. Она меняет Техно-Бласт\nна атаку типа Вода."
+  },
+  "tbl_item_descriptions_00636_EB50A8": {
+    "en": "A cassette to be held by Genesect.\nIt changes Techno Blast to a\nElectric-type move.",
+    "ru": "Кассета, которую должен держать\nГенесект. Она меняет Технобласт\nна атаку типа Электрический."
+  },
+  "tbl_item_descriptions_00637_EB50FC": {
+    "en": "A cassette to be held by Genesect.\nIt changes Techno Blast to a\nIce-type move.",
+    "ru": "Кассета, которую должен держать\nГенесект. Она меняет Техно-Бласт\nна атаку типа Лед."
+  },
+  "tbl_item_descriptions_00638_EB514B": {
+    "en": "A memory disc that contains\nFighting-type data. It changes the\ntype of Silvally if held.",
+    "ru": "Диск памяти, содержащий данные\nбоевого типа. Он меняет тип\nСилвалли, если его держит."
+  },
+  "tbl_item_descriptions_00639_EB51A4": {
+    "en": "A memory disc that contains\nFlying-type data. It changes the\ntype of Silvally if held.",
+    "ru": "Диск памяти, содержащий данные\nтипа Полёт. Меняет тип Сильвалли,\nесли тот держит его."
+  },
+  "tbl_item_descriptions_00640_EB51FB": {
+    "en": "A memory disc that contains\nPoison-type data. It changes the\ntype of Silvally if held.",
+    "ru": "Диск памяти, содержащий данные о\nтипе Яда. Он меняет тип Силвалли,\nесли его держать."
+  },
+  "tbl_item_descriptions_00641_EB5252": {
+    "en": "A memory disc that contains\nGround-type data. It changes the\ntype of Silvally if held.",
+    "ru": "Диск памяти, содержащий данные о\nтипе Земли. Он меняет тип\nСилвалли, если его держать."
+  },
+  "tbl_item_descriptions_00642_EB52A9": {
+    "en": "A memory disc that contains\nRock-type data. It changes the\ntype of Silvally if held.",
+    "ru": "Диск памяти, содержащий данные о\nтипе Камень. Он меняет тип\nСилвалли, если его держит."
+  },
+  "tbl_item_descriptions_00643_EB52FE": {
+    "en": "A memory disc that contains\nBug-type data. It changes the\ntype of Silvally if held.",
+    "ru": "Диск памяти, содержащий данные\nтипа Жук. Он меняет тип Силвалли,\nесли его держит."
+  },
+  "tbl_item_descriptions_00644_EB5352": {
+    "en": "A memory disc that contains\nGhost-type data. It changes the\ntype of Silvally if held.",
+    "ru": "Диск памяти, содержащий данные\nтипа Призрак. Меняет тип\nСильвалли, если тот держит его."
+  },
+  "tbl_item_descriptions_00645_EB53A8": {
+    "en": "A memory disc that contains\nSteel-type data. It changes the\ntype of Silvally if held.",
+    "ru": "Диск памяти, содержащий данные о\nтипе Стил. Он меняет тип\nСильвалли, если его держит."
+  },
+  "tbl_item_descriptions_00646_EB53FE": {
+    "en": "A memory disc that contains\nFire-type data. It changes the\ntype of Silvally if held.",
+    "ru": "Диск памяти, содержащий данные о\nтипе Огонь. Он меняет тип\nСилвалли, если его держит."
+  },
+  "tbl_item_descriptions_00647_EB5453": {
+    "en": "A memory disc that contains\nWater-type data. It changes the\ntype of Silvally if held.",
+    "ru": "Диск памяти, содержащий данные о\nтипе водного типа. Он меняет тип\nСильвалли, если его держит."
+  },
+  "tbl_item_descriptions_00648_EB54A9": {
+    "en": "A memory disc that contains\nGrass-type data. It changes the\ntype of Silvally if held.",
+    "ru": "Диск памяти, содержащий данные о\nтипе Грасс. Он меняет тип\nСильвалли, если его держит."
+  },
+  "tbl_item_descriptions_00649_EB54FF": {
+    "en": "A memory disc that contains\nElectric-type data. It changes the\ntype of Silvally if held.",
+    "ru": "Диск памяти, содержащий данные\nэлектрического типа. Он меняет\nтип Силвалли, если его держит."
+  },
+  "tbl_item_descriptions_00650_EB5558": {
+    "en": "A memory disc that contains\nPsychic-type data. It changes the\ntype of Silvally if held.",
+    "ru": "Диск памяти, содержащий данные о\nтипе Псичик. Он меняет тип\nСилвалли, если его держать."
+  },
+  "tbl_item_descriptions_00651_EB55B0": {
+    "en": "A memory disc that contains\nIce-type data. It changes the\ntype of Silvally if held.",
+    "ru": "Диск памяти, содержащий данные\nтипа Лед. Он меняет тип Силвалли,\nесли его держит."
+  },
+  "tbl_item_descriptions_00652_EB5604": {
+    "en": "A memory disc that contains\nDragon-type data. It changes the\ntype of Silvally if held.",
+    "ru": "Диск памяти, содержащий данные о\nтипе Дракона. Он меняет тип\nСилвалли, если его держать."
+  },
+  "tbl_item_descriptions_00653_EB565B": {
+    "en": "A memory disc that contains\nDark-type data. It changes the\ntype of Silvally if held.",
+    "ru": "Диск памяти, содержащий данные о\nтипе Тьма. Он меняет тип\nСилвалли, если его держит."
+  },
+  "tbl_item_descriptions_00654_EB56B0": {
+    "en": "A memory disc that contains\nFairy-type data. It changes the\ntype of Silvally if held.",
+    "ru": "Диск памяти, содержащий данные о\nтипе Фея. Он меняет тип\nСильвалли, если его держит."
+  },
+  "tbl_item_descriptions_00655_EB5706": {
+    "en": "A mystical rainbow feather that\nsparkles.",
+    "ru": "Мистическое радужное перо,\nкоторое блестит."
+  },
+  "tbl_item_descriptions_00656_EB5730": {
+    "en": "A strange, silvery feather that\nsparkles.",
+    "ru": "Странный, серебристый перо,\nкоторое блестит."
+  },
+  "tbl_item_descriptions_00657_EB575A": {
+    "en": "A machine to fuse Necrozma, which\nneeds light, and Solgaleo.",
+    "ru": "Машина для слияния Некрозмы,\nкоторая нуждается в свете, и\nСольгалео."
+  },
+  "tbl_item_descriptions_00658_EB5797": {
+    "en": "A machine to fuse Necrozma, which\nneeds light, and Lunala.",
+    "ru": "Машина для слияния Некрозмы,\nкоторой нужен свет, и Луналы."
+  },
+  "tbl_item_descriptions_00659_EB57D2": {
+    "en": "It is said that the tones it\nproduces were offered up as an\nexpression of gratitude.",
+    "ru": "Говорят, что звуки, которые оно\nпроизводит, были предложены как\nвыражение благодарности."
+  },
+  "tbl_item_descriptions_00661_EB5827": {
+    "en": "Reshiram’s body was destroyed and\nchanged into this stone. It is said\nto be waiting for a hero.",
+    "ru": "Тело Реширама было уничтожено и\nпревращено в этот камень.\nГоворят, что он ждёт героя."
+  },
+  "tbl_item_descriptions_00662_EB5887": {
+    "en": "Zekrom’s body was destroyed and\nchanged into this stone. It is said\nto be waiting for a hero.",
+    "ru": "Тело Зекрома было разрушено и\nпревратилось в этот камень.\nГоворят, что он ждёт героя."
+  },
+  "tbl_item_descriptions_00535_EB58E5": {
+    "en": "A flower bundled in bouquets to\nconvey gratitude on special occasions.\nIt allows Shaymin to change forme.",
+    "ru": "Цветок из праздничных букетов\nблагодарности. Позволяет Шеймину\nсменить форму."
+  },
+  "tbl_item_descriptions_00536_EB594F": {
+    "en": "A splicer that fuses or separates\nKyurem and certain Pokémon.  ",
+    "ru": "Спайсер, который объединяет или\nразделяет Кюрем и определённых\nпокемонов."
+  },
+  "tbl_item_descriptions_00537_EB598F": {
+    "en": "A glass that reveals the truth.\nIt’s a mysterious glass that returns\na Pokémon to its original shape.",
+    "ru": "Зеркало истины. Загадочное стекло\nвозвращает покемону его истинный\nоблик."
+  },
+  "tbl_item_descriptions_00538_EB59F5": {
+    "en": "A bottle believed to have been\nused to seal away the power of a\ncertain Pokémon long, long ago.",
+    "ru": "Сосуд, которым, по преданию,\nдавным-давно запечатали силу\nодного покемона."
+  },
+  "tbl_item_descriptions_00663_EB5A55": {
+    "en": "A copper coin used by an ancient\ncivilization about 3000 years ago.",
+    "ru": "Медная монета, использованная\nдревней цивилизацией около 3000\nлет назад."
+  },
+  "tbl_item_descriptions_00664_EB5A99": {
+    "en": "A silver coin used by an ancient\ncivilization about 3000 years ago.",
+    "ru": "Серебряная монета, использованная\nдревней цивилизацией около 3000\nлет назад."
+  },
+  "tbl_item_descriptions_00665_EB5ADD": {
+    "en": "A gold coin used by an ancient\ncivilization about 3000 years ago.",
+    "ru": "Золотая монета, использовавшаяся\nдревней цивилизацией около 3000\nлет назад."
+  },
+  "tbl_item_descriptions_00666_EB5B1F": {
+    "en": "A fragile vase made by an ancient\ncivilization about 3000 years ago.",
+    "ru": "Хрупкий вазон, сделанный древней\nцивилизацией около 3000 лет\nназад."
+  },
+  "tbl_item_descriptions_00667_EB5B64": {
+    "en": "A heavy bracelet made by an ancient\ncivilization about 3000 years ago.",
+    "ru": "Тяжелая браслетка, сделанная\nдревней цивилизацией около 3000\nлет назад."
+  },
+  "tbl_item_descriptions_00668_EB5BAB": {
+    "en": "A stone figurine made by an ancient\ncivilization about 3000 years ago.",
+    "ru": "Каменная фигурка, созданная\nдревней цивилизацией около 3000\nлет назад."
+  },
+  "tbl_item_descriptions_00669_EB5BF2": {
+    "en": "A heavy crown made by an ancient\ncivilization about 3000 years ago.",
+    "ru": "Тяжелая корона, сделанная древней\nцивилизацией около 3000 лет\nназад."
+  },
+  "tbl_item_descriptions_00445_EB5C36": {
+    "en": "Have Necrozma hold this, and this\nstone will enable it to Ultra\nBurst during battle.",
+    "ru": "Дайте Некрозме держать это, и\nэтот камень позволит ему Ультра\nВзрыву во время боя."
+  },
+  "tbl_item_descriptions_00446_EB5C8B": {
+    "en": "Have Venusaur hold this, and this\nstone will enable it to Mega\nEvolve during battle.",
+    "ru": "Если дать этот камень Венузавру,\nв бою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00447_EB5CE0": {
+    "en": "Have Charizard hold this, and this\nstone will enable it to Mega\nEvolve during battle.",
+    "ru": "Если дать этот камень Чаризарду,\nв бою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00448_EB5D36": {
+    "en": "Have Charizard hold this, and this\nstone will enable it to Mega\nEvolve during battle.",
+    "ru": "Если дать этот камень Чаризарду,\nв бою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00449_EB5D8C": {
+    "en": "Have Blastoise hold this, and this\nstone will enable it to Mega\nEvolve during battle.",
+    "ru": "Если дать этот камень Бластойзу,\nв бою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00450_EB5DE2": {
+    "en": "Have Beedrill hold this, and this\nstone will enable it to Mega\nEvolve during battle.",
+    "ru": "Если дать этот камень Бидриллу, в\nбою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00451_EB5E37": {
+    "en": "Have Pidgeot hold this, and this\nstone will enable it to Mega Evolve\nduring battle.",
+    "ru": "Если дать этот камень Пиджеоту, в\nбою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00452_EB5E8B": {
+    "en": "Have Alakazam hold this, and this\nstone will enable it to Mega\nEvolve during battle.",
+    "ru": "Если дать этот камень Алаказаму,\nв бою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00453_EB5EE0": {
+    "en": "Have Slowbro hold this, and this\nstone will enable it to Mega Evolve\nduring battle.",
+    "ru": "Держите этот камень в Слоубро, и\nон сможет Мега-эволюционировать\nво время боя."
+  },
+  "tbl_item_descriptions_00454_EB5F34": {
+    "en": "Have Gengar hold this, and this\nstone will enable it to Mega Evolve\nduring battle.",
+    "ru": "Если дать этот камень Генгару, в\nбою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00455_EB5F87": {
+    "en": "Have Kangaskhan hold this, and\nthis stone will enable it to Mega\nEvolve during battle.",
+    "ru": "Дайте это Кангасхану, и этот\nкамень позволит ему совершить\nМегаэволюцию во время битвы."
+  },
+  "tbl_item_descriptions_00456_EB5FDE": {
+    "en": "Have Pinsir hold this, and this\nstone will enable it to Mega Evolve\nduring battle.",
+    "ru": "Если дать этот камень Пинсиру, в\nбою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00457_EB6031": {
+    "en": "Have Gyarados hold this, and this\nstone will enable it to Mega\nEvolve during battle.",
+    "ru": "Если дать этот камень Гиарадосу,\nв бою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00458_EB6086": {
+    "en": "Have Aerodactyl hold this, and\nthis stone will enable it to Mega\nEvolve during battle.",
+    "ru": "Дайте это Аэродактилю, и этот\nкамень позволит ему совершить\nМегаэволюцию во время битвы."
+  },
+  "tbl_item_descriptions_00459_EB60DD": {
+    "en": "Have Mewtwo hold this, and this\nstone will enable it to Mega Evolve\nduring battle.",
+    "ru": "Если Мьюту держит этот камень, он\nсможет Мега-эволюционировать во\nвремя боя."
+  },
+  "tbl_item_descriptions_00460_EB6130": {
+    "en": "Have Mewtwo hold this, and this\nstone will enable it to Mega Evolve\nduring battle.",
+    "ru": "Если Мьюту держит этот камень, он\nсможет Мега-эволюционировать во\nвремя боя."
+  },
+  "tbl_item_descriptions_00461_EB6183": {
+    "en": "Have Ampharos hold this, and this\nstone will enable it to Mega\nEvolve during battle.",
+    "ru": "Если дать этот камень Амфаросу, в\nбою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00462_EB61D8": {
+    "en": "Have Steelix hold this, and this\nstone will enable it to Mega Evolve\nduring battle.",
+    "ru": "Держите этот камень в Стиликсе, и\nон сможет Мега-эволюционировать\nво время боя."
+  },
+  "tbl_item_descriptions_00463_EB622C": {
+    "en": "Have Scizor hold this, and this\nstone will enable it to Mega Evolve\nduring battle.",
+    "ru": "Если дать этот камень Сизору, в\nбою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00464_EB627F": {
+    "en": "Have Heracross hold this, and this\nstone will enable it to Mega\nEvolve during battle.",
+    "ru": "Если дать этот камень Геракроссу,\nв бою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00465_EB62D5": {
+    "en": "Have Houndoom hold this, and this\nstone will enable it to Mega\nEvolve during battle.",
+    "ru": "Если дать этот камень Хандуму, в\nбою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00466_EB632A": {
+    "en": "Have Tyranitar hold this, and this\nstone will enable it to Mega\nEvolve during battle.",
+    "ru": "Если дать этот камень Тиранитару,\nв бою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00467_EB6380": {
+    "en": "Have Sceptile hold this, and this\nstone will enable it to Mega\nEvolve during battle.",
+    "ru": "Если дать этот камень Септайлу, в\nбою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00468_EB63D5": {
+    "en": "Have Blaziken hold this, and this\nstone will enable it to Mega\nEvolve during battle.",
+    "ru": "Если дать этот камень Блейзикену,\nв бою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00469_EB642A": {
+    "en": "Have Swampert hold this, and this\nstone will enable it to Mega\nEvolve during battle.",
+    "ru": "Если дать этот камень Свамперту,\nв бою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00470_EB647F": {
+    "en": "Have Gardevoir hold this, and this\nstone will enable it to Mega\nEvolve during battle.",
+    "ru": "Если дать этот камень Гардевойру,\nв бою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00471_EB64D5": {
+    "en": "Have Sableye hold this, and this\nstone will enable it to Mega Evolve\nduring battle.",
+    "ru": "Держите этот камень в Саблайе, и\nон сможет Мега-эволюционировать\nво время боя."
+  },
+  "tbl_item_descriptions_00472_EB6529": {
+    "en": "Have Mawile hold this, and this\nstone will enable it to Mega Evolve\nduring battle.",
+    "ru": "Если дать этот камень Мавайлу, в\nбою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00473_EB657C": {
+    "en": "Have Aggron hold this, and this\nstone will enable it to Mega Evolve\nduring battle.",
+    "ru": "Если дать этот камень Аггрону, в\nбою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00474_EB65CF": {
+    "en": "Have Medicham hold this, and this\nstone will enable it to Mega\nEvolve during battle.",
+    "ru": "Если дать этот камень Медичаму, в\nбою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00475_EB6624": {
+    "en": "Have Manectric hold this, and this\nstone will enable it to Mega\nEvolve during battle.",
+    "ru": "Если дать этот камень Манектрику,\nв бою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00476_EB667A": {
+    "en": "Have Sharpedo hold this, and this\nstone will enable it to Mega\nEvolve during battle.",
+    "ru": "Если дать этот камень Шарпедо, в\nбою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00477_EB66CF": {
+    "en": "Have Camerupt hold this, and this\nstone will enable it to Mega\nEvolve during battle.",
+    "ru": "Если дать этот камень Камерапту,\nв бою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00478_EB6724": {
+    "en": "Have Altaria hold this, and this\nstone will enable it to Mega Evolve\nduring battle.",
+    "ru": "Держите этот камень в Альтарии, и\nон сможет Мега-эволюционировать\nво время боя."
+  },
+  "tbl_item_descriptions_00479_EB6778": {
+    "en": "Have Banette hold this, and this\nstone will enable it to Mega Evolve\nduring battle.",
+    "ru": "Держите этот камень в Банетте, и\nон сможет Мега-эволюционировать\nво время боя."
+  },
+  "tbl_item_descriptions_00480_EB67CC": {
+    "en": "Have Absol hold this, and this\nstone will enable it to Mega Evolve\nduring battle.",
+    "ru": "Если дать этот камень Абсолу, в\nбою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00481_EB681E": {
+    "en": "Have Glalie hold this, and this\nstone will enable it to Mega Evolve\nduring battle.",
+    "ru": "Если дать этот камень Глейли, в\nбою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00482_EB6871": {
+    "en": "Have Salamence hold this, and this\nstone will enable it to Mega\nEvolve during battle.",
+    "ru": "Если дать этот камень Саламенсу,\nв бою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00483_EB68C7": {
+    "en": "Have Metagross hold this, and this\nstone will enable it to Mega\nEvolve during battle.",
+    "ru": "Если дать этот камень Метагроссу,\nв бою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00484_EB691D": {
+    "en": "Have Latias hold this, and this\nstone will enable it to Mega Evolve\nduring battle.",
+    "ru": "Дайте это Латиас, и этот камень\nпозволит ей Мега-эволюционировать\nво время битвы."
+  },
+  "tbl_item_descriptions_00485_EB6970": {
+    "en": "Have Latios hold this, and this\nstone will enable it to Mega Evolve\nduring battle.",
+    "ru": "Если дать этот камень Латиосу, в\nбою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00486_EB69C3": {
+    "en": "Have Lopunny hold this, and this\nstone will enable it to Mega Evolve\nduring battle.",
+    "ru": "Держите этот камень в Лопунни, и\nон сможет Мега-эволюционировать\nво время боя."
+  },
+  "tbl_item_descriptions_00487_EB6A17": {
+    "en": "Have Garchomp hold this, and this\nstone will enable it to Mega\nEvolve during battle.",
+    "ru": "Если дать этот камень Гарчомпу, в\nбою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00488_EB6A6C": {
+    "en": "Have Lucario hold this, and this\nstone will enable it to Mega Evolve\nduring battle.",
+    "ru": "Держите этот камень в Лукарио, и\nон сможет Мега-эволюционировать\nво время боя."
+  },
+  "tbl_item_descriptions_00489_EB6AC0": {
+    "en": "Have Abomasnow hold this, and this\nstone will enable it to Mega\nEvolve during battle.",
+    "ru": "Если дать этот камень Абомасноу,\nв бою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00490_EB6B16": {
+    "en": "Have Gallade hold this, and this\nstone will enable it to Mega Evolve\nduring battle.",
+    "ru": "Держите этот камень в Галладе, и\nон сможет Мега-эволюционировать\nво время боя."
+  },
+  "tbl_item_descriptions_00491_EB6B6A": {
+    "en": "Have Audino hold this, and this\nstone will enable it to Mega Evolve\nduring battle.",
+    "ru": "Если дать этот камень Одино, в\nбою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00492_EB6BBD": {
+    "en": "Have Diancie hold this, and this\nstone will enable it to Mega Evolve\nduring battle.",
+    "ru": "Если дать этот камень Дианси, в\nбою он сможет пройти\nМега-эволюцию."
+  },
+  "tbl_item_descriptions_00670_EB6C11": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Normal-type\nmoves to Z-Moves.",
+    "ru": "Это кристаллизованная форма\nЗ-Силы. Она улучшает атаки типа\nНормальный до З-приёмов."
+  },
+  "tbl_item_descriptions_00671_EB6C63": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Fighting-type\nmoves to Z-Moves.",
+    "ru": "Это кристаллизованная форма\nЗ-Силы. Она улучшает атаки типа\nБой до З-приёмов."
+  },
+  "tbl_item_descriptions_00672_EB6CB7": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Flying-type\nmoves to Z-Moves.",
+    "ru": "Это кристаллизованная форма\nЗ-Силы. Она улучшает атаки типа\nЛетающий до З-приёмов."
+  },
+  "tbl_item_descriptions_00673_EB6D09": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Poison-type\nmoves to Z-Moves.",
+    "ru": "Это кристаллизованная форма\nЗ-Силы. Она улучшает атаки типа\nЯд до З-приёмов."
+  },
+  "tbl_item_descriptions_00674_EB6D5B": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Ground-type\nmoves to Z-Moves.",
+    "ru": "Это кристаллизованная форма\nЗет-Силы. Она улучшает ходы типа\nЗемля до Зет-ходов."
+  },
+  "tbl_item_descriptions_00675_EB6DAD": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Rock-type\nmoves to Z-Moves.",
+    "ru": "Это кристаллизованная форма\nЗет-Силы. Она превращает атаки\nтипа Камень в Зет-Атаки."
+  },
+  "tbl_item_descriptions_00676_EB6DFD": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Bug-type\nmoves to Z-Moves.",
+    "ru": "Это кристаллизованная форма\nЗ-Силы. Она улучшает атаки типа\nЖук до З-приёмов."
+  },
+  "tbl_item_descriptions_00677_EB6E4C": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Ghost-type\nmoves to Z-Moves.",
+    "ru": "Это кристаллизованная форма\nЗ-Силы. Она улучшает атаки типа\nПризрак до З-приёмов."
+  },
+  "tbl_item_descriptions_00678_EB6E9D": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Steel-type\nmoves to Z-Moves.",
+    "ru": "Это кристаллизованная форма\nЗ-Силы. Она улучшает атаки типа\nСталь до З-приёмов."
+  },
+  "tbl_item_descriptions_00679_EB6EEE": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Fire-type\nmoves to Z-Moves.",
+    "ru": "Это кристаллизованная форма\nЗет-Силы. Она превращает атаки\nтипа Огонь в Зет-Атаки."
+  },
+  "tbl_item_descriptions_00680_EB6F3E": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Water-type\nmoves to Z-Moves.",
+    "ru": "Это кристаллизованная форма\nЗ-Силы. Она улучшает атаки типа\nВода до З-приёмов."
+  },
+  "tbl_item_descriptions_00681_EB6F8F": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Grass-type\nmoves to Z-Moves.",
+    "ru": "Это кристаллизованная форма\nЗ-Силы. Она улучшает атаки типа\nТрава до З-приёмов."
+  },
+  "tbl_item_descriptions_00682_EB6FE0": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Electric-type\nmoves to Z-Moves.",
+    "ru": "Это кристаллизованная форма\nЗ-Силы. Она улучшает атаки типа\nЭлектрический до З-приёмов."
+  },
+  "tbl_item_descriptions_00683_EB7034": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Psychic-type\nmoves to Z-Moves.",
+    "ru": "Это кристаллизованная форма\nЗ-Силы. Она улучшает атаки типа\nПсихика до З-приёмов."
+  },
+  "tbl_item_descriptions_00684_EB7087": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Ice-type\nmoves to Z-Moves.",
+    "ru": "Это кристаллизованная форма\nЗ-Силы. Она улучшает атаки типа\nЛед до З-приёмов."
+  },
+  "tbl_item_descriptions_00685_EB70D6": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Dragon-type\nmoves to Z-Moves.",
+    "ru": "Это кристаллизованная форма\nЗет-Силы. Она улучшает ходы типа\nДракон до Зет-ходов."
+  },
+  "tbl_item_descriptions_00686_EB7128": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Dark-type\nmoves to Z-Moves.",
+    "ru": "Это кристаллизованная форма\nЗет-Силы. Она превращает атаки\nтипа Тьма в Зет-Атаки."
+  },
+  "tbl_item_descriptions_00687_EB7178": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Fairy-type\nmoves to Z-Moves.",
+    "ru": "Это кристаллизованная форма\nЗет-Силы. Она улучшает атаки типа\nФея до Зет-Приемов."
+  },
+  "tbl_item_descriptions_00688_EB71C9": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Alolan\nRaichu’s Thunderbolt to a Z-Move.",
+    "ru": "Кристалл Зет-силы. Превращает\nГром. удар алольского Райчу в\nЗет-приём."
+  },
+  "tbl_item_descriptions_00689_EB7226": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Decidueye’s\nSpirit Lock to a Z-Move.",
+    "ru": "Это кристаллизованная форма\nЗ-Силы. Она улучшает Спирит Лок\nДецидуэя до З-атаки."
+  },
+  "tbl_item_descriptions_00690_EB727F": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Eevee’s\nLast Resort to a Z-Move.",
+    "ru": "Это кристаллизованная форма\nЗ-Силы. Она улучшает атаку Иви\nЛаст Ресорт до З-приёма."
+  },
+  "tbl_item_descriptions_00691_EB72D4": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Incineroar’s\nDark Lariat to a Z-Move.",
+    "ru": "Кристалл Зет-силы. Превращает\nТёмное лассо Инсинероара в\nЗет-приём."
+  },
+  "tbl_item_descriptions_00692_EB732E": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Kommo-o’s\nClang Scales to a Z-Move.",
+    "ru": "Это кристаллизованная форма\nЗет-Силы. Она улучшает Чешуйки\nГрома Коммо-о до Зет-Приёма."
+  },
+  "tbl_item_descriptions_00693_EB7386": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Lunala’s\nGeist Beam to a Z-Move.",
+    "ru": "Это кристаллизованная форма\nЗ-Силы. Она улучшает атаку Луналы\nГеист Бим до З-приёма."
+  },
+  "tbl_item_descriptions_00694_EB73DB": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Lycanroc’s\nStone Edge to a Z-Move.",
+    "ru": "Это кристаллизованная форма\nЗ-Силы. Она улучшает Каменный\nкрай Лайканрока до З-приёма."
+  },
+  "tbl_item_descriptions_00695_EB7432": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Marshadow’s\nSpect Thief to a Z-Move.",
+    "ru": "Это кристаллизованная форма\nЗ-Силы. Она улучшает Спект Тиф\nМаршадоу до З-атаки."
+  },
+  "tbl_item_descriptions_00696_EB748B": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Mew’s\nPsychic to a Z-Move.",
+    "ru": "Это кристаллизованная форма\nЗет-Силы. Он улучшает Психо-атаку\nМью до Зет-приёма."
+  },
+  "tbl_item_descriptions_00697_EB74DA": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Mimikyu’s\nPlay Rough to a Z-Move.",
+    "ru": "Это кристаллизованная форма\nЗ-Силы. Она улучшает атаку Мимикю\n\\qoГрубая игра\\qc до З-атаки."
+  },
+  "tbl_item_descriptions_00698_EB7530": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Pikachu’s\nVolt Tackle to a Z-Move.",
+    "ru": "Это кристаллизованная форма\nЗ-Силы. Она улучшает Шоковую\nатаку Пикачу до З-приёма."
+  },
+  "tbl_item_descriptions_00699_EB7587": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades a Thunderbolt\nby Pikachu in a cap to a Z-Move.",
+    "ru": "Кристалл Зет-силы. Превращает\nГром. удар Пикачу в кепке в\nЗет-приём."
+  },
+  "tbl_item_descriptions_00700_EB75EA": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Primarina’s\nSparkle Aria to a Z-Move.",
+    "ru": "Кристалл Зет-силы. Превращает\nприём Сверк. ария Примарины в\nЗет-приём."
+  },
+  "tbl_item_descriptions_00701_EB7644": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Snorlax’s\nGiga Impact to a Z-Move.",
+    "ru": "Это кристаллизованная форма\nЗ-Силы. Она улучшает Гигаудар\nСнорлакса до З-приёма."
+  },
+  "tbl_item_descriptions_00702_EB769B": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades Solgaleo’s\nSunsteel Strike to a Z-Move.",
+    "ru": "Кристалл Зет-силы. Превращает\nприём Солн. таран Солгалео в\nЗет-приём."
+  },
+  "tbl_item_descriptions_00703_EB76F7": {
+    "en": "This is a crystallized form of\nZ-Power. It upgrades the tapu’s\nNature’s Mad to a Z-Move.",
+    "ru": "Это кристаллизованная форма\nЗ-Силы. Она улучшает Натуре{B4}с Мад\nТапу до З-атаки."
+  },
+  "tbl_item_descriptions_00515_EB7750": {
+    "en": "It is Alola region’s local specialty.\nIt can be used once to heal all\nthe status conditions of a Pokémon.",
+    "ru": "Деликатес региона Алола. Один раз\nлечит покемона от всех проблем со\nстатусом."
+  },
+  "tbl_item_descriptions_00516_EB77BA": {
+    "en": "Castelia City’s specialty,\nsoft-serve ice cream. It heals all\nthe status problems of a Pokémon.",
+    "ru": "Фирменное мягкое мороженое из\nКастелии. Излечивает все проблемы\nсо статусом покемона."
+  },
+  "tbl_item_descriptions_00517_EB781A": {
+    "en": "A popular treat in Lumiose City.\nIt heals all the status conditions\nof a Pokémon.",
+    "ru": "Популярный перекус в городе\nЛюмиоз. Он лечит все статусные\nэффекты покемона."
+  },
+  "tbl_item_descriptions_00518_EB786C": {
+    "en": "Mahogany Town’s famous candy. It\nheals all the status conditions of\na Pokémon.",
+    "ru": "Известная конфета города\nМахогани. Она лечит все статусные\nэффекты покемона."
+  },
+  "tbl_item_descriptions_00519_EB78BB": {
+    "en": "Shalour City’s famous shortbread.\nIt heals all the status conditions\nof a Pokémon.",
+    "ru": "Знаменитое шортбред из города\nШалур. Он лечит все статусные\nэффекты покемона."
+  },
+  "tbl_item_descriptions_00520_EB790E": {
+    "en": "The Old Chateau’s hidden\nspecialty. It heals all the status\nconditions of a Pokémon.",
+    "ru": "Секретная специальность Старого\nЗамка. Он лечит все статусные\nэффекты покемона."
+  },
+  "tbl_item_descriptions_00618_EB7963": {
+    "en": "A flower nectar found in the\nAlola region. It changes the form\nof certain species of Pokémon.",
+    "ru": "Нектар цветка, найденный в\nрегионе Алоха. Он меняет форму\nопределённых видов покемонов."
+  },
+  "tbl_item_descriptions_00514_EB79C1": {
+    "en": "A rare mushroom that gives off a\nnice fragrance. It can be sold at a\nhigh price to shops.",
+    "ru": "Редкий гриб с приятным ароматом.\nЕго можно продать в магазинах по\nвысокой цене."
+  },
+  "tbl_item_descriptions_00513_EB7A1B": {
+    "en": "A shard that fell to the ground\nwhen a comet approached. It can be\nsold at a high price to shops.",
+    "ru": "Осколок, упавший на землю при\nприближении кометы. В магазинах\nего купят дорого."
+  },
+  "tbl_item_descriptions_00616_EB7A7D": {
+    "en": "A beautiful bottle cap that gives\noff a silver gleam. Some people\nare happy to receive one.",
+    "ru": "Красивая крышка с серебряным\nблеском. Кое-кто будет рад её\nполучить."
+  },
+  "tbl_item_descriptions_00617_EB7AD9": {
+    "en": "A beautiful bottle cap that gives\noff a golden gleam. Some people\nare happy to receive one.",
+    "ru": "Красивая крышка бутылки, которая\nизлучает золотой блеск. Некоторые\nлюди счастливы получить одну."
+  },
+  "tbl_item_descriptions_00251_EB7B35": {
+    "en": "A vital item needed to keep a\nstone tower from collapsing. Voices\ncan be heard from it occasionally.",
+    "ru": "Без этой вещи каменная башня\nрухнет. Иногда из неё слышны\nголоса."
+  },
+  "tbl_item_descriptions_00521_EB7B9A": {
+    "en": "A fossil from a prehistoric\nPokémon that lived on the land. It\nappears to be part of a head.",
+    "ru": "Окаменелость доисторического\nпокемона, жившего на суше. Похоже,\nэто часть головы."
+  },
+  "tbl_item_descriptions_00522_EB7BF7": {
+    "en": "A fossil from a prehistoric\nPokémon that lived on the land. It\nappears to be part of a collar.",
+    "ru": "Окаменелость доисторического\nпокемона, жившего на суше. Похоже,\nэто часть ошейника."
+  },
+  "tbl_item_descriptions_00523_EB7C56": {
+    "en": "A fossil from a prehistoric\nPokémon that lived in the sea.\nIt appears to be part of its back.",
+    "ru": "Окаменелость доисторического\nпокемона, который жил в море.\nПохоже, это часть его спины."
+  },
+  "tbl_item_descriptions_00524_EB7CB4": {
+    "en": "A fossil from a prehistoric\nPokémon that lived in the sky.\nIt appears to be part of its wing.",
+    "ru": "Окаменелость доисторического\nпокемона, который жил в небе.\nПохоже, это часть его крыла."
+  },
+  "tbl_item_descriptions_00525_EB7D12": {
+    "en": "A fossil from an ancient Pokémon\nthat once lived on the land. It\nlooks like a piece of large jaw.",
+    "ru": "Окаменелость древнего покемона,\nкоторый когда-то жил на суше.\nПохожа на часть большой челюсти."
+  },
+  "tbl_item_descriptions_00526_EB7D74": {
+    "en": "A fossil from an ancient Pokémon\nthat once lived on land. It looks\nlike the impression from a skin sail.",
+    "ru": "Окаменелость древнего сухопутного\nпокемона. Похоже на отпечаток\nкожистого паруса."
+  },
+  "tbl_item_descriptions_00189_EB7DDD": {
+    "en": "An item to be held by a Pokémon.\nIt increases a battle’s prize money\nif the holding Pokémon joins in.",
+    "ru": "Предмет для удержания. Если его\nносителя выпустить в бой,\nпризовые деньги удвоятся."
+  },
+  "tbl_item_descriptions_00253_EB7E43": {
+    "en": "An item to be held by a Pokémon.\nIt makes the holder bloated and\nslow moving.",
+    "ru": "Предмет для покемона. Он делает\nдержателя вздутым и медленно\nдвижущимся."
+  },
+  "tbl_item_descriptions_00254_EB7E91": {
+    "en": "An item to be held by a Pokémon.\nIt slightly boosts the power of\nPsychic-type moves.",
+    "ru": "Предмет, который держит покемон.\nСлегка повышает силу атак\nпсихического типа."
+  },
+  "tbl_item_descriptions_00255_EB7EE6": {
+    "en": "An item to be held by a Pokémon.\nIt helps keep wild Pokémon away if\nthe holder is the first in the party.",
+    "ru": "Предмет для покемона. Он помогает\nотпугивать диких покемонов, если\nноситель — первый в отряде."
+  },
+  "tbl_item_descriptions_00256_EB7F50": {
+    "en": "An item to be held by a Pokémon.\nIt slightly boosts the power of\nRock-type moves.",
+    "ru": "Предмет для покемона. Он немного\nувеличивает силу атак типа\nКамень."
+  },
+  "tbl_item_descriptions_00257_EB7FA2": {
+    "en": "An item to be held by a Pokémon.\nIt slightly boosts the power of\nGrass-type moves.",
+    "ru": "Предмет, который дают покемону.\nСлегка повышает силу атак\nтравяного типа."
+  },
+  "tbl_item_descriptions_00258_EB7FF5": {
+    "en": "An item to be held by a Pokémon.\nIt slightly boosts the power of\nWater-type moves.",
+    "ru": "Предмет для покемона. Он немного\nувеличивает мощность атак типа\nВода."
+  },
+  "tbl_item_descriptions_00230_EB8048": {
+    "en": "An item to be held by a Pokémon.\nThis sharply hooked claw increases\nthe holder’s critical-hit ratio.",
+    "ru": "Носимый предмет. Острый\nкрючковатый коготь повышает шанс\nкритического удара."
+  },
+  "tbl_item_descriptions_00231_EB80AD": {
+    "en": "An item to be held by a Pokémon.\nIt may cause the foe to flinch when\nthe holder inflicts damage.",
+    "ru": "Предмет для покемона. Может\nзаставить противника вздрогнуть,\nкогда владелец наносит урон."
+  },
+  "tbl_item_descriptions_00232_EB810E": {
+    "en": "A cloth imbued with horrifyingly\nstrong spiritual energy. It is\nloved by a certain Pokémon.",
+    "ru": "Ткань, наполненная ужасно сильной\nдуховной энергией. Ее любит\nопределенный Покемон."
+  },
+  "tbl_item_descriptions_00233_EB816A": {
+    "en": "A transparent device overflowing\nwith dubious data. Its producer is\nunknown.",
+    "ru": "Прозрачное устройство, полное\nсомнительных данных.\nПроизводитель неизвестен."
+  },
+  "tbl_item_descriptions_00234_EB81B7": {
+    "en": "A box packed with a tremendous\namount of electric energy. It is\nloved by a certain Pokémon.",
+    "ru": "Коробка, наполненная огромным\nзапасом электрической энергии. Её\nлюбит особый покемон."
+  },
+  "tbl_item_descriptions_00712_EB8213": {
+    "en": "A peculiar apple that can make a\ncertain species of Pokémon evolve.\nIt’s exceptionally sweet.",
+    "ru": "Необычное яблоко, вызывающее\nэволюцию одного вида покемонов.\nОчень сладкое."
+  },
+  "tbl_item_descriptions_00713_EB8271": {
+    "en": "A peculiar apple that can make a\ncertain species of Pokémon evolve.\nIt’s exceptionally tart.",
+    "ru": "Необычное яблоко, вызывающее\nэволюцию одного вида покемонов.\nОчень кислое."
+  },
+  "tbl_item_descriptions_00714_EB82CE": {
+    "en": "A peculiar teapot that can make a\ncertain species of Pokémon evolve.\nTea poured from it is delicious.",
+    "ru": "Необычный чайник, вызывающий\nэволюцию одного вида покемонов.\nЧай из него вкусный."
+  },
+  "tbl_item_descriptions_00716_EB8334": {
+    "en": "A strawberry-shaped sweet.\nWhen used on a Milcery, it will\nspin around happily.",
+    "ru": "Клубничная сладость. При\nиспользовании на Милсери она\nбудет радостно кружиться."
+  },
+  "tbl_item_descriptions_00717_EB8384": {
+    "en": "A berry-shaped sweet.\nWhen used on a Milcery, it will\nspin around happily.",
+    "ru": "Сладость в форме ягоды. Когда она\nиспользуется на Милцери, оно\nкрутится вокруг счастливо."
+  },
+  "tbl_item_descriptions_00718_EB83CF": {
+    "en": "A heart-shaped sweet.\nWhen used on a Milcery, it will\nspin around happily.",
+    "ru": "Сердцевидная сладость. Когда она\nиспользуется на Милцери, оно\nкрутится вокруг счастливо."
+  },
+  "tbl_item_descriptions_00719_EB841A": {
+    "en": "A clover-shaped sweet.\nWhen used on a Milcery, it will\nspin around happily.",
+    "ru": "Сладость в форме клевера. Когда\nона используется на Милцери, оно\nбудет кружиться счастливо."
+  },
+  "tbl_item_descriptions_00720_EB8466": {
+    "en": "A flower-shaped sweet.\nWhen used on a Milcery, it will\nspin around happily.",
+    "ru": "Сладость в форме цветка. Когда\nона используется на Милцери, оно\nбудет кружиться счастливо."
+  },
+  "tbl_item_descriptions_00721_EB84B2": {
+    "en": "A ribbon-shaped sweet.\nWhen used on a Milcery, it will\nspin around happily.",
+    "ru": "Ленточная сладость. Когда она\nиспользуется на Милцери, оно\nбудет кружиться счастливо."
+  },
+  "tbl_item_descriptions_00722_EB84FE": {
+    "en": "A star-shaped sweet.\nWhen used on a Milcery, it will\nspin around happily.",
+    "ru": "Звездообразная сладость. При\nиспользовании на Милсери, она\nбудет радостно кружиться."
+  },
+  "tbl_item_descriptions_00723_EB8548": {
+    "en": "A cuff made from Galarica Twigs.\nUsing it on a Galarian Slowpoke\nmakes the Pokémon very happy.",
+    "ru": "Браслет из веток галарики.\nГаларский Слоупок ему очень\nобрадуется."
+  },
+  "tbl_item_descriptions_00724_EB85A7": {
+    "en": "A wreath made from Galarica Twigs.\nUsing it on a Galarian Slowpoke\nmakes the Pokémon very happy.",
+    "ru": "Венок из веток галарики.\nГаларский Слоупок ему очень\nобрадуется."
+  },
+  "tbl_item_descriptions_00726_EB8608": {
+    "en": "A glassy black stone that produces\na sharp cutting edge when split.\nIt’s loved by a certain Pokémon.",
+    "ru": "Стекловидный чёрный камень с\nострым краем на сколе. Его любит\nодин покемон."
+  },
+  "tbl_item_descriptions_00727_EB866D": {
+    "en": "A block of muddy material that can\nbe used as fuel for burning.\nIt’s loved by a certain Pokémon.",
+    "ru": "Брикет торфа — топливо для огня.\nЕго любит один покемон."
+  },
+  "tbl_item_descriptions_00728_EB86CE": {
+    "en": "A stone that contains a mysterious\nenergy of days far in the past.\nHolding it may alter evolutions.",
+    "ru": "Камень с загадочной энергией\nдалёкого прошлого. Может изменить\nэволюцию владельца."
+  },
+  "tbl_item_descriptions_00249_EB8732": {
+    "en": "An item to be held by a Pokémon.\nIt cuts Speed in battle but allows\nthe holder’s max HP to grow more.",
+    "ru": "Носимый предмет. Снижает Скорость\nв бою, но макс. ОЗ владельца\nрастут быстрее."
+  },
+  "tbl_item_descriptions_00244_EB8798": {
+    "en": "An item to be held by a Pokémon.\nIt cuts Speed in battle but allows\nthe holder’s Attack to grow more.",
+    "ru": "Носимый предмет. Снижает Скорость\nв бою, но Атака владельца растёт\nбыстрее."
+  },
+  "tbl_item_descriptions_00245_EB87FE": {
+    "en": "An item to be held by a Pokémon.\nIt cuts Speed in battle but allows\nthe holder’s Defense to grow more.",
+    "ru": "Носимый предмет. Снижает Скорость\nв бою, но Защита владельца растёт\nбыстрее."
+  },
+  "tbl_item_descriptions_00246_EB8865": {
+    "en": "An item to be held by a Pokémon.\nIt cuts Speed in battle but allows\nthe holder’s Sp. Atk to grow more.",
+    "ru": "Носимый предмет. Снижает Скорость\nв бою, но Спец. Атака владельца\nрастёт быстрее."
+  },
+  "tbl_item_descriptions_00247_EB88CC": {
+    "en": "An item to be held by a Pokémon.\nIt cuts Speed in battle but allows\nthe holder’s Sp. Def to grow more.",
+    "ru": "Носимый предмет. Снижает Скорость\nв бою, но Спец. Защита владельца\nрастёт быстрее."
+  },
+  "tbl_item_descriptions_00248_EB8933": {
+    "en": "An item to be held by a Pokémon.\nIt cuts Speed in battle but allows\nthe holder’s Speed to grow more.",
+    "ru": "Носимый предмет. Снижает Скорость\nв бою, но Скорость владельца\nрастёт быстрее."
+  },
+  "tbl_item_descriptions_00088_EB8998": {
+    "en": "A fragment of a rock that fell from\nthe stars. Throw one into an empty\nPokémon Den to attract a Pokémon!",
+    "ru": "Осколок упавшего со звёзд камня.\nБрось его в пустое логово, чтобы\nприманить покемона!"
+  },
+  "tbl_item_descriptions_00704_EB8A01": {
+    "en": "An item to be held by a Pokémon.\nWhen stats are lowered, the holder\nwill be switched out of battle.",
+    "ru": "Носимый предмет. Если\nхарактеристики владельца\nпонизятся, его заменят."
+  },
+  "tbl_item_descriptions_00705_EB8A65": {
+    "en": "An item to be held by a Pokémon.\nIt lowers the holder’s Speed when\nTrick Room takes effect.",
+    "ru": "Предмет для покемона. Он снижает\nскорость держателя, когда\nвступает в силу Комната Хитрости."
+  },
+  "tbl_item_descriptions_00706_EB8AC1": {
+    "en": "An item to be held by a Pokémon.\nIt raises Speed when a Pokémon\nmisses a move due to accuracy.",
+    "ru": "Предмет, который держит покемон.\nПовышает Скорость, когда покемон\nпромахивается из-за точности."
+  },
+  "tbl_item_descriptions_00707_EB8B20": {
+    "en": "An item to be held by a Pokémon.\nThese boots prevent the effects of\ntraps set on the battlefield.",
+    "ru": "Носимый предмет. Ботинки защищают\nот ловушек, расставленных на поле\nбоя."
+  },
+  "tbl_item_descriptions_00708_EB8B82": {
+    "en": "An item to be held by a Pokémon.\nThis sturdy umbrella protects the\nholder from sun, rain, and fog.",
+    "ru": "Предмет для удержания. Этот\nпрочный зонт защищает владельца\nот солнца, дождя и тумана."
+  },
+  "tbl_item_descriptions_00709_EB8BE5": {
+    "en": "An item to be held by a Pokémon.\nIt raises Sp. Atk when a Pokémon\nuses a sound-based move.",
+    "ru": "Носимый предмет. Повышает Спец.\nАтаку, когда владелец применяет\nзвуковой приём."
+  },
+  "tbl_item_descriptions_00710_EB8C40": {
+    "en": "It is said that a hero used this\nsword to halt a terrible disaster in\nancient times. It’s rusty and worn.",
+    "ru": "Говорят, этим мечом герой\nдревности остановил страшное\nбедствие. Он ржавый и старый."
+  },
+  "tbl_item_descriptions_00711_EB8CAA": {
+    "en": "It is said that a hero used this\nshield to halt a terrible disaster in\nancient times. It’s rusty and worn.",
+    "ru": "Говорят, этим щитом герой\nдревности остановил страшное\nбедствие. Он ржавый и старый."
+  },
+  "tbl_item_descriptions_00416_EB8D15": {
+    "en": "The foe is infested and\nattacked for four to\nfive turns. The target\ncan’t flee during this.",
+    "ru": "Враг заражён и атакован 4-5\nходов. Всё это время цель не\nможет сбежать."
+  },
+  "tbl_item_descriptions_00417_EB8D71": {
+    "en": "Striking opponents over\nand over makes the user’s\nfists harder. This\nincreases the Atk stat.",
+    "ru": "Постоянные удары по противникам\nделают кулаки покемона твердее.\nЭто увеличивает показатель Атк."
+  },
+  "tbl_item_descriptions_00419_EB8DCE": {
+    "en": "The area around the user\nis swamped by a giant\nsludge wave. It may also\npoison those hit.",
+    "ru": "Покемон затапливает всё вокруг\nволной нечистот. Может отравить\nзадетых."
+  },
+  "tbl_item_descriptions_00421_EB8E28": {
+    "en": "The user swings its body\naround violently to\ninflict damage on\neverything around it.",
+    "ru": "Покемон размахивает своим телом,\nчтобы нанести ущерб всему вокруг\nнего."
+  },
+  "tbl_item_descriptions_00425_EB8E7D": {
+    "en": "A strong wind blows away\nthe target’s obstacles.\nIt also lowers the\ntarget’s Evasiveness.",
+    "ru": "Сильный ветер сдувает препятствия\nцели. Также снижает показатель\nУклонения цели."
+  },
+  "tbl_item_descriptions_00427_EB8ED7": {
+    "en": "A projectile is thrown at\nthe opponent. A flying\nPokémon will fall to the\nground.",
+    "ru": "В противника бросается снаряд.\nЛетающий покемон упадёт на землю."
+  },
+  "tbl_item_descriptions_00429_EB8F29": {
+    "en": "The user attacks the\ntarget with a harsh\necho. If used every\nturn, power increases.",
+    "ru": "Покемон атакует цель резким эхом.\nЕсли использовать каждый ход,\nсила увеличивается."
+  },
+  "tbl_item_descriptions_00432_EB8F7D": {
+    "en": "The user creates a\nbizarre area in which\nslower Pokémon get to\nmove first for five turns.",
+    "ru": "На пять ходов создаёт странную\nзону, где первыми ходят медленные\nпокемоны."
+  },
+  "tbl_item_descriptions_00433_EB8FD7": {
+    "en": "The user flings its held\nitem at the target.\nIts power and effect\ndepend on the item.",
+    "ru": "Покемон швыряет свой удерживаемый\nпредмет в цель. Его сила и эффект\nзависят от предмета."
+  },
+  "tbl_item_descriptions_00434_EB902D": {
+    "en": "This move reduces damage\nfrom physical and special\nmoves for five turns\nduring a hailstorm.",
+    "ru": "Этот приём уменьшает урон от\nфизических и специальных приёмов\nна пять ходов во время метели."
+  },
+  "tbl_item_descriptions_00435_EB9089": {
+    "en": "It takes the enemy into\nthe sky, where it can’t\nattack. It is dropped\nnext turn.",
+    "ru": "Он уносит врага в небо, где тот\nне может атаковать. Он\nсбрасывается на следующем ходу."
+  }
+}

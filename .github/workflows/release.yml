@@ -1,0 +1,65 @@
+name: Release
+
+# Builds the Russian ROM from the English one and publishes the BPS patch only.
+# Needs the repository secret UNBOUND_ENGLISH_ROM_URL: a private direct link to
+# the English Pokémon Unbound v2.1.1.1 ROM. The ROM is never uploaded.
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag, for example v1.1
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      UNBOUND_ENGLISH_ROM_URL: ${{ secrets.UNBOUND_ENGLISH_ROM_URL }}
+      EXPECTED_ROM_MD5: 9cad8e771940e7f7094d13911552cef0
+      RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Download and verify the English ROM
+        shell: bash
+        run: |
+          if [[ -z "$UNBOUND_ENGLISH_ROM_URL" ]]; then
+            echo "::error::Set the UNBOUND_ENGLISH_ROM_URL secret to build a release."
+            exit 1
+          fi
+          mkdir -p rom
+          curl --fail --silent --show-error --location --retry 3 "$UNBOUND_ENGLISH_ROM_URL" -o rom/unbound.gba
+          echo "$EXPECTED_ROM_MD5  rom/unbound.gba" | md5sum --check --status
+
+      - name: Build the Russian patch
+        run: python scripts/build_ru.py
+
+      - name: Keep only the patch
+        shell: bash
+        run: |
+          rm -f out/ru/unbound-ru.gba rom/unbound.gba
+          ls -l out/ru
+
+      - name: Publish the release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ env.RELEASE_TAG }}
+          name: Pokémon Unbound — русский перевод ${{ env.RELEASE_TAG }}
+          generate_release_notes: true
+          files: out/ru/unbound-ru.bps

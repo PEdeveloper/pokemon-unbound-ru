@@ -1,0 +1,1200 @@
+{
+  "tbl_ability_names_00000_A36398": {
+    "en": "-------"
+  },
+  "tbl_ability_names_00001_A363A9": {
+    "en": "Stench",
+    "ru": "Вонь"
+  },
+  "tbl_ability_names_00002_A363BA": {
+    "en": "Drizzle",
+    "ru": "Дождь"
+  },
+  "tbl_ability_names_00003_A363CB": {
+    "en": "Speed Boost",
+    "ru": "Ускорение"
+  },
+  "tbl_ability_names_00004_A363DC": {
+    "en": "Battle Armor",
+    "ru": "Броня"
+  },
+  "tbl_ability_names_00005_A363ED": {
+    "en": "Sturdy",
+    "ru": "Крепость"
+  },
+  "tbl_ability_names_00006_A363FE": {
+    "en": "Damp",
+    "ru": "Сырость"
+  },
+  "tbl_ability_names_00007_A3640F": {
+    "en": "Limber",
+    "ru": "Гибкость"
+  },
+  "tbl_ability_names_00008_A36420": {
+    "en": "Sand Veil",
+    "ru": "Песч. завеса"
+  },
+  "tbl_ability_names_00009_A36431": {
+    "en": "Static",
+    "ru": "Статика"
+  },
+  "tbl_ability_names_00010_A36442": {
+    "en": "Volt Absorb",
+    "ru": "Поглощ. тока"
+  },
+  "tbl_ability_names_00011_A36453": {
+    "en": "Water Absorb",
+    "ru": "Поглощ. воды"
+  },
+  "tbl_ability_names_00012_A36464": {
+    "en": "Oblivious",
+    "ru": "Рассеянность"
+  },
+  "tbl_ability_names_00013_A36475": {
+    "en": "Cloud Nine",
+    "ru": "Ясное небо"
+  },
+  "tbl_ability_names_00014_A36486": {
+    "en": "Compound Eyes",
+    "ru": "Фасет. глаза"
+  },
+  "tbl_ability_names_00015_A36497": {
+    "en": "Insomnia",
+    "ru": "Бессонница"
+  },
+  "tbl_ability_names_00016_A364A8": {
+    "en": "Color Change",
+    "ru": "Цветоизменение"
+  },
+  "tbl_ability_names_00017_A364B9": {
+    "en": "Immunity",
+    "ru": "Иммунитет"
+  },
+  "tbl_ability_names_00018_A364CA": {
+    "en": "Flash Fire",
+    "ru": "Вспышка огня"
+  },
+  "tbl_ability_names_00019_A364DB": {
+    "en": "Shield Dust",
+    "ru": "Пылевой щит"
+  },
+  "tbl_ability_names_00020_A364EC": {
+    "en": "Own Tempo",
+    "ru": "Своими темпами"
+  },
+  "tbl_ability_names_00021_A364FD": {
+    "en": "Suction Cups",
+    "ru": "Присоски"
+  },
+  "tbl_ability_names_00022_A3650E": {
+    "en": "Intimidate",
+    "ru": "Запугивание"
+  },
+  "tbl_ability_names_00023_A3651F": {
+    "en": "Shadow Tag",
+    "ru": "Тень Метка"
+  },
+  "tbl_ability_names_00024_A36530": {
+    "en": "Rough Skin",
+    "ru": "Грубая Кожа"
+  },
+  "tbl_ability_names_00025_A36541": {
+    "en": "Wonder Guard",
+    "ru": "Чудо-защита"
+  },
+  "tbl_ability_names_00026_A36552": {
+    "en": "Levitate",
+    "ru": "Левитация"
+  },
+  "tbl_ability_names_00027_A36563": {
+    "en": "Effect Spore",
+    "ru": "Эффект споры"
+  },
+  "tbl_ability_names_00028_A36574": {
+    "en": "Synchronize",
+    "ru": "Синхронность"
+  },
+  "tbl_ability_names_00029_A36585": {
+    "en": "Clear Body",
+    "ru": "Чистое тело"
+  },
+  "tbl_ability_names_00030_A36596": {
+    "en": "Natural Cure",
+    "ru": "Естеств. исцел."
+  },
+  "tbl_ability_names_00031_A365A7": {
+    "en": "Lightning Rod",
+    "ru": "Громоотвод"
+  },
+  "tbl_ability_names_00032_A365B8": {
+    "en": "Serene Grace",
+    "ru": "Спокойная Милость",
+    "ru_fixed": "Благодать"
+  },
+  "tbl_ability_names_00033_A365C9": {
+    "en": "Swift Swim",
+    "ru": "Быстроплав"
+  },
+  "tbl_ability_names_00034_A365DA": {
+    "en": "Chlorophyll",
+    "ru": "Хлорофилл"
+  },
+  "tbl_ability_names_00035_A365EB": {
+    "en": "Illuminate",
+    "ru": "Освещение"
+  },
+  "tbl_ability_names_00036_A365FC": {
+    "en": "Trace",
+    "ru": "Копирование"
+  },
+  "tbl_ability_names_00037_A3660D": {
+    "en": "Huge Power",
+    "ru": "Огромная Сила"
+  },
+  "tbl_ability_names_00038_A3661E": {
+    "en": "Poison Point",
+    "ru": "Ядовитый шип"
+  },
+  "tbl_ability_names_00039_A3662F": {
+    "en": "Inner Focus",
+    "ru": "Концентрация"
+  },
+  "tbl_ability_names_00040_A36640": {
+    "en": "Magma Armor",
+    "ru": "Магмовая Броня"
+  },
+  "tbl_ability_names_00041_A36651": {
+    "en": "Water Veil",
+    "ru": "Водный Вуаль"
+  },
+  "tbl_ability_names_00042_A36662": {
+    "en": "Magnet Pull",
+    "ru": "Магн. притяж."
+  },
+  "tbl_ability_names_00043_A36673": {
+    "en": "Soundproof",
+    "ru": "Звукоизоляция"
+  },
+  "tbl_ability_names_00044_A36684": {
+    "en": "Rain Dish",
+    "ru": "Дождевой диск"
+  },
+  "tbl_ability_names_00045_A36695": {
+    "en": "Sand Stream",
+    "ru": "Песчаный поток"
+  },
+  "tbl_ability_names_00046_A366A6": {
+    "en": "Pressure",
+    "ru": "Давление"
+  },
+  "tbl_ability_names_00047_A366B7": {
+    "en": "Thick Fat",
+    "ru": "Жир"
+  },
+  "tbl_ability_names_00048_A366C8": {
+    "en": "Early Bird",
+    "ru": "Ранняя пташка"
+  },
+  "tbl_ability_names_00049_A366D9": {
+    "en": "Flame Body",
+    "ru": "Пламенное тело"
+  },
+  "tbl_ability_names_00050_A366EA": {
+    "en": "Run Away",
+    "ru": "Побег"
+  },
+  "tbl_ability_names_00051_A366FB": {
+    "en": "Keen Eye",
+    "ru": "Острый взгляд"
+  },
+  "tbl_ability_names_00052_A3670C": {
+    "en": "Hyper Cutter",
+    "ru": "Гиперрезак"
+  },
+  "tbl_ability_names_00053_A3671D": {
+    "en": "Pickup",
+    "ru": "Подбор"
+  },
+  "tbl_ability_names_00054_A3672E": {
+    "en": "Truant",
+    "ru": "Прогульщик"
+  },
+  "tbl_ability_names_00055_A3673F": {
+    "en": "Hustle",
+    "ru": "Суета"
+  },
+  "tbl_ability_names_00056_A36750": {
+    "en": "Cute Charm",
+    "ru": "Очарование"
+  },
+  "tbl_ability_names_00057_A36761": {
+    "en": "Plus",
+    "ru": "Плюс"
+  },
+  "tbl_ability_names_00058_A36772": {
+    "en": "Minus",
+    "ru": "Минус"
+  },
+  "tbl_ability_names_00059_A36783": {
+    "en": "Forecast",
+    "ru": "Прогноз"
+  },
+  "tbl_ability_names_00060_A36794": {
+    "en": "Sticky Hold",
+    "ru": "Липкие руки"
+  },
+  "tbl_ability_names_00061_A367A5": {
+    "en": "Shed Skin",
+    "ru": "Смена кожи"
+  },
+  "tbl_ability_names_00062_A367B6": {
+    "en": "Guts",
+    "ru": "Живучесть"
+  },
+  "tbl_ability_names_00063_A367C7": {
+    "en": "Marvel Scale",
+    "ru": "Чешуя чудес"
+  },
+  "tbl_ability_names_00064_A367D8": {
+    "en": "Liquid Ooze",
+    "ru": "Жидкая Язва"
+  },
+  "tbl_ability_names_00065_A367E9": {
+    "en": "Overgrow",
+    "ru": "Зарастание"
+  },
+  "tbl_ability_names_00066_A367FA": {
+    "en": "Blaze",
+    "ru": "Яркий огонь"
+  },
+  "tbl_ability_names_00067_A3680B": {
+    "en": "Torrent",
+    "ru": "Торрент"
+  },
+  "tbl_ability_names_00068_A3681C": {
+    "en": "Swarm",
+    "ru": "Рой"
+  },
+  "tbl_ability_names_00069_A3682D": {
+    "en": "Rock Head",
+    "ru": "Твердолобость"
+  },
+  "tbl_ability_names_00070_A3683E": {
+    "en": "Drought",
+    "ru": "Засуха"
+  },
+  "tbl_ability_names_00071_A3684F": {
+    "en": "Arena Trap",
+    "ru": "Арена-ловушка"
+  },
+  "tbl_ability_names_00072_A36860": {
+    "en": "Transistor",
+    "ru": "Транзистор"
+  },
+  "tbl_ability_names_00073_A36871": {
+    "en": "Dragon’s Maw",
+    "ru": "Пасть дракона"
+  },
+  "tbl_ability_names_00074_A36882": {
+    "en": "Neutralize Gas",
+    "ru": "Нейтрализация Газа",
+    "ru_fixed": "Нейтрализ. газ"
+  },
+  "tbl_ability_names_00075_A36893": {
+    "en": "Shell Armor",
+    "ru": "Панцирь"
+  },
+  "tbl_ability_names_00076_A368A4": {
+    "en": "Hunger Switch",
+    "ru": "Переключение Голода",
+    "ru_fixed": "Перекл. голода"
+  },
+  "tbl_ability_names_00077_A368B5": {
+    "en": "Unused",
+    "ru": "Не исп."
+  },
+  "tbl_ability_names_00078_A368C6": {
+    "en": "Sweet Veil",
+    "ru": "Сладкий Вуаль"
+  },
+  "tbl_ability_names_00079_A368D7": {
+    "en": "Skill Link",
+    "ru": "Навык связки"
+  },
+  "tbl_ability_names_00080_A368E8": {
+    "en": "Motor Drive",
+    "ru": "Двигательный Привод",
+    "ru_fixed": "Моторн. привод"
+  },
+  "tbl_ability_names_00081_A368F9": {
+    "en": "Multiscale",
+    "ru": "Мультичешуя"
+  },
+  "tbl_ability_names_00082_A3690A": {
+    "en": "Technician",
+    "ru": "Техничность"
+  },
+  "tbl_ability_names_00083_A3691B": {
+    "en": "Scrappy",
+    "ru": "Дерзкий"
+  },
+  "tbl_ability_names_00084_A3692C": {
+    "en": "Super Luck",
+    "ru": "Супер Удача"
+  },
+  "tbl_ability_names_00085_A3693D": {
+    "en": "Sniper",
+    "ru": "Снайпер"
+  },
+  "tbl_ability_names_00086_A3694E": {
+    "en": "Regenerator",
+    "ru": "Регенератор"
+  },
+  "tbl_ability_names_00087_A3695F": {
+    "en": "Prankster",
+    "ru": "Шутник"
+  },
+  "tbl_ability_names_00088_A36970": {
+    "en": "Adaptability",
+    "ru": "Приспособляемость",
+    "ru_fixed": "Адаптивность"
+  },
+  "tbl_ability_names_00089_A36981": {
+    "en": "Big Pecks",
+    "ru": "Большие Клювы"
+  },
+  "tbl_ability_names_00090_A36992": {
+    "en": "Magic Bounce",
+    "ru": "Магический отскок",
+    "ru_fixed": "Магич. отскок"
+  },
+  "tbl_ability_names_00091_A369A3": {
+    "en": "Reckless",
+    "ru": "Безрассудство"
+  },
+  "tbl_ability_names_00092_A369B4": {
+    "en": "Sheer Force",
+    "ru": "Грубая сила"
+  },
+  "tbl_ability_names_00093_A369C5": {
+    "en": "Iron Fist",
+    "ru": "Железный кулак"
+  },
+  "tbl_ability_names_00094_A369D6": {
+    "en": "Rivalry",
+    "ru": "Соперничество"
+  },
+  "tbl_ability_names_00095_A369E7": {
+    "en": "Sand Force",
+    "ru": "Сила Песка"
+  },
+  "tbl_ability_names_00096_A369F8": {
+    "en": "Solar Power",
+    "ru": "Солнечная энергия",
+    "ru_fixed": "Сила солнца"
+  },
+  "tbl_ability_names_00097_A36A09": {
+    "en": "Heatproof",
+    "ru": "Жаростойкость"
+  },
+  "tbl_ability_names_00098_A36A1A": {
+    "en": "Dry Skin",
+    "ru": "Сухая кожа"
+  },
+  "tbl_ability_names_00099_A36A2B": {
+    "en": "Tinted Lens",
+    "ru": "Тонир. линзы"
+  },
+  "tbl_ability_names_00100_A36A3C": {
+    "en": "Unseen Fist",
+    "ru": "Незрим. кулак"
+  },
+  "tbl_ability_names_00101_A36A4D": {
+    "en": "Filter",
+    "ru": "Фильтр"
+  },
+  "tbl_ability_names_00102_A36A5E": {
+    "en": "Infiltrator",
+    "ru": "Проникновение"
+  },
+  "tbl_ability_names_00103_A36A6F": {
+    "en": "Download",
+    "ru": "Загрузка"
+  },
+  "tbl_ability_names_00104_A36A80": {
+    "en": "Poison Heal",
+    "ru": "Исцеление ядом"
+  },
+  "tbl_ability_names_00105_A36A91": {
+    "en": "Ice Body",
+    "ru": "Ледяное тело"
+  },
+  "tbl_ability_names_00106_A36AA2": {
+    "en": "Moody",
+    "ru": "Переменчивость"
+  },
+  "tbl_ability_names_00107_A36AB3": {
+    "en": "Hydration",
+    "ru": "Гидратация"
+  },
+  "tbl_ability_names_00108_A36AC4": {
+    "en": "Healer",
+    "ru": "Целитель"
+  },
+  "tbl_ability_names_00109_A36AD5": {
+    "en": "Snow Cloak",
+    "ru": "Снежный покров"
+  },
+  "tbl_ability_names_00110_A36AE6": {
+    "en": "Tangled Feet",
+    "ru": "Спутанные ноги"
+  },
+  "tbl_ability_names_00111_A36AF7": {
+    "en": "Snow Warning",
+    "ru": "Снегопад"
+  },
+  "tbl_ability_names_00112_A36B08": {
+    "en": "Quick Feet",
+    "ru": "Быстрые Ноги"
+  },
+  "tbl_ability_names_00113_A36B19": {
+    "en": "Sap Sipper",
+    "ru": "Вегетарианец"
+  },
+  "tbl_ability_names_00114_A36B2A": {
+    "en": "Overcoat",
+    "ru": "Пальто"
+  },
+  "tbl_ability_names_00115_A36B3B": {
+    "en": "Magic Guard",
+    "ru": "Магическая охрана",
+    "ru_fixed": "Магич. охрана"
+  },
+  "tbl_ability_names_00116_A36B4C": {
+    "en": "Bulletproof",
+    "ru": "Антиснаряд"
+  },
+  "tbl_ability_names_00117_A36B5D": {
+    "en": "Gale Wings",
+    "ru": "Крылья ветра"
+  },
+  "tbl_ability_names_00118_A36B6E": {
+    "en": "Moxie",
+    "ru": "Мокси"
+  },
+  "tbl_ability_names_00119_A36B7F": {
+    "en": "Aftermath",
+    "ru": "Последствия"
+  },
+  "tbl_ability_names_00120_A36B90": {
+    "en": "Cursed Body",
+    "ru": "Проклятое тело"
+  },
+  "tbl_ability_names_00121_A36BA1": {
+    "en": "Gooey",
+    "ru": "Липкость"
+  },
+  "tbl_ability_names_00122_A36BB2": {
+    "en": "Mummy",
+    "ru": "Мумия"
+  },
+  "tbl_ability_names_00123_A36BC3": {
+    "en": "Grim Neigh",
+    "ru": "Угрожающий Ржание",
+    "ru_fixed": "Мрачное ржание"
+  },
+  "tbl_ability_names_00124_A36BD4": {
+    "en": "Sand Rush",
+    "ru": "Песчаная гонка"
+  },
+  "tbl_ability_names_00125_A36BE5": {
+    "en": "Analytic",
+    "ru": "Аналитик"
+  },
+  "tbl_ability_names_00126_A36BF6": {
+    "en": "No Guard",
+    "ru": "Беззащитность"
+  },
+  "tbl_ability_names_00127_A36C07": {
+    "en": "Mega Launcher",
+    "ru": "Мега Запуск"
+  },
+  "tbl_ability_names_00128_A36C18": {
+    "en": "Tough Claws",
+    "ru": "Крепкие когти"
+  },
+  "tbl_ability_names_00129_A36C29": {
+    "en": "Strong Jaw",
+    "ru": "Мощная пасть"
+  },
+  "tbl_ability_names_00130_A36C3A": {
+    "en": "Victory Star",
+    "ru": "Звезда победы"
+  },
+  "tbl_ability_names_00131_A36C4B": {
+    "en": "Storm Drain",
+    "ru": "Слив шторма"
+  },
+  "tbl_ability_names_00132_A36C5C": {
+    "en": "Dark Aura",
+    "ru": "Тёмная Аура"
+  },
+  "tbl_ability_names_00133_A36C6D": {
+    "en": "Fairy Aura",
+    "ru": "Аура Феи"
+  },
+  "tbl_ability_names_00134_A36C7E": {
+    "en": "Aura Break",
+    "ru": "Инверсия ауры"
+  },
+  "tbl_ability_names_00135_A36C8F": {
+    "en": "Refrigerate",
+    "ru": "Охлаждение"
+  },
+  "tbl_ability_names_00136_A36CA0": {
+    "en": "Pixilate",
+    "ru": "Пиксилит"
+  },
+  "tbl_ability_names_00137_A36CB1": {
+    "en": "Aerilate",
+    "ru": "Аэрилат"
+  },
+  "tbl_ability_names_00138_A36CC2": {
+    "en": "Normalize",
+    "ru": "Нормализация"
+  },
+  "tbl_ability_names_00139_A36CD3": {
+    "en": "Unburden",
+    "ru": "Освобождение"
+  },
+  "tbl_ability_names_00140_A36CE4": {
+    "en": "Simple",
+    "ru": "Простота"
+  },
+  "tbl_ability_names_00141_A36CF5": {
+    "en": "Unaware",
+    "ru": "Безразличие"
+  },
+  "tbl_ability_names_00142_A36D06": {
+    "en": "Defiant",
+    "ru": "Непокорный"
+  },
+  "tbl_ability_names_00143_A36D17": {
+    "en": "Competitive",
+    "ru": "Конкурентоспособность",
+    "ru_fixed": "Азарт"
+  },
+  "tbl_ability_names_00144_A36D28": {
+    "en": "Defeatist",
+    "ru": "Пораженец"
+  },
+  "tbl_ability_names_00145_A36D39": {
+    "en": "Slow Start",
+    "ru": "Медл. старт"
+  },
+  "tbl_ability_names_00146_A36D4A": {
+    "en": "Toxic Boost",
+    "ru": "Токсичный импульс",
+    "ru_fixed": "Сила яда"
+  },
+  "tbl_ability_names_00147_A36D5B": {
+    "en": "Flare Boost",
+    "ru": "Пламенный импульс",
+    "ru_fixed": "Сила пламени"
+  },
+  "tbl_ability_names_00148_A36D6C": {
+    "en": "Fur Coat",
+    "ru": "Меховое пальто"
+  },
+  "tbl_ability_names_00149_A36D7D": {
+    "en": "Wonder Skin",
+    "ru": "Чудесная кожа"
+  },
+  "tbl_ability_names_00150_A36D8E": {
+    "en": "Protean",
+    "ru": "Протеан"
+  },
+  "tbl_ability_names_00151_A36D9F": {
+    "en": "Parental Bond",
+    "ru": "Родительская Связь",
+    "ru_fixed": "Узы родства"
+  },
+  "tbl_ability_names_00152_A36DB0": {
+    "en": "Mold Breaker",
+    "ru": "Разрушитель"
+  },
+  "tbl_ability_names_00153_A36DC1": {
+    "en": "As One",
+    "ru": "Единое целое"
+  },
+  "tbl_ability_names_00154_A36DD2": {
+    "en": "As One",
+    "ru": "Единое целое"
+  },
+  "tbl_ability_names_00155_A36DE3": {
+    "en": "Zen Mode",
+    "ru": "Режим Зен"
+  },
+  "tbl_ability_names_00156_A36DF4": {
+    "en": "Battle Bond",
+    "ru": "Узы сражения"
+  },
+  "tbl_ability_names_00157_A36E05": {
+    "en": "Beast Boost",
+    "ru": "Ультраимпульс"
+  },
+  "tbl_ability_names_00158_A36E16": {
+    "en": "Corrosion",
+    "ru": "Коррозия"
+  },
+  "tbl_ability_names_00159_A36E27": {
+    "en": "Disguise",
+    "ru": "Маскировка"
+  },
+  "tbl_ability_names_00160_A36E38": {
+    "en": "Emergency Exit",
+    "ru": "Запасной выход"
+  },
+  "tbl_ability_names_00161_A36E49": {
+    "en": "Fluffy",
+    "ru": "Пушок"
+  },
+  "tbl_ability_names_00162_A36E5A": {
+    "en": "Steely Spirit",
+    "ru": "Стальной Дух"
+  },
+  "tbl_ability_names_00163_A36E6B": {
+    "en": "Perish Body",
+    "ru": "Тело исчезновения",
+    "ru_fixed": "Гибельное тело"
+  },
+  "tbl_ability_names_00164_A36E7C": {
+    "en": "Wandering Soul",
+    "ru": "Блужд. душа"
+  },
+  "tbl_ability_names_00165_A36E8D": {
+    "en": "Power Construct",
+    "ru": "Концепт силы"
+  },
+  "tbl_ability_names_00166_A36E9E": {
+    "en": "Prism Armor",
+    "ru": "Призматическая броня",
+    "ru_fixed": "Призма-броня"
+  },
+  "tbl_ability_names_00167_A36EAF": {
+    "en": "RKS System",
+    "ru": "Система ркс"
+  },
+  "tbl_ability_names_00168_A36EC0": {
+    "en": "Schooling",
+    "ru": "Косяк"
+  },
+  "tbl_ability_names_00169_A36ED1": {
+    "en": "Shadow Shield",
+    "ru": "Теневой щит"
+  },
+  "tbl_ability_names_00170_A36EE2": {
+    "en": "Shields Down",
+    "ru": "Опущенные щиты"
+  },
+  "tbl_ability_names_00171_A36EF3": {
+    "en": "Slush Rush",
+    "ru": "Спешка Грязи"
+  },
+  "tbl_ability_names_00172_A36F04": {
+    "en": "Soul-Heart",
+    "ru": "Сердце души"
+  },
+  "tbl_ability_names_00173_A36F15": {
+    "en": "Stamina",
+    "ru": "Выдержка"
+  },
+  "tbl_ability_names_00174_A36F26": {
+    "en": "Steelworker",
+    "ru": "Сталевар"
+  },
+  "tbl_ability_names_00175_A36F37": {
+    "en": "Full Metal Body",
+    "ru": "Цельное металлическое тело",
+    "ru_fixed": "Стальное тело"
+  },
+  "tbl_ability_names_00176_A36F48": {
+    "en": "Triage",
+    "ru": "Триаж"
+  },
+  "tbl_ability_names_00177_A36F59": {
+    "en": "Water Bubble",
+    "ru": "Водяной пузырь"
+  },
+  "tbl_ability_names_00178_A36F6A": {
+    "en": "Water Compact",
+    "ru": "Водяная Компактность",
+    "ru_fixed": "Уплотнение"
+  },
+  "tbl_ability_names_00179_A36F7B": {
+    "en": "Stall",
+    "ru": "Затяжка"
+  },
+  "tbl_ability_names_00180_A36F8C": {
+    "en": "Multitype",
+    "ru": "Многотипность"
+  },
+  "tbl_ability_names_00181_A36F9D": {
+    "en": "Electric Surge",
+    "ru": "Электровсплеск"
+  },
+  "tbl_ability_names_00182_A36FAE": {
+    "en": "Grassy Surge",
+    "ru": "Травяная волна"
+  },
+  "tbl_ability_names_00183_A36FBF": {
+    "en": "Misty Surge",
+    "ru": "Туманная волна"
+  },
+  "tbl_ability_names_00184_A36FD0": {
+    "en": "Psychic Surge",
+    "ru": "Психоволна"
+  },
+  "tbl_ability_names_00185_A36FE1": {
+    "en": "Surge Surfer",
+    "ru": "Выброс тока"
+  },
+  "tbl_ability_names_00186_A36FF2": {
+    "en": "Grass Pelt",
+    "ru": "Травяная шкура"
+  },
+  "tbl_ability_names_00187_A37003": {
+    "en": "Anger Point",
+    "ru": "Точка гнева"
+  },
+  "tbl_ability_names_00188_A37014": {
+    "en": "Anticipation",
+    "ru": "Предчувствие"
+  },
+  "tbl_ability_names_00189_A37025": {
+    "en": "Forewarn",
+    "ru": "Предупреждение"
+  },
+  "tbl_ability_names_00190_A37036": {
+    "en": "Frisk",
+    "ru": "Обыск"
+  },
+  "tbl_ability_names_00191_A37047": {
+    "en": "Contrary",
+    "ru": "Своенравие"
+  },
+  "tbl_ability_names_00192_A37058": {
+    "en": "Unnerve",
+    "ru": "Раздражение"
+  },
+  "tbl_ability_names_00193_A37069": {
+    "en": "Weak Armor",
+    "ru": "Слабая Броня"
+  },
+  "tbl_ability_names_00194_A3707A": {
+    "en": "Heavy Metal",
+    "ru": "Тяжёлый металл"
+  },
+  "tbl_ability_names_00195_A3708B": {
+    "en": "Light Metal",
+    "ru": "Лёгкий металл"
+  },
+  "tbl_ability_names_00196_A3709C": {
+    "en": "Steadfast",
+    "ru": "Стойкость"
+  },
+  "tbl_ability_names_00197_A370AD": {
+    "en": "Imposter",
+    "ru": "Двойник"
+  },
+  "tbl_ability_names_00198_A370BE": {
+    "en": "Justified",
+    "ru": "Праведность"
+  },
+  "tbl_ability_names_00199_A370CF": {
+    "en": "Rattled",
+    "ru": "Встревоженный"
+  },
+  "tbl_ability_names_00200_A370E0": {
+    "en": "Merciless",
+    "ru": "Беспощадность"
+  },
+  "tbl_ability_names_00201_A370F1": {
+    "en": "Aroma Veil",
+    "ru": "Вуаль Аромата"
+  },
+  "tbl_ability_names_00202_A37102": {
+    "en": "Flower Veil",
+    "ru": "Цвет. вуаль"
+  },
+  "tbl_ability_names_00203_A37113": {
+    "en": "Leaf Guard",
+    "ru": "Листовой щит"
+  },
+  "tbl_ability_names_00204_A37124": {
+    "en": "Klutz",
+    "ru": "Неуклюжесть"
+  },
+  "tbl_ability_names_00205_A37135": {
+    "en": "Flower Gift",
+    "ru": "Подарок цветов"
+  },
+  "tbl_ability_names_00206_A37146": {
+    "en": "Bad Dreams",
+    "ru": "Плохие Сны"
+  },
+  "tbl_ability_names_00207_A37157": {
+    "en": "Pickpocket",
+    "ru": "Карманник"
+  },
+  "tbl_ability_names_00208_A37168": {
+    "en": "Portal Power",
+    "ru": "Сила портала"
+  },
+  "tbl_ability_names_00209_A37179": {
+    "en": "Poison Touch",
+    "ru": "Ядовое Прикосновение",
+    "ru_fixed": "Яд. касание"
+  },
+  "tbl_ability_names_00210_A3718A": {
+    "en": "Magician",
+    "ru": "Фокусник"
+  },
+  "tbl_ability_names_00211_A3719B": {
+    "en": "Stance Change",
+    "ru": "Смена Стойки"
+  },
+  "tbl_ability_names_00212_A371AC": {
+    "en": "Primordial Sea",
+    "ru": "Древнее море"
+  },
+  "tbl_ability_names_00213_A371BD": {
+    "en": "Desolate Land",
+    "ru": "Опустошенная Земля",
+    "ru_fixed": "Опустош. земля"
+  },
+  "tbl_ability_names_00214_A371CE": {
+    "en": "Delta Stream",
+    "ru": "Дельта-поток"
+  },
+  "tbl_ability_names_00215_A371DF": {
+    "en": "Gorilla Tactics",
+    "ru": "Сила гориллы"
+  },
+  "tbl_ability_names_00216_A371F0": {
+    "en": "Berserk",
+    "ru": "Безумие"
+  },
+  "tbl_ability_names_00217_A37201": {
+    "en": "Long Reach",
+    "ru": "Длинная Достичность",
+    "ru_fixed": "Длинные руки"
+  },
+  "tbl_ability_names_00218_A37212": {
+    "en": "Liquid Voice",
+    "ru": "Жидкий Голос"
+  },
+  "tbl_ability_names_00219_A37223": {
+    "en": "Quick Draw",
+    "ru": "Быстр. реакция"
+  },
+  "tbl_ability_names_00220_A37234": {
+    "en": "Innards Out",
+    "ru": "Внутренности наружу",
+    "ru_fixed": "Наружу кишки"
+  },
+  "tbl_ability_names_00221_A37245": {
+    "en": "Dazzling",
+    "ru": "Ослепление"
+  },
+  "tbl_ability_names_00222_A37256": {
+    "en": "Gluttony",
+    "ru": "Обжорство"
+  },
+  "tbl_ability_names_00223_A37267": {
+    "en": "Honey Gather",
+    "ru": "Сбор Мёда"
+  },
+  "tbl_ability_names_00224_A37278": {
+    "en": "Friend Guard",
+    "ru": "Защита Друзей"
+  },
+  "tbl_ability_names_00225_A37289": {
+    "en": "Harvest",
+    "ru": "Харвест"
+  },
+  "tbl_ability_names_00226_A3729A": {
+    "en": "Telepathy",
+    "ru": "Телепатия"
+  },
+  "tbl_ability_names_00227_A372AB": {
+    "en": "Illusion",
+    "ru": "Иллюзия"
+  },
+  "tbl_ability_names_00228_A372BC": {
+    "en": "Cheek Pouch",
+    "ru": "Защёчный мешок"
+  },
+  "tbl_ability_names_00229_A372CD": {
+    "en": "Symbiosis",
+    "ru": "Симбиоз"
+  },
+  "tbl_ability_names_00230_A372DE": {
+    "en": "Stakeout",
+    "ru": "Слежка"
+  },
+  "tbl_ability_names_00231_A372EF": {
+    "en": "Comatose",
+    "ru": "Дремота"
+  },
+  "tbl_ability_names_00232_A37300": {
+    "en": "Dancer",
+    "ru": "Танцор"
+  },
+  "tbl_ability_names_00233_A37311": {
+    "en": "Battery",
+    "ru": "Батарея"
+  },
+  "tbl_ability_names_00234_A37322": {
+    "en": "Receiver",
+    "ru": "Приёмник"
+  },
+  "tbl_ability_names_00235_A37333": {
+    "en": "Odd Medicine",
+    "ru": "Необычное Лекарство",
+    "ru_fixed": "Чудо-лекарство"
+  },
+  "tbl_ability_names_00236_A37344": {
+    "en": "Neuroforce",
+    "ru": "Нейросила"
+  },
+  "tbl_ability_names_00237_A37355": {
+    "en": "Galvanize",
+    "ru": "Гальванизация"
+  },
+  "tbl_ability_names_00238_A37366": {
+    "en": "Intrepid Sword",
+    "ru": "Смелый меч"
+  },
+  "tbl_ability_names_00239_A37377": {
+    "en": "Valiant Shield",
+    "ru": "Храбрый Щит"
+  },
+  "tbl_ability_names_00240_A37388": {
+    "en": "Ball Fetch",
+    "ru": "Игра в мяч"
+  },
+  "tbl_ability_names_00241_A37399": {
+    "en": "Cotton Down",
+    "ru": "Комок хлопка"
+  },
+  "tbl_ability_names_00242_A373AA": {
+    "en": "Mirror Armor",
+    "ru": "Зерк. броня"
+  },
+  "tbl_ability_names_00243_A373BB": {
+    "en": "Gulp Missile",
+    "ru": "Ракетная Слюна"
+  },
+  "tbl_ability_names_00244_A373CC": {
+    "en": "Stalwart",
+    "ru": "Стойкий"
+  },
+  "tbl_ability_names_00245_A373DD": {
+    "en": "Steam Engine",
+    "ru": "Паровая машина"
+  },
+  "tbl_ability_names_00246_A373EE": {
+    "en": "Punk Rock",
+    "ru": "Панк-рок"
+  },
+  "tbl_ability_names_00247_A373FF": {
+    "en": "Sand Spit",
+    "ru": "Песч. плевок"
+  },
+  "tbl_ability_names_00248_A37410": {
+    "en": "Ice Scales",
+    "ru": "Ледяная чешуя"
+  },
+  "tbl_ability_names_00249_A37421": {
+    "en": "Ripen",
+    "ru": "Созревание"
+  },
+  "tbl_ability_names_00250_A37432": {
+    "en": "Ice Face",
+    "ru": "Ледяное лицо"
+  },
+  "tbl_ability_names_00251_A37443": {
+    "en": "Power Spot",
+    "ru": "Точка Силы"
+  },
+  "tbl_ability_names_00252_A37454": {
+    "en": "Mimicry",
+    "ru": "Мимикрия"
+  },
+  "tbl_ability_names_00253_A37465": {
+    "en": "Screen Cleaner",
+    "ru": "Очиститель Экрана",
+    "ru_fixed": "Чистильщик"
+  },
+  "tbl_ability_names_00254_A37476": {
+    "en": "Pastel Veil",
+    "ru": "Пастел. вуаль"
+  },
+  "tbl_ability_names_00255_A37487": {
+    "en": "-"
+  },
+  "tbl_ability_names_00256_A37498": {
+    "en": "Air Lock",
+    "ru": "Штиль"
+  },
+  "tbl_ability_names_00257_A374A9": {
+    "en": "Vital Spirit",
+    "ru": "Бодрость"
+  },
+  "tbl_ability_names_00258_A374BA": {
+    "en": "White Smoke",
+    "ru": "Белый дым"
+  },
+  "tbl_ability_names_00259_A374CB": {
+    "en": "Pure Power",
+    "ru": "Чистая сила"
+  },
+  "tbl_ability_names_00260_A374DC": {
+    "en": "Iron Barbs",
+    "ru": "Железные шипы"
+  },
+  "tbl_ability_names_00261_A374ED": {
+    "en": "Solid Rock",
+    "ru": "Твердая скала"
+  },
+  "tbl_ability_names_00262_A374FE": {
+    "en": "Turboblaze",
+    "ru": "Турбопламя"
+  },
+  "tbl_ability_names_00263_A3750F": {
+    "en": "Teravolt",
+    "ru": "Теравольт"
+  },
+  "tbl_ability_names_00264_A37520": {
+    "en": "Chilling Neigh",
+    "ru": "Лед. ржание"
+  },
+  "tbl_ability_names_00265_A37531": {
+    "en": "Libero",
+    "ru": "Либеро"
+  },
+  "tbl_ability_names_00266_A37542": {
+    "en": "Tangling Hair",
+    "ru": "Запутывающие Волосы",
+    "ru_fixed": "Спутан. волосы"
+  },
+  "tbl_ability_names_00267_A37553": {
+    "en": "Wimp Out",
+    "ru": "Трусишка"
+  },
+  "tbl_ability_names_00268_A37564": {
+    "en": "Queenly Majesty",
+    "ru": "Её величество"
+  },
+  "tbl_ability_names_00269_A37575": {
+    "en": "Alchemic Power",
+    "ru": "Алхимическая Сила",
+    "ru_fixed": "Алхимич. сила"
+  },
+  "tbl_ability_names_00270_A37586": {
+    "en": "Propeller Tail",
+    "ru": "Винтовый Хвост"
+  },
+  "tbl_ability_names_00271_A37597": {
+    "en": "Nine Lives",
+    "ru": "Девять жизней"
+  },
+  "tbl_ability_names_00272_A375A8": {
+    "en": "Focus Belt",
+    "ru": "Пояс концентрации",
+    "ru_fixed": "Пояс концентр."
+  },
+  "tbl_ability_names_00273_A375B9": {
+    "en": "Evaporate",
+    "ru": "Испарение"
+  },
+  "tbl_ability_names_00274_A375CA": {
+    "en": "Fiery Neigh",
+    "ru": "Огн. ржание"
+  },
+  "tbl_ability_names_00275_A375DB": {
+    "en": "Shocking Neigh",
+    "ru": "Исключительный Рев",
+    "ru_fixed": "Шок. ржание"
+  },
+  "tbl_ability_names_00276_A375EC": {
+    "en": "Pride",
+    "ru": "Гордость"
+  },
+  "tbl_ability_names_00277_A375FD": {
+    "en": "Multieye",
+    "ru": "Многоглазость"
+  },
+  "tbl_ability_names_00278_A3760E": {
+    "en": "Subterfuge",
+    "ru": "Хитрость"
+  },
+  "tbl_ability_names_00279_A3761F": {
+    "en": "Honey Armor",
+    "ru": "Медовый доспех"
+  },
+  "tbl_ability_names_00280_A37630": {
+    "en": "Tangling Wool",
+    "ru": "Запутывающая Шерсть",
+    "ru_fixed": "Спутан. шерсть"
+  },
+  "tbl_ability_names_00281_A37641": {
+    "en": "Brain Bond",
+    "ru": "Связь мозгов"
+  },
+  "tbl_ability_names_00282_A37652": {
+    "en": "Grass Dash",
+    "ru": "Травяной рывок"
+  },
+  "tbl_ability_names_00283_A37663": {
+    "en": "Slippery Tail",
+    "ru": "Скольз. хвост"
+  },
+  "tbl_ability_names_00284_A37674": {
+    "en": "Drill Beak",
+    "ru": "Клюв-дрель"
+  },
+  "tbl_ability_names_00285_A37685": {
+    "en": "Cotton Cloud",
+    "ru": "Пуховое Облако"
+  },
+  "tbl_ability_names_00286_A37696": {
+    "en": "Bellow",
+    "ru": "Рёв"
+  },
+  "tbl_ability_names_00287_A376A7": {
+    "en": "Sound Waves",
+    "ru": "Звуковые волны"
+  },
+  "tbl_ability_names_00288_A376B8": {
+    "en": "Icy Skin",
+    "ru": "Ледяная Кожа"
+  },
+  "tbl_ability_names_00289_A376C9": {
+    "en": "Dusty Scales",
+    "ru": "Пыльная чешуя"
+  },
+  "tbl_ability_names_00290_A376DA": {
+    "en": "Crabby Tactics",
+    "ru": "Крабьи Тактики"
+  },
+  "tbl_ability_names_00291_A376EB": {
+    "en": "Face Shield",
+    "ru": "Щит лица"
+  },
+  "tbl_ability_names_00292_A376FC": {
+    "en": "Royal Roar",
+    "ru": "Царский рёв"
+  }
+}

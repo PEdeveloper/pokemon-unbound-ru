@@ -1,0 +1,30 @@
+{
+  "tbl_day_names_00000_A4E554": {
+    "en": "Sun",
+    "ru": "Вс"
+  },
+  "tbl_day_names_00001_A4E558": {
+    "en": "Mon",
+    "ru": "Пн"
+  },
+  "tbl_day_names_00002_A4E55C": {
+    "en": "Tue",
+    "ru": "Вт"
+  },
+  "tbl_day_names_00003_A4E560": {
+    "en": "Wed",
+    "ru": "Ср"
+  },
+  "tbl_day_names_00004_A4E564": {
+    "en": "Thu",
+    "ru": "Чт"
+  },
+  "tbl_day_names_00005_A4E568": {
+    "en": "Fri",
+    "ru": "Пт"
+  },
+  "tbl_day_names_00006_A4E56C": {
+    "en": "Sat",
+    "ru": "Сб"
+  }
+}

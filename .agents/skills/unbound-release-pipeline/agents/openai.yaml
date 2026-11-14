@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unbound Release Pipeline"
+  short_description: "Maintain the BPS release and test workflows."
+  default_prompt: "Use $unbound-release-pipeline to maintain the Pokemon Unbound Russian release workflow."

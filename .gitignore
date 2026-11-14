@@ -1,0 +1,45 @@
+# Private inputs and build results. Never publish ROMs, saves or locally built
+# ROMs; the release is a BPS patch.
+/rom/*
+!/rom/.gitkeep
+/out/*
+!/out/.gitkeep
+*.gba
+*.sav
+*.srm
+*.ss[0-9]
+*.sgm
+*.bps
+*.ips
+*.ups
+
+# Secrets (API keys for 003_llm_translate.py --endpoints)
+.env
+.env.*
+!.env.example
+
+# Local tooling
+/.cache/
+/.venv/
+venv/
+.pytest_cache/
+/.freebuff/
+__pycache__/
+*.py[cod]
+.idea
+.junie
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Private trailer and video assets: excluded from source publication.
+trailer/
+*trailer*
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
+*.prproj
+*.drp

@@ -1,0 +1,92 @@
+{
+  "tbl_type_names_00000_A4EAD4": {
+    "en": "Normal",
+    "ru": "Нормал"
+  },
+  "tbl_type_names_00001_A4EADB": {
+    "en": "Fight",
+    "ru": "Бой"
+  },
+  "tbl_type_names_00002_A4EAE2": {
+    "en": "Flying",
+    "ru": "Полёт"
+  },
+  "tbl_type_names_00003_A4EAE9": {
+    "en": "Poison",
+    "ru": "Яд"
+  },
+  "tbl_type_names_00004_A4EAF0": {
+    "en": "Ground",
+    "ru": "Земля"
+  },
+  "tbl_type_names_00005_A4EAF7": {
+    "en": "Rock",
+    "ru": "Камень"
+  },
+  "tbl_type_names_00006_A4EAFE": {
+    "en": "Bug",
+    "ru": "Жук"
+  },
+  "tbl_type_names_00007_A4EB05": {
+    "en": "Ghost",
+    "ru": "Призр"
+  },
+  "tbl_type_names_00008_A4EB0C": {
+    "en": "Steel",
+    "ru": "Сталь"
+  },
+  "tbl_type_names_00009_A4EB13": {
+    "en": "???"
+  },
+  "tbl_type_names_00010_A4EB1A": {
+    "en": "Fire",
+    "ru": "Огонь"
+  },
+  "tbl_type_names_00011_A4EB21": {
+    "en": "Water",
+    "ru": "Вода"
+  },
+  "tbl_type_names_00012_A4EB28": {
+    "en": "Grass",
+    "ru": "Трава"
+  },
+  "tbl_type_names_00013_A4EB2F": {
+    "en": "Electr",
+    "ru": "Электр"
+  },
+  "tbl_type_names_00014_A4EB36": {
+    "en": "Psychc",
+    "ru": "Психо"
+  },
+  "tbl_type_names_00015_A4EB3D": {
+    "en": "Ice",
+    "ru": "Лёд"
+  },
+  "tbl_type_names_00016_A4EB44": {
+    "en": "Dragon",
+    "ru": "Дракон"
+  },
+  "tbl_type_names_00017_A4EB4B": {
+    "en": "Dark",
+    "ru": "Тьма"
+  },
+  "tbl_type_names_00018_A4EB52": {
+    "en": "-"
+  },
+  "tbl_type_names_00019_A4EB59": {
+    "en": "-"
+  },
+  "tbl_type_names_00020_A4EB60": {
+    "en": "-"
+  },
+  "tbl_type_names_00021_A4EB67": {
+    "en": "-"
+  },
+  "tbl_type_names_00022_A4EB6E": {
+    "en": "-"
+  },
+  "tbl_type_names_00023_A4EB75": {
+    "en": "Fairy",
+    "ru": "Фея"
+  }
+}

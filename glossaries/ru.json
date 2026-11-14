@@ -1,0 +1,8098 @@
+{
+  "language": "ru",
+  "status": "proposed",
+  "note": "Initial Russian draft for review; targets are not release-approved yet.",
+  "terms": [
+    {
+      "source": "Difficult/Vanilla",
+      "target": "Сложная/Обычная",
+      "kind": "difficulty",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "menu_game_settings"
+      ]
+    },
+    {
+      "source": "Easy",
+      "target": "Лёгкая",
+      "kind": "difficulty",
+      "categories": [
+        "scripts",
+        "menu_game_settings"
+      ]
+    },
+    {
+      "source": "Medium",
+      "target": "Средняя",
+      "kind": "difficulty",
+      "categories": [
+        "pointer_texts",
+        "menu_game_settings"
+      ]
+    },
+    {
+      "source": "Hard",
+      "target": "Сложная",
+      "kind": "difficulty",
+      "categories": [
+        "menu_game_settings"
+      ]
+    },
+    {
+      "source": "Vanilla",
+      "target": "Обычная",
+      "kind": "difficulty",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "menu_game_settings"
+      ]
+    },
+    {
+      "source": "Difficult",
+      "target": "Сложная",
+      "kind": "difficulty",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "menu_game_settings"
+      ]
+    },
+    {
+      "source": "Expert Difficulty",
+      "target": "Экспертная",
+      "kind": "difficulty",
+      "categories": [
+        "scripts",
+        "menu_game_settings"
+      ]
+    },
+    {
+      "source": "Expert difficulty",
+      "target": "экспертная",
+      "kind": "difficulty",
+      "categories": [
+        "scripts",
+        "menu_game_settings"
+      ]
+    },
+    {
+      "source": "Insane",
+      "target": "Безумная",
+      "kind": "difficulty",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "menu_game_settings"
+      ]
+    },
+    {
+      "source": "West Borrius",
+      "target": "Западный Борриус",
+      "kind": "region"
+    },
+    {
+      "source": "East Borrius",
+      "target": "Восточный Борриус",
+      "kind": "region"
+    },
+    {
+      "source": "Borrius",
+      "target": "Борриус",
+      "kind": "region",
+      "case_sensitive": false
+    },
+    {
+      "source": "Frozen Heights",
+      "target": "Застывшие Высоты",
+      "kind": "place"
+    },
+    {
+      "source": "Bellin Town",
+      "target": "город Беллин",
+      "kind": "place"
+    },
+    {
+      "source": "Dresco Town",
+      "target": "город Дреско",
+      "kind": "place"
+    },
+    {
+      "source": "Crater Town",
+      "target": "город Крейтер",
+      "kind": "place"
+    },
+    {
+      "source": "Blizzard City",
+      "target": "город Близзард",
+      "kind": "place"
+    },
+    {
+      "source": "Tehl Town",
+      "target": "город Тел",
+      "kind": "place"
+    },
+    {
+      "source": "Fallshore City",
+      "target": "город Фоллшор",
+      "kind": "place"
+    },
+    {
+      "source": "Epidimy Town",
+      "target": "город Эпидими",
+      "kind": "place"
+    },
+    {
+      "source": "Tarmigan Town",
+      "target": "город Тармиган",
+      "kind": "place"
+    },
+    {
+      "source": "Dehara City",
+      "target": "город Дехара",
+      "kind": "place"
+    },
+    {
+      "source": "Seaport City",
+      "target": "город Сипорт",
+      "kind": "place"
+    },
+    {
+      "source": "Antisis City",
+      "target": "город Антисис",
+      "kind": "place"
+    },
+    {
+      "source": "Vivill Town",
+      "target": "город Вивилл",
+      "kind": "place"
+    },
+    {
+      "source": "Gurun Town",
+      "target": "город Гурун",
+      "kind": "place"
+    },
+    {
+      "source": "Polder Town",
+      "target": "город Полдер",
+      "kind": "place"
+    },
+    {
+      "source": "Magnolia Town",
+      "target": "город Магнолия",
+      "kind": "place"
+    },
+    {
+      "source": "Redwood Village",
+      "target": "деревня Редвуд",
+      "kind": "place"
+    },
+    {
+      "source": "Valley City",
+      "target": "город Вэлли",
+      "kind": "place"
+    },
+    {
+      "source": "Dresco Gym",
+      "target": "стадион Дреско",
+      "kind": "place"
+    },
+    {
+      "source": "Crater Gym",
+      "target": "стадион Крейтер",
+      "kind": "place"
+    },
+    {
+      "source": "Blizzard Gym",
+      "target": "стадион Близзард",
+      "kind": "place"
+    },
+    {
+      "source": "Fallshore Gym",
+      "target": "стадион Фоллшор",
+      "kind": "place"
+    },
+    {
+      "source": "Dehara Gym",
+      "target": "стадион Дехара",
+      "kind": "place"
+    },
+    {
+      "source": "Antisis Gym",
+      "target": "стадион Антисис",
+      "kind": "place"
+    },
+    {
+      "source": "Polder Gym",
+      "target": "стадион Полдер",
+      "kind": "place"
+    },
+    {
+      "source": "Redwood Gym",
+      "target": "стадион Редвуд",
+      "kind": "place"
+    },
+    {
+      "source": "Fallshore Beach",
+      "target": "Пляж Фоллшор",
+      "kind": "place"
+    },
+    {
+      "source": "Ruins of Void",
+      "target": "Руины Пустоты",
+      "kind": "place"
+    },
+    {
+      "source": "Great Desert",
+      "target": "Великая Пустыня",
+      "kind": "place"
+    },
+    {
+      "source": "Vivill Warehouse",
+      "target": "Склад Вивилл",
+      "kind": "place"
+    },
+    {
+      "source": "Cube Space",
+      "target": "Пространство Куба",
+      "kind": "place"
+    },
+    {
+      "source": "Grim Woods",
+      "target": "Мрачный Лес",
+      "kind": "place"
+    },
+    {
+      "source": "Cinder Volcano",
+      "target": "Пепельный Вулкан",
+      "kind": "place"
+    },
+    {
+      "source": "Cinder Volcano Depths",
+      "target": "Глубины Пепельного Вулкана",
+      "kind": "place"
+    },
+    {
+      "source": "Hidden Grotto",
+      "target": "Скрытый Грот",
+      "kind": "place"
+    },
+    {
+      "source": "Underground Pass",
+      "target": "Подземный Переход",
+      "kind": "place"
+    },
+    {
+      "source": "Frost Mountain",
+      "target": "Морозная Гора",
+      "kind": "place"
+    },
+    {
+      "source": "Valley Cave",
+      "target": "Пещера Долины",
+      "kind": "place"
+    },
+    {
+      "source": "Shadow Base",
+      "target": "База Теней",
+      "kind": "place"
+    },
+    {
+      "source": "KBT Expressway",
+      "target": "Шоссе КБТ",
+      "kind": "place"
+    },
+    {
+      "source": "Tarmigan Mansion",
+      "target": "Особняк Тармиган",
+      "kind": "place"
+    },
+    {
+      "source": "Flower Paradise",
+      "target": "Цветочный Рай",
+      "kind": "place"
+    },
+    {
+      "source": "Thundercap Mountain",
+      "target": "Гора Тандеркап",
+      "kind": "place"
+    },
+    {
+      "source": "Thundercap Mt.",
+      "target": "Гора Тандеркап",
+      "kind": "place"
+    },
+    {
+      "source": "Thundercap Mt",
+      "target": "Гора Тандеркап",
+      "kind": "place"
+    },
+    {
+      "source": "Mt. Thundercap",
+      "target": "Гора Тандеркап",
+      "kind": "place"
+    },
+    {
+      "source": "Rift Cave",
+      "target": "Пещера Разлома",
+      "kind": "place"
+    },
+    {
+      "source": "Vivill Woods",
+      "target": "Лес Вивилл",
+      "kind": "place"
+    },
+    {
+      "source": "Icicle Cave",
+      "target": "Ледяная Пещера",
+      "kind": "place"
+    },
+    {
+      "source": "Auburn Waterway",
+      "target": "Рыжий Водный Путь",
+      "kind": "place"
+    },
+    {
+      "source": "Antisis Sewers",
+      "target": "Канализация Антисиса",
+      "kind": "place"
+    },
+    {
+      "source": "Seaport Warehouses",
+      "target": "Склады Сипорта",
+      "kind": "place"
+    },
+    {
+      "source": "Black Ferrothorn Turf",
+      "target": "Территория Чёрного Ферроторна",
+      "kind": "place"
+    },
+    {
+      "source": "Cootes Bog",
+      "target": "Болото Кутс",
+      "kind": "place"
+    },
+    {
+      "source": "Magnolia Fields",
+      "target": "Поля Магнолии",
+      "kind": "place"
+    },
+    {
+      "source": "Redwood Forest",
+      "target": "Лес Редвуд",
+      "kind": "place"
+    },
+    {
+      "source": "Autl Woods",
+      "target": "Лес Аутл",
+      "kind": "place"
+    },
+    {
+      "source": "Cliff Cave",
+      "target": "Пещера Утёса",
+      "kind": "place"
+    },
+    {
+      "source": "Antisis Port",
+      "target": "Порт Антисиса",
+      "kind": "place"
+    },
+    {
+      "source": "Ferrothorn Turf",
+      "target": "Территория Ферроторна",
+      "kind": "place"
+    },
+    {
+      "source": "Tomb of Borrius",
+      "target": "Гробница Борриуса",
+      "kind": "place"
+    },
+    {
+      "source": "Desert Ruins",
+      "target": "Руины Пустыни",
+      "kind": "place"
+    },
+    {
+      "source": "Frozen Tomb",
+      "target": "Замороженная Гробница",
+      "kind": "place"
+    },
+    {
+      "source": "Battle Mine",
+      "target": "Боевая Шахта",
+      "kind": "place"
+    },
+    {
+      "source": "Battle Circus",
+      "target": "Боевой Цирк",
+      "kind": "place"
+    },
+    {
+      "source": "Crystal Peak",
+      "target": "Кристальный Пик",
+      "kind": "place"
+    },
+    {
+      "source": "Glimmer Isle",
+      "target": "Мерцающий Остров",
+      "kind": "place"
+    },
+    {
+      "source": "Frozen Forest",
+      "target": "Замороженный Лес",
+      "kind": "place"
+    },
+    {
+      "source": "Lost Tunnel",
+      "target": "Затерянный Туннель",
+      "kind": "place"
+    },
+    {
+      "source": "Icy Hole",
+      "target": "Ледяная Дыра",
+      "kind": "place"
+    },
+    {
+      "source": "Battleground",
+      "target": "Поле Боя",
+      "kind": "place"
+    },
+    {
+      "source": "S.S. Marine",
+      "target": "Теплоход «Марин»",
+      "kind": "place"
+    },
+    {
+      "source": "Dehara Dept.",
+      "target": "Универмаг Дехары",
+      "kind": "place"
+    },
+    {
+      "source": "Victory Ascent",
+      "target": "Восхождение Победы",
+      "kind": "place"
+    },
+    {
+      "source": "Afterlife",
+      "target": "Загробный Мир",
+      "kind": "place"
+    },
+    {
+      "source": "Professor Log",
+      "target": "Профессор Лог",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Prof. Log",
+      "target": "Проф. Лог",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Euler Log",
+      "target": "Эйлер Лог",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true,
+      "note": "Имя отсылает к математику Эйлеру; «Лог» сохраняется ради каламбура с логарифмом."
+    },
+    {
+      "source": "Melony",
+      "target": "Мелони",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Jax",
+      "target": "Джакс",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Zeph",
+      "target": "Зеф",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Aklove",
+      "target": "Аклав",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true,
+      "note": "Имя злодея, обыгрывающее «a clove» (гвоздика)."
+    },
+    {
+      "source": "Marlon",
+      "target": "Марлон",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Ivory",
+      "target": "Айвори",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Mirskle",
+      "target": "Мирскл",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Véga",
+      "target": "Вега",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Galavan",
+      "target": "Галаван",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Big Mo",
+      "target": "Большой Мо",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Tessy",
+      "target": "Тесси",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Benjamin",
+      "target": "Бенджамин",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Alice",
+      "target": "Алиса",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Arthur",
+      "target": "Артур",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Aros",
+      "target": "Арос",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Fey",
+      "target": "Фей",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Successor Maxima",
+      "target": "Преемница Максима",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Maxima",
+      "target": "Максима",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Moleman",
+      "target": "Молмен",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true,
+      "note": "Имя с темой крота (mole)."
+    },
+    {
+      "source": "Elias",
+      "target": "Элиас",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Arabella",
+      "target": "Арабелла",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Penny",
+      "target": "Пенни",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Zygardia",
+      "target": "Зигардия",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true,
+      "note": "Имя с приставкой Zyg-, общей с Зигардом (Zygarde)."
+    },
+    {
+      "source": "Mel",
+      "target": "Мел",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Ayla",
+      "target": "Айла",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "James",
+      "target": "Джеймс",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Sparky",
+      "target": "Спарки",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Rory",
+      "target": "Рори",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Chad",
+      "target": "Чад",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Harth",
+      "target": "Харт",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Nat",
+      "target": "Нэт",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Paula",
+      "target": "Паула",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Milo",
+      "target": "Майло",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Lily",
+      "target": "Лили",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Davy",
+      "target": "Дэйви",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Krystal",
+      "target": "Кристал",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Zygfried",
+      "target": "Зигфрид",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Zey",
+      "target": "Зей",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Looker",
+      "target": "Лукир",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true,
+      "note": "Официальное русское имя персонажа Лукир."
+    },
+    {
+      "source": "The Shadows",
+      "target": "Тени",
+      "kind": "faction",
+      "note": "Команда злодеев Unbound; в русском фан-переводе — «Тени»."
+    },
+    {
+      "source": "Shadows",
+      "target": "Тени",
+      "kind": "faction"
+    },
+    {
+      "source": "Shadow Warriors",
+      "target": "Теневые Воины",
+      "kind": "faction"
+    },
+    {
+      "source": "The Shadow Warriors",
+      "target": "Теневые Воины",
+      "kind": "faction"
+    },
+    {
+      "source": "The Shadow Warrior",
+      "target": "Теневой Воин",
+      "kind": "faction"
+    },
+    {
+      "source": "Shadow Admin",
+      "target": "Теневой Администратор",
+      "kind": "faction",
+      "full_target": "Теневой Администратор",
+      "limits": [
+        {
+          "categories": [
+            "trainer_classes"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Shadow Grunts",
+      "target": "Теневые Солдаты",
+      "kind": "faction"
+    },
+    {
+      "source": "Shadow Grunt",
+      "target": "Теневой Солдат",
+      "kind": "faction"
+    },
+    {
+      "source": "The Shadow",
+      "target": "Тень",
+      "kind": "feature",
+      "categories": [
+        "battle_messages",
+        "item_descriptions",
+        "scripts"
+      ]
+    },
+    {
+      "source": "Fall Badge",
+      "target": "Значок Падения",
+      "kind": "feature"
+    },
+    {
+      "source": "Leaf Badge",
+      "target": "Значок Листа",
+      "kind": "feature"
+    },
+    {
+      "source": "Vision Badge",
+      "target": "Значок Зрения",
+      "kind": "feature"
+    },
+    {
+      "source": "Wings Badge",
+      "target": "Значок Крыльев",
+      "kind": "feature"
+    },
+    {
+      "source": "Battery Badge",
+      "target": "Значок Батареи",
+      "kind": "feature"
+    },
+    {
+      "source": "Ring Badge",
+      "target": "Значок Кольца",
+      "kind": "feature"
+    },
+    {
+      "source": "Swamp Badge",
+      "target": "Значок Болота",
+      "kind": "feature"
+    },
+    {
+      "source": "Time Badge",
+      "target": "Значок Времени",
+      "kind": "feature"
+    },
+    {
+      "source": "Dresco Town Gym",
+      "target": "стадион города Дреско",
+      "kind": "place"
+    },
+    {
+      "source": "Dresco Town Gym Leader",
+      "target": "Лидер стадиона Дреско",
+      "kind": "character"
+    },
+    {
+      "source": "Crater Town Gym",
+      "target": "стадион города Крейтер",
+      "kind": "place"
+    },
+    {
+      "source": "Crater Town Gym Leader",
+      "target": "Лидер стадиона Крейтер",
+      "kind": "character"
+    },
+    {
+      "source": "Blizzard City Gym",
+      "target": "стадион города Близзард",
+      "kind": "place"
+    },
+    {
+      "source": "Blizzard City Gym Leader",
+      "target": "Лидер стадиона Близзард",
+      "kind": "character"
+    },
+    {
+      "source": "Fallshore City Gym",
+      "target": "стадион города Фоллшор",
+      "kind": "place"
+    },
+    {
+      "source": "Fallshore City Gym Leader",
+      "target": "Лидер стадиона Фоллшор",
+      "kind": "character"
+    },
+    {
+      "source": "Dehara City Gym",
+      "target": "стадион города Дехара",
+      "kind": "place"
+    },
+    {
+      "source": "Dehara City Gym Leader",
+      "target": "Лидер стадиона Дехара",
+      "kind": "character"
+    },
+    {
+      "source": "Antisis City Gym",
+      "target": "стадион города Антисис",
+      "kind": "place"
+    },
+    {
+      "source": "Antisis City Gym Leader",
+      "target": "Лидер стадиона Антисис",
+      "kind": "character"
+    },
+    {
+      "source": "Polder Town Gym",
+      "target": "стадион города Полдер",
+      "kind": "place"
+    },
+    {
+      "source": "Polder Town Gym Leader",
+      "target": "Лидер стадиона Полдер",
+      "kind": "character"
+    },
+    {
+      "source": "Redwood Village Gym",
+      "target": "стадион деревни Редвуд",
+      "kind": "place"
+    },
+    {
+      "source": "Redwood Village Gym Leader",
+      "target": "Лидер стадиона Редвуд",
+      "kind": "character"
+    },
+    {
+      "source": "Cloud Game Corner",
+      "target": "Облачный Игровой Зал",
+      "kind": "place"
+    },
+    {
+      "source": "Magnolia Café",
+      "target": "Кафе «Магнолия»",
+      "kind": "place"
+    },
+    {
+      "source": "Magnolia Cafe",
+      "target": "Кафе «Магнолия»",
+      "kind": "place"
+    },
+    {
+      "source": "Dream Research Lab",
+      "target": "Лаборатория Изучения Снов",
+      "kind": "place"
+    },
+    {
+      "source": "Pokémon Breeder’s School",
+      "target": "Школа Заводчиков Покемонов",
+      "kind": "place"
+    },
+    {
+      "source": "Breeder’s School",
+      "target": "Школа Заводчиков",
+      "kind": "place"
+    },
+    {
+      "source": "Unbound Cloud",
+      "target": "Облако Unbound",
+      "kind": "feature"
+    },
+    {
+      "source": "Pep Quiz",
+      "target": "Бодрая Викторина",
+      "kind": "feature"
+    },
+    {
+      "source": "Mega Trainer",
+      "target": "Мега-тренер",
+      "kind": "character",
+      "full_target": "Мега-тренер",
+      "limits": [
+        {
+          "categories": [
+            "trainer_classes"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Natasha",
+      "target": "Наташа",
+      "kind": "character",
+      "categories": [
+        "scripts",
+        "pointer_texts",
+        "plain_scripts",
+        "item_descriptions",
+        "mission_descriptions",
+        "mission_objectives",
+        "trainer_classes"
+      ],
+      "case_sensitive": true
+    },
+    {
+      "source": "Barrier Key",
+      "target": "Ключ Барьера",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "scripts"
+      ],
+      "case_sensitive": true,
+      "full_target": "Ключ Барьера",
+      "limits": [
+        {
+          "categories": [
+            "item_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Baby Monitor",
+      "target": "Радионяня",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "scripts"
+      ],
+      "case_sensitive": true,
+      "limits": [
+        {
+          "categories": [
+            "item_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes"
+        }
+      ]
+    },
+    {
+      "source": "Braille Converter",
+      "target": "Конвертер Брайля",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "scripts"
+      ],
+      "case_sensitive": true,
+      "full_target": "Конвертер Брайля",
+      "limits": [
+        {
+          "categories": [
+            "item_names"
+          ],
+          "max_length": 18,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Costume Box",
+      "target": "Коробка Костюмов",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "scripts",
+        "start_menu_labels"
+      ],
+      "case_sensitive": true,
+      "full_target": "Коробка Костюмов",
+      "limits": [
+        {
+          "categories": [
+            "item_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        },
+        {
+          "categories": [
+            "start_menu_labels"
+          ],
+          "max_length": 13,
+          "length_unit": "visible_characters",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Frontier Card",
+      "target": "Карта Фронтира",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "scripts"
+      ],
+      "case_sensitive": true,
+      "full_target": "Карта Фронтира",
+      "limits": [
+        {
+          "categories": [
+            "item_names"
+          ],
+          "max_length": 14,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Grubby Hanky",
+      "target": "Грязный Платок",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "scripts"
+      ],
+      "case_sensitive": true,
+      "full_target": "Грязный Платок",
+      "limits": [
+        {
+          "categories": [
+            "item_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Jade Orb",
+      "target": "Нефритовая Сфера",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "scripts"
+      ],
+      "case_sensitive": true,
+      "full_target": "Нефритовая Сфера",
+      "limits": [
+        {
+          "categories": [
+            "item_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Motorcycle",
+      "target": "Мотоцикл",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "scripts"
+      ],
+      "case_sensitive": true,
+      "limits": [
+        {
+          "categories": [
+            "item_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes"
+        }
+      ]
+    },
+    {
+      "source": "Notebook",
+      "target": "Блокнот",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "scripts"
+      ],
+      "case_sensitive": true,
+      "limits": [
+        {
+          "categories": [
+            "item_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes"
+        }
+      ]
+    },
+    {
+      "source": "Porta-PC",
+      "target": "Порта-ПК",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "scripts"
+      ],
+      "case_sensitive": true,
+      "limits": [
+        {
+          "categories": [
+            "item_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes"
+        }
+      ]
+    },
+    {
+      "source": "Time Turner",
+      "target": "Поворот Времени",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "scripts"
+      ],
+      "case_sensitive": true,
+      "limits": [
+        {
+          "categories": [
+            "item_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes"
+        }
+      ]
+    },
+    {
+      "source": "Key Card: 1",
+      "target": "Ключ-карта: 1",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "scripts"
+      ],
+      "case_sensitive": true,
+      "full_target": "Ключ-карта: 1",
+      "limits": [
+        {
+          "categories": [
+            "item_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Key Card: 2",
+      "target": "Ключ-карта: 2",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "scripts"
+      ],
+      "case_sensitive": true,
+      "full_target": "Ключ-карта: 2",
+      "limits": [
+        {
+          "categories": [
+            "item_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Key Card: 3",
+      "target": "Ключ-карта: 3",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "scripts"
+      ],
+      "case_sensitive": true,
+      "full_target": "Ключ-карта: 3",
+      "limits": [
+        {
+          "categories": [
+            "item_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Guardian of Borrius",
+      "target": "Хранитель Борриуса",
+      "kind": "feature"
+    },
+    {
+      "source": "Cube Corp.",
+      "target": "Корпорация Куб",
+      "kind": "organization"
+    },
+    {
+      "source": "Science Society",
+      "target": "Научное Общество",
+      "kind": "organization"
+    },
+    {
+      "source": "Black Emboar",
+      "target": "Чёрный Эмбор",
+      "kind": "faction",
+      "limits": [
+        {
+          "categories": [
+            "trainer_classes"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes"
+        }
+      ]
+    },
+    {
+      "source": "Black Ferrothorn",
+      "target": "Чёрный Ферроторн",
+      "kind": "faction"
+    },
+    {
+      "source": "Terror Granbull",
+      "target": "Ужасный Гранбулл",
+      "kind": "faction"
+    },
+    {
+      "source": "Black Horizon",
+      "target": "Чёрный Горизонт",
+      "kind": "faction"
+    },
+    {
+      "source": "Undying Lucario",
+      "target": "Бессмертный Лукарио",
+      "kind": "faction"
+    },
+    {
+      "source": "ADM",
+      "target": "АДМ",
+      "kind": "feature",
+      "case_sensitive": false,
+      "limits": [
+        {
+          "categories": [
+            "item_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes"
+        }
+      ]
+    },
+    {
+      "source": "DexNav",
+      "target": "DexNav",
+      "kind": "feature",
+      "case_sensitive": false,
+      "limits": [
+        {
+          "categories": [
+            "start_menu_labels"
+          ],
+          "max_length": 13,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Stat Scanner",
+      "target": "Сканер Характеристик",
+      "kind": "feature",
+      "full_target": "Сканер Характеристик",
+      "limits": [
+        {
+          "categories": [
+            "item_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Trainer Catalogue",
+      "target": "Каталог Тренеров",
+      "kind": "feature",
+      "full_target": "Каталог Тренеров",
+      "limits": [
+        {
+          "categories": [
+            "item_names"
+          ],
+          "max_length": 95,
+          "length_unit": "pixels",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Glimmer Ticket",
+      "target": "Мерцающий Билет",
+      "kind": "item",
+      "full_target": "Мерцающий Билет",
+      "limits": [
+        {
+          "categories": [
+            "item_names"
+          ],
+          "max_length": 95,
+          "length_unit": "pixels",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Mission Log",
+      "target": "Журнал Миссий",
+      "kind": "feature",
+      "full_target": "Журнал Миссий",
+      "limits": [
+        {
+          "categories": [
+            "start_menu_labels"
+          ],
+          "max_length": 13,
+          "length_unit": "visible_characters",
+          "use_compact_target": true
+        },
+        {
+          "categories": [
+            "setting_names"
+          ],
+          "max_length": 93,
+          "length_unit": "pixels"
+        }
+      ]
+    },
+    {
+      "source": "Mission HQ",
+      "target": "Штаб Миссий",
+      "kind": "feature"
+    },
+    {
+      "source": "Cube System",
+      "target": "Система Куба",
+      "kind": "feature"
+    },
+    {
+      "source": "Cloud Burst",
+      "target": "Взрыв Облака",
+      "kind": "minigame"
+    },
+    {
+      "source": "Mining Scan",
+      "target": "Шахтёрское Сканирование",
+      "kind": "feature",
+      "full_target": "Шахтёрское Сканирование",
+      "limits": [
+        {
+          "categories": [
+            "setting_names"
+          ],
+          "max_length": 93,
+          "length_unit": "pixels",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Raid Den",
+      "target": "Логово Рейда",
+      "kind": "feature"
+    },
+    {
+      "source": "Raid Dens",
+      "target": "Логова Рейдов",
+      "kind": "feature"
+    },
+    {
+      "source": "Portal Purge",
+      "target": "Чистка Порталов",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Gimme a V",
+      "target": "Дай Мне Победу",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "If We Were Meant to Fly",
+      "target": "Если бы Мы Должны Были Летать",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "full_target": "Если бы Мы Должны Были Летать",
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Sweet Pie",
+      "target": "Сладкий Пирог",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Juicy Pie",
+      "target": "Сочный Пирог",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Ultimate Pie",
+      "target": "Идеальный Пирог",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Hunter of the Swamp",
+      "target": "Охотник Болота",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Major Miner",
+      "target": "Главный Шахтёр",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "One Purple Balloon",
+      "target": "Один Фиолетовый Шарик",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Blazing Emeralds",
+      "target": "Пылающие Изумруды",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "And Den There Were None",
+      "target": "И Никого Не Стало в Логове",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "The Daily Grind",
+      "target": "Ежедневная Рутина",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Extreme Hyperosmia",
+      "target": "Крайняя Гиперосмия",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Pyukumuku Chucker",
+      "target": "Метатель Пьюкумуку",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "The Strongest There Is",
+      "target": "Сильнейший из Всех",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Basic Literacy",
+      "target": "Базовая Грамотность",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Don’t Turn Off the Power",
+      "target": "Не Выключай Питание",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "No Survivors",
+      "target": "Без Выживших",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Wingin’ It",
+      "target": "На Крыльях Импровизации",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Bye-Bye, Butterfree",
+      "target": "Прощай, Баттерфри",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "The Communist Revolution",
+      "target": "Коммунистическая Революция",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "The Capitalist Revolution",
+      "target": "Капиталистическая Революция",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Population Control",
+      "target": "Контроль Популяции",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "The Trash-Man",
+      "target": "Мусорщик",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Darwin Was Right",
+      "target": "Дарвин Был Прав",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Exp. Millionaire",
+      "target": "Миллионер Опыта",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "full_target": "Миллионер Опыта",
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Honey Gather",
+      "target": "Сбор Мёда",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Neighbourly Assistance",
+      "target": "Соседская Помощь",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "A Life of No Regrets",
+      "target": "Жизнь Без Сожалений",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Warmonger",
+      "target": "Поджигатель Войны",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Weed Whacker",
+      "target": "Истребитель Сорняков",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "As Hard as They Come",
+      "target": "Крепкий Орешек",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Treasure Hunter",
+      "target": "Охотник за Сокровищами",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Am I Blind?",
+      "target": "Я Ослеп?",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "The West Borrius Pokédex",
+      "target": "Покедекс Западного Борриуса",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "full_target": "Покедекс Западного Борриуса",
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "The National Pokédex",
+      "target": "Национальный Покедекс",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "The Most Dangerous Game",
+      "target": "Самая Опасная Игра",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Butterfly Effect",
+      "target": "Эффект Бабочки",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Lost Hanky",
+      "target": "Потерянный Платок",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "A Hero’s Journey",
+      "target": "Путь Героя",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "A Heroine’s Journey",
+      "target": "Путь Героини",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "You Are My Only",
+      "target": "Ты Мой Единственный",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Average Angler",
+      "target": "Обычный Рыбак",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Great Piscator",
+      "target": "Великий Рыболов",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Fisher Master",
+      "target": "Мастер Рыбалки",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "All the Right Moves",
+      "target": "Все Правильные Движения",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Numbskull",
+      "target": "Тупоголовый",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Splishy Splash",
+      "target": "Плюх-Плюх",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Hero of the Hall",
+      "target": "Герой Зала",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Leg Day",
+      "target": "День Ног",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "No Fall Damage",
+      "target": "Без Урона от Падения",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Shark Bait",
+      "target": "Приманка для Акул",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Pangs of Hunger",
+      "target": "Муки Голода",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Flaming Body",
+      "target": "Пылающее Тело",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Armoured Magma",
+      "target": "Бронированная Магма",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Master Incubator",
+      "target": "Мастер Инкубации",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Statue of Regi",
+      "target": "Статуя Реджи",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Seasonal Research",
+      "target": "Сезонное Исследование",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "The Wayward Kid",
+      "target": "Своенравный Ребёнок",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Tomb Raider",
+      "target": "Расхититель Гробниц",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Dowsing Wizard",
+      "target": "Волшебник Лозоходства",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Trader Traitor",
+      "target": "Трейдер-Предатель",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "The Powerhouse of the Cell",
+      "target": "Энергостанция Клетки",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "More Than A Game",
+      "target": "Больше, Чем Игра",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Abandonment Issues",
+      "target": "Проблемы Покинутости",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Bad Babysitter",
+      "target": "Плохая Няня",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "The Black Emboar",
+      "target": "Чёрный Эмбор",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Flushed Away",
+      "target": "Смыто Прочь",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "A Minor Scrap",
+      "target": "Мелкая Стычка",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Odd Odd Docks",
+      "target": "Странные Причалы",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Supply and Demand",
+      "target": "Спрос и Предложение",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "The Battle of Antisis",
+      "target": "Битва за Антисис",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "The Endless Nightmare",
+      "target": "Бесконечный Кошмар",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "The Food Thief",
+      "target": "Пищевой Вор",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Guardians of the Lake",
+      "target": "Хранители Озера",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Herd But Not Seen",
+      "target": "Стадо, Которое Не Видно",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Home for a Hobo",
+      "target": "Дом для Бродяги",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Island Saviour",
+      "target": "Спаситель Острова",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Nine Tails of Snow",
+      "target": "Девять Снежных Хвостов",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Protector of the Swamp",
+      "target": "Защитник Болота",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "A Rift in Space",
+      "target": "Разлом в Пространстве",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "The Rogue Electivire",
+      "target": "Бунтарь Элективайр",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Swords of Justice",
+      "target": "Мечи Справедливости",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "The Terror Granbull",
+      "target": "Ужасный Гранбулл",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Too Much TV",
+      "target": "Слишком Много ТВ",
+      "kind": "mission",
+      "categories": [
+        "mission_names"
+      ],
+      "limits": [
+        {
+          "categories": [
+            "mission_names"
+          ],
+          "max_length": 26,
+          "length_unit": "visible_characters"
+        }
+      ]
+    },
+    {
+      "source": "Normal",
+      "target": "Нормал",
+      "kind": "type",
+      "categories": [
+        "type_names"
+      ]
+    },
+    {
+      "source": "Fight",
+      "target": "Боевой",
+      "kind": "type",
+      "categories": [
+        "type_names"
+      ]
+    },
+    {
+      "source": "Flying",
+      "target": "Летающ",
+      "kind": "type",
+      "categories": [
+        "type_names"
+      ]
+    },
+    {
+      "source": "Poison",
+      "target": "Ядовит",
+      "kind": "type",
+      "categories": [
+        "type_names"
+      ]
+    },
+    {
+      "source": "Ground",
+      "target": "Землян",
+      "kind": "type",
+      "categories": [
+        "type_names"
+      ]
+    },
+    {
+      "source": "Rock",
+      "target": "Каменн",
+      "kind": "type",
+      "categories": [
+        "type_names"
+      ]
+    },
+    {
+      "source": "Bug",
+      "target": "Насеко",
+      "kind": "type",
+      "categories": [
+        "type_names"
+      ]
+    },
+    {
+      "source": "Ghost",
+      "target": "Призра",
+      "kind": "type",
+      "categories": [
+        "type_names"
+      ]
+    },
+    {
+      "source": "Steel",
+      "target": "Стальн",
+      "kind": "type",
+      "categories": [
+        "type_names"
+      ]
+    },
+    {
+      "source": "Fire",
+      "target": "Огненн",
+      "kind": "type",
+      "categories": [
+        "type_names"
+      ]
+    },
+    {
+      "source": "Water",
+      "target": "Водный",
+      "kind": "type",
+      "categories": [
+        "type_names"
+      ]
+    },
+    {
+      "source": "Grass",
+      "target": "Травян",
+      "kind": "type",
+      "categories": [
+        "type_names"
+      ]
+    },
+    {
+      "source": "Electr",
+      "target": "Электр",
+      "kind": "type",
+      "categories": [
+        "type_names"
+      ]
+    },
+    {
+      "source": "Psychc",
+      "target": "Психич",
+      "kind": "type",
+      "categories": [
+        "type_names"
+      ]
+    },
+    {
+      "source": "Ice",
+      "target": "Ледяно",
+      "kind": "type",
+      "categories": [
+        "type_names"
+      ]
+    },
+    {
+      "source": "Dragon",
+      "target": "Дракон",
+      "kind": "type",
+      "categories": [
+        "type_names"
+      ]
+    },
+    {
+      "source": "Dark",
+      "target": "Тёмный",
+      "kind": "type",
+      "categories": [
+        "type_names"
+      ]
+    },
+    {
+      "source": "Fairy",
+      "target": "Волшеб",
+      "kind": "type",
+      "categories": [
+        "type_names"
+      ]
+    },
+    {
+      "source": "Hardy",
+      "target": "Выносливый",
+      "kind": "nature",
+      "categories": [
+        "nature_names"
+      ]
+    },
+    {
+      "source": "Lonely",
+      "target": "Одинокий",
+      "kind": "nature",
+      "categories": [
+        "nature_names"
+      ]
+    },
+    {
+      "source": "Brave",
+      "target": "Храбрый",
+      "kind": "nature",
+      "categories": [
+        "nature_names"
+      ]
+    },
+    {
+      "source": "Adamant",
+      "target": "Непоколебимый",
+      "kind": "nature",
+      "categories": [
+        "nature_names"
+      ]
+    },
+    {
+      "source": "Naughty",
+      "target": "Шаловливый",
+      "kind": "nature",
+      "categories": [
+        "nature_names"
+      ]
+    },
+    {
+      "source": "Bold",
+      "target": "Смелый",
+      "kind": "nature",
+      "categories": [
+        "nature_names"
+      ]
+    },
+    {
+      "source": "Docile",
+      "target": "Покладистый",
+      "kind": "nature",
+      "categories": [
+        "nature_names"
+      ]
+    },
+    {
+      "source": "Relaxed",
+      "target": "Расслабленный",
+      "kind": "nature",
+      "categories": [
+        "nature_names"
+      ]
+    },
+    {
+      "source": "Impish",
+      "target": "Озорной",
+      "kind": "nature",
+      "categories": [
+        "nature_names"
+      ]
+    },
+    {
+      "source": "Lax",
+      "target": "Беспечный",
+      "kind": "nature",
+      "categories": [
+        "nature_names"
+      ]
+    },
+    {
+      "source": "Timid",
+      "target": "Робкий",
+      "kind": "nature",
+      "categories": [
+        "nature_names"
+      ]
+    },
+    {
+      "source": "Hasty",
+      "target": "Поспешный",
+      "kind": "nature",
+      "categories": [
+        "nature_names"
+      ]
+    },
+    {
+      "source": "Serious",
+      "target": "Серьёзный",
+      "kind": "nature",
+      "categories": [
+        "nature_names"
+      ]
+    },
+    {
+      "source": "Jolly",
+      "target": "Жизнерадостный",
+      "kind": "nature",
+      "categories": [
+        "nature_names"
+      ]
+    },
+    {
+      "source": "Naive",
+      "target": "Наивный",
+      "kind": "nature",
+      "categories": [
+        "nature_names"
+      ]
+    },
+    {
+      "source": "Modest",
+      "target": "Скромный",
+      "kind": "nature",
+      "categories": [
+        "nature_names"
+      ]
+    },
+    {
+      "source": "Mild",
+      "target": "Мягкий",
+      "kind": "nature",
+      "categories": [
+        "nature_names"
+      ]
+    },
+    {
+      "source": "Quiet",
+      "target": "Тихий",
+      "kind": "nature",
+      "categories": [
+        "nature_names"
+      ]
+    },
+    {
+      "source": "Bashful",
+      "target": "Застенчивый",
+      "kind": "nature",
+      "categories": [
+        "nature_names"
+      ]
+    },
+    {
+      "source": "Rash",
+      "target": "Опрометчивый",
+      "kind": "nature",
+      "categories": [
+        "nature_names"
+      ]
+    },
+    {
+      "source": "Calm",
+      "target": "Спокойный",
+      "kind": "nature",
+      "categories": [
+        "nature_names"
+      ]
+    },
+    {
+      "source": "Gentle",
+      "target": "Нежный",
+      "kind": "nature",
+      "categories": [
+        "nature_names"
+      ]
+    },
+    {
+      "source": "Sassy",
+      "target": "Дерзкий",
+      "kind": "nature",
+      "categories": [
+        "nature_names"
+      ]
+    },
+    {
+      "source": "Careful",
+      "target": "Осторожный",
+      "kind": "nature",
+      "categories": [
+        "nature_names"
+      ]
+    },
+    {
+      "source": "Quirky",
+      "target": "Чудаковатый",
+      "kind": "nature",
+      "categories": [
+        "nature_names"
+      ]
+    },
+    {
+      "source": "Poké Ball",
+      "target": "Покебол",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Great Ball",
+      "target": "Супербол",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Ultra Ball",
+      "target": "Ультрабол",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Master Ball",
+      "target": "Мастерболл",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Premier Ball",
+      "target": "Премьерболл",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Heal Ball",
+      "target": "Лечебный шар",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Net Ball",
+      "target": "Сетчатый шар",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Nest Ball",
+      "target": "Шар-гнездо",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Repeat Ball",
+      "target": "Повторный шар",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Timer Ball",
+      "target": "Таймерный шар",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Luxury Ball",
+      "target": "Роскошный шар",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Quick Ball",
+      "target": "Быстрый шар",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Dusk Ball",
+      "target": "Сумеречный шар",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Dive Ball",
+      "target": "Подводный шар",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Dream Ball",
+      "target": "Сонный шар",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Beast Ball",
+      "target": "Шар зверя",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Cherish Ball",
+      "target": "Особый шар",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Safari Ball",
+      "target": "Шар сафари",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Level Ball",
+      "target": "Шар уровня",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Lure Ball",
+      "target": "Шар-приманка",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Moon Ball",
+      "target": "Лунный шар",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Friend Ball",
+      "target": "Шар дружбы",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Love Ball",
+      "target": "Шар любви",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Heavy Ball",
+      "target": "Тяжёлый шар",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Fast Ball",
+      "target": "Быстрый шар",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Sport Ball",
+      "target": "Шар соревнований",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Park Ball",
+      "target": "Парковый шар",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Ball",
+      "target": "Покебол",
+      "kind": "ball",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Air Balloon",
+      "target": "Воздушный шар",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Iron Ball",
+      "target": "Железный шар",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Light Ball",
+      "target": "Световой шар",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Smoke Ball",
+      "target": "Дымовой шар",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Stench",
+      "target": "Вонь",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Drizzle",
+      "target": "Дождь",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Speed Boost",
+      "target": "Ускорение",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Battle Armor",
+      "target": "Броня",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Sturdy",
+      "target": "Крепость",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Damp",
+      "target": "Сырость",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Limber",
+      "target": "Гибкость",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Sand Veil",
+      "target": "Песчаная завеса",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Static",
+      "target": "Статическое поле",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Volt Absorb",
+      "target": "Поглощение эл-ва",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "full_target": "Поглощение электричества",
+      "limits": [
+        {
+          "categories": [
+            "ability_names"
+          ],
+          "max_length": 17,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Water Absorb",
+      "target": "Поглощение воды",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Oblivious",
+      "target": "Рассеянность",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Cloud Nine",
+      "target": "Ясное небо",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Compound Eyes",
+      "target": "Составные глаза",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Insomnia",
+      "target": "Бессонница",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Immunity",
+      "target": "Иммунитет",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Flash Fire",
+      "target": "Вспышка пламени",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "White Smoke",
+      "target": "Белый дым",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Early Bird",
+      "target": "Ранняя пташка",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Flame Body",
+      "target": "Пламенное тело",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Run Away",
+      "target": "Побег",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Keen Eye",
+      "target": "Острый взгляд",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Hyper Cutter",
+      "target": "Гиперрезак",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Pickup",
+      "target": "Подбор",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Truant",
+      "target": "Прогульщик",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Hustle",
+      "target": "Суета",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Cute Charm",
+      "target": "Очарование",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Plus",
+      "target": "Плюс",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Minus",
+      "target": "Минус",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Forecast",
+      "target": "Прогноз",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Sticky Hold",
+      "target": "Липкие руки",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Shed Skin",
+      "target": "Смена кожи",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Guts",
+      "target": "Живучесть",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Intimidate",
+      "target": "Запугивание",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Levitate",
+      "target": "Левитация",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Trace",
+      "target": "Копирование",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Synchronize",
+      "target": "Синхронность",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Clear Body",
+      "target": "Чистое тело",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Natural Cure",
+      "target": "Естеств. исцел.",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "full_target": "Естественное исцеление",
+      "limits": [
+        {
+          "categories": [
+            "ability_names"
+          ],
+          "max_length": 17,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Shell Armor",
+      "target": "Панцирная броня",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Soundproof",
+      "target": "Звукоизоляция",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Rain Dish",
+      "target": "Дождевой диск",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Sand Stream",
+      "target": "Песчаный поток",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Pressure",
+      "target": "Давление",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Thick Fat",
+      "target": "Жир",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Rock Head",
+      "target": "Каменная голова",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Arena Trap",
+      "target": "Арена-ловушка",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Magnet Pull",
+      "target": "Магн. притяж.",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "full_target": "Магнитное притяжение",
+      "limits": [
+        {
+          "categories": [
+            "ability_names"
+          ],
+          "max_length": 17,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Poison Point",
+      "target": "Ядовитое остриё",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Sniper",
+      "target": "Снайпер",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Tinted Lens",
+      "target": "Тонир. линзы",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "full_target": "Тонированные линзы",
+      "limits": [
+        {
+          "categories": [
+            "ability_names"
+          ],
+          "max_length": 17,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Wonder Guard",
+      "target": "Чудо-защита",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Mold Breaker",
+      "target": "Разрушитель",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Adaptability",
+      "target": "Приспособляемость",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Dry Skin",
+      "target": "Сухая кожа",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Snow Cloak",
+      "target": "Снежный покров",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Ice Body",
+      "target": "Ледяное тело",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ]
+    },
+    {
+      "source": "Tackle",
+      "target": "Таран",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Karate Chop",
+      "target": "Карате-удар",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Mega Punch",
+      "target": "Мегаудар",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Fire Punch",
+      "target": "Огн. кулак",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "full_target": "Огненный кулак",
+      "limits": [
+        {
+          "categories": [
+            "move_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Ice Punch",
+      "target": "Лед. кулак",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "full_target": "Ледяной кулак",
+      "limits": [
+        {
+          "categories": [
+            "move_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Thunder Punch",
+      "target": "Гром. кулак",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "full_target": "Громовой кулак",
+      "limits": [
+        {
+          "categories": [
+            "move_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Scratch",
+      "target": "Царапанье",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Vise Grip",
+      "target": "Тиски",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Guillotine",
+      "target": "Гильотина",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Swords Dance",
+      "target": "Танец мечей",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Cut",
+      "target": "Резак",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Gust",
+      "target": "Порыв ветра",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Wing Attack",
+      "target": "Атака крыл.",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "full_target": "Атака крыльями",
+      "limits": [
+        {
+          "categories": [
+            "move_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Vine Whip",
+      "target": "Плеть",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Flamethrower",
+      "target": "Огнемёт",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Hydro Pump",
+      "target": "Гидронасос",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Surf",
+      "target": "Прибой",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Ice Beam",
+      "target": "Ледяной луч",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Blizzard",
+      "target": "Метель",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Hyper Beam",
+      "target": "Гиперлуч",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Quick Attack",
+      "target": "Быстр. атака",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "full_target": "Быстрая атака",
+      "limits": [
+        {
+          "categories": [
+            "move_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Thunderbolt",
+      "target": "Гром. удар",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "full_target": "Громовой удар",
+      "limits": [
+        {
+          "categories": [
+            "move_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Thunder",
+      "target": "Гром",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Earthquake",
+      "target": "Землетряс.",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "full_target": "Землетрясение",
+      "limits": [
+        {
+          "categories": [
+            "move_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Fire Blast",
+      "target": "Огн. взрыв",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "full_target": "Огненный взрыв",
+      "limits": [
+        {
+          "categories": [
+            "move_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Rock Slide",
+      "target": "Камнепад",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Psychic",
+      "target": "Психика",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Shadow Ball",
+      "target": "Шар тьмы",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Solar Beam",
+      "target": "Солн. луч",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "full_target": "Солнечный луч",
+      "limits": [
+        {
+          "categories": [
+            "move_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Thunder Wave",
+      "target": "Волна грома",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Toxic",
+      "target": "Токсин",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Protect",
+      "target": "Защита",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Substitute",
+      "target": "Замена",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Rest",
+      "target": "Отдых",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Mega Drain",
+      "target": "Мега-дренаж",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Giga Drain",
+      "target": "Гига-дренаж",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Waterfall",
+      "target": "Водопад",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Rock Smash",
+      "target": "Скалолом",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Fly",
+      "target": "Полёт",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Strength",
+      "target": "Сила",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Flash",
+      "target": "Вспышка",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Dig",
+      "target": "Копание",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Headbutt",
+      "target": "Удар головой",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Bite",
+      "target": "Укус",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Poison Sting",
+      "target": "Яд. жало",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "full_target": "Ядовитое жало",
+      "limits": [
+        {
+          "categories": [
+            "move_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Harden",
+      "target": "Затвердение",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Water Gun",
+      "target": "Водомёт",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Ember",
+      "target": "Искра",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Spark",
+      "target": "Искры",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Sand Attack",
+      "target": "Песч. атака",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "full_target": "Песчаная атака",
+      "limits": [
+        {
+          "categories": [
+            "move_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Smokescreen",
+      "target": "Дым. завеса",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "full_target": "Дымовая завеса",
+      "limits": [
+        {
+          "categories": [
+            "move_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Teleport",
+      "target": "Телепорт",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Sludge Bomb",
+      "target": "Гряз. бомба",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "full_target": "Грязная бомба",
+      "limits": [
+        {
+          "categories": [
+            "move_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Ice Shard",
+      "target": "Лед. осколок",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "full_target": "Ледяной осколок",
+      "limits": [
+        {
+          "categories": [
+            "move_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Aerial Ace",
+      "target": "Возд. туз",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "full_target": "Воздушный туз",
+      "limits": [
+        {
+          "categories": [
+            "move_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Iron Tail",
+      "target": "Жел. хвост",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "full_target": "Железный хвост",
+      "limits": [
+        {
+          "categories": [
+            "move_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Dragon Claw",
+      "target": "Драк. коготь",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "full_target": "Драконий коготь",
+      "limits": [
+        {
+          "categories": [
+            "move_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Crunch",
+      "target": "Хруст",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Fire Fang",
+      "target": "Огн. клык",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "full_target": "Огненный клык",
+      "limits": [
+        {
+          "categories": [
+            "move_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Sleep Powder",
+      "target": "Сон. порошок",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "full_target": "Сонный порошок",
+      "limits": [
+        {
+          "categories": [
+            "move_names"
+          ],
+          "max_length": 13,
+          "length_unit": "pcs_bytes",
+          "use_compact_target": true
+        }
+      ]
+    },
+    {
+      "source": "Acid",
+      "target": "Кислота",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Growl",
+      "target": "Рычание",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Bubble",
+      "target": "Пузырь",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Potion",
+      "target": "Зелье",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Super Potion",
+      "target": "Суперзелье",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Hyper Potion",
+      "target": "Гиперзелье",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Max Potion",
+      "target": "Максизелье",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Full Restore",
+      "target": "Полное восстановление",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Antidote",
+      "target": "Противоядие",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Paralyze Heal",
+      "target": "Антипаралич",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Awakening",
+      "target": "Пробуждение",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Burn Heal",
+      "target": "Антиожог",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Ice Heal",
+      "target": "Антизаморозка",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Full Heal",
+      "target": "Полное исцеление",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Revive",
+      "target": "Оживление",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Max Revive",
+      "target": "Полное оживление",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Ether",
+      "target": "Эфир",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Max Ether",
+      "target": "Максиэфир",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Elixir",
+      "target": "Эликсир",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Max Elixir",
+      "target": "Максиэликсир",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Repel",
+      "target": "Репеллент",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Super Repel",
+      "target": "Суперрепеллент",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Max Repel",
+      "target": "Максирепеллент",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Rare Candy",
+      "target": "Редкая конфета",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Bicycle",
+      "target": "Велосипед",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Leftovers",
+      "target": "Остатки",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Quick Claw",
+      "target": "Быстрый коготь",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Amulet Coin",
+      "target": "Амулет-монета",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "King's Rock",
+      "target": "Королевский камень",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Lucky Egg",
+      "target": "Счастливое яйцо",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Oran Berry",
+      "target": "Ягода Оран",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Sitrus Berry",
+      "target": "Ягода Ситрус",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Lum Berry",
+      "target": "Ягода Люм",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Leppa Berry",
+      "target": "Ягода Леппа",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ]
+    },
+    {
+      "source": "Pay Day",
+      "target": "Джекпот",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Stomp",
+      "target": "Топот",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Horn Attack",
+      "target": "Атака рогами",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Body Slam",
+      "target": "Удар телом",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Wrap",
+      "target": "Обхват",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Take Down",
+      "target": "Налёт",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Twineedle",
+      "target": "Двойная игла",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Pin Missile",
+      "target": "Игломет",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Psybeam",
+      "target": "Психолуч",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Bubble Beam",
+      "target": "Луч пузырей",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Aurora Beam",
+      "target": "Луч авроры",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Peck",
+      "target": "Удар клювом",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Low Kick",
+      "target": "Подсечка",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Absorb",
+      "target": "Поглощение",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Razor Leaf",
+      "target": "Бритволист",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Rock Throw",
+      "target": "Бросок камня",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Fissure",
+      "target": "Разлом",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Hypnosis",
+      "target": "Гипноз",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Agility",
+      "target": "Ловкость",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Night Shade",
+      "target": "Ночная тень",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Reflect",
+      "target": "Отражение",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Bide",
+      "target": "Выжидание",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Metronome",
+      "target": "Метроном",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Lick",
+      "target": "Лизака",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Smog",
+      "target": "Дым",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Sludge",
+      "target": "Слизь",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Swift",
+      "target": "Ловкость",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Spike Cannon",
+      "target": "Пушка шипов",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Amnesia",
+      "target": "Амнезия",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Leech Life",
+      "target": "Пиявка",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Transform",
+      "target": "Превращение",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Psywave",
+      "target": "Психоволны",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Splash",
+      "target": "Всплеск",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Fury Swipes",
+      "target": "Когти ярости",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Hyper Fang",
+      "target": "Гиперклык",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Slash",
+      "target": "Удар сплеча",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Struggle",
+      "target": "Борьба",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Aeroblast",
+      "target": "Аэровзрыв",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Feint Attack",
+      "target": "Ложная атака",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Zap Cannon",
+      "target": "Грохот пушек",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Destiny Bond",
+      "target": "Связь судьбы",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Detect",
+      "target": "Обнаружение",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Outrage",
+      "target": "Гнев",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Charm",
+      "target": "Шарм",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Attract",
+      "target": "Притяжение",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Return",
+      "target": "Возврат",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Present",
+      "target": "Сюрприз",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Frustration",
+      "target": "Фрустрация",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Magnitude",
+      "target": "Магнитуда",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Megahorn",
+      "target": "Мегарог",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Hidden Power",
+      "target": "Скрытая сила",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Cross Chop",
+      "target": "Перерубание",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Twister",
+      "target": "Смерч",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Fake Out",
+      "target": "Обман",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Heat Wave",
+      "target": "Волна жара",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Helping Hand",
+      "target": "Рука помощи",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Superpower",
+      "target": "Суперсила",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Recycle",
+      "target": "Переработка",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Revenge",
+      "target": "Месть",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Yawn",
+      "target": "Зевок",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Knock Off",
+      "target": "Выбивание",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Dive",
+      "target": "Нырок",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Mist Ball",
+      "target": "Шар тумана",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Teeter Dance",
+      "target": "Пьяный танец",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Poison Fang",
+      "target": "Ядовитый зуб",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Hydro Cannon",
+      "target": "Гидропушка",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Astonish",
+      "target": "Изумление",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Weather Ball",
+      "target": "Шар стихии",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Overheat",
+      "target": "Перегрев",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Muddy Water",
+      "target": "Мутная вода",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Icicle Spear",
+      "target": "Ледяная пика",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Frenzy Plant",
+      "target": "Ярость леса",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Volt Tackle",
+      "target": "Вольт-бросок",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Leaf Blade",
+      "target": "Лист-лезвие",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Water Pulse",
+      "target": "Сила воды",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Air Slash",
+      "target": "Аэроудар",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Aqua Jet",
+      "target": "Водная струя",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Aura Sphere",
+      "target": "Ауросфера",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Avalanche",
+      "target": "Лавина",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Bullet Punch",
+      "target": "Удар пули",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Close Combat",
+      "target": "Ближний бой",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Dark Pulse",
+      "target": "Тёмный пульс",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Discharge",
+      "target": "Разряд",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Earth Power",
+      "target": "Сила земли",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Giga Impact",
+      "target": "Гига-удар",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Night Slash",
+      "target": "Ночной удар",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Power Whip",
+      "target": "Кнут силы",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Rock Wrecker",
+      "target": "Камнелом",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Seed Bomb",
+      "target": "Семя-бомба",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Shadow Claw",
+      "target": "Коготь тьмы",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "X-Scissor",
+      "target": "Икс-ножницы",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Bulldoze",
+      "target": "Бульдозер",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Hurricane",
+      "target": "Ураган",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Snarl",
+      "target": "Ворчание",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Venoshock",
+      "target": "Веношок",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Wild Charge",
+      "target": "Дикий разряд",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Payback",
+      "target": "Расплата",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Ice Fang",
+      "target": "Ледяной клык",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Thunder Fang",
+      "target": "Клык грома",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Hex",
+      "target": "Сглаз",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Volt Switch",
+      "target": "Вольт хлыст",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Bug Bite",
+      "target": "Укус жука",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Sucker Punch",
+      "target": "Подлый удар",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Scald",
+      "target": "Ошпаривание",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Brine",
+      "target": "Солёная вода",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Fairy Wind",
+      "target": "Ветер феи",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Play Rough",
+      "target": "Жёсткая игра",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Moonblast",
+      "target": "Лунный удар",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Geomancy",
+      "target": "Геомантия",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Roar of Time",
+      "target": "Рёв времени",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Psyshock",
+      "target": "Психошок",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Smack Down",
+      "target": "Разрыв",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Gyro Ball",
+      "target": "Гиро-шар",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Psystrike",
+      "target": "Психоналёт",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Synchronoise",
+      "target": "Синхрошум",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Electro Ball",
+      "target": "Электро шар",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Techno Blast",
+      "target": "Техновзрыв",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Secret Sword",
+      "target": "Тайный меч",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Ice Burn",
+      "target": "Ледяной ожог",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Hold Back",
+      "target": "Воздержание",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Infestation",
+      "target": "Инфестация",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Aurora Veil",
+      "target": "Вуаль авроры",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Leafage",
+      "target": "Облиствление",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Liquidation",
+      "target": "Ликвидация",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Lunge",
+      "target": "Выпад",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Multi-Attack",
+      "target": "Мульти-атака",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Zing Zap",
+      "target": "Электровжик",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Fling",
+      "target": "Бросать",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Gravity",
+      "target": "Гравитация",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Mind Blown",
+      "target": "Взрыв разума",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Instruct",
+      "target": "Инструктаж",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Pyro Ball",
+      "target": "Огнешар",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Aura Wheel",
+      "target": "Колесо ауры",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Obstruct",
+      "target": "Препятствие",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Poltergeist",
+      "target": "Полтергейст",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Wicked Blow",
+      "target": "Злобный удар",
+      "kind": "move",
+      "categories": [
+        "move_names",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Shield Dust",
+      "target": "Пылевой щит",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Own Tempo",
+      "target": "Своими темпами",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Effect Spore",
+      "target": "Эффект споры",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Lightning Rod",
+      "target": "Громоотвод",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Illuminate",
+      "target": "Освещение",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Inner Focus",
+      "target": "Концентрация",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Overgrow",
+      "target": "Зарастание",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Blaze",
+      "target": "Яркий огонь",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Swarm",
+      "target": "Рой",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Transistor",
+      "target": "Транзистор",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Skill Link",
+      "target": "Навык связки",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Technician",
+      "target": "Техничность",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Reckless",
+      "target": "Безрассудство",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Iron Fist",
+      "target": "Железный кулак",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Unseen Fist",
+      "target": "Невиданный кулак",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Sap Sipper",
+      "target": "Вегетарианец",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Bulletproof",
+      "target": "Бронежилет",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Cursed Body",
+      "target": "Проклятое тело",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Sand Rush",
+      "target": "Песчаная гонка",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Tough Claws",
+      "target": "Крепкие когти",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Strong Jaw",
+      "target": "Крепкая челюсть",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Aura Break",
+      "target": "Инверсия ауры",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Unaware",
+      "target": "Безразличие",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Fur Coat",
+      "target": "Меховое пальто",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Battle Bond",
+      "target": "Узы сражения",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Beast Boost",
+      "target": "Ультраимпульс",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Corrosion",
+      "target": "Коррозия",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Disguise",
+      "target": "Маскировка",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Emergency Exit",
+      "target": "Запасной выход",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Fluffy",
+      "target": "Пушок",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Power Construct",
+      "target": "Концепт силы",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "RKS System",
+      "target": "Система rks",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Schooling",
+      "target": "Косяк",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Shadow Shield",
+      "target": "Теневой щит",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Shields Down",
+      "target": "Опущенные щиты",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Soul-Heart",
+      "target": "Душевное сердце",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Stamina",
+      "target": "Выдержка",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Steelworker",
+      "target": "Сталевар",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Triage",
+      "target": "Триаж",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Water Bubble",
+      "target": "Водяной пузырь",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Electric Surge",
+      "target": "Электровсплеск",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Grassy Surge",
+      "target": "Травяная волна",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Misty Surge",
+      "target": "Туманная волна",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Psychic Surge",
+      "target": "Психоволна",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Surge Surfer",
+      "target": "Выброс тока",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Frisk",
+      "target": "Обыск",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Merciless",
+      "target": "Беспощадность",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Flower Veil",
+      "target": "Цветочная вуаль",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Leaf Guard",
+      "target": "Листовой щит",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Klutz",
+      "target": "Неуклюжесть",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Berserk",
+      "target": "Безумие",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Quick Draw",
+      "target": "Быстрая реакция",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Dazzling",
+      "target": "Ослепление",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Gluttony",
+      "target": "Обжорство",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Telepathy",
+      "target": "Телепатия",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Comatose",
+      "target": "Дремота",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Dancer",
+      "target": "Танцор",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Battery",
+      "target": "Батарея",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Receiver",
+      "target": "Приёмник",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Neuroforce",
+      "target": "Нейросила",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Ball Fetch",
+      "target": "Игра в мяч",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Cotton Down",
+      "target": "Комок хлопка",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Mirror Armor",
+      "target": "Зеркальная броня",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Steam Engine",
+      "target": "Паровая машина",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Pastel Veil",
+      "target": "Пастельная вуаль",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Vital Spirit",
+      "target": "Душевный подъём",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Iron Barbs",
+      "target": "Желзные шипы",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Wimp Out",
+      "target": "Трусишка",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Queenly Majesty",
+      "target": "Её величество",
+      "kind": "ability",
+      "categories": [
+        "ability_names"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "X Attack",
+      "target": "Атака x",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "X Defense",
+      "target": "Защита x",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Choice Specs",
+      "target": "Очки выбора",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Exp. Share",
+      "target": "Общая доля",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Rocky Helmet",
+      "target": "Крепкий шлем",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Super Rod",
+      "target": "Супер-удочка",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Red Orb",
+      "target": "Красный шар",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Blue Orb",
+      "target": "Синий шар",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Meteorite",
+      "target": "Метеорит",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Town Map",
+      "target": "Карта города",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Mega Bracelet",
+      "target": "Мегабраслет",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "DNA Splicers",
+      "target": "Клин днк",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Rockium Z",
+      "target": "Камниум z",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Grassium Z",
+      "target": "Ботаниум z",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Electrium Z",
+      "target": "Электриум z",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Fairium Z",
+      "target": "Феиум z",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Kommonium Z",
+      "target": "Коммониум z",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Lunalium Z",
+      "target": "Луналиум z",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Lycanium Z",
+      "target": "Лайканиум z",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Marshadium Z",
+      "target": "Маршадиум z",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Mewnium Z",
+      "target": "Мьюниум z",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Mimikium Z",
+      "target": "Мимикиум z",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Snorlium Z",
+      "target": "Снорлиум z",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Solganium Z",
+      "target": "Солганиум z",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    },
+    {
+      "source": "Rusted Sword",
+      "target": "Ржавый меч",
+      "kind": "item",
+      "categories": [
+        "item_names",
+        "item_descriptions",
+        "scripts",
+        "pointer_texts"
+      ],
+      "note": "official TCG/GO/UNITE spelling (Bulbapedia)"
+    }
+  ]
+}

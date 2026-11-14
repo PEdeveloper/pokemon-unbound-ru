@@ -1,0 +1,429 @@
+{
+  "tbl_trainer_classes_00000_23E558": {
+    "en": "            "
+  },
+  "tbl_trainer_classes_00001_23E565": {
+    "en": "\\pk\\mn Trainer",
+    "ru": "Тренер"
+  },
+  "tbl_trainer_classes_00003_23E57F": {
+    "en": "Agent",
+    "ru": "Агент"
+  },
+  "tbl_trainer_classes_00004_23E58C": {
+    "en": "Waiter",
+    "ru": "Официант"
+  },
+  "tbl_trainer_classes_00005_23E599": {
+    "en": "Waitress",
+    "ru": "Официантка"
+  },
+  "tbl_trainer_classes_00006_23E5A6": {
+    "en": "Interviewer",
+    "ru": "Интервьюер"
+  },
+  "tbl_trainer_classes_00007_23E5B3": {
+    "en": "Cyclist",
+    "ru": "Велосипедист"
+  },
+  "tbl_trainer_classes_00008_23E5C0": {
+    "en": "Idol",
+    "ru": "Айдол"
+  },
+  "tbl_trainer_classes_00009_23E5CD": {
+    "en": "ACE TRAINER",
+    "ru": "Ас-тренер"
+  },
+  "tbl_trainer_classes_00010_23E5DA": {
+    "en": "Nurse",
+    "ru": "Медсестра"
+  },
+  "tbl_trainer_classes_00011_23E5E7": {
+    "en": "LADY",
+    "ru": "Леди"
+  },
+  "tbl_trainer_classes_00012_23E5F4": {
+    "en": "Poké Kid",
+    "ru": "Поке-малыш"
+  },
+  "tbl_trainer_classes_00013_23E601": {
+    "en": "Rich Boy",
+    "ru": "Богач"
+  },
+  "tbl_trainer_classes_00015_23E61B": {
+    "en": "Camping Duo",
+    "ru": "Туристы"
+  },
+  "tbl_trainer_classes_00016_23E628": {
+    "en": "Skier",
+    "ru": "Лыжник"
+  },
+  "tbl_trainer_classes_00017_23E635": {
+    "en": "Guitarist",
+    "ru": "Гитарист"
+  },
+  "tbl_trainer_classes_00018_23E642": {
+    "en": "Kindler",
+    "ru": "Поджигатель"
+  },
+  "tbl_trainer_classes_00019_23E64F": {
+    "en": "Shocker",
+    "ru": "Шокер"
+  },
+  "tbl_trainer_classes_00020_23E65C": {
+    "en": "Bug Maniac",
+    "ru": "Жукоман"
+  },
+  "tbl_trainer_classes_00021_23E669": {
+    "en": "Officer",
+    "ru": "Полицейский"
+  },
+  "tbl_trainer_classes_00023_23E683": {
+    "en": "Rich Girl",
+    "ru": "Богачка"
+  },
+  "tbl_trainer_classes_00024_23E690": {
+    "en": "Successor",
+    "ru": "Преемница"
+  },
+  "tbl_trainer_classes_00025_23E69D": {
+    "en": "School Kid",
+    "ru": "Школьник"
+  },
+  "tbl_trainer_classes_00027_23E6B7": {
+    "en": "Pokéfan",
+    "ru": "Покефан"
+  },
+  "tbl_trainer_classes_00028_23E6C4": {
+    "en": "Expert",
+    "ru": "Эксперт"
+  },
+  "tbl_trainer_classes_00029_23E6D1": {
+    "en": "Rancher",
+    "ru": "Фермер"
+  },
+  "tbl_trainer_classes_00032_23E6F8": {
+    "en": "Jogger",
+    "ru": "Бегун"
+  },
+  "tbl_trainer_classes_00033_23E705": {
+    "en": "Dragon Tamer",
+    "ru": "Драконовод"
+  },
+  "tbl_trainer_classes_00034_23E712": {
+    "en": "BIRD KEEPER",
+    "ru": "Птицевод"
+  },
+  "tbl_trainer_classes_00035_23E71F": {
+    "en": "Ninja Boy",
+    "ru": "Юный ниндзя"
+  },
+  "tbl_trainer_classes_00036_23E72C": {
+    "en": "Mega Trainer",
+    "ru": "Мега-тренер"
+  },
+  "tbl_trainer_classes_00037_23E739": {
+    "en": "Parasol Lady",
+    "ru": "Леди-зонтик"
+  },
+  "tbl_trainer_classes_00038_23E746": {
+    "en": "Black Horizo",
+    "ru": "Ч. Горизонт"
+  },
+  "tbl_trainer_classes_00039_23E753": {
+    "en": "PICNICKER",
+    "ru": "Туристка"
+  },
+  "tbl_trainer_classes_00041_23E76D": {
+    "en": "Developer",
+    "ru": "Разработчик"
+  },
+  "tbl_trainer_classes_00042_23E77A": {
+    "en": "Boarder",
+    "ru": "Сноубордист"
+  },
+  "tbl_trainer_classes_00043_23E787": {
+    "en": "Collector",
+    "ru": "Коллекционер"
+  },
+  "tbl_trainer_classes_00044_23E794": {
+    "en": "\\pk\\mn Trainer",
+    "ru": "Тренер"
+  },
+  "tbl_trainer_classes_00045_23E7A1": {
+    "en": "Black Emboar",
+    "ru": "Чёрный Эмбор"
+  },
+  "tbl_trainer_classes_00048_23E7C8": {
+    "en": "Shadow Admin",
+    "ru": "Админ Теней"
+  },
+  "tbl_trainer_classes_00049_23E7D5": {
+    "en": "Ex Shadow Ad",
+    "ru": "Экс-админ"
+  },
+  "tbl_trainer_classes_00050_23E7E2": {
+    "en": "Bug Catcher",
+    "ru": "Ловец жуков"
+  },
+  "tbl_trainer_classes_00051_23E7EF": {
+    "en": "HIKER",
+    "ru": "Альпинист"
+  },
+  "tbl_trainer_classes_00052_23E7FC": {
+    "en": "Young Couple",
+    "ru": "Молодая пара"
+  },
+  "tbl_trainer_classes_00053_23E809": {
+    "en": "Expert Duo",
+    "ru": "Эксперты"
+  },
+  "tbl_trainer_classes_00054_23E816": {
+    "en": "Sis and Bro",
+    "ru": "Брат, сестра"
+  },
+  "tbl_trainer_classes_00055_23E823": {
+    "en": "AQUA ADMIN",
+    "ru": "Админ Аквы"
+  },
+  "tbl_trainer_classes_00056_23E830": {
+    "en": "MAGMA ADMIN",
+    "ru": "Админ Магмы"
+  },
+  "tbl_trainer_classes_00057_23E83D": {
+    "en": "Youngster",
+    "ru": "Юноша"
+  },
+  "tbl_trainer_classes_00058_23E84A": {
+    "en": "Bug Catcher",
+    "ru": "Ловец жуков"
+  },
+  "tbl_trainer_classes_00059_23E857": {
+    "en": "Lass",
+    "ru": "Девчонка"
+  },
+  "tbl_trainer_classes_00060_23E864": {
+    "en": "Sailor",
+    "ru": "Моряк"
+  },
+  "tbl_trainer_classes_00061_23E871": {
+    "en": "Camper",
+    "ru": "Турист"
+  },
+  "tbl_trainer_classes_00062_23E87E": {
+    "en": "Picnicker",
+    "ru": "Туристка"
+  },
+  "tbl_trainer_classes_00063_23E88B": {
+    "en": "Poké Maniac",
+    "ru": "Поке-маньяк"
+  },
+  "tbl_trainer_classes_00064_23E898": {
+    "en": "Super Nerd",
+    "ru": "Ботаник"
+  },
+  "tbl_trainer_classes_00065_23E8A5": {
+    "en": "Hiker",
+    "ru": "Альпинист"
+  },
+  "tbl_trainer_classes_00066_23E8B2": {
+    "en": "Biker",
+    "ru": "Байкер"
+  },
+  "tbl_trainer_classes_00067_23E8BF": {
+    "en": "Burglar",
+    "ru": "Взломщик"
+  },
+  "tbl_trainer_classes_00068_23E8CC": {
+    "en": "Worker",
+    "ru": "Рабочий"
+  },
+  "tbl_trainer_classes_00069_23E8D9": {
+    "en": "Fisherman",
+    "ru": "Рыбак"
+  },
+  "tbl_trainer_classes_00070_23E8E6": {
+    "en": "Swimmer\\sm",
+    "ru": "Пловец\\sm"
+  },
+  "tbl_trainer_classes_00071_23E8F3": {
+    "en": "Roughneck",
+    "ru": "Хулиган"
+  },
+  "tbl_trainer_classes_00072_23E900": {
+    "en": "Gambler",
+    "ru": "Картёжник"
+  },
+  "tbl_trainer_classes_00073_23E90D": {
+    "en": "Beauty",
+    "ru": "Красавица"
+  },
+  "tbl_trainer_classes_00074_23E91A": {
+    "en": "Swimmer\\sf",
+    "ru": "Пловчиха\\sf"
+  },
+  "tbl_trainer_classes_00075_23E927": {
+    "en": "Psychic",
+    "ru": "Экстрасенс"
+  },
+  "tbl_trainer_classes_00076_23E934": {
+    "en": "Rocker",
+    "ru": "Рокер"
+  },
+  "tbl_trainer_classes_00077_23E941": {
+    "en": "Juggler",
+    "ru": "Жонглёр"
+  },
+  "tbl_trainer_classes_00078_23E94E": {
+    "en": "Tamer",
+    "ru": "Укротитель"
+  },
+  "tbl_trainer_classes_00079_23E95B": {
+    "en": "Bird Keeper",
+    "ru": "Птицевод"
+  },
+  "tbl_trainer_classes_00080_23E968": {
+    "en": "Black Belt",
+    "ru": "Чёрный пояс"
+  },
+  "tbl_trainer_classes_00081_23E975": {
+    "en": "Rival",
+    "ru": "Соперник"
+  },
+  "tbl_trainer_classes_00082_23E982": {
+    "en": "Scientist",
+    "ru": "Учёный"
+  },
+  "tbl_trainer_classes_00083_23E98F": {
+    "en": "Boss",
+    "ru": "Босс"
+  },
+  "tbl_trainer_classes_00084_23E99C": {
+    "en": "Leader",
+    "ru": "Лидер"
+  },
+  "tbl_trainer_classes_00085_23E9A9": {
+    "en": "Shadow",
+    "ru": "Тень"
+  },
+  "tbl_trainer_classes_00086_23E9B6": {
+    "en": "Ace Trainer",
+    "ru": "Ас-тренер"
+  },
+  "tbl_trainer_classes_00087_23E9C3": {
+    "en": "Elite Four",
+    "ru": "Эл. четвёрка"
+  },
+  "tbl_trainer_classes_00088_23E9D0": {
+    "en": "Gentleman",
+    "ru": "Джентльмен"
+  },
+  "tbl_trainer_classes_00089_23E9DD": {
+    "en": "Rival",
+    "ru": "Соперник"
+  },
+  "tbl_trainer_classes_00090_23E9EA": {
+    "en": "\\pk\\mn Trainer",
+    "ru": "Тренер"
+  },
+  "tbl_trainer_classes_00091_23E9F7": {
+    "en": "Medium",
+    "ru": "Медиум"
+  },
+  "tbl_trainer_classes_00092_23EA04": {
+    "en": "Twins",
+    "ru": "Близнецы"
+  },
+  "tbl_trainer_classes_00093_23EA11": {
+    "en": "Ace Duo",
+    "ru": "Дуэт асов"
+  },
+  "tbl_trainer_classes_00094_23EA1E": {
+    "en": "YOUNG COUPLE",
+    "ru": "Молодая пара"
+  },
+  "tbl_trainer_classes_00095_23EA2B": {
+    "en": "Crush Kin",
+    "ru": "Сокрушители"
+  },
+  "tbl_trainer_classes_00096_23EA38": {
+    "en": "SIS AND BRO",
+    "ru": "Брат, сестра"
+  },
+  "tbl_trainer_classes_00097_23EA45": {
+    "en": "\\pk\\mn PROF.",
+    "ru": "Профессор"
+  },
+  "tbl_trainer_classes_00098_23EA52": {
+    "en": "Player",
+    "ru": "Игрок"
+  },
+  "tbl_trainer_classes_00099_23EA5F": {
+    "en": "Battle Girl",
+    "ru": "Воительница"
+  },
+  "tbl_trainer_classes_00100_23EA6C": {
+    "en": "Tuber",
+    "ru": "Купальщик"
+  },
+  "tbl_trainer_classes_00101_23EA79": {
+    "en": "\\pk\\mn Breeder",
+    "ru": "Заводчик"
+  },
+  "tbl_trainer_classes_00102_23EA86": {
+    "en": "\\pk\\mn Ranger",
+    "ru": "Рейнджер"
+  },
+  "tbl_trainer_classes_00103_23EA93": {
+    "en": "Aroma Lady",
+    "ru": "Дама-арома"
+  },
+  "tbl_trainer_classes_00104_23EAA0": {
+    "en": "Ruin Maniac",
+    "ru": "Маньяк руин"
+  },
+  "tbl_trainer_classes_00105_23EAAD": {
+    "en": "Lady",
+    "ru": "Леди"
+  },
+  "tbl_trainer_classes_00106_23EABA": {
+    "en": "Painter",
+    "ru": "Художник"
+  },
+  "tbl_trainer_classes_00040_1EEA039": {
+    "en": "Sinnoh Leader",
+    "ru": "Лидер Синно"
+  },
+  "tbl_trainer_classes_00047_1F2CB5A": {
+    "en": "Light of Ruin",
+    "ru": "Свет Руин"
+  },
+  "tbl_trainer_classes_00046_1F2CB68": {
+    "en": "Light of Ruin Admin",
+    "ru": "Админ Света Руин"
+  },
+  "tbl_trainer_classes_00002_1F2CB7C": {
+    "en": "Light of Ruin Leader",
+    "ru": "Лидер Света Руин"
+  },
+  "tbl_trainer_classes_00030_1F949EC": {
+    "en": "Frontier Brain",
+    "ru": "Мозг Фронтира"
+  },
+  "tbl_trainer_classes_00022_1FA1EE4": {
+    "en": "Black Ferrothorn",
+    "ru": "Чёрный Ферроторн"
+  },
+  "tbl_trainer_classes_00026_1FA1EF5": {
+    "en": "Black Ferrothorn Boss",
+    "ru": "Босс Чёрного Ферроторна"
+  },
+  "tbl_trainer_classes_00031_1FACB8D": {
+    "en": "Science Society",
+    "ru": "Научное Общество"
+  },
+  "tbl_trainer_classes_00014_1FAE6F4": {
+    "en": "Terror Granbull",
+    "ru": "Ужасный Гранбулл"
+  }
+}

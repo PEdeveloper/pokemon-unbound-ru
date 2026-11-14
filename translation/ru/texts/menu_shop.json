@@ -1,0 +1,23 @@
+{
+  "tbl_menu_shop_00000_416738": {
+    "en": "Buy",
+    "ru": "Купить"
+  },
+  "tbl_menu_shop_00001_41673C": {
+    "en": "Sell",
+    "ru": "Продать"
+  },
+  "tbl_menu_shop_00002_416741": {
+    "en": "See Ya!",
+    "ru": "Пока!"
+  },
+  "tbl_menu_shop_00003_416749": {
+    "en": "In Bag:\\CC0600 [buffer1]",
+    "ru": "В сумке:\\CC0600 [buffer1]",
+    "ru_fixed": "В сумке:\\CC0600[buffer1]"
+  },
+  "tbl_menu_shop_00004_41689E": {
+    "en": "Is there anything else I can do?",
+    "ru": "Могу я ещё чем-то помочь?"
+  }
+}

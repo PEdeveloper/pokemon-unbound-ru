@@ -1,0 +1,1968 @@
+{
+  "language": "ru",
+  "source": "Bulbapedia article langtables (official TCG/GO/UNITE spellings)",
+  "move_names": [
+    {
+      "english": "Karate Chop",
+      "russian": "Удар карате"
+    },
+    {
+      "english": "Mega Punch",
+      "russian": "Мега удар"
+    },
+    {
+      "english": "Pay Day",
+      "russian": "Джекпот"
+    },
+    {
+      "english": "Fire Punch",
+      "russian": "Огненный кулак"
+    },
+    {
+      "english": "Ice Punch",
+      "russian": "Ледяной кулак"
+    },
+    {
+      "english": "Scratch",
+      "russian": "Царапание"
+    },
+    {
+      "english": "Vise Grip",
+      "russian": "В клещи"
+    },
+    {
+      "english": "Cut",
+      "russian": "Порез"
+    },
+    {
+      "english": "Gust",
+      "russian": "Шквал"
+    },
+    {
+      "english": "Wing Attack",
+      "russian": "Атака крылом"
+    },
+    {
+      "english": "Fly",
+      "russian": "Полёт"
+    },
+    {
+      "english": "Slam",
+      "russian": "Таранный удар"
+    },
+    {
+      "english": "Stomp",
+      "russian": "Топот"
+    },
+    {
+      "english": "Double Kick",
+      "russian": "Двойной пинок"
+    },
+    {
+      "english": "Sand Attack",
+      "russian": "Песчаная атака"
+    },
+    {
+      "english": "Headbutt",
+      "russian": "Удар головой"
+    },
+    {
+      "english": "Horn Attack",
+      "russian": "Атака рогами"
+    },
+    {
+      "english": "Fury Attack",
+      "russian": "Яростная атака"
+    },
+    {
+      "english": "Horn Drill",
+      "russian": "Роговое сверло"
+    },
+    {
+      "english": "Body Slam",
+      "russian": "Удар телом"
+    },
+    {
+      "english": "Wrap",
+      "russian": "Обхват"
+    },
+    {
+      "english": "Take Down",
+      "russian": "Налёт"
+    },
+    {
+      "english": "Poison Sting",
+      "russian": "Ядовитое жало"
+    },
+    {
+      "english": "Twineedle",
+      "russian": "Двойная игла"
+    },
+    {
+      "english": "Pin Missile",
+      "russian": "Игломет"
+    },
+    {
+      "english": "Bite",
+      "russian": "Укус"
+    },
+    {
+      "english": "Acid",
+      "russian": "Кислота"
+    },
+    {
+      "english": "Ember",
+      "russian": "Тлеющие угли"
+    },
+    {
+      "english": "Water Gun",
+      "russian": "Водомёт"
+    },
+    {
+      "english": "Hydro Pump",
+      "russian": "Гидронасос"
+    },
+    {
+      "english": "Surf",
+      "russian": "Сёрф"
+    },
+    {
+      "english": "Ice Beam",
+      "russian": "Ледяной луч"
+    },
+    {
+      "english": "Blizzard",
+      "russian": "Метель"
+    },
+    {
+      "english": "Psybeam",
+      "russian": "Психолуч"
+    },
+    {
+      "english": "Bubble Beam",
+      "russian": "Луч пузырей"
+    },
+    {
+      "english": "Aurora Beam",
+      "russian": "Луч авроры"
+    },
+    {
+      "english": "Hyper Beam",
+      "russian": "Гиперлуч"
+    },
+    {
+      "english": "Peck",
+      "russian": "Удар клювом"
+    },
+    {
+      "english": "Drill Peck",
+      "russian": "Сверлящий клюв"
+    },
+    {
+      "english": "Low Kick",
+      "russian": "Подсечка"
+    },
+    {
+      "english": "Counter",
+      "russian": "Встречный удар"
+    },
+    {
+      "english": "Strength",
+      "russian": "Сила"
+    },
+    {
+      "english": "Absorb",
+      "russian": "Поглощение"
+    },
+    {
+      "english": "Mega Drain",
+      "russian": "Мегаосушение"
+    },
+    {
+      "english": "Razor Leaf",
+      "russian": "Бритволист"
+    },
+    {
+      "english": "Solar Beam",
+      "russian": "Солнечный луч"
+    },
+    {
+      "english": "Fire Spin",
+      "russian": "Огненный вихрь"
+    },
+    {
+      "english": "Thunderbolt",
+      "russian": "Удар молнии"
+    },
+    {
+      "english": "Thunder",
+      "russian": "Гром"
+    },
+    {
+      "english": "Rock Throw",
+      "russian": "Бросок камня"
+    },
+    {
+      "english": "Earthquake",
+      "russian": "Землетрясение"
+    },
+    {
+      "english": "Fissure",
+      "russian": "Разлом"
+    },
+    {
+      "english": "Confusion",
+      "russian": "Замешательство"
+    },
+    {
+      "english": "Psychic",
+      "russian": "Психокинез"
+    },
+    {
+      "english": "Hypnosis",
+      "russian": "Гипноз"
+    },
+    {
+      "english": "Agility",
+      "russian": "Ловкость"
+    },
+    {
+      "english": "Night Shade",
+      "russian": "Ночная тень"
+    },
+    {
+      "english": "Reflect",
+      "russian": "Отражение"
+    },
+    {
+      "english": "Bide",
+      "russian": "Выжидание"
+    },
+    {
+      "english": "Metronome",
+      "russian": "Метроном"
+    },
+    {
+      "english": "Mirror Move",
+      "russian": "Отраженное движение"
+    },
+    {
+      "english": "Lick",
+      "russian": "Лизака"
+    },
+    {
+      "english": "Smog",
+      "russian": "Дым"
+    },
+    {
+      "english": "Sludge",
+      "russian": "Слизь"
+    },
+    {
+      "english": "Bone Club",
+      "russian": "Костяная дубина"
+    },
+    {
+      "english": "Fire Blast",
+      "russian": "Огненный залп"
+    },
+    {
+      "english": "Waterfall",
+      "russian": "Водопад"
+    },
+    {
+      "english": "Swift",
+      "russian": "Ловкость"
+    },
+    {
+      "english": "Skull Bash",
+      "russian": "Лобовой таран"
+    },
+    {
+      "english": "Spike Cannon",
+      "russian": "Пушка шипов"
+    },
+    {
+      "english": "Amnesia",
+      "russian": "Амнезия"
+    },
+    {
+      "english": "Leech Life",
+      "russian": "Пиявка"
+    },
+    {
+      "english": "Lovely Kiss",
+      "russian": "Прекрасный поцелуй"
+    },
+    {
+      "english": "Sky Attack",
+      "russian": "Небесная атака"
+    },
+    {
+      "english": "Transform",
+      "russian": "Превращение"
+    },
+    {
+      "english": "Bubble",
+      "russian": "Пузырь"
+    },
+    {
+      "english": "Psywave",
+      "russian": "Психоволны"
+    },
+    {
+      "english": "Splash",
+      "russian": "Всплеск"
+    },
+    {
+      "english": "Fury Swipes",
+      "russian": "Когти ярости"
+    },
+    {
+      "english": "Rest",
+      "russian": "Отдых"
+    },
+    {
+      "english": "Rock Slide",
+      "russian": "Сдвиг скалы"
+    },
+    {
+      "english": "Hyper Fang",
+      "russian": "Гиперклык"
+    },
+    {
+      "english": "Tri Attack",
+      "russian": "Тройная атака"
+    },
+    {
+      "english": "Slash",
+      "russian": "Удар сплеча"
+    },
+    {
+      "english": "Struggle",
+      "russian": "Борьба"
+    },
+    {
+      "english": "Flame Wheel",
+      "russian": "Огненное колесо"
+    },
+    {
+      "english": "Aeroblast",
+      "russian": "Аэровзрыв"
+    },
+    {
+      "english": "Powder Snow",
+      "russian": "Снежная пудра"
+    },
+    {
+      "english": "Protect",
+      "russian": "Щит"
+    },
+    {
+      "english": "Feint Attack",
+      "russian": "Ложная атака"
+    },
+    {
+      "english": "Belly Drum",
+      "russian": "Живот-барабан"
+    },
+    {
+      "english": "Sludge Bomb",
+      "russian": "Бомба со слизью"
+    },
+    {
+      "english": "Mud-Slap",
+      "russian": "Плевок грязью"
+    },
+    {
+      "english": "Octazooka",
+      "russian": "Чернильная пушка"
+    },
+    {
+      "english": "Zap Cannon",
+      "russian": "Грохот пушек"
+    },
+    {
+      "english": "Destiny Bond",
+      "russian": "Связь судьбы"
+    },
+    {
+      "english": "Icy Wind",
+      "russian": "Ледяной ветер"
+    },
+    {
+      "english": "Detect",
+      "russian": "Обнаружение"
+    },
+    {
+      "english": "Lock-On",
+      "russian": "Наведение на цель"
+    },
+    {
+      "english": "Outrage",
+      "russian": "Гнев"
+    },
+    {
+      "english": "Giga Drain",
+      "russian": "Гигаосушение"
+    },
+    {
+      "english": "Charm",
+      "russian": "Шарм"
+    },
+    {
+      "english": "Spark",
+      "russian": "Искра"
+    },
+    {
+      "english": "Fury Cutter",
+      "russian": "Лезвие ярости"
+    },
+    {
+      "english": "Steel Wing",
+      "russian": "Стальное крыло"
+    },
+    {
+      "english": "Attract",
+      "russian": "Притяжение"
+    },
+    {
+      "english": "Return",
+      "russian": "Возврат"
+    },
+    {
+      "english": "Present",
+      "russian": "Сюрприз"
+    },
+    {
+      "english": "Frustration",
+      "russian": "Фрустрация"
+    },
+    {
+      "english": "Sacred Fire",
+      "russian": "Священный огонь"
+    },
+    {
+      "english": "Magnitude",
+      "russian": "Магнитуда"
+    },
+    {
+      "english": "Megahorn",
+      "russian": "Мегарог"
+    },
+    {
+      "english": "Hidden Power",
+      "russian": "Скрытая сила"
+    },
+    {
+      "english": "Cross Chop",
+      "russian": "Перерубание"
+    },
+    {
+      "english": "Twister",
+      "russian": "Смерч"
+    },
+    {
+      "english": "Crunch",
+      "russian": "Хруст"
+    },
+    {
+      "english": "Mirror Coat",
+      "russian": "Зеркальный щит"
+    },
+    {
+      "english": "Shadow Ball",
+      "russian": "Шар тьмы"
+    },
+    {
+      "english": "Future Sight",
+      "russian": "Образ будущего"
+    },
+    {
+      "english": "Rock Smash",
+      "russian": "Камнедробилка"
+    },
+    {
+      "english": "Fake Out",
+      "russian": "Обман"
+    },
+    {
+      "english": "Heat Wave",
+      "russian": "Волна жара"
+    },
+    {
+      "english": "Helping Hand",
+      "russian": "Рука помощи"
+    },
+    {
+      "english": "Superpower",
+      "russian": "Суперсила"
+    },
+    {
+      "english": "Recycle",
+      "russian": "Переработка"
+    },
+    {
+      "english": "Revenge",
+      "russian": "Месть"
+    },
+    {
+      "english": "Brick Break",
+      "russian": "Кирпичный пролом"
+    },
+    {
+      "english": "Yawn",
+      "russian": "Зевок"
+    },
+    {
+      "english": "Knock Off",
+      "russian": "Выбивание"
+    },
+    {
+      "english": "Dive",
+      "russian": "Нырок"
+    },
+    {
+      "english": "Luster Purge",
+      "russian": "Генеральная чистка"
+    },
+    {
+      "english": "Mist Ball",
+      "russian": "Шар тумана"
+    },
+    {
+      "english": "Teeter Dance",
+      "russian": "Пьяный танец"
+    },
+    {
+      "english": "Blaze Kick",
+      "russian": "Огненный пинок"
+    },
+    {
+      "english": "Poison Fang",
+      "russian": "Ядовитый зуб"
+    },
+    {
+      "english": "Crush Claw",
+      "russian": "Разящий коготь"
+    },
+    {
+      "english": "Blast Burn",
+      "russian": "Обжигающий взрыв"
+    },
+    {
+      "english": "Hydro Cannon",
+      "russian": "Гидропушка"
+    },
+    {
+      "english": "Meteor Mash",
+      "russian": "Метеоритный кулак"
+    },
+    {
+      "english": "Astonish",
+      "russian": "Изумление"
+    },
+    {
+      "english": "Weather Ball",
+      "russian": "Шар стихии"
+    },
+    {
+      "english": "Air Cutter",
+      "russian": "Воздушный резак"
+    },
+    {
+      "english": "Overheat",
+      "russian": "Перегрев"
+    },
+    {
+      "english": "Silver Wind",
+      "russian": "Серебряный ветер"
+    },
+    {
+      "english": "Metal Sound",
+      "russian": "Металлический звук"
+    },
+    {
+      "english": "Signal Beam",
+      "russian": "Сигнальный луч"
+    },
+    {
+      "english": "Shadow Punch",
+      "russian": "Теневой кулак"
+    },
+    {
+      "english": "Extrasensory",
+      "russian": "Экстрасенсорика"
+    },
+    {
+      "english": "Sand Tomb",
+      "russian": "Песчаная могила"
+    },
+    {
+      "english": "Muddy Water",
+      "russian": "Мутная вода"
+    },
+    {
+      "english": "Bullet Seed",
+      "russian": "Выстреливающие семена"
+    },
+    {
+      "english": "Aerial Ace",
+      "russian": "Высший пилотаж"
+    },
+    {
+      "english": "Icicle Spear",
+      "russian": "Ледяная пика"
+    },
+    {
+      "english": "Dragon Claw",
+      "russian": "Коготь дракона"
+    },
+    {
+      "english": "Frenzy Plant",
+      "russian": "Ярость леса"
+    },
+    {
+      "english": "Mud Shot",
+      "russian": "Шлепок грязью"
+    },
+    {
+      "english": "Volt Tackle",
+      "russian": "Вольт-бросок"
+    },
+    {
+      "english": "Magical Leaf",
+      "russian": "Волшебный лист"
+    },
+    {
+      "english": "Leaf Blade",
+      "russian": "Лист-лезвие"
+    },
+    {
+      "english": "Dragon Dance",
+      "russian": "Танец дракона"
+    },
+    {
+      "english": "Rock Blast",
+      "russian": "Каменный взрыв"
+    },
+    {
+      "english": "Water Pulse",
+      "russian": "Сила воды"
+    },
+    {
+      "english": "Doom Desire",
+      "russian": "Обречённое желание"
+    },
+    {
+      "english": "Psycho Boost",
+      "russian": "Перегрузка сознания"
+    },
+    {
+      "english": "Air Slash",
+      "russian": "Аэроудар"
+    },
+    {
+      "english": "Aqua Jet",
+      "russian": "Водная струя"
+    },
+    {
+      "english": "Aura Sphere",
+      "russian": "Ауросфера"
+    },
+    {
+      "english": "Avalanche",
+      "russian": "Лавина"
+    },
+    {
+      "english": "Brave Bird",
+      "russian": "Храбрая птица"
+    },
+    {
+      "english": "Bug Buzz",
+      "russian": "Жужжание насекомых"
+    },
+    {
+      "english": "Bullet Punch",
+      "russian": "Удар пули"
+    },
+    {
+      "english": "Charge Beam",
+      "russian": "Заряженный луч"
+    },
+    {
+      "english": "Close Combat",
+      "russian": "Ближний бой"
+    },
+    {
+      "english": "Cross Poison",
+      "russian": "Перекрёстный яд"
+    },
+    {
+      "english": "Dark Pulse",
+      "russian": "Тёмный пульс"
+    },
+    {
+      "english": "Discharge",
+      "russian": "Разряд"
+    },
+    {
+      "english": "Draco Meteor",
+      "russian": "Метеор дракона"
+    },
+    {
+      "english": "Dragon Pulse",
+      "russian": "Пульс дракона"
+    },
+    {
+      "english": "Earth Power",
+      "russian": "Сила земли"
+    },
+    {
+      "english": "Energy Ball",
+      "russian": "Энергетический шар"
+    },
+    {
+      "english": "Focus Blast",
+      "russian": "Концентрированный взрыв"
+    },
+    {
+      "english": "Force Palm",
+      "russian": "Сильная ладонь"
+    },
+    {
+      "english": "Giga Impact",
+      "russian": "Гига-удар"
+    },
+    {
+      "english": "Grass Knot",
+      "russian": "Травяной узел"
+    },
+    {
+      "english": "Gunk Shot",
+      "russian": "Смоляной удар"
+    },
+    {
+      "english": "Ice Shard",
+      "russian": "Осколок льда"
+    },
+    {
+      "english": "Iron Head",
+      "russian": "Стальная голова"
+    },
+    {
+      "english": "Magnet Bomb",
+      "russian": "Магнитная бомба"
+    },
+    {
+      "english": "Mud Bomb",
+      "russian": "Грязевая бомба"
+    },
+    {
+      "english": "Night Slash",
+      "russian": "Ночной удар"
+    },
+    {
+      "english": "Ominous Wind",
+      "russian": "Зловещий ветер"
+    },
+    {
+      "english": "Power Gem",
+      "russian": "Самоцвет силы"
+    },
+    {
+      "english": "Power Whip",
+      "russian": "Кнут силы"
+    },
+    {
+      "english": "Psycho Cut",
+      "russian": "Ментальный порез"
+    },
+    {
+      "english": "Rock Polish",
+      "russian": "Полировка камня"
+    },
+    {
+      "english": "Rock Wrecker",
+      "russian": "Камнелом"
+    },
+    {
+      "english": "Seed Bomb",
+      "russian": "Семя-бомба"
+    },
+    {
+      "english": "Shadow Claw",
+      "russian": "Коготь тьмы"
+    },
+    {
+      "english": "Shadow Sneak",
+      "russian": "Сумеречный проныра"
+    },
+    {
+      "english": "X-Scissor",
+      "russian": "Икс-ножницы"
+    },
+    {
+      "english": "Zen Headbutt",
+      "russian": "Удар головой дзен"
+    },
+    {
+      "english": "Drill Run",
+      "russian": "Быстрое сверло"
+    },
+    {
+      "english": "Bulldoze",
+      "russian": "Бульдозер"
+    },
+    {
+      "english": "Flame Charge",
+      "russian": "Огненный заряд"
+    },
+    {
+      "english": "Frost Breath",
+      "russian": "Морозное дыхание"
+    },
+    {
+      "english": "Heart Stamp",
+      "russian": "Печать-сердце"
+    },
+    {
+      "english": "Hurricane",
+      "russian": "Ураган"
+    },
+    {
+      "english": "Leaf Tornado",
+      "russian": "Лиственный смерч"
+    },
+    {
+      "english": "Low Sweep",
+      "russian": "Низкий захват"
+    },
+    {
+      "english": "Snarl",
+      "russian": "Ворчание"
+    },
+    {
+      "english": "Struggle Bug",
+      "russian": "Стойкость насекомого"
+    },
+    {
+      "english": "Venoshock",
+      "russian": "Веношок"
+    },
+    {
+      "english": "Wild Charge",
+      "russian": "Дикий разряд"
+    },
+    {
+      "english": "Poison Jab",
+      "russian": "Ядовитый укол"
+    },
+    {
+      "english": "Acid Spray",
+      "russian": "Кислотные брызги"
+    },
+    {
+      "english": "Fiery Dance",
+      "russian": "Огненный танец"
+    },
+    {
+      "english": "Leaf Storm",
+      "russian": "Вихрь листьев"
+    },
+    {
+      "english": "Stone Edge",
+      "russian": "Каменное остриё"
+    },
+    {
+      "english": "Payback",
+      "russian": "Расплата"
+    },
+    {
+      "english": "Fire Fang",
+      "russian": "Огненный клык"
+    },
+    {
+      "english": "Ice Fang",
+      "russian": "Ледяной клык"
+    },
+    {
+      "english": "Thunder Fang",
+      "russian": "Клык грома"
+    },
+    {
+      "english": "Hex",
+      "russian": "Сглаз"
+    },
+    {
+      "english": "Flame Burst",
+      "russian": "Огненный взрыв"
+    },
+    {
+      "english": "Volt Switch",
+      "russian": "Вольт хлыст"
+    },
+    {
+      "english": "Mirror Shot",
+      "russian": "Зеркальный удар"
+    },
+    {
+      "english": "Flash Cannon",
+      "russian": "Быстрая пушка"
+    },
+    {
+      "english": "Bug Bite",
+      "russian": "Укус жука"
+    },
+    {
+      "english": "Razor Shell",
+      "russian": "Острая раковина"
+    },
+    {
+      "english": "Sucker Punch",
+      "russian": "Подлый удар"
+    },
+    {
+      "english": "Scald",
+      "russian": "Ошпаривание"
+    },
+    {
+      "english": "Brine",
+      "russian": "Солёная вода"
+    },
+    {
+      "english": "Fairy Wind",
+      "russian": "Ветер феи"
+    },
+    {
+      "english": "Play Rough",
+      "russian": "Жёсткая игра"
+    },
+    {
+      "english": "Moonblast",
+      "russian": "Лунный удар"
+    },
+    {
+      "english": "Boomburst",
+      "russian": "Громкий взрыв"
+    },
+    {
+      "english": "Incinerate",
+      "russian": "Превращение в пепел"
+    },
+    {
+      "english": "Geomancy",
+      "russian": "Геомантия"
+    },
+    {
+      "english": "Roar of Time",
+      "russian": "Рёв времени"
+    },
+    {
+      "english": "Shadow Force",
+      "russian": "Сумеречная сила"
+    },
+    {
+      "english": "Psyshock",
+      "russian": "Психошок"
+    },
+    {
+      "english": "Smack Down",
+      "russian": "Разрыв"
+    },
+    {
+      "english": "Gyro Ball",
+      "russian": "Гиро-шар"
+    },
+    {
+      "english": "Origin Pulse",
+      "russian": "Первоначальный пульс"
+    },
+    {
+      "english": "Metal Burst",
+      "russian": "Взрыв металла"
+    },
+    {
+      "english": "Psystrike",
+      "russian": "Психоналёт"
+    },
+    {
+      "english": "Sludge Wave",
+      "russian": "Грязевая волна"
+    },
+    {
+      "english": "Heavy Slam",
+      "russian": "Тяжёлый хлопок"
+    },
+    {
+      "english": "Synchronoise",
+      "russian": "Синхрошум"
+    },
+    {
+      "english": "Electro Ball",
+      "russian": "Электро шар"
+    },
+    {
+      "english": "Foul Play",
+      "russian": "Нечестная игра"
+    },
+    {
+      "english": "Crush Grip",
+      "russian": "Сокрушительная хватка"
+    },
+    {
+      "english": "Sacred Sword",
+      "russian": "Священный меч"
+    },
+    {
+      "english": "Techno Blast",
+      "russian": "Техновзрыв"
+    },
+    {
+      "english": "Secret Sword",
+      "russian": "Тайный меч"
+    },
+    {
+      "english": "Glaciate",
+      "russian": "Замораживание"
+    },
+    {
+      "english": "Freeze Shock",
+      "russian": "Холодовой удар"
+    },
+    {
+      "english": "Ice Burn",
+      "russian": "Ледяной ожог"
+    },
+    {
+      "english": "Fusion Flare",
+      "russian": "Ядерная вспышка"
+    },
+    {
+      "english": "Fusion Bolt",
+      "russian": "Термоядерный разряд"
+    },
+    {
+      "english": "Fell Stinger",
+      "russian": "Беспощадное жало"
+    },
+    {
+      "english": "Hold Back",
+      "russian": "Воздержание"
+    },
+    {
+      "english": "Infestation",
+      "russian": "Инфестация"
+    },
+    {
+      "english": "Seed Flare",
+      "russian": "Сияние семени"
+    },
+    {
+      "english": "Accelerock",
+      "russian": "Ускорение камня"
+    },
+    {
+      "english": "Aurora Veil",
+      "russian": "Вуаль авроры"
+    },
+    {
+      "english": "Beak Blast",
+      "russian": "Взрывоопасный клюв"
+    },
+    {
+      "english": "Fleur Cannon",
+      "russian": "Цветочная пушка"
+    },
+    {
+      "english": "Leafage",
+      "russian": "Облиствление"
+    },
+    {
+      "english": "Liquidation",
+      "russian": "Ликвидация"
+    },
+    {
+      "english": "Lunge",
+      "russian": "Выпад"
+    },
+    {
+      "english": "Multi-Attack",
+      "russian": "Мульти-атака"
+    },
+    {
+      "english": "Pollen Puff",
+      "russian": "Дуновение пыльцы"
+    },
+    {
+      "english": "Shadow Bone",
+      "russian": "Теневая кость"
+    },
+    {
+      "english": "Shell Trap",
+      "russian": "Панцирь-ловушка"
+    },
+    {
+      "english": "Solar Blade",
+      "russian": "Солнечное лезвие"
+    },
+    {
+      "english": "Trop Kick",
+      "russian": "Тропический пинок"
+    },
+    {
+      "english": "Zing Zap",
+      "russian": "Электровжик"
+    },
+    {
+      "english": "Fire Pledge",
+      "russian": "Огненная клятва"
+    },
+    {
+      "english": "Fling",
+      "russian": "Бросать"
+    },
+    {
+      "english": "Flying Press",
+      "russian": "Летающий пресс"
+    },
+    {
+      "english": "Gravity",
+      "russian": "Гравитация"
+    },
+    {
+      "english": "Lucky Chant",
+      "russian": "Песня счастья"
+    },
+    {
+      "english": "Mind Blown",
+      "russian": "Взрыв разума"
+    },
+    {
+      "english": "Plasma Fists",
+      "russian": "Плазменные кулаки"
+    },
+    {
+      "english": "Electrify",
+      "russian": "Электрифицировать"
+    },
+    {
+      "english": "Trump Card",
+      "russian": "Козырная карта"
+    },
+    {
+      "english": "Instruct",
+      "russian": "Инструктаж"
+    },
+    {
+      "english": "Happy Hour",
+      "russian": "Счастливый час"
+    },
+    {
+      "english": "Last Resort",
+      "russian": "Последнее средство"
+    },
+    {
+      "english": "Snipe Shot",
+      "russian": "Меткая стрельба"
+    },
+    {
+      "english": "Dragon Darts",
+      "russian": "Дротики дракона"
+    },
+    {
+      "english": "Drum Beating",
+      "russian": "Барабанный бой"
+    },
+    {
+      "english": "Pyro Ball",
+      "russian": "Огнешар"
+    },
+    {
+      "english": "Aura Wheel",
+      "russian": "Колесо ауры"
+    },
+    {
+      "english": "Obstruct",
+      "russian": "Препятствие"
+    },
+    {
+      "english": "Meteor Beam",
+      "russian": "Метеоритный луч"
+    },
+    {
+      "english": "Grassy Glide",
+      "russian": "Травяное скольжение"
+    },
+    {
+      "english": "Poltergeist",
+      "russian": "Полтергейст"
+    },
+    {
+      "english": "Triple Axel",
+      "russian": "Тройной аксель"
+    },
+    {
+      "english": "Wicked Blow",
+      "russian": "Злобный удар"
+    },
+    {
+      "english": "Fiery Wrath",
+      "russian": "Огненный гнев"
+    },
+    {
+      "english": "Eerie Spell",
+      "russian": "Жуткое заклинание"
+    },
+    {
+      "english": "Thunder Cage",
+      "russian": "Громовая клетка"
+    }
+  ],
+  "ability_names": [
+    {
+      "english": "Battle Armor",
+      "russian": "Боевая броня"
+    },
+    {
+      "english": "Sturdy",
+      "russian": "Выносливость"
+    },
+    {
+      "english": "Limber",
+      "russian": "Гибкость"
+    },
+    {
+      "english": "Sand Veil",
+      "russian": "Песчаная вуаль"
+    },
+    {
+      "english": "Static",
+      "russian": "Статическое электричество"
+    },
+    {
+      "english": "Oblivious",
+      "russian": "Забывчивость"
+    },
+    {
+      "english": "Shield Dust",
+      "russian": "Пылевой щит"
+    },
+    {
+      "english": "Own Tempo",
+      "russian": "Своими темпами"
+    },
+    {
+      "english": "Levitate",
+      "russian": "Левитация"
+    },
+    {
+      "english": "Effect Spore",
+      "russian": "Эффект споры"
+    },
+    {
+      "english": "Natural Cure",
+      "russian": "Самолечение"
+    },
+    {
+      "english": "Lightning Rod",
+      "russian": "Громоотвод"
+    },
+    {
+      "english": "Illuminate",
+      "russian": "Освещение"
+    },
+    {
+      "english": "Inner Focus",
+      "russian": "Концентрация"
+    },
+    {
+      "english": "Magnet Pull",
+      "russian": "Магнетизм"
+    },
+    {
+      "english": "Soundproof",
+      "russian": "Звукоизоляция"
+    },
+    {
+      "english": "Thick Fat",
+      "russian": "Толстый жир"
+    },
+    {
+      "english": "Flame Body",
+      "russian": "Огненное тело"
+    },
+    {
+      "english": "Run Away",
+      "russian": "Бегство"
+    },
+    {
+      "english": "Keen Eye",
+      "russian": "Острое зрение"
+    },
+    {
+      "english": "Hyper Cutter",
+      "russian": "Гиперрезак"
+    },
+    {
+      "english": "Pickup",
+      "russian": "Пополнение"
+    },
+    {
+      "english": "Hustle",
+      "russian": "Кутерьма"
+    },
+    {
+      "english": "Guts",
+      "russian": "Смелость"
+    },
+    {
+      "english": "Overgrow",
+      "russian": "Зарастание"
+    },
+    {
+      "english": "Blaze",
+      "russian": "Яркий огонь"
+    },
+    {
+      "english": "Torrent",
+      "russian": "Стремительный поток"
+    },
+    {
+      "english": "Swarm",
+      "russian": "Рой"
+    },
+    {
+      "english": "Transistor",
+      "russian": "Транзистор"
+    },
+    {
+      "english": "Shell Armor",
+      "russian": "Панцирь"
+    },
+    {
+      "english": "Hunger Switch",
+      "russian": "Голодное переключение"
+    },
+    {
+      "english": "Skill Link",
+      "russian": "Навык связки"
+    },
+    {
+      "english": "Technician",
+      "russian": "Техничность"
+    },
+    {
+      "english": "Reckless",
+      "russian": "Безрассудство"
+    },
+    {
+      "english": "Iron Fist",
+      "russian": "Железный кулак"
+    },
+    {
+      "english": "Unseen Fist",
+      "russian": "Невиданный кулак"
+    },
+    {
+      "english": "Snow Cloak",
+      "russian": "Снежный плащ"
+    },
+    {
+      "english": "Sap Sipper",
+      "russian": "Вегетарианец"
+    },
+    {
+      "english": "Bulletproof",
+      "russian": "Бронежилет"
+    },
+    {
+      "english": "Cursed Body",
+      "russian": "Проклятое тело"
+    },
+    {
+      "english": "Sand Rush",
+      "russian": "Песчаная гонка"
+    },
+    {
+      "english": "Tough Claws",
+      "russian": "Крепкие когти"
+    },
+    {
+      "english": "Strong Jaw",
+      "russian": "Крепкая челюсть"
+    },
+    {
+      "english": "Aura Break",
+      "russian": "Инверсия ауры"
+    },
+    {
+      "english": "Unaware",
+      "russian": "Безразличие"
+    },
+    {
+      "english": "Fur Coat",
+      "russian": "Меховое пальто"
+    },
+    {
+      "english": "Battle Bond",
+      "russian": "Узы сражения"
+    },
+    {
+      "english": "Beast Boost",
+      "russian": "Ультраимпульс"
+    },
+    {
+      "english": "Corrosion",
+      "russian": "Коррозия"
+    },
+    {
+      "english": "Disguise",
+      "russian": "Маскировка"
+    },
+    {
+      "english": "Emergency Exit",
+      "russian": "Запасной выход"
+    },
+    {
+      "english": "Fluffy",
+      "russian": "Пушок"
+    },
+    {
+      "english": "Power Construct",
+      "russian": "Концепт силы"
+    },
+    {
+      "english": "Prism Armor",
+      "russian": "Призматическая броня"
+    },
+    {
+      "english": "RKS System",
+      "russian": "Система rks"
+    },
+    {
+      "english": "Schooling",
+      "russian": "Косяк"
+    },
+    {
+      "english": "Shadow Shield",
+      "russian": "Теневой щит"
+    },
+    {
+      "english": "Shields Down",
+      "russian": "Опущенные щиты"
+    },
+    {
+      "english": "Soul-Heart",
+      "russian": "Душевное сердце"
+    },
+    {
+      "english": "Stamina",
+      "russian": "Выдержка"
+    },
+    {
+      "english": "Steelworker",
+      "russian": "Сталевар"
+    },
+    {
+      "english": "Full Metal Body",
+      "russian": "Металлическое тело"
+    },
+    {
+      "english": "Triage",
+      "russian": "Триаж"
+    },
+    {
+      "english": "Water Bubble",
+      "russian": "Водяной пузырь"
+    },
+    {
+      "english": "Electric Surge",
+      "russian": "Электровсплеск"
+    },
+    {
+      "english": "Grassy Surge",
+      "russian": "Травяная волна"
+    },
+    {
+      "english": "Misty Surge",
+      "russian": "Туманная волна"
+    },
+    {
+      "english": "Psychic Surge",
+      "russian": "Психоволна"
+    },
+    {
+      "english": "Surge Surfer",
+      "russian": "Выброс тока"
+    },
+    {
+      "english": "Frisk",
+      "russian": "Обыск"
+    },
+    {
+      "english": "Merciless",
+      "russian": "Беспощадность"
+    },
+    {
+      "english": "Flower Veil",
+      "russian": "Цветочная вуаль"
+    },
+    {
+      "english": "Leaf Guard",
+      "russian": "Листовой щит"
+    },
+    {
+      "english": "Klutz",
+      "russian": "Неуклюжесть"
+    },
+    {
+      "english": "Berserk",
+      "russian": "Безумие"
+    },
+    {
+      "english": "Quick Draw",
+      "russian": "Быстрая реакция"
+    },
+    {
+      "english": "Innards Out",
+      "russian": "Внутренности наружу"
+    },
+    {
+      "english": "Dazzling",
+      "russian": "Ослепление"
+    },
+    {
+      "english": "Gluttony",
+      "russian": "Обжорство"
+    },
+    {
+      "english": "Honey Gather",
+      "russian": "Сбор мёда"
+    },
+    {
+      "english": "Telepathy",
+      "russian": "Телепатия"
+    },
+    {
+      "english": "Comatose",
+      "russian": "Дремота"
+    },
+    {
+      "english": "Dancer",
+      "russian": "Танцор"
+    },
+    {
+      "english": "Battery",
+      "russian": "Батарея"
+    },
+    {
+      "english": "Receiver",
+      "russian": "Приёмник"
+    },
+    {
+      "english": "Neuroforce",
+      "russian": "Нейросила"
+    },
+    {
+      "english": "Ball Fetch",
+      "russian": "Игра в мяч"
+    },
+    {
+      "english": "Cotton Down",
+      "russian": "Комок хлопка"
+    },
+    {
+      "english": "Mirror Armor",
+      "russian": "Зеркальная броня"
+    },
+    {
+      "english": "Gulp Missile",
+      "russian": "Прожорливая ракета"
+    },
+    {
+      "english": "Steam Engine",
+      "russian": "Паровая машина"
+    },
+    {
+      "english": "Pastel Veil",
+      "russian": "Пастельная вуаль"
+    },
+    {
+      "english": "Vital Spirit",
+      "russian": "Душевный подъём"
+    },
+    {
+      "english": "Iron Barbs",
+      "russian": "Желзные шипы"
+    },
+    {
+      "english": "Tangling Hair",
+      "russian": "Спутавшиеся волосы"
+    },
+    {
+      "english": "Wimp Out",
+      "russian": "Трусишка"
+    },
+    {
+      "english": "Queenly Majesty",
+      "russian": "Её величество"
+    }
+  ],
+  "item_names": [
+    {
+      "english": "Master Ball",
+      "russian": "Мастер-болл"
+    },
+    {
+      "english": "Ultra Ball",
+      "russian": "Ультра-болл"
+    },
+    {
+      "english": "Safari Ball",
+      "russian": "Сафари-болл"
+    },
+    {
+      "english": "Dive Ball",
+      "russian": "Дайв-болл"
+    },
+    {
+      "english": "Nest Ball",
+      "russian": "Гнездо-болл"
+    },
+    {
+      "english": "Repeat Ball",
+      "russian": "Повтор-болл"
+    },
+    {
+      "english": "Timer Ball",
+      "russian": "Хроно-болл"
+    },
+    {
+      "english": "Luxury Ball",
+      "russian": "Шик-болл"
+    },
+    {
+      "english": "Potion",
+      "russian": "Эликсир"
+    },
+    {
+      "english": "Antidote",
+      "russian": "Противоядие"
+    },
+    {
+      "english": "Max Potion",
+      "russian": "Эликсир макс"
+    },
+    {
+      "english": "Hyper Potion",
+      "russian": "Гиперэликсир"
+    },
+    {
+      "english": "Super Potion",
+      "russian": "Суперэликсир"
+    },
+    {
+      "english": "Full Heal",
+      "russian": "Полное исцеление"
+    },
+    {
+      "english": "Revive",
+      "russian": "Оживление"
+    },
+    {
+      "english": "Max Revive",
+      "russian": "Оживление макс"
+    },
+    {
+      "english": "Fresh Water",
+      "russian": "Питьевая вода"
+    },
+    {
+      "english": "Sacred Ash",
+      "russian": "Священный пепел"
+    },
+    {
+      "english": "Green Shard",
+      "russian": "Зелёный стекляшка"
+    },
+    {
+      "english": "Cherish Ball",
+      "russian": "Драго-болл"
+    },
+    {
+      "english": "Quick Ball",
+      "russian": "Быстрый шар"
+    },
+    {
+      "english": "Rare Candy",
+      "russian": "Редкая конфета"
+    },
+    {
+      "english": "X Attack",
+      "russian": "Атака x"
+    },
+    {
+      "english": "X Defense",
+      "russian": "Защита x"
+    },
+    {
+      "english": "Escape Rope",
+      "russian": "Спасательный канат"
+    },
+    {
+      "english": "Repel",
+      "russian": "Репеллент"
+    },
+    {
+      "english": "Sun Stone",
+      "russian": "Солнечный камень"
+    },
+    {
+      "english": "Star Piece",
+      "russian": "Осколок звезды"
+    },
+    {
+      "english": "Choice Band",
+      "russian": "Избранная лента"
+    },
+    {
+      "english": "Choice Specs",
+      "russian": "Очки выбора"
+    },
+    {
+      "english": "Exp. Share",
+      "russian": "Общая доля"
+    },
+    {
+      "english": "Everstone",
+      "russian": "Вечный камень"
+    },
+    {
+      "english": "Focus Band",
+      "russian": "Защитная бандана"
+    },
+    {
+      "english": "Lucky Egg",
+      "russian": "Удачливое яйцо"
+    },
+    {
+      "english": "Scope Lens",
+      "russian": "Телескопическая линза"
+    },
+    {
+      "english": "Metal Coat",
+      "russian": "Металлический покров"
+    },
+    {
+      "english": "Leftovers",
+      "russian": "Остатки"
+    },
+    {
+      "english": "Dragon Scale",
+      "russian": "Чешуя дракона"
+    },
+    {
+      "english": "Poison Barb",
+      "russian": "Отравленная стрела"
+    },
+    {
+      "english": "Rocky Helmet",
+      "russian": "Крепкий шлем"
+    },
+    {
+      "english": "Super Rod",
+      "russian": "Супер-удочка"
+    },
+    {
+      "english": "Dynamax Band",
+      "russian": "Динамакс-браслет"
+    },
+    {
+      "english": "Red Orb",
+      "russian": "Красный шар"
+    },
+    {
+      "english": "Blue Orb",
+      "russian": "Синий шар"
+    },
+    {
+      "english": "Meteorite",
+      "russian": "Метеорит"
+    },
+    {
+      "english": "Root Fossil",
+      "russian": "Ископаемый корень"
+    },
+    {
+      "english": "Old Amber",
+      "russian": "Старый янтарь"
+    },
+    {
+      "english": "Town Map",
+      "russian": "Карта города"
+    },
+    {
+      "english": "Assault Vest",
+      "russian": "Штурмовой жилет"
+    },
+    {
+      "english": "Big Malasada",
+      "russian": "Большая маласада"
+    },
+    {
+      "english": "Cover Fossil",
+      "russian": "Ископаемый панцирь"
+    },
+    {
+      "english": "Plume Fossil",
+      "russian": "Ископаемый перо"
+    },
+    {
+      "english": "Jaw Fossil",
+      "russian": "Ископаемая челюсть"
+    },
+    {
+      "english": "Sail Fossil",
+      "russian": "Ископаемый плавник"
+    },
+    {
+      "english": "Mega Bracelet",
+      "russian": "Мегабраслет"
+    },
+    {
+      "english": "DNA Splicers",
+      "russian": "Клин днк"
+    },
+    {
+      "english": "Float Stone",
+      "russian": "Камень лёгкости"
+    },
+    {
+      "english": "Focus Sash",
+      "russian": "Пояс фокусирования"
+    },
+    {
+      "english": "Muscle Band",
+      "russian": "Мускульная повязка"
+    },
+    {
+      "english": "Red Card",
+      "russian": "Красная карта"
+    },
+    {
+      "english": "Wise Glasses",
+      "russian": "Очки мудрости"
+    },
+    {
+      "english": "Bottle Cap",
+      "russian": "Серебряная крышка от бутылки"
+    },
+    {
+      "english": "Gold Bottle Cap",
+      "russian": "Золотая крышка от бутылки"
+    },
+    {
+      "english": "Red Nectar",
+      "russian": "Красный нектар"
+    },
+    {
+      "english": "Pink Nectar",
+      "russian": "Розового нектара"
+    },
+    {
+      "english": "Level Ball",
+      "russian": "Уровневый болл"
+    },
+    {
+      "english": "Heavy Ball",
+      "russian": "Тяжёлый болл"
+    },
+    {
+      "english": "Burn Drive",
+      "russian": "Обжигающий привод"
+    },
+    {
+      "english": "Douse Drive",
+      "russian": "Погашающий привод"
+    },
+    {
+      "english": "Shock Drive",
+      "russian": "Шоковый привод"
+    },
+    {
+      "english": "Chill Drive",
+      "russian": "Охлаждающий привод"
+    },
+    {
+      "english": "Rockium Z",
+      "russian": "Камниум z"
+    },
+    {
+      "english": "Grassium Z",
+      "russian": "Ботаниум z"
+    },
+    {
+      "english": "Electrium Z",
+      "russian": "Электриум z"
+    },
+    {
+      "english": "Fairium Z",
+      "russian": "Феиум z"
+    },
+    {
+      "english": "Kommonium Z",
+      "russian": "Коммониум z"
+    },
+    {
+      "english": "Lunalium Z",
+      "russian": "Луналиум z"
+    },
+    {
+      "english": "Lycanium Z",
+      "russian": "Лайканиум z"
+    },
+    {
+      "english": "Marshadium Z",
+      "russian": "Маршадиум z"
+    },
+    {
+      "english": "Mewnium Z",
+      "russian": "Мьюниум z"
+    },
+    {
+      "english": "Mimikium Z",
+      "russian": "Мимикиум z"
+    },
+    {
+      "english": "Snorlium Z",
+      "russian": "Снорлиум z"
+    },
+    {
+      "english": "Solganium Z",
+      "russian": "Солганиум z"
+    },
+    {
+      "english": "Eject Pack",
+      "russian": "Реактивный ранец"
+    },
+    {
+      "english": "Room Service",
+      "russian": "Обслуживание номеров"
+    },
+    {
+      "english": "Rusted Sword",
+      "russian": "Ржавый меч"
+    },
+    {
+      "english": "Sweet Apple",
+      "russian": "Сладкое яблоко"
+    },
+    {
+      "english": "Tart Apple",
+      "russian": "Кислое яблоко"
+    }
+  ],
+  "count": 489,
+  "missing": 1397
+}

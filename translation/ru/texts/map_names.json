@@ -1,0 +1,438 @@
+{
+  "tbl_map_names_00001_3EED08": {
+    "en": "Bellin Town",
+    "ru": "город Беллин"
+  },
+  "tbl_map_names_00003_3EED22": {
+    "en": "Crater Town",
+    "ru": "город Крейтер"
+  },
+  "tbl_map_names_00008_3EED67": {
+    "en": "Tarmigan Town",
+    "ru": "город Тармиган"
+  },
+  "tbl_map_names_00009_3EED77": {
+    "en": "INDIGO PLATEAU",
+    "ru": "Плато Индиго"
+  },
+  "tbl_map_names_00011_3EED93": {
+    "en": "Route 4",
+    "ru": "Маршрут 4"
+  },
+  "tbl_map_names_00012_3EED9B": {
+    "en": "Route 10",
+    "ru": "Маршрут 10"
+  },
+  "tbl_map_names_00013_3EEDA4": {
+    "en": "Route 1",
+    "ru": "Маршрут 1"
+  },
+  "tbl_map_names_00014_3EEDAC": {
+    "en": "Route 2",
+    "ru": "Маршрут 2"
+  },
+  "tbl_map_names_00015_3EEDB4": {
+    "en": "Route 3",
+    "ru": "Маршрут 3"
+  },
+  "tbl_map_names_00017_3EEDC4": {
+    "en": "Route 5",
+    "ru": "Маршрут 5"
+  },
+  "tbl_map_names_00018_3EEDCC": {
+    "en": "Route 6",
+    "ru": "Маршрут 6"
+  },
+  "tbl_map_names_00019_3EEDD4": {
+    "en": "Route 7",
+    "ru": "Маршрут 7"
+  },
+  "tbl_map_names_00020_3EEDDC": {
+    "en": "Route 8",
+    "ru": "Маршрут 8"
+  },
+  "tbl_map_names_00021_3EEDE4": {
+    "en": "Route 9",
+    "ru": "Маршрут 9"
+  },
+  "tbl_map_names_00022_3EEDEC": {
+    "en": "ROUTE 10",
+    "ru": "МАРШРУТ 10"
+  },
+  "tbl_map_names_00023_3EEDF5": {
+    "en": "Route 11",
+    "ru": "Маршрут 11"
+  },
+  "tbl_map_names_00024_3EEDFE": {
+    "en": "Route 12",
+    "ru": "Маршрут 12"
+  },
+  "tbl_map_names_00025_3EEE07": {
+    "en": "Route 13",
+    "ru": "Маршрут 13"
+  },
+  "tbl_map_names_00026_3EEE10": {
+    "en": "Route 14",
+    "ru": "Маршрут 14"
+  },
+  "tbl_map_names_00027_3EEE19": {
+    "en": "Route 15",
+    "ru": "Маршрут 15"
+  },
+  "tbl_map_names_00028_3EEE22": {
+    "en": "Route 16",
+    "ru": "Маршрут 16"
+  },
+  "tbl_map_names_00029_3EEE2B": {
+    "en": "Route 17",
+    "ru": "Маршрут 17"
+  },
+  "tbl_map_names_00030_3EEE34": {
+    "en": "Route 18",
+    "ru": "Маршрут 18"
+  },
+  "tbl_map_names_00038_3EEE7C": {
+    "en": "Grim Woods",
+    "ru": "Мрачный Лес"
+  },
+  "tbl_map_names_00041_3EEE9F": {
+    "en": "Underground Pass",
+    "ru": "Подземный Переход"
+  },
+  "tbl_map_names_00043_3EEEC1": {
+    "en": "Valley Cave",
+    "ru": "Пещера Долины"
+  },
+  "tbl_map_names_00044_3EEED0": {
+    "en": "Victory Road",
+    "ru": "Дорога Победы"
+  },
+  "tbl_map_names_00049_3EEF12": {
+    "en": "Pokémon League",
+    "ru": "Лига покемонов"
+  },
+  "tbl_map_names_00051_3EEF2D": {
+    "en": "Rift Cave",
+    "ru": "Пещера Разлома"
+  },
+  "tbl_map_names_00052_3EEF3D": {
+    "en": "Vivill Woods",
+    "ru": "Лес Вивилл"
+  },
+  "tbl_map_names_00053_3EEF4B": {
+    "en": "Icicle Cave",
+    "ru": "Ледяная Пещера"
+  },
+  "tbl_map_names_00059_3EEF94": {
+    "en": "Cube Corp.",
+    "ru": "Корпорация Куб"
+  },
+  "tbl_map_names_00060_3EEFA0": {
+    "en": "SEVEN ISLAND",
+    "ru": "СЕДЬМОЙ ОСТРОВ"
+  },
+  "tbl_map_names_00061_3EEFAD": {
+    "en": "SIX ISLAND",
+    "ru": "ШЕСТОЙ ОСТРОВ"
+  },
+  "tbl_map_names_00066_3EEFEA": {
+    "en": "Cave of Being",
+    "ru": "Пещера Бытия"
+  },
+  "tbl_map_names_00078_3EF094": {
+    "en": "RUIN VALLEY",
+    "ru": "ДОЛИНА РУИН"
+  },
+  "tbl_map_names_00080_3EF0AE": {
+    "en": "CANYON ENTRANCE",
+    "ru": "ВХОД В КАНЬОН"
+  },
+  "tbl_map_names_00081_3EF0BE": {
+    "en": "SEVAULT CANYON",
+    "ru": "Каньон Севаулт"
+  },
+  "tbl_map_names_00082_3EF0CD": {
+    "en": "TANOBY RUINS",
+    "ru": "РУИНЫ ТАНОБИ"
+  },
+  "tbl_map_names_00083_3EF0DA": {
+    "en": "SEVII ISLE 22",
+    "ru": "Остров Севии 22"
+  },
+  "tbl_map_names_00084_3EF0E8": {
+    "en": "SEVII ISLE 23",
+    "ru": "Остров Севии 23"
+  },
+  "tbl_map_names_00085_3EF0F6": {
+    "en": "SEVII ISLE 24",
+    "ru": "Остров Севии 24"
+  },
+  "tbl_map_names_00086_3EF104": {
+    "en": "NAVEL ROCK",
+    "ru": "ПУПОВАЯ СКАЛА"
+  },
+  "tbl_map_names_00088_3EF119": {
+    "en": "BERRY FOREST",
+    "ru": "ЯГОДНЫЙ ЛЕС"
+  },
+  "tbl_map_names_00090_3EF133": {
+    "en": "Battle Mine",
+    "ru": "Боевая шахта"
+  },
+  "tbl_map_names_00091_3EF144": {
+    "en": "Battle Tower",
+    "ru": "Боевая башня"
+  },
+  "tbl_map_names_00096_3EF183": {
+    "en": "Autl Woods",
+    "ru": "Лес Аутл"
+  },
+  "tbl_map_names_00097_3EF193": {
+    "en": "Cliff Cave",
+    "ru": "Пещера Утёса"
+  },
+  "tbl_map_names_00099_3EF1AE": {
+    "en": "Battleground",
+    "ru": "Поле Боя"
+  },
+  "tbl_map_names_00102_3EF1D9": {
+    "en": "S.S. Marine",
+    "ru": "Теплоход \\qoМарин\\qc"
+  },
+  "tbl_map_names_00103_3EF1E8": {
+    "en": "Ferrothorn Turf",
+    "ru": "Земли Ферроторна"
+  },
+  "tbl_map_names_00105_3EF207": {
+    "en": "Desert Ruins",
+    "ru": "Руины Пустыни"
+  },
+  "tbl_map_names_00106_3EF214": {
+    "en": "Frozen Tomb",
+    "ru": "Ледяная гробница"
+  },
+  "tbl_map_names_00108_3EF22E": {
+    "en": "Dehara Dept.",
+    "ru": "Универмаг Дехары"
+  },
+  "tbl_map_names_00002_71CA60": {
+    "en": "Dresco Town",
+    "ru": "город Дреско"
+  },
+  "tbl_map_names_00005_71CA70": {
+    "en": "Tehl Town",
+    "ru": "город Тел"
+  },
+  "tbl_map_names_00004_71FC80": {
+    "en": "Blizzard City",
+    "ru": "город Близзард"
+  },
+  "tbl_map_names_00006_720E74": {
+    "en": "Fallshore City",
+    "ru": "город Фоллшор"
+  },
+  "tbl_map_names_00042_720E88": {
+    "en": "Frost Mountain",
+    "ru": "Морозная Гора"
+  },
+  "tbl_map_names_00000_720F5C": {
+    "en": "Frozen Heights",
+    "ru": "Застывшие Высоты"
+  },
+  "tbl_map_names_00062_720F88": {
+    "en": "KINDLE ROAD",
+    "ru": "ДОРОГА КИНДЛ"
+  },
+  "tbl_map_names_00068_721134": {
+    "en": "Lost Tunnel",
+    "ru": "Забытый тоннель"
+  },
+  "tbl_map_names_00069_721304": {
+    "en": "Icy Hole",
+    "ru": "Ледяная Дыра"
+  },
+  "tbl_map_names_00100_721428": {
+    "en": "MONEAN CHAMBER",
+    "ru": "Зал Монеана"
+  },
+  "tbl_map_names_00046_721438": {
+    "en": "KBT Expressway",
+    "ru": "Шоссе КБТ"
+  },
+  "tbl_map_names_00070_721464": {
+    "en": "Crystal Peak",
+    "ru": "Кристальный Пик"
+  },
+  "tbl_map_names_00071_7214E8": {
+    "en": "Glimmer Isle",
+    "ru": "Мерцающий Остров"
+  },
+  "tbl_map_names_00073_72167C": {
+    "en": "FIVE ISLE MEADOW",
+    "ru": "ЛУГ 5-ГО ОСТРОВА"
+  },
+  "tbl_map_names_00054_721690": {
+    "en": "Auburn Waterway",
+    "ru": "Рыжий Водный Путь"
+  },
+  "tbl_map_names_00072_7216AC": {
+    "en": "Game Corner",
+    "ru": "Игровой уголок"
+  },
+  "tbl_map_names_00074_72182C": {
+    "en": "MEMORIAL PILLAR",
+    "ru": "МЕМОРИАЛ"
+  },
+  "tbl_map_names_00035_7218F0": {
+    "en": "Great Desert",
+    "ru": "Великая Пустыня"
+  },
+  "tbl_map_names_00007_721968": {
+    "en": "Epidimy Town",
+    "ru": "город Эпидими"
+  },
+  "tbl_map_names_00065_B50010": {
+    "en": "Frozen Forest",
+    "ru": "Замороженный Лес"
+  },
+  "tbl_map_names_00093_B50020": {
+    "en": "Cootes Bog",
+    "ru": "Болото Кутс"
+  },
+  "tbl_map_names_00101_B50094": {
+    "en": "Underwater",
+    "ru": "Под водой"
+  },
+  "tbl_map_names_00034_B500A0": {
+    "en": "Gurun Town",
+    "ru": "город Гурун"
+  },
+  "tbl_map_names_00031_B500F0": {
+    "en": "Seaport City",
+    "ru": "город Сипорт"
+  },
+  "tbl_map_names_00033_B50100": {
+    "en": "Vivill Town",
+    "ru": "город Вивилл"
+  },
+  "tbl_map_names_00037_B5016C": {
+    "en": "Cube Space",
+    "ru": "Пространство Куба"
+  },
+  "tbl_map_names_00045_B5018C": {
+    "en": "Shadow Base",
+    "ru": "База Теней"
+  },
+  "tbl_map_names_00055_B50214": {
+    "en": "Antisis Sewers",
+    "ru": "Стоки Антисиса"
+  },
+  "tbl_map_names_00057_B50228": {
+    "en": "Magnolia Town",
+    "ru": "город Магнолия"
+  },
+  "tbl_map_names_00092_B50244": {
+    "en": "Battle Circus",
+    "ru": "Боевой цирк"
+  },
+  "tbl_map_names_00050_B5026C": {
+    "en": "Thundercap Mt.",
+    "ru": "Гора Тандеркап"
+  },
+  "tbl_map_names_00032_B50330": {
+    "en": "Antisis City",
+    "ru": "город Антисис"
+  },
+  "tbl_map_names_00036_B50350": {
+    "en": "Vivill Warehouse",
+    "ru": "Склад Вивилл"
+  },
+  "tbl_map_names_00063_B503A0": {
+    "en": "Distortion World",
+    "ru": "Искажённый мир"
+  },
+  "tbl_map_names_00039_B503CC": {
+    "en": "Cinder Volcano",
+    "ru": "Пепельный Вулкан"
+  },
+  "tbl_map_names_00087_B5041C": {
+    "en": "MT. EMBER",
+    "ru": "ГОРА ЭМБЕР"
+  },
+  "tbl_map_names_00077_B504C4": {
+    "en": "Old Map",
+    "ru": "Старая карта"
+  },
+  "tbl_map_names_00047_B504D0": {
+    "en": "Tarmigan Mansion",
+    "ru": "Особняк Тармиган"
+  },
+  "tbl_map_names_00010_B514E4": {
+    "en": "Dehara City",
+    "ru": "город Дехара"
+  },
+  "tbl_map_names_00104_B51BF0": {
+    "en": "Tomb of Borrius",
+    "ru": "Гробница Борриуса"
+  },
+  "tbl_map_names_00098_B51EAC": {
+    "en": "Antisis Port",
+    "ru": "Порт Антисиса"
+  },
+  "tbl_map_names_00067_B52274": {
+    "en": "Pokémon Day Care",
+    "ru": "Дом покемонов"
+  },
+  "tbl_map_names_00056_B522A4": {
+    "en": "Polder Town",
+    "ru": "город Полдер"
+  },
+  "tbl_map_names_00076_B522D4": {
+    "en": "Safari Zone",
+    "ru": "Сафари-зона"
+  },
+  "tbl_map_names_00089_B52510": {
+    "en": "ICEFALL CAVE",
+    "ru": "ПЕЩЕРА ЛЕДОПАДА"
+  },
+  "tbl_map_names_00040_B531A0": {
+    "en": "Hidden Grotto",
+    "ru": "Скрытый Грот"
+  },
+  "tbl_map_names_00064_B531D8": {
+    "en": "Newmoon Island",
+    "ru": "Остров Новолуния"
+  },
+  "tbl_map_names_00107_B53448": {
+    "en": "Island Cave",
+    "ru": "Островная пещера"
+  },
+  "tbl_map_names_00048_B53514": {
+    "en": "Flower Paradise",
+    "ru": "Цветочный Рай"
+  },
+  "tbl_map_names_00095_B53528": {
+    "en": "Redwood Forest",
+    "ru": "Лес Редвуд"
+  },
+  "tbl_map_names_00075_B535C8": {
+    "en": "Fullmoon Island",
+    "ru": "Остров Полнолуния"
+  },
+  "tbl_map_names_00079_B535E4": {
+    "en": "Battle Frontier",
+    "ru": "Боевой Фронтир"
+  },
+  "tbl_map_names_00058_B537AC": {
+    "en": "Redwood Village",
+    "ru": "деревня Редвуд"
+  },
+  "tbl_map_names_00094_B53814": {
+    "en": "Magnolia Fields",
+    "ru": "Поля Магнолии"
+  },
+  "tbl_map_names_00016_B6FB10": {
+    "en": "Ruins of Void",
+    "ru": "Руины Пустоты"
+  }
+}

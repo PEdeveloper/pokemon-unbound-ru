@@ -1,0 +1,262 @@
+{
+  "tbl_menu_battle_00000_3FE725": {
+    "en": "\\CC0505\\CC040D0E0FFight\\CC1338Bag\nPokémon\\CC1338Run",
+    "ru": "\\CC0505\\CC040D0E0FБой\\CC1338Сумка\nПокемон\\CC1338Побег"
+  },
+  "tbl_menu_battle_00001_3FE747": {
+    "en": "\\CC0505\\CC040D0E0FBall\\CC1338Bait\nRock\\CC1338Run",
+    "ru": "\\CC0505\\CC040D0E0FПокебол\\CC1338Корм\nКамень\\CC1338Побег"
+  },
+  "tbl_menu_battle_00002_3FE791": {
+    "en": "\\CC0505\\CC040D0E0FYes\nNo",
+    "ru": "\\CC0505\\CC040D0E0FДа\nНет"
+  },
+  "tbl_menu_battle_00000_41697E": {
+    "en": "Shift",
+    "ru": "Замена"
+  },
+  "tbl_menu_battle_00001_416984": {
+    "en": "Send Out",
+    "ru": "Выпустить"
+  },
+  "tbl_menu_battle_00002_4169A3": {
+    "en": "Enter",
+    "ru": "Войти"
+  },
+  "tbl_menu_battle_00003_4169A9": {
+    "en": "No Entry",
+    "ru": "Вход запрещён"
+  },
+  "tbl_menu_battle_00004_4169C2": {
+    "en": "HP",
+    "ru": "ОЗ"
+  },
+  "tbl_menu_battle_00005_4169C5": {
+    "en": "Sp. Atk",
+    "ru": "Сп. Атк"
+  },
+  "tbl_menu_battle_00006_4169CD": {
+    "en": "Sp. Def",
+    "ru": "Сп. Защ"
+  },
+  "tbl_menu_battle_00007_4169D5": {
+    "en": "OK",
+    "ru": "ОК"
+  },
+  "tbl_menu_battle_00003_A4C7B7": {
+    "en": "\\CC0505\\CC040D0E0FFight\\CC1338Cube\nPokémon\\CC1338Run",
+    "ru": "\\CC0505\\CC040D0E0FБой\\CC1338Куб\nПокемон\\CC1338Побег"
+  },
+  "tbl_menu_battle_00004_A4C7DA": {
+    "en": "\\CC0505\\CC040D0E0FFight\\CC1338\\CC040F0E0BCube\n\\CC040D0E0FPokémon\\CC1338Run",
+    "ru": "\\CC0505\\CC040D0E0FБой\\CC1338\\CC040F0E0BКуб\n\\CC040D0E0FПокемон\\CC1338Побег"
+  },
+  "tbl_menu_battle_00005_A4C807": {
+    "en": "\\CC0505\\CC040D0E0FFight\\CC1338Cube\nPokémon\\CC1338Back",
+    "ru": "\\CC0505\\CC040D0E0FБой\\CC1338Куб\nПокемон\\CC1338Назад"
+  },
+  "tbl_menu_battle_00006_A4C82B": {
+    "en": "\\CC0505\\CC040D0E0FFight\\CC1338\\CC040F0E0BCube\n\\CC040D0E0FPokémon\\CC1338Back",
+    "ru": "\\CC0505\\CC040D0E0FБой\\CC1338\\CC040F0E0BКуб\n\\CC040D0E0FПокемон\\CC1338Назад"
+  },
+  "tbl_menu_battle_00000_1F94185": {
+    "en": "Random Double Battle",
+    "ru": "Случайный парный бой"
+  },
+  "tbl_menu_battle_00001_1F9419A": {
+    "en": "Random Multi Battle",
+    "ru": "Случайный множественный бой"
+  },
+  "tbl_menu_battle_00002_1F941AE": {
+    "en": "Party",
+    "ru": "Команда"
+  },
+  "tbl_menu_battle_00003_1F941B4": {
+    "en": "Team ",
+    "ru": "Ком. "
+  },
+  "tbl_menu_battle_00004_1F941BC": {
+    "en": "General Info",
+    "ru": "Общая информация"
+  },
+  "tbl_menu_battle_00005_1F941C9": {
+    "en": "Battle Settings",
+    "ru": "Настройки боя"
+  },
+  "tbl_menu_battle_00006_1F941D9": {
+    "en": "Preset Teams",
+    "ru": "Готовые команды"
+  },
+  "tbl_menu_battle_00007_1F941E6": {
+    "en": "Battle Tiers",
+    "ru": "Уровни боя"
+  },
+  "tbl_menu_battle_00008_1F941F3": {
+    "en": "Battle Tier",
+    "ru": "Уровень боя"
+  },
+  "tbl_menu_battle_00009_1F941FF": {
+    "en": "Pokemon Level",
+    "ru": "Уровень покемона"
+  },
+  "tbl_menu_battle_00010_1F9420D": {
+    "en": "Party Sizes",
+    "ru": "Размеры команды"
+  },
+  "tbl_menu_battle_00011_1F94219": {
+    "en": "Party Size",
+    "ru": "Размер команды"
+  },
+  "tbl_menu_battle_00012_1F94224": {
+    "en": "Inverse Battle",
+    "ru": "Инверсный бой"
+  },
+  "tbl_menu_battle_00013_1F94233": {
+    "en": "Battle Music",
+    "ru": "Музыка боя"
+  },
+  "tbl_menu_battle_00014_1F94240": {
+    "en": "Battle Background",
+    "ru": "Фон боя"
+  },
+  "tbl_menu_battle_00015_1F94252": {
+    "en": "Standard",
+    "ru": "Стандартный"
+  },
+  "tbl_menu_battle_00016_1F9425B": {
+    "en": "No Restrictions",
+    "ru": "Без ограничений"
+  },
+  "tbl_menu_battle_00017_1F9426B": {
+    "en": "Smogon OU",
+    "ru": "Смогон ОУ"
+  },
+  "tbl_menu_battle_00018_1F94275": {
+    "en": "Smogon Ubers",
+    "ru": "Смогон \\qoУбер\\qc"
+  },
+  "tbl_menu_battle_00019_1F94282": {
+    "en": "Smogon Little Cup",
+    "ru": "Малый кубок Смогона"
+  },
+  "tbl_menu_battle_00020_1F94294": {
+    "en": "Middle Cup / GS Cup",
+    "ru": "Средний кубок / Кубок ГС"
+  },
+  "tbl_menu_battle_00021_1F942A8": {
+    "en": "Smogon Monotype",
+    "ru": "Смогон \\qoМонотип\\qc"
+  },
+  "tbl_menu_battle_00022_1F942B8": {
+    "en": "Middle Cup",
+    "ru": "Средний кубок"
+  },
+  "tbl_menu_battle_00023_1F942C3": {
+    "en": "GS Cup",
+    "ru": "Кубок ГС"
+  },
+  "tbl_menu_battle_00024_1F942CA": {
+    "en": "Smogon Camomons",
+    "ru": "Смогон \\qoКамомонс\\qc"
+  },
+  "tbl_menu_battle_00025_1F942DA": {
+    "en": "Uber Camomons",
+    "ru": "Убер \\qoКамомонс\\qc"
+  },
+  "tbl_menu_battle_00026_1F942E8": {
+    "en": "Little Cup Camomons",
+    "ru": "Малый кубок \\qoКамомонс\\qc"
+  },
+  "tbl_menu_battle_00027_1F942FC": {
+    "en": "Middle Cup Camomons",
+    "ru": "Средний кубок \\qoКамомонс\\qc"
+  },
+  "tbl_menu_battle_00028_1F94310": {
+    "en": "Middle Cup / GS Cup Camomons",
+    "ru": "Ср. кубок / ГС Камомонс"
+  },
+  "tbl_menu_battle_00029_1F9432D": {
+    "en": "Smogon Scalemons",
+    "ru": "Смогон \\qoСкейлмонс\\qc"
+  },
+  "tbl_menu_battle_00030_1F9433E": {
+    "en": "Smogon 350 Cup",
+    "ru": "Кубок Смогона 350"
+  },
+  "tbl_menu_battle_00031_1F9434D": {
+    "en": "Smogon Averagemons",
+    "ru": "Смогон \\qoАвереджмонс\\qc"
+  },
+  "tbl_menu_battle_00032_1F94360": {
+    "en": "Smogon Benjamin Butterfree",
+    "ru": "Смогон Баттерфри"
+  },
+  "tbl_menu_battle_00033_1F9437B": {
+    "en": "Mega Brawl",
+    "ru": "Мега-потасовка"
+  },
+  "tbl_menu_battle_00034_1F94386": {
+    "en": "Dynamax Standard",
+    "ru": "Стандарт Динамакс"
+  },
+  "tbl_menu_battle_00035_1F94397": {
+    "en": "Smogon National Dex OU",
+    "ru": "Смогон НД ОУ"
+  },
+  "tbl_menu_battle_00036_1F943AE": {
+    "en": "GS Cup Camomons",
+    "ru": "Кубок ГС \\qoКамомонс\\qc"
+  },
+  "tbl_menu_battle_00037_1F943BE": {
+    "en": "View Allowed List",
+    "ru": "Список разрешённого"
+  },
+  "tbl_menu_battle_00038_1F943D0": {
+    "en": "View Ban List",
+    "ru": "Список запрещённого"
+  },
+  "tbl_menu_battle_00039_1F943DE": {
+    "en": "Level 50",
+    "ru": "Уровень 50"
+  },
+  "tbl_menu_battle_00040_1F943E7": {
+    "en": "Level 100",
+    "ru": "Уровень 100"
+  },
+  "tbl_menu_battle_00041_1F943F1": {
+    "en": "\\CC0600Singles: 3v3, Doubles: 4v4",
+    "ru": "\\CC0600 Одиночный: 3х3, Парный: 4х4"
+  },
+  "tbl_menu_battle_00042_1F9440F": {
+    "en": "\\CC06006v6",
+    "ru": "\\CC06006в6"
+  },
+  "tbl_menu_battle_00043_1F94416": {
+    "en": "ON",
+    "ru": "ВКЛ"
+  },
+  "tbl_menu_battle_00044_1F94419": {
+    "en": "OFF",
+    "ru": "ВЫКЛ"
+  },
+  "tbl_menu_battle_00045_1F9441D": {
+    "en": "No Music",
+    "ru": "Без музыки"
+  },
+  "tbl_menu_battle_00046_1F94426": {
+    "en": "Battle! Borrius Trainer",
+    "ru": "Бой! Тренер Борриуса"
+  },
+  "tbl_menu_battle_00047_1F9443E": {
+    "en": "Battle! Kanto Trainer",
+    "ru": "Бой! Тренер Канто"
+  },
+  "tbl_menu_battle_00048_1F94454": {
+    "en": "Battle! Johto Trainer",
+    "ru": "Бой! Тренер Джото"
+  },
+  "tbl_menu_battle_00049_1F9446A": {
+    "en": "Battle! Hoenn Trainer",
+    "ru": "Бой! Тренер Хоэнна"
+  }
+}

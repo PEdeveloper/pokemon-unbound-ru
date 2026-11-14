@@ -1,0 +1,86 @@
+{
+  "tbl_menu_options_00020_419C5A": {
+    "en": "Confirm",
+    "ru": "Подтвердить"
+  },
+  "tbl_menu_options_00000_419DCC": {
+    "en": "Option",
+    "ru": "Опция"
+  },
+  "tbl_menu_options_00001_419DD3": {
+    "en": "Text Speed",
+    "ru": "Скорость текста"
+  },
+  "tbl_menu_options_00002_419DDE": {
+    "en": "Battle Scene",
+    "ru": "Боевая сцена"
+  },
+  "tbl_menu_options_00003_419DEB": {
+    "en": "Battle Style",
+    "ru": "Стиль битвы"
+  },
+  "tbl_menu_options_00004_419DF8": {
+    "en": "Sound",
+    "ru": "Звук"
+  },
+  "tbl_menu_options_00005_419DFE": {
+    "en": "Button Mode",
+    "ru": "Режим кнопок"
+  },
+  "tbl_menu_options_00006_419E0A": {
+    "en": "Frame",
+    "ru": "Рамка"
+  },
+  "tbl_menu_options_00007_419E17": {
+    "en": "Slow",
+    "ru": "Медленно"
+  },
+  "tbl_menu_options_00008_419E1C": {
+    "en": "Mid",
+    "ru": "Средне"
+  },
+  "tbl_menu_options_00009_419E20": {
+    "en": "Fast",
+    "ru": "Быстро"
+  },
+  "tbl_menu_options_00010_419E25": {
+    "en": "On",
+    "ru": "Вкл."
+  },
+  "tbl_menu_options_00011_419E28": {
+    "en": "Off",
+    "ru": "Выкл."
+  },
+  "tbl_menu_options_00012_419E2C": {
+    "en": "Shift",
+    "ru": "Смена"
+  },
+  "tbl_menu_options_00013_419E32": {
+    "en": "Set",
+    "ru": "Установить"
+  },
+  "tbl_menu_options_00014_419E36": {
+    "en": "Mono",
+    "ru": "Моно"
+  },
+  "tbl_menu_options_00015_419E3B": {
+    "en": "Stereo",
+    "ru": "Стерео"
+  },
+  "tbl_menu_options_00016_419E46": {
+    "en": "Help",
+    "ru": "Помощь"
+  },
+  "tbl_menu_options_00017_419E4B": {
+    "en": "L=A",
+    "ru": "Л=А"
+  },
+  "tbl_menu_options_00018_419E4F": {
+    "en": "LR",
+    "ru": "ЛП"
+  },
+  "tbl_menu_options_00019_419E52": {
+    "en": "Type",
+    "ru": "Тип"
+  }
+}

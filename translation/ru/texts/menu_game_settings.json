@@ -1,0 +1,309 @@
+{
+  "tbl_menu_game_settings_00016_75CE9A": {
+    "en": "Easy",
+    "ru": "Лёгкая"
+  },
+  "tbl_menu_game_settings_00018_75CE9F": {
+    "en": "Medium",
+    "ru": "Средняя"
+  },
+  "tbl_menu_game_settings_00017_75CEA6": {
+    "en": "Hard",
+    "ru": "Сложная"
+  },
+  "tbl_menu_game_settings_00000_1F4DA6C": {
+    "en": "None",
+    "ru": "Нет"
+  },
+  "tbl_menu_game_settings_00000_1F4DBA5": {
+    "en": "Light",
+    "ru": "Светлая",
+    "ru_fixed": "Свет"
+  },
+  "tbl_menu_game_settings_00001_1F4DBAB": {
+    "en": "Dark",
+    "ru": "Тёмная",
+    "ru_fixed": "Тьма"
+  },
+  "tbl_menu_game_settings_00002_1F4DC2A": {
+    "en": "By Name",
+    "ru": "По имени"
+  },
+  "tbl_menu_game_settings_00003_1F4DC32": {
+    "en": "By Type",
+    "ru": "По типу"
+  },
+  "tbl_menu_game_settings_00004_1F4DC3A": {
+    "en": "By Amount",
+    "ru": "По числу"
+  },
+  "tbl_menu_game_settings_00005_1F4DC44": {
+    "en": "Semi-Shift",
+    "ru": "Полузамена"
+  },
+  "tbl_menu_game_settings_00006_1F4DC4F": {
+    "en": "Regular",
+    "ru": "Обычный"
+  },
+  "tbl_menu_game_settings_00007_1F4DC57": {
+    "en": "Exp. Share",
+    "ru": "Общий опыт"
+  },
+  "tbl_menu_game_settings_00008_1F4DC62": {
+    "en": "Capped Exp. Share",
+    "ru": "Огранич. опыт"
+  },
+  "tbl_menu_game_settings_00009_1F4DC74": {
+    "en": "4 Items Only",
+    "ru": "4 предмета"
+  },
+  "tbl_menu_game_settings_00010_1F4DC81": {
+    "en": "No Items",
+    "ru": "Без предм."
+  },
+  "tbl_menu_game_settings_00011_1F4DC8A": {
+    "en": "Enemy Trainer Only",
+    "ru": "Только тренеры"
+  },
+  "tbl_menu_game_settings_00012_1F4DC9D": {
+    "en": "Quick Run",
+    "ru": "Быстрый бег"
+  },
+  "tbl_menu_game_settings_00013_1F4DCB2": {
+    "en": "Team Preview",
+    "ru": "Просмотр команды"
+  },
+  "tbl_menu_game_settings_00014_1F4DCBF": {
+    "en": "Frontier Only",
+    "ru": "Только Фронтир"
+  },
+  "tbl_menu_game_settings_00015_1F4DCCD": {
+    "en": "Always",
+    "ru": "Всегда"
+  },
+  "tbl_menu_game_settings_00000_1F4DCD4": {
+    "en": "Never",
+    "ru": "Нет"
+  },
+  "tbl_menu_game_settings_00001_1F4DCDA": {
+    "en": "Last Used Ball",
+    "ru": "Последний шар"
+  },
+  "tbl_menu_game_settings_00002_1F4DCE9": {
+    "en": "After 1 Ball",
+    "ru": "С 2-го шара"
+  },
+  "tbl_menu_game_settings_00003_1F4DCF6": {
+    "en": "Always Best Ball",
+    "ru": "Лучший шар"
+  },
+  "tbl_menu_game_settings_00004_1F4DD07": {
+    "en": "On",
+    "ru": "Вкл"
+  },
+  "tbl_menu_game_settings_00005_1F4DD0A": {
+    "en": "Off",
+    "ru": "Выкл"
+  },
+  "tbl_menu_game_settings_00006_1F4DD0E": {
+    "en": "Prompt",
+    "ru": "Запрос"
+  },
+  "tbl_menu_game_settings_00007_1F4DD15": {
+    "en": "Nickname Offer",
+    "ru": "Спросить имя"
+  },
+  "tbl_menu_game_settings_00008_1F4DD24": {
+    "en": "Take Wild Item",
+    "ru": "Брать предмет"
+  },
+  "tbl_menu_game_settings_00009_1F4DD33": {
+    "en": "Audio Quality",
+    "ru": "Качество звука"
+  },
+  "tbl_menu_game_settings_00010_1F4DD41": {
+    "en": "Low (Faster)",
+    "ru": "Низкое"
+  },
+  "tbl_menu_game_settings_00011_1F4DD4E": {
+    "en": "Medium (Default)",
+    "ru": "Среднее"
+  },
+  "tbl_menu_game_settings_00012_1F4DD5F": {
+    "en": "High (Slower)",
+    "ru": "Высокое"
+  },
+  "tbl_menu_game_settings_00013_1F4DD6D": {
+    "en": "Skip certain story cutscenes.",
+    "ru": "Пропускать часть сюжетных\nсцен."
+  },
+  "tbl_menu_game_settings_00014_1F4DD8B": {
+    "en": "Receive prompts to save often.",
+    "ru": "Чаще напоминать о сохранении."
+  },
+  "tbl_menu_game_settings_00015_1F4DDAA": {
+    "en": "HMs can be used quicker in the field.",
+    "ru": "ПМ срабатывают быстрее в\nполе."
+  },
+  "tbl_menu_game_settings_00016_1F4DDD0": {
+    "en": "The general functionality of \\btn02.",
+    "ru": "Функция кнопки \\btn02."
+  },
+  "tbl_menu_game_settings_00017_1F4DDF1": {
+    "en": "The general functionality of \\btn03.",
+    "ru": "Функция кнопки \\btn03."
+  },
+  "tbl_menu_game_settings_00018_1F4DE12": {
+    "en": "The difficulty of overworld puzzles.",
+    "ru": "Сложность загадок в мире."
+  },
+  "tbl_menu_game_settings_00019_1F4DE37": {
+    "en": "Auto sorts the Cube’s Items sector.",
+    "ru": "Автосортировка предметов в\nКубе."
+  },
+  "tbl_menu_game_settings_00020_1F4DE5B": {
+    "en": "The frame style of certain text boxes.",
+    "ru": "Стиль рамок некоторых\nтекстовых окон."
+  },
+  "tbl_menu_game_settings_00021_1F4DE82": {
+    "en": "The quality of all game audio.",
+    "ru": "Качество всего\nзвука в игре."
+  },
+  "tbl_menu_game_settings_00022_1F4DEA1": {
+    "en": "Which audio speakers play.",
+    "ru": "Через какие каналы выводить\nзвук."
+  },
+  "tbl_menu_game_settings_00023_1F4DEBC": {
+    "en": "Speakers may play differing audio.",
+    "ru": "Каждый канал играет свой\nзвук."
+  },
+  "tbl_menu_game_settings_00024_1F4DEDF": {
+    "en": "Both speakers play the same audio.",
+    "ru": "Оба канала играют одинаково."
+  },
+  "tbl_menu_game_settings_00025_1F4DF02": {
+    "en": "Play sound effects and cries.",
+    "ru": "Звуковые эффекты и крики."
+  },
+  "tbl_menu_game_settings_00026_1F4DF20": {
+    "en": "Play background music.",
+    "ru": "Фоновая музыка."
+  },
+  "tbl_menu_game_settings_00027_1F4DF37": {
+    "en": "Play themes when biking and Surfing.",
+    "ru": "Музыка при езде и сёрфинге."
+  },
+  "tbl_menu_game_settings_00028_1F4DF5C": {
+    "en": "Override music for the overworld.",
+    "ru": "Своя музыка вместо\nстандартной."
+  },
+  "tbl_menu_game_settings_00029_1F4DF7E": {
+    "en": "Override music for wild battles.",
+    "ru": "Своя музыка в боях с дикими."
+  },
+  "tbl_menu_game_settings_00030_1F4DF9F": {
+    "en": "Override music for Trainer battles.",
+    "ru": "Своя музыка в боях с\nтренерами."
+  },
+  "tbl_menu_game_settings_00031_1F4DFC3": {
+    "en": "View battle animations.",
+    "ru": "Анимации атак в бою."
+  },
+  "tbl_menu_game_settings_00032_1F4DFDB": {
+    "en": "Get free switch after a KO.",
+    "ru": "Смена покемона после КО."
+  },
+  "tbl_menu_game_settings_00033_1F4DFF7": {
+    "en": "No free switch after a KO.",
+    "ru": "Без смены покемона после КО."
+  },
+  "tbl_menu_game_settings_00034_1F4E012": {
+    "en": "Get nameless free switch after a KO.",
+    "ru": "Смена после КО без лишних\nвопросов."
+  },
+  "tbl_menu_game_settings_00035_1F4E037": {
+    "en": "The battle difficulty for all battles.",
+    "ru": "Сложность боёв в целом."
+  },
+  "tbl_menu_game_settings_00036_1F4E05E": {
+    "en": "Button combination for fleeing quickly.",
+    "ru": "Кнопки для быстрого побега из\nбоя."
+  },
+  "tbl_menu_game_settings_00037_1F4E086": {
+    "en": "Exp. distribution after a KO.",
+    "ru": "Как распределяется опыт после\nбоя."
+  },
+  "tbl_menu_game_settings_00038_1F4E0A4": {
+    "en": "Only the Pokémon sent out gain Exp.",
+    "ru": "Опыт только участникам боя."
+  },
+  "tbl_menu_game_settings_00039_1F4E0C8": {
+    "en": "All Pokémon in the party gain Exp.",
+    "ru": "Опыт всем покемонам команды."
+  },
+  "tbl_menu_game_settings_00040_1F4E0EB": {
+    "en": "Exp. Share with hard level caps.",
+    "ru": "Общий опыт с пределом по\nуровню."
+  },
+  "tbl_menu_game_settings_00041_1F4E10C": {
+    "en": "Rules for using items in Trainer battles.",
+    "ru": "Предметы в боях с тренерами."
+  },
+  "tbl_menu_game_settings_00042_1F4E136": {
+    "en": "Show prompt to view enemy team.",
+    "ru": "Показ команды соперника перед\nбоем."
+  },
+  "tbl_menu_game_settings_00043_1F4E156": {
+    "en": "Show prompt to use last Poke Ball.",
+    "ru": "Предупреждать при последнем\nшаре."
+  },
+  "tbl_menu_game_settings_00044_1F4E179": {
+    "en": "Battle messages play with less delay.",
+    "ru": "Текст боя без лишних пауз."
+  },
+  "tbl_menu_game_settings_00045_1F4E19F": {
+    "en": "Pokémon types are shown when attacking.",
+    "ru": "Подсказка типа при атаке."
+  },
+  "tbl_menu_game_settings_00046_1F4E1C7": {
+    "en": "Offer to nickname a caught Pokémon.",
+    "ru": "Предлагать имя пойманному\nпокемону."
+  },
+  "tbl_menu_game_settings_00047_1F4E1EB": {
+    "en": "Put a caught Pokémon’s item in the Cube.",
+    "ru": "Предмет пойманного попадает в\nКуб."
+  },
+  "tbl_menu_game_settings_00048_1F4E214": {
+    "en": "Save the selected settings.",
+    "ru": "Сохранить выбранные\nнастройки."
+  },
+  "tbl_menu_game_settings_00049_1F4E230": {
+    "en": "Save\nDiscard\nCancel",
+    "ru": "Сохр.\\nОтм.\\nНазад"
+  },
+  "tbl_menu_game_settings_00050_1F4E244": {
+    "en": "\\btn0APick \\btn0BSwitch \\btn00\\btn01Confirm [orange]\\CC0304\\btn02\\btn03More",
+    "ru": "\\btn0AВыбрать \\btn0BЗаменить \\btn00\\btn01Подтвердить\n[orange]\\CC0304\\btn02\\btn03Ещё",
+    "ru_fixed": "\\btn0AВыбрать \\btn0BСменить \\btn00\\btn01ОК [orange]\\CC0304\\btn02\\btn03Ещё"
+  },
+  "tbl_menu_game_settings_00000_1F4E274": {
+    "en": "RNING![black]\n\nOnce your battle difficulty is reduced,\nit cannot be raised to anywhere above\\lDifficult until the game is cleared!\n\nAre you SURE you want to lower your\nbattle difficulty?",
+    "note": "tail of scr_1F4E26F (the same bytes); that entry carries the wording"
+  },
+  "tbl_menu_game_settings_00001_1F4E328": {
+    "en": "[red]WARNING![black]\n\nOnce your battle difficulty is\nreduced, it cannot be raised again\\luntil the game is cleared!\n\nAre you SURE you want to lower\nyour battle difficulty?",
+    "ru": "[red]ВНИМАНИЕ![black] Если снизить\nсложность боя, её нельзя будет\\lподнять снова до прохождения\n\nигры! Ты УВЕРЕН, что хочешь\nпонизить сложность боя?"
+  },
+  "tbl_menu_game_settings_00002_1F4E3CB": {
+    "en": "NOTE!\n\nIn order for the changes to the\npuzzle difficulty to take effect,\\lyou [green]may[black] need to leave and come\\lback to the current area.[pause]",
+    "ru": "ВНИМАНИЕ! Чтобы изменения\nсложности головоломок вступили\\lв силу, тебе, [green]возможно[black], нужно\n\nпокинуть текущую область и\nвернуться.[pause]"
+  },
+  "tbl_menu_game_settings_00003_1F4E454": {
+    "en": "NOTE!\n\nUnlike normal, in Cube Space, the\nchanges to the puzzle difficulty\\ltake effect [green]immediately[black].\n\nYou DO NOT need to reload the area.[pause]",
+    "ru": "ВНИМАНИЕ! В отличие от обычного\nрежима, в Кубическом пространстве\\lизменения сложности головоломок\n\nвступают в силу [green]немедленно[black].\nПерезагружать область НЕ нужно.[pause]"
+  },
+  "tbl_menu_game_settings_00004_1F4E4E2": {
+    "en": "[green]Save[black] or [red]discard[black] the selected settings?",
+    "ru": "[green]Сохранить[black] или [red]отменить[black] выбранные\nнастройки?"
+  }
+}

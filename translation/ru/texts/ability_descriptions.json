@@ -1,0 +1,1186 @@
+{
+  "tbl_ability_descriptions_00000_24F3C4": {
+    "en": "No special ability.",
+    "ru": "Нет специальной способности.",
+    "ru_fixed": "Нет особой способности."
+  },
+  "tbl_ability_descriptions_00001_24F3D8": {
+    "en": "Helps repel wild Pokémon.",
+    "ru": "Отпугивает диких покемонов.",
+    "ru_fixed": "Отгоняет диких покемонов."
+  },
+  "tbl_ability_descriptions_00002_24F3F2": {
+    "en": "Summons rain in battle.",
+    "ru": "Созывает дождь в бою."
+  },
+  "tbl_ability_descriptions_00003_24F40A": {
+    "en": "Gradually boosts Speed.",
+    "ru": "Постепенно увеличивает Скорость.",
+    "ru_fixed": "Постепенно растёт скорость."
+  },
+  "tbl_ability_descriptions_00004_24F422": {
+    "en": "Blocks critical hits.",
+    "ru": "Блокирует критические попадания.",
+    "ru_fixed": "Блокирует крит. удары."
+  },
+  "tbl_ability_descriptions_00005_24F438": {
+    "en": "Negates 1-hit KO attacks.",
+    "ru": "Отменяет атаки с одним ударом.",
+    "ru_fixed": "Блокирует атаки КО."
+  },
+  "tbl_ability_descriptions_00006_24F452": {
+    "en": "Prevents self-destruction.",
+    "ru": "Не даёт использовать самоуничтожение.",
+    "ru_fixed": "Предотвращает самоуничтож."
+  },
+  "tbl_ability_descriptions_00007_24F46D": {
+    "en": "Prevents paralysis.",
+    "ru": "Предотвращает паралич."
+  },
+  "tbl_ability_descriptions_00008_24F481": {
+    "en": "Ups evasion in a sandstorm.",
+    "ru": "Увеличивает уклонение в песчаной буре.",
+    "ru_fixed": "Уклонение в песчаной буре."
+  },
+  "tbl_ability_descriptions_00009_24F49D": {
+    "en": "Paralyzes on contact.",
+    "ru": "Вызывает паралич при контакте.",
+    "ru_fixed": "Паралич при контакте."
+  },
+  "tbl_ability_descriptions_00010_24F4B3": {
+    "en": "Turns electricity into HP.",
+    "ru": "Преобразует электричество в ОЗ.",
+    "ru_fixed": "Электричество в ОЗ."
+  },
+  "tbl_ability_descriptions_00011_24F4CE": {
+    "en": "Changes water into HP.",
+    "ru": "Преобразует воду в ОЗ."
+  },
+  "tbl_ability_descriptions_00012_24F4E5": {
+    "en": "Prevents attraction.",
+    "ru": "Предотвращает влюблённость.",
+    "ru_fixed": "Не влюбляется."
+  },
+  "tbl_ability_descriptions_00013_24F4FA": {
+    "en": "Negates weather effects.",
+    "ru": "Нейтрализует погодные эффекты.",
+    "ru_fixed": "Отменяет погоду."
+  },
+  "tbl_ability_descriptions_00014_24F513": {
+    "en": "Raises accuracy.",
+    "ru": "Повышает точность."
+  },
+  "tbl_ability_descriptions_00015_24F524": {
+    "en": "Prevents sleep.",
+    "ru": "Предотвращает сон."
+  },
+  "tbl_ability_descriptions_00016_24F534": {
+    "en": "Changes type to foe’s move.",
+    "ru": "Меняет тип на тип атаки противника.",
+    "ru_fixed": "Меняет тип под атаку."
+  },
+  "tbl_ability_descriptions_00017_24F550": {
+    "en": "Prevents poisoning.",
+    "ru": "Предотвращает отравление."
+  },
+  "tbl_ability_descriptions_00018_24F564": {
+    "en": "Powers up if hit by fire.",
+    "ru": "Усиливается, если попадает огонь.",
+    "ru_fixed": "Усиливается от огня."
+  },
+  "tbl_ability_descriptions_00019_24F57E": {
+    "en": "Prevents added effects.",
+    "ru": "Предотвращает дополнительные эффекты.",
+    "ru_fixed": "Предотвращает эффекты."
+  },
+  "tbl_ability_descriptions_00020_24F596": {
+    "en": "Prevents confusion.",
+    "ru": "Предотвращает замешательство.",
+    "ru_fixed": "Нет замешательства."
+  },
+  "tbl_ability_descriptions_00021_24F5AA": {
+    "en": "Firmly anchors the body.",
+    "ru": "Прочно закрепляет тело."
+  },
+  "tbl_ability_descriptions_00022_24F5C3": {
+    "en": "Lowers the foe’s Attack.",
+    "ru": "Понижает Атаку противника."
+  },
+  "tbl_ability_descriptions_00023_24F5DC": {
+    "en": "Prevents the foe’s escape.",
+    "ru": "Предотвращает побег противника.",
+    "ru_fixed": "Не даёт сбежать."
+  },
+  "tbl_ability_descriptions_00024_24F5F7": {
+    "en": "Hurts to touch.",
+    "ru": "Больно при касании."
+  },
+  "tbl_ability_descriptions_00025_24F607": {
+    "en": "\\qoSuper effective\\qc hits.",
+    "ru": "\\qoСуперэффективные\\qc попадания.",
+    "ru_fixed": "\\qoСуперэффективные\\qc удары."
+  },
+  "tbl_ability_descriptions_00026_24F61F": {
+    "en": "Not hit by Ground attacks.",
+    "ru": "Не попадает под атаки типа Земля.",
+    "ru_fixed": "Не бьётся атаками Земли."
+  },
+  "tbl_ability_descriptions_00027_24F63A": {
+    "en": "Leaves spores on contact.",
+    "ru": "Оставляет споры при контакте.",
+    "ru_fixed": "Споры при контакте."
+  },
+  "tbl_ability_descriptions_00028_24F654": {
+    "en": "Passes on status problems.",
+    "ru": "Передаёт статусные проблемы.",
+    "ru_fixed": "Передаёт свой статус."
+  },
+  "tbl_ability_descriptions_00029_24F66F": {
+    "en": "Prevents stat reduction.",
+    "ru": "Предотвращает снижение характеристик.",
+    "ru_fixed": "Предотвращает сниж. статов."
+  },
+  "tbl_ability_descriptions_00030_24F68B": {
+    "en": "Heals upon switching out.",
+    "ru": "Исцеляется при выходе из боя.",
+    "ru_fixed": "Лечится при выходе."
+  },
+  "tbl_ability_descriptions_00031_24F6A5": {
+    "en": "Draws electrical moves.",
+    "ru": "Притягивает электрические атаки.",
+    "ru_fixed": "Притягивает электричество."
+  },
+  "tbl_ability_descriptions_00032_24F6BD": {
+    "en": "Promotes added effects.",
+    "ru": "Усиливает дополнительные эффекты.",
+    "ru_fixed": "Усиливает эффекты."
+  },
+  "tbl_ability_descriptions_00033_24F6D5": {
+    "en": "Raises Speed in rain.",
+    "ru": "Повышает Скорость в дождь."
+  },
+  "tbl_ability_descriptions_00034_24F6EB": {
+    "en": "Raises Speed in sunshine.",
+    "ru": "Повышает Скорость в солнечную погоду.",
+    "ru_fixed": "Скорость в солнце."
+  },
+  "tbl_ability_descriptions_00035_24F705": {
+    "en": "Encounter rate increases.",
+    "ru": "Увеличивается шанс встречи."
+  },
+  "tbl_ability_descriptions_00036_24F71F": {
+    "en": "Copies special ability.",
+    "ru": "Копирует специальную способность.",
+    "ru_fixed": "Копирует способность."
+  },
+  "tbl_ability_descriptions_00037_24F737": {
+    "en": "Raises Attack.",
+    "ru": "Повышает Атаку."
+  },
+  "tbl_ability_descriptions_00038_24F746": {
+    "en": "Poisons foe on contact.",
+    "ru": "Отравляет противника при контакте.",
+    "ru_fixed": "Отравляет при контакте."
+  },
+  "tbl_ability_descriptions_00039_24F75E": {
+    "en": "Prevents flinching.",
+    "ru": "Предотвращает оглушение."
+  },
+  "tbl_ability_descriptions_00041_24F785": {
+    "en": "Prevents burns.",
+    "ru": "Предотвращает ожоги."
+  },
+  "tbl_ability_descriptions_00042_24F795": {
+    "en": "Traps Steel-type Pokémon.",
+    "ru": "Запирает покемонов стального типа.",
+    "ru_fixed": "Ловит покемонов Стали."
+  },
+  "tbl_ability_descriptions_00043_24F7AF": {
+    "en": "Avoids sound-based moves.",
+    "ru": "Неуязвим к звуковым приёмам."
+  },
+  "tbl_ability_descriptions_00044_24F7C9": {
+    "en": "Slight HP recovery in rain.",
+    "ru": "Небольшое восстановление ОЗ в дождь.",
+    "ru_fixed": "Немного лечит в дождь."
+  },
+  "tbl_ability_descriptions_00045_24F7E5": {
+    "en": "Summons a sandstorm.",
+    "ru": "Вызывает песчаную бурю."
+  },
+  "tbl_ability_descriptions_00046_24F7FA": {
+    "en": "Raises foe’s PP usage.",
+    "ru": "Увеличивает расход РР противника.",
+    "ru_fixed": "Повышает расход PP врага."
+  },
+  "tbl_ability_descriptions_00047_24F811": {
+    "en": "Heat-and-cold protection.",
+    "ru": "Защита от жары и холода."
+  },
+  "tbl_ability_descriptions_00048_24F82B": {
+    "en": "Awakens quickly from sleep.",
+    "ru": "Быстро пробуждается от сна."
+  },
+  "tbl_ability_descriptions_00049_24F847": {
+    "en": "Burns the foe on contact.",
+    "ru": "Поджигает противника при контакте.",
+    "ru_fixed": "Поджигает при контакте."
+  },
+  "tbl_ability_descriptions_00050_24F861": {
+    "en": "Makes escaping easier.",
+    "ru": "Облегчает побег."
+  },
+  "tbl_ability_descriptions_00051_24F878": {
+    "en": "Prevents loss of accuracy.",
+    "ru": "Не даёт снизить точность."
+  },
+  "tbl_ability_descriptions_00052_24F893": {
+    "en": "Prevents Attack reduction.",
+    "ru": "Предотвращает уменьшение Атаки.",
+    "ru_fixed": "Предотвращает сниж. Атаки."
+  },
+  "tbl_ability_descriptions_00053_24F8AE": {
+    "en": "May pick up items.",
+    "ru": "Может подбирать предметы."
+  },
+  "tbl_ability_descriptions_00054_24F8C1": {
+    "en": "Moves only every two turns.",
+    "ru": "Атакует только через ход."
+  },
+  "tbl_ability_descriptions_00055_24F8DD": {
+    "en": "Trades accuracy for power.",
+    "ru": "Жертвует точностью ради силы.",
+    "ru_fixed": "Точность за силу."
+  },
+  "tbl_ability_descriptions_00056_24F8F8": {
+    "en": "Infatuates on contact.",
+    "ru": "Вызывает влюблённость при контакте.",
+    "ru_fixed": "Влюбляет при контакте."
+  },
+  "tbl_ability_descriptions_00057_24F90F": {
+    "en": "Powers up with Minus.",
+    "ru": "Усиливается с помощью Минуса.",
+    "ru_fixed": "Усиливается с Минусом."
+  },
+  "tbl_ability_descriptions_00058_24F925": {
+    "en": "Powers up with Plus.",
+    "ru": "Наращивает силу с Плус."
+  },
+  "tbl_ability_descriptions_00059_24F93A": {
+    "en": "Changes with the weather.",
+    "ru": "Меняется в зависимости от погоды.",
+    "ru_fixed": "Меняется с погодой."
+  },
+  "tbl_ability_descriptions_00060_24F954": {
+    "en": "Prevents item theft.",
+    "ru": "Предотвращает кражу предметов.",
+    "ru_fixed": "Предотвращает кражу."
+  },
+  "tbl_ability_descriptions_00061_24F969": {
+    "en": "Heals the body by shedding.",
+    "ru": "Исцеляет тело, сбрасывая кожу.",
+    "ru_fixed": "Лечится линькой."
+  },
+  "tbl_ability_descriptions_00062_24F985": {
+    "en": "Ups Attack if suffering.",
+    "ru": "Повышает Атаку, если покемон получает урон.",
+    "ru_fixed": "Атака растёт при уроне."
+  },
+  "tbl_ability_descriptions_00063_24F99E": {
+    "en": "Ups Defense if suffering.",
+    "ru": "Усиливает Защиту, если получает урон.",
+    "ru_fixed": "Защита растёт при уроне."
+  },
+  "tbl_ability_descriptions_00064_24F9B8": {
+    "en": "Draining causes injury.",
+    "ru": "Высасывание причиняет травму.",
+    "ru_fixed": "Высасывание вредит."
+  },
+  "tbl_ability_descriptions_00065_24F9D0": {
+    "en": "Ups Grass moves in a pinch.",
+    "ru": "Усиливает атаки типа Трава в критической ситуации.",
+    "ru_fixed": "Трава сильнее в беде."
+  },
+  "tbl_ability_descriptions_00066_24F9EC": {
+    "en": "Ups Fire moves in a pinch.",
+    "ru": "Усиливает Огненные атаки в критической ситуации.",
+    "ru_fixed": "Огонь сильнее в беде."
+  },
+  "tbl_ability_descriptions_00067_24FA07": {
+    "en": "Ups Water moves in a pinch.",
+    "ru": "Усиливает водные атаки в критической ситуации.",
+    "ru_fixed": "Вода сильнее в беде."
+  },
+  "tbl_ability_descriptions_00068_24FA23": {
+    "en": "Ups Bug moves in a pinch.",
+    "ru": "Усиливает атаки типа Жук в критической ситуации.",
+    "ru_fixed": "Жук сильнее в беде."
+  },
+  "tbl_ability_descriptions_00069_24FA3D": {
+    "en": "Prevents recoil damage.",
+    "ru": "Предотвращает урон от отскока.",
+    "ru_fixed": "Предотвращает отдачу."
+  },
+  "tbl_ability_descriptions_00070_24FA55": {
+    "en": "Summons sunlight in battle.",
+    "ru": "Вызывает солнечный свет в бою.",
+    "ru_fixed": "Вызывает солнце в бою."
+  },
+  "tbl_ability_descriptions_00071_24FA71": {
+    "en": "Prevents fleeing.",
+    "ru": "Предотвращает побег."
+  },
+  "tbl_ability_descriptions_00075_24FABE": {
+    "en": "Blocks critical hits.",
+    "ru": "Блокирует критические попадания.",
+    "ru_fixed": "Блокирует крит. удары."
+  },
+  "tbl_ability_descriptions_00040_A34F4C": {
+    "en": "Can’t get frostbite.",
+    "ru": "Не получает обморожение.",
+    "ru_fixed": "Не боится обморожения."
+  },
+  "tbl_ability_descriptions_00078_A34F61": {
+    "en": "Keeps user and allies awake.",
+    "ru": "Держит покемона и союзников бодрыми.",
+    "ru_fixed": "Не даёт уснуть."
+  },
+  "tbl_ability_descriptions_00079_A34F7E": {
+    "en": "Multi-hit moves hit five times.",
+    "ru": "Мультиударные атаки поражают цель пять раз.",
+    "ru_fixed": "Мультиатаки бьют 5 раз."
+  },
+  "tbl_ability_descriptions_00080_A34F9E": {
+    "en": "Turns electricity into Speed.",
+    "ru": "Преобразует электричество в Скорость.",
+    "ru_fixed": "Электричество в скорость."
+  },
+  "tbl_ability_descriptions_00081_A34FBC": {
+    "en": "Reduces damage at full HP.",
+    "ru": "Уменьшает урон при полном ОЗ.",
+    "ru_fixed": "Меньше урон при полных ОЗ."
+  },
+  "tbl_ability_descriptions_00082_A34FD7": {
+    "en": "Boosts weaker moves.",
+    "ru": "Усиливает более слабые атаки.",
+    "ru_fixed": "Усиливает слабые атаки."
+  },
+  "tbl_ability_descriptions_00083_A34FEC": {
+    "en": "Moves hit Ghost-type Pokémon.",
+    "ru": "Приёмы поражают покемонов типа Призрак.",
+    "ru_fixed": "Бьёт призраков."
+  },
+  "tbl_ability_descriptions_00084_A3500A": {
+    "en": "Critical hits land more often.",
+    "ru": "Критические попадания происходят чаще.",
+    "ru_fixed": "Криты чаще."
+  },
+  "tbl_ability_descriptions_00085_A35029": {
+    "en": "Boosts critical hits.",
+    "ru": "Усиливает критические удары.",
+    "ru_fixed": "Усиливает криты."
+  },
+  "tbl_ability_descriptions_00086_A3503F": {
+    "en": "Heals upon switching out.",
+    "ru": "Исцеляется при выходе из боя.",
+    "ru_fixed": "Лечится при выходе."
+  },
+  "tbl_ability_descriptions_00087_A35059": {
+    "en": "Status moves hit first.",
+    "ru": "Статусные приёмы попадают первыми.",
+    "ru_fixed": "Статус бьёт первым."
+  },
+  "tbl_ability_descriptions_00088_A35071": {
+    "en": "Boosts same type attacks.",
+    "ru": "Усиливает атаки одного типа.",
+    "ru_fixed": "Усиливает свой тип."
+  },
+  "tbl_ability_descriptions_00089_A3508B": {
+    "en": "Prevents Defense reduction.",
+    "ru": "Предотвращает снижение Защиты.",
+    "ru_fixed": "Защита не снижается."
+  },
+  "tbl_ability_descriptions_00090_A350A7": {
+    "en": "Reflects status moves.",
+    "ru": "Отражает статусные атаки."
+  },
+  "tbl_ability_descriptions_00091_A350BE": {
+    "en": "Boosts moves with recoil.",
+    "ru": "Усиливает атаки с отскоком."
+  },
+  "tbl_ability_descriptions_00092_A350D8": {
+    "en": "Trades added effects for power.",
+    "ru": "Обменивает дополнительные эффекты на силу.",
+    "ru_fixed": "Эффекты за силу."
+  },
+  "tbl_ability_descriptions_00093_A350F8": {
+    "en": "Boosts punching moves.",
+    "ru": "Усиливает удары руками."
+  },
+  "tbl_ability_descriptions_00094_A3510F": {
+    "en": "Ups power against same gender.",
+    "ru": "Увеличивает мощность против противников одного пола.",
+    "ru_fixed": "Сильнее против своего пола."
+  },
+  "tbl_ability_descriptions_00095_A3512E": {
+    "en": "Boosts moves in a sandstorm.",
+    "ru": "Усиливает атаки в песчаной буре.",
+    "ru_fixed": "Атаки сильнее в буре."
+  },
+  "tbl_ability_descriptions_00096_A3514B": {
+    "en": "Trades HP for power in sunshine.",
+    "ru": "Обменивает ОЗ на силу в солнечном свете.",
+    "ru_fixed": "ОЗ за силу в солнце."
+  },
+  "tbl_ability_descriptions_00097_A3516C": {
+    "en": "Heat protection.",
+    "ru": "Защита от жары."
+  },
+  "tbl_ability_descriptions_00098_A3517D": {
+    "en": "Prefers the rain to heat.",
+    "ru": "Предпочитает дождь жаре."
+  },
+  "tbl_ability_descriptions_00099_A35197": {
+    "en": "Boosts \\qonot very effective\\qc moves.",
+    "ru": "Усиливает \\qoне очень эффективные\\qc атаки.",
+    "ru_fixed": "Усиливает \\qoслабые\\qc атаки."
+  },
+  "tbl_ability_descriptions_00101_A351BA": {
+    "en": "Weakens super effective moves.",
+    "ru": "Ослабляет суперэффективные атаки.",
+    "ru_fixed": "Ослабляет супер-удар."
+  },
+  "tbl_ability_descriptions_00102_A351D9": {
+    "en": "Passes through barriers and Fog.",
+    "ru": "Игнорирует барьеры и Туман."
+  },
+  "tbl_ability_descriptions_00103_A351FA": {
+    "en": "Adjusts power from foe’s stats.",
+    "ru": "Меняет силу приёма в зависимости от характеристик противника.",
+    "ru_fixed": "Сила зависит от статов."
+  },
+  "tbl_ability_descriptions_00104_A3521A": {
+    "en": "Restores HP if poisoned.",
+    "ru": "Восстанавливает ОЗ, если покемон отравлен.",
+    "ru_fixed": "Лечит ОЗ при отравлении."
+  },
+  "tbl_ability_descriptions_00105_A35233": {
+    "en": "Slight HP recovery in hail.",
+    "ru": "Небольшое восстановление ОЗ во время града.",
+    "ru_fixed": "Немного лечит в град."
+  },
+  "tbl_ability_descriptions_00106_A3524F": {
+    "en": "Ups one stat and downs another.",
+    "ru": "Повышает одну характеристику и понижает другую.",
+    "ru_fixed": "Стат растёт, другой падает."
+  },
+  "tbl_ability_descriptions_00107_A3526F": {
+    "en": "Heals status problems in rain.",
+    "ru": "Исцеляет статусные проблемы в дождь.",
+    "ru_fixed": "Лечит статус в дождь."
+  },
+  "tbl_ability_descriptions_00108_A3528E": {
+    "en": "May heal ally’s status problems.",
+    "ru": "Может вылечить статусные проблемы союзника.",
+    "ru_fixed": "Лечит статус союзника."
+  },
+  "tbl_ability_descriptions_00109_A352AF": {
+    "en": "Ups evasion in hail.",
+    "ru": "Увеличивает уклонение в метели.",
+    "ru_fixed": "Уклонение в град."
+  },
+  "tbl_ability_descriptions_00110_A352C4": {
+    "en": "Ups evasion if confused.",
+    "ru": "Повышает уклонение, если покемон оглушен.",
+    "ru_fixed": "Уклонение при оглушении."
+  },
+  "tbl_ability_descriptions_00111_A352DD": {
+    "en": "Summons a hailstorm in battle.",
+    "ru": "Создаёт град в бою."
+  },
+  "tbl_ability_descriptions_00112_A352FC": {
+    "en": "Ups Speed if suffering.",
+    "ru": "Увеличивает Скорость, если страдает.",
+    "ru_fixed": "Скорость растёт при уроне."
+  },
+  "tbl_ability_descriptions_00113_A35314": {
+    "en": "Boosts Attack if hit by Grass.",
+    "ru": "Увеличивает Атаку если попал травяной тип атаки.",
+    "ru_fixed": "Атака растёт от Травы."
+  },
+  "tbl_ability_descriptions_00114_A35333": {
+    "en": "Immune to weather and powder.",
+    "ru": "Иммунитет к погоде и порошку."
+  },
+  "tbl_ability_descriptions_00115_A35351": {
+    "en": "Only damaged by attacks.",
+    "ru": "Получает урон только от атак.",
+    "ru_fixed": "Урон только от атак."
+  },
+  "tbl_ability_descriptions_00116_A3536A": {
+    "en": "Avoids ball and bomb moves.",
+    "ru": "Избегает атаки шарами и бомбами.",
+    "ru_fixed": "Избегает шаров и бомб."
+  },
+  "tbl_ability_descriptions_00117_A35386": {
+    "en": "Flying-type moves hit first.",
+    "ru": "Атаки типа Летающие наносят удар первыми.",
+    "ru_fixed": "Летающие бьют первыми."
+  },
+  "tbl_ability_descriptions_00118_A353A3": {
+    "en": "Knockouts boost Attack.",
+    "ru": "Нокауты увеличивают Атаку."
+  },
+  "tbl_ability_descriptions_00119_A353BB": {
+    "en": "Fainting damages the foe.",
+    "ru": "При потере сознания наносит урон противнику.",
+    "ru_fixed": "Падение ранит врага."
+  },
+  "tbl_ability_descriptions_00120_A353D5": {
+    "en": "May disable a foe’s move.",
+    "ru": "Может заблокировать ход противника.",
+    "ru_fixed": "Блокирует атаку врага."
+  },
+  "tbl_ability_descriptions_00121_A353EF": {
+    "en": "Lowers the foe’s Speed if hit.",
+    "ru": "Понижает Скорость противника при попадании.",
+    "ru_fixed": "Снижает скорость врага."
+  },
+  "tbl_ability_descriptions_00122_A3540E": {
+    "en": "Spreads with contact.",
+    "ru": "Распространяется при контакте.",
+    "ru_fixed": "Распространяется контактом."
+  },
+  "tbl_ability_descriptions_00124_A35434": {
+    "en": "Raises Speed in a sandstorm.",
+    "ru": "Повышает Скорость в песчаной буре.",
+    "ru_fixed": "Скорость в песчаной буре."
+  },
+  "tbl_ability_descriptions_00125_A35451": {
+    "en": "Moving last boosts power.",
+    "ru": "Ход последним усиливает атаку."
+  },
+  "tbl_ability_descriptions_00126_A3546B": {
+    "en": "Ensures that all moves land.",
+    "ru": "Гарантирует попадание всех приёмов.",
+    "ru_fixed": "Атаки всегда попадают."
+  },
+  "tbl_ability_descriptions_00127_A35488": {
+    "en": "Boosts aura and pulse moves.",
+    "ru": "Усиливает ауру и пульсовые движения.",
+    "ru_fixed": "Усиливает ауры и импульсы."
+  },
+  "tbl_ability_descriptions_00128_A354A5": {
+    "en": "Boosts moves that make contact.",
+    "ru": "Усиливает атаки, которые касаются цели.",
+    "ru_fixed": "Усиливает контакт."
+  },
+  "tbl_ability_descriptions_00129_A354C5": {
+    "en": "Boosts biting moves.",
+    "ru": "Усиливает кусательные атаки.",
+    "ru_fixed": "Усиливает укусы."
+  },
+  "tbl_ability_descriptions_00130_A354DA": {
+    "en": "Raises own and ally’s accuracy.",
+    "ru": "Повышает точность свою и союзника.",
+    "ru_fixed": "Точность у всех растёт."
+  },
+  "tbl_ability_descriptions_00131_A354FA": {
+    "en": "Draws in water to up Sp. Atk.",
+    "ru": "Притягивает воду, чтобы повысить Спец. Атаку.",
+    "ru_fixed": "Вода повышает Сп. Ат."
+  },
+  "tbl_ability_descriptions_00132_A35518": {
+    "en": "Powers up Dark-type moves.",
+    "ru": "Усиливает Тёмные атаки."
+  },
+  "tbl_ability_descriptions_00133_A35533": {
+    "en": "Powers up Fairy-type moves.",
+    "ru": "Усиливает атаки типа Фея."
+  },
+  "tbl_ability_descriptions_00134_A3554F": {
+    "en": "Reverses Aura Abilities.",
+    "ru": "Переворачивает способности Аура.",
+    "ru_fixed": "Разворачивает Ауру."
+  },
+  "tbl_ability_descriptions_00135_A35568": {
+    "en": "Normal moves become Ice.",
+    "ru": "Нормальные приёмы — тип Лёд."
+  },
+  "tbl_ability_descriptions_00136_A35581": {
+    "en": "Normal moves become Fairy.",
+    "ru": "Нормальные приёмы — тип Фея."
+  },
+  "tbl_ability_descriptions_00137_A3559C": {
+    "en": "Normal moves become Flying.",
+    "ru": "Нормальные приёмы — тип Полёт."
+  },
+  "tbl_ability_descriptions_00138_A355B8": {
+    "en": "All moves become Normal-type.",
+    "ru": "Все приёмы — тип Нормал."
+  },
+  "tbl_ability_descriptions_00139_A355D6": {
+    "en": "Doubles Speed if item is lost.",
+    "ru": "Удваивает Скорость, если предмет потерян.",
+    "ru_fixed": "Скорость х2 без предмета."
+  },
+  "tbl_ability_descriptions_00140_A355F5": {
+    "en": "Doubles stat changes.",
+    "ru": "Удваивает изменения характеристик.",
+    "ru_fixed": "Удваивает статы."
+  },
+  "tbl_ability_descriptions_00141_A3560B": {
+    "en": "Ignores foe’s stat changes.",
+    "ru": "Игнорирует изменения характеристик противника.",
+    "ru_fixed": "Игнорирует статы врага."
+  },
+  "tbl_ability_descriptions_00142_A35627": {
+    "en": "Attack rises when stats fall.",
+    "ru": "Атака увеличивается при снижении показателей.",
+    "ru_fixed": "Атака растёт при падении."
+  },
+  "tbl_ability_descriptions_00143_A35645": {
+    "en": "Sp. Atk rises when stats fall.",
+    "ru": "Спец. Атака повышается, когда падают характеристики.",
+    "ru_fixed": "Сп. Ат. растёт при падении."
+  },
+  "tbl_ability_descriptions_00144_A35664": {
+    "en": "Gives up at half HP.",
+    "ru": "Сдаётся при половине ОЗ."
+  },
+  "tbl_ability_descriptions_00145_A35679": {
+    "en": "Takes a while to get going.",
+    "ru": "Требуется некоторое время, чтобы разогнаться.",
+    "ru_fixed": "Медленно разгоняется."
+  },
+  "tbl_ability_descriptions_00146_A35695": {
+    "en": "Attack rises when poisoned.",
+    "ru": "Атака увеличивается, когда отравлен.",
+    "ru_fixed": "Атака растёт при отраве."
+  },
+  "tbl_ability_descriptions_00147_A356B1": {
+    "en": "Sp. Atk rises when burned.",
+    "ru": "Спец. Атака повышается при ожоге.",
+    "ru_fixed": "Сп. Ат. растёт при ожоге."
+  },
+  "tbl_ability_descriptions_00148_A356CC": {
+    "en": "Halves physical damage.",
+    "ru": "Уменьшает физический урон вдвое.",
+    "ru_fixed": "Вдвое меньше физ. урон."
+  },
+  "tbl_ability_descriptions_00149_A356E4": {
+    "en": "Ups status move evasion.",
+    "ru": "Повышает уклонение от статусных атак.",
+    "ru_fixed": "Уклонение от статуса."
+  },
+  "tbl_ability_descriptions_00150_A356FD": {
+    "en": "Changes type to match move.",
+    "ru": "Меняет тип, чтобы соответствовать типу атаки.",
+    "ru_fixed": "Меняет тип под атаку."
+  },
+  "tbl_ability_descriptions_00151_A35719": {
+    "en": "Moves get a weaker second hit.",
+    "ru": "Атаки получают более слабый второй удар.",
+    "ru_fixed": "Второй удар слабее."
+  },
+  "tbl_ability_descriptions_00152_A35738": {
+    "en": "Moves ignore Abilities.",
+    "ru": "Приёмы игнорируют Способности.",
+    "ru_fixed": "Игнорирует способности."
+  },
+  "tbl_ability_descriptions_00155_A35750": {
+    "en": "Transforms below half HP.",
+    "ru": "Преобразуется ниже половины ОЗ.",
+    "ru_fixed": "Преобр. при ОЗ ниже половины."
+  },
+  "tbl_ability_descriptions_00156_A3576A": {
+    "en": "Transforms after a KO.",
+    "ru": "Преобразуется после нокаута.",
+    "ru_fixed": "Преобразуется после КО."
+  },
+  "tbl_ability_descriptions_00157_A35781": {
+    "en": "KOing a foe ups highest stat.",
+    "ru": "Нокаут противника повышает самый высокий показатель.",
+    "ru_fixed": "КО повышает высший стат."
+  },
+  "tbl_ability_descriptions_00158_A3579F": {
+    "en": "May poison any type.",
+    "ru": "Может отравить любой тип."
+  },
+  "tbl_ability_descriptions_00159_A357B4": {
+    "en": "Takes one hit with no damage.",
+    "ru": "Принимает один удар без урона.",
+    "ru_fixed": "Один удар без урона."
+  },
+  "tbl_ability_descriptions_00160_A357D2": {
+    "en": "Switches out below half HP.",
+    "ru": "Уходит из боя, если ОЗ ниже половины.",
+    "ru_fixed": "Уходит при ОЗ ниже 50%."
+  },
+  "tbl_ability_descriptions_00161_A357EE": {
+    "en": "Halves contact hits. Weak to Fire.",
+    "ru": "Уменьшает урон от контактных атак. Слаб к огню.",
+    "ru_fixed": "Полконтакт. Слаб к огню."
+  },
+  "tbl_ability_descriptions_00165_A35825": {
+    "en": "Transforms below half HP.",
+    "ru": "Преобразуется ниже половины ОЗ.",
+    "ru_fixed": "Преобр. при ОЗ ниже половины."
+  },
+  "tbl_ability_descriptions_00167_A3583F": {
+    "en": "Changes type to match Memory.",
+    "ru": "Меняет тип, чтобы соответствовать Памяти.",
+    "ru_fixed": "Меняет тип под Память."
+  },
+  "tbl_ability_descriptions_00168_A3585D": {
+    "en": "Schools up with high HP.",
+    "ru": "Собирается в стаю с высоким уровнем ОЗ.",
+    "ru_fixed": "Собирается в косяк."
+  },
+  "tbl_ability_descriptions_00169_A35876": {
+    "en": "Reduces damage at full HP.",
+    "ru": "Уменьшает урон при полном ОЗ.",
+    "ru_fixed": "Меньше урон при полных ОЗ."
+  },
+  "tbl_ability_descriptions_00170_A35891": {
+    "en": "Lowers shields below half HP.",
+    "ru": "Ослабляет щиты, если ОЗ ниже половины.",
+    "ru_fixed": "Снижает щиты при ОЗ ниже 50%."
+  },
+  "tbl_ability_descriptions_00171_A358AF": {
+    "en": "Boosts speed in Hail.",
+    "ru": "Ускоряет скорость в метели."
+  },
+  "tbl_ability_descriptions_00172_A358C5": {
+    "en": "Knockouts boost Sp. Atk.",
+    "ru": "Нокауты увеличивают Спец. Атаку.",
+    "ru_fixed": "КО повышают Сп. Ат."
+  },
+  "tbl_ability_descriptions_00173_A358DE": {
+    "en": "Taking a hit raises Defense.",
+    "ru": "Получение удара увеличивает Защиту.",
+    "ru_fixed": "Удар повышает Защиту."
+  },
+  "tbl_ability_descriptions_00174_A358FB": {
+    "en": "Powers up Steel-type moves.",
+    "ru": "Усиливает атаки типа Сталь."
+  },
+  "tbl_ability_descriptions_00176_A35917": {
+    "en": "Gives priority to healing moves.",
+    "ru": "Даёт приоритет восстановительным приёмам.",
+    "ru_fixed": "Лечащие атаки первыми."
+  },
+  "tbl_ability_descriptions_00177_A35938": {
+    "en": "Ups Water attacks. Prevents burn.",
+    "ru": "Усиливает водные атаки. Предотвращает ожог.",
+    "ru_fixed": "Вода сильнее. Без ожога."
+  },
+  "tbl_ability_descriptions_00178_A3595A": {
+    "en": "Water-type hits raise Defense.",
+    "ru": "Атаки типа Вода повышают Защиту.",
+    "ru_fixed": "Атаки Воды повышают Защиту."
+  },
+  "tbl_ability_descriptions_00179_A35979": {
+    "en": "Often attacks last.",
+    "ru": "Часто атакует последним."
+  },
+  "tbl_ability_descriptions_00180_A3598D": {
+    "en": "Changes type to match held Plate.",
+    "ru": "Меняет тип, чтобы соответствовать держимой Плате.",
+    "ru_fixed": "Меняет тип под Плату."
+  },
+  "tbl_ability_descriptions_00181_A359AF": {
+    "en": "Creates an Electric Terrain.",
+    "ru": "Создаёт Электрическую Территорию.",
+    "ru_fixed": "Создаёт электр. рельеф."
+  },
+  "tbl_ability_descriptions_00182_A359CC": {
+    "en": "Creates a Grassy Terrain.",
+    "ru": "Создаёт травяной рельеф."
+  },
+  "tbl_ability_descriptions_00183_A359E6": {
+    "en": "Creates a Misty Terrain.",
+    "ru": "Создаёт туманную местность."
+  },
+  "tbl_ability_descriptions_00184_A359FF": {
+    "en": "Creates a Psychic Terrain.",
+    "ru": "Создаёт Психическое поле."
+  },
+  "tbl_ability_descriptions_00185_A35A1A": {
+    "en": "Boosts Speed on Electric Terrain.",
+    "ru": "Увеличивает скорость на электрической местности.",
+    "ru_fixed": "Скорость на электр. рельефе."
+  },
+  "tbl_ability_descriptions_00186_A35A3C": {
+    "en": "Ups Defense on Grassy Terrain.",
+    "ru": "Повышает Защиту на травяном рельефе.",
+    "ru_fixed": "Защита на траве."
+  },
+  "tbl_ability_descriptions_00187_A35A5B": {
+    "en": "Maxes Attack after a critical hit.",
+    "ru": "Максимизирует атаку после критического удара.",
+    "ru_fixed": "Атака макс. после крита."
+  },
+  "tbl_ability_descriptions_00188_A35A7E": {
+    "en": "Senses super effective moves.",
+    "ru": "Чувствует суперэффективные атаки.",
+    "ru_fixed": "Чувствует супер-атаки."
+  },
+  "tbl_ability_descriptions_00189_A35A9C": {
+    "en": "Warns of the foe’s strongest move.",
+    "ru": "Предупреждает о самой сильной атаке противника.",
+    "ru_fixed": "Предупреждает о атаке."
+  },
+  "tbl_ability_descriptions_00190_A35ABF": {
+    "en": "Reveals the foe’s held item.",
+    "ru": "Показывает предмет, который держит противник.",
+    "ru_fixed": "Показывает предмет врага."
+  },
+  "tbl_ability_descriptions_00191_A35ADC": {
+    "en": "Reverses stat changes.",
+    "ru": "Разворачивает изменения характеристик.",
+    "ru_fixed": "Разворачивает статы."
+  },
+  "tbl_ability_descriptions_00192_A35AF3": {
+    "en": "Stops the foe from eating Berries.",
+    "ru": "Мешает противнику есть ягоды."
+  },
+  "tbl_ability_descriptions_00193_A35B16": {
+    "en": "Hits up Speed but drop Defense.",
+    "ru": "Повышает Скорость, но снижает Защиту.",
+    "ru_fixed": "Скор. растёт, защ. падает."
+  },
+  "tbl_ability_descriptions_00194_A35B36": {
+    "en": "Doubles weight.",
+    "ru": "Удваивает вес."
+  },
+  "tbl_ability_descriptions_00195_A35B46": {
+    "en": "Halves weight.",
+    "ru": "Уменьшает вес вдвое."
+  },
+  "tbl_ability_descriptions_00196_A35B55": {
+    "en": "Flinching raises Speed.",
+    "ru": "Испуг повышает скорость."
+  },
+  "tbl_ability_descriptions_00197_A35B6D": {
+    "en": "Transforms upon entering battle.",
+    "ru": "Преобразует покемона при входе в бой.",
+    "ru_fixed": "Преобразуется в бою."
+  },
+  "tbl_ability_descriptions_00198_A35B8E": {
+    "en": "Dark-type hits raise Attack.",
+    "ru": "Атаки типа Тьма увеличивают Атаку.",
+    "ru_fixed": "Атаки Тьмы повышают Атаку."
+  },
+  "tbl_ability_descriptions_00199_A35BAB": {
+    "en": "Scary move types raise Speed.",
+    "ru": "Страшные приёмы ускоряют."
+  },
+  "tbl_ability_descriptions_00200_A35BC9": {
+    "en": "Critically hits poisoned foes.",
+    "ru": "Наносит критические удары отравленным противникам.",
+    "ru_fixed": "Крит по отравленным."
+  },
+  "tbl_ability_descriptions_00201_A35BE8": {
+    "en": "Protects against mental problems.",
+    "ru": "Защита от психических проблем."
+  },
+  "tbl_ability_descriptions_00202_A35C0A": {
+    "en": "Protects Grass-types from status.",
+    "ru": "Защищает травяных покемонов от статусных эффектов.",
+    "ru_fixed": "Защищает Траву от статуса."
+  },
+  "tbl_ability_descriptions_00203_A35C2C": {
+    "en": "Protects from status when sunny.",
+    "ru": "Защищает от статуса, когда светит солнце.",
+    "ru_fixed": "В солнце без статуса."
+  },
+  "tbl_ability_descriptions_00204_A35C4D": {
+    "en": "Can’t use items.",
+    "ru": "Нельзя использовать предметы.",
+    "ru_fixed": "Нельзя предметы."
+  },
+  "tbl_ability_descriptions_00205_A35C5E": {
+    "en": "Powers up team when sunny.",
+    "ru": "Усиливает команду при солнечной погоде.",
+    "ru_fixed": "Усиливает команду в солнце."
+  },
+  "tbl_ability_descriptions_00206_A35C79": {
+    "en": "Hurts sleeping foes.",
+    "ru": "Причиняет вред спящим противникам.",
+    "ru_fixed": "Ранит спящих."
+  },
+  "tbl_ability_descriptions_00207_A35C8E": {
+    "en": "Steals foe’s item when hit.",
+    "ru": "Отнимает предмет противника при попадании.",
+    "ru_fixed": "Крадёт предмет при ударе."
+  },
+  "tbl_ability_descriptions_00208_A35CAA": {
+    "en": "Weakens non-contact moves.",
+    "ru": "Ослабляет атаки, не требующие контакта.",
+    "ru_fixed": "Ослабляет бесконтакт."
+  },
+  "tbl_ability_descriptions_00209_A35CC5": {
+    "en": "Can poison foe on contact.",
+    "ru": "Может отравить противника при контакте.",
+    "ru_fixed": "Отравляет при контакте."
+  },
+  "tbl_ability_descriptions_00210_A35CE0": {
+    "en": "Can steal foe’s item after attack.",
+    "ru": "Может украсть предмет противника после атаки.",
+    "ru_fixed": "Крадёт предмет после атаки."
+  },
+  "tbl_ability_descriptions_00211_A35D03": {
+    "en": "Switches form when attacking.",
+    "ru": "Меняет форму при атаке."
+  },
+  "tbl_ability_descriptions_00212_A35D21": {
+    "en": "Summons a heavy rainstorm.",
+    "ru": "Собирает сильный ливень."
+  },
+  "tbl_ability_descriptions_00213_A35D3C": {
+    "en": "Summons extremely harsh sunlight.",
+    "ru": "Вызывает чрезвычайно суровое солнечное освещение.",
+    "ru_fixed": "Вызывает сильную жару."
+  },
+  "tbl_ability_descriptions_00214_A35D5E": {
+    "en": "Summons a mysterious air current.",
+    "ru": "Вызывает загадочный воздушный поток.",
+    "ru_fixed": "Вызывает тайный ветер."
+  },
+  "tbl_ability_descriptions_00216_A35D80": {
+    "en": "Ups Sp. Atk below half HP.",
+    "ru": "Повышает Спец. Атаку при ОЗ ниже половины.",
+    "ru_fixed": "Сп.Ат. растёт при малых ОЗ"
+  },
+  "tbl_ability_descriptions_00217_A35D9B": {
+    "en": "Never makes contact.",
+    "ru": "Никогда не вступает в контакт.",
+    "ru_fixed": "Никогда не контактирует."
+  },
+  "tbl_ability_descriptions_00218_A35DB0": {
+    "en": "Sound moves become Water-type.",
+    "ru": "Звуковые атаки становятся атаками типа Вода.",
+    "ru_fixed": "Звук становится Водой."
+  },
+  "tbl_ability_descriptions_00220_A35DE6": {
+    "en": "Fainting damages the foe.",
+    "ru": "При потере сознания наносит урон противнику.",
+    "ru_fixed": "Падение ранит врага."
+  },
+  "tbl_ability_descriptions_00221_A35E00": {
+    "en": "Blocks priority moves.",
+    "ru": "Блокирует приоритетные атаки.",
+    "ru_fixed": "Блокирует приоритет."
+  },
+  "tbl_ability_descriptions_00222_A35E17": {
+    "en": "Eats Berries early.",
+    "ru": "Съедает ягоды раньше."
+  },
+  "tbl_ability_descriptions_00223_A35E2B": {
+    "en": "Picks up Honey after battle.",
+    "ru": "Подбирает мёд после боя."
+  },
+  "tbl_ability_descriptions_00224_A35E48": {
+    "en": "Reduces damage done to allies.",
+    "ru": "Уменьшает урон, наносимый союзникам.",
+    "ru_fixed": "Меньше урон союзникам."
+  },
+  "tbl_ability_descriptions_00225_A35E67": {
+    "en": "Can regain consumed Berries.",
+    "ru": "Может восстановить потребленные ягоды.",
+    "ru_fixed": "Восстанавливает ягоды."
+  },
+  "tbl_ability_descriptions_00226_A35E84": {
+    "en": "Protects from allies’ moves.",
+    "ru": "Защищает от атак союзников."
+  },
+  "tbl_ability_descriptions_00227_A35EA1": {
+    "en": "Enters battle disguised.",
+    "ru": "Входит в бой в маскировке."
+  },
+  "tbl_ability_descriptions_00228_A35EBA": {
+    "en": "Eating Berries restores HP.",
+    "ru": "Употребление ягод восстанавливает ОЗ.",
+    "ru_fixed": "Ягоды восстанавливают ОЗ."
+  },
+  "tbl_ability_descriptions_00229_A35ED6": {
+    "en": "Gives item to ally after use.",
+    "ru": "Передаёт предмет союзнику после использования.",
+    "ru_fixed": "Отдаёт предмет союзнику."
+  },
+  "tbl_ability_descriptions_00230_A35EF4": {
+    "en": "Doubles damage on replacements.",
+    "ru": "Удваивает урон при замене."
+  },
+  "tbl_ability_descriptions_00231_A35F14": {
+    "en": "Acts as if asleep.",
+    "ru": "Действует так, как будто спит.",
+    "ru_fixed": "Ведёт себя как спящий."
+  },
+  "tbl_ability_descriptions_00232_A35F27": {
+    "en": "Copies dance moves.",
+    "ru": "Копирует танцевальные движения.",
+    "ru_fixed": "Копирует танцы."
+  },
+  "tbl_ability_descriptions_00233_A35F3B": {
+    "en": "Powers up allies.",
+    "ru": "Усиливает союзников."
+  },
+  "tbl_ability_descriptions_00234_A35F4D": {
+    "en": "Takes over a KOed ally’s Ability.",
+    "ru": "Захватывает способность выбывшего союзника.",
+    "ru_fixed": "Забирает способность."
+  },
+  "tbl_ability_descriptions_00236_A35F6F": {
+    "en": "Powers up super effective hits.",
+    "ru": "Усиливает суперэффективные удары.",
+    "ru_fixed": "Усиливает супер-удары."
+  },
+  "tbl_ability_descriptions_00237_A35F8F": {
+    "en": "Normal moves become Electric.",
+    "ru": "Нормальные приёмы — тип Электр."
+  },
+  "tbl_ability_descriptions_00238_A35FAD": {
+    "en": "Ups Attack on entry.",
+    "ru": "Повышает Атаку при входе."
+  },
+  "tbl_ability_descriptions_00239_A35FC2": {
+    "en": "Ups Defense on entry.",
+    "ru": "Повышает Защиту при входе."
+  },
+  "tbl_ability_descriptions_00240_A35FD8": {
+    "en": "Fetches first failed Poké Ball.",
+    "ru": "Возвращает первый неудачный Покебол.",
+    "ru_fixed": "Возвращает Покебол."
+  },
+  "tbl_ability_descriptions_00241_A35FF8": {
+    "en": "Lowers everyone’s Speed when hit.",
+    "ru": "Понижает Скорость всех при получении удара.",
+    "ru_fixed": "Снижает скорость всех."
+  },
+  "tbl_ability_descriptions_00242_A3601A": {
+    "en": "Bounces back stat decreases.",
+    "ru": "Отражает уменьшения характеристики.",
+    "ru_fixed": "Отражает снижение статов."
+  },
+  "tbl_ability_descriptions_00243_A36037": {
+    "en": "Spits prey if hit after a swim.",
+    "ru": "Выплёвывает добычу, если его ударят после плавания.",
+    "ru_fixed": "Плюётся добычей после нырка."
+  },
+  "tbl_ability_descriptions_00244_A36057": {
+    "en": "Moves ignore redirection.",
+    "ru": "Атаки игнорируют перенаправление.",
+    "ru_fixed": "Игнорирует перенаправление."
+  },
+  "tbl_ability_descriptions_00245_A36071": {
+    "en": "Fire and Water hits boost Speed.",
+    "ru": "Огонь и Вода повышают скорость."
+  },
+  "tbl_ability_descriptions_00246_A36092": {
+    "en": "Ups and resists sound moves.",
+    "ru": "Усиливает звуковые приёмы и сопротивляется им.",
+    "ru_fixed": "Усиливает и держит звук."
+  },
+  "tbl_ability_descriptions_00247_A360AF": {
+    "en": "Creates a sandstorm when hit.",
+    "ru": "Создаёт песчаную бурю при попадании.",
+    "ru_fixed": "Песчаная буря при ударе."
+  },
+  "tbl_ability_descriptions_00248_A360CD": {
+    "en": "Halves special damage.",
+    "ru": "Уменьшает вдвое урон от спец. атак.",
+    "ru_fixed": "Вдвое меньше спец. урон."
+  },
+  "tbl_ability_descriptions_00249_A360E4": {
+    "en": "Doubles Berry effects.",
+    "ru": "Удваивает эффекты ягод."
+  },
+  "tbl_ability_descriptions_00250_A360FB": {
+    "en": "Free physical hit. Hail renews.",
+    "ru": "Бесплатный физический удар. Град обновляется.",
+    "ru_fixed": "Своб. удар. Град обновляет."
+  },
+  "tbl_ability_descriptions_00251_A3611B": {
+    "en": "Powers up ally moves.",
+    "ru": "Усиливает атаки союзников.",
+    "ru_fixed": "Усиливает атаки союзников."
+  },
+  "tbl_ability_descriptions_00252_A36131": {
+    "en": "Changes type with terrain.",
+    "ru": "Меняет тип по местности."
+  },
+  "tbl_ability_descriptions_00253_A3614C": {
+    "en": "Screens are removed on entry.",
+    "ru": "Экраны удаляются при входе."
+  },
+  "tbl_ability_descriptions_00162_A3616A": {
+    "en": "Boosts own and ally Steel moves.",
+    "ru": "Усиливает свои и союзные приёмы типа Сталь.",
+    "ru_fixed": "Усиливает Сталь у всех."
+  },
+  "tbl_ability_descriptions_00163_A3618B": {
+    "en": "Gives a perish count on contact.",
+    "ru": "Даёт счётчик исчезновения при контакте.",
+    "ru_fixed": "Счётчик гибели касанием."
+  },
+  "tbl_ability_descriptions_00164_A361AC": {
+    "en": "Trades Abilities on contact.",
+    "ru": "Обменивает способности при контакте.",
+    "ru_fixed": "Меняет способности."
+  },
+  "tbl_ability_descriptions_00215_A361C9": {
+    "en": "Ups Attack, but allows one move.",
+    "ru": "Повышает Атаку, но позволяет использовать только один приём.",
+    "ru_fixed": "Атака растёт, 1 атака."
+  },
+  "tbl_ability_descriptions_00074_A361EA": {
+    "en": "All Abilities are nullified.",
+    "ru": "Все Способности нейтрализуются.",
+    "ru_fixed": "Нейтрализует способности."
+  },
+  "tbl_ability_descriptions_00254_A36207": {
+    "en": "Protects team from poison.",
+    "ru": "Защищает команду от яда."
+  },
+  "tbl_ability_descriptions_00076_A36222": {
+    "en": "Changes form each turn.",
+    "ru": "Меняет форму каждый ход."
+  },
+  "tbl_ability_descriptions_00100_A3623A": {
+    "en": "Contact moves bypass Protect.",
+    "ru": "Контактные приёмы игнорируют Защиту.",
+    "ru_fixed": "Контакт бьёт сквозь Защиту."
+  },
+  "tbl_ability_descriptions_00073_A36258": {
+    "en": "Powers up Dragon-type moves.",
+    "ru": "Усиливает атаки типа Дракон."
+  },
+  "tbl_ability_descriptions_00072_A36275": {
+    "en": "Powers up Electric-type moves.",
+    "ru": "Усиливает Электро-тип атак."
+  },
+  "tbl_ability_descriptions_00123_A36294": {
+    "en": "Knockouts boost Sp. Atk.",
+    "ru": "Нокауты увеличивают Спец. Атаку.",
+    "ru_fixed": "КО повышают Сп. Ат."
+  },
+  "tbl_ability_descriptions_00153_A362AD": {
+    "en": "Both Unnerve and Grim Neigh.",
+    "ru": "И Унерв, и Грим Ней."
+  },
+  "tbl_ability_descriptions_00154_A362CA": {
+    "en": "Both Unnerve and Chilling Neigh.",
+    "ru": "И Унерв, и Холодный Ржание."
+  },
+  "tbl_ability_descriptions_00219_A362EB": {
+    "en": "Sometimes moves quicker.",
+    "ru": "Иногда двигается быстрее."
+  },
+  "tbl_ability_descriptions_00235_A36304": {
+    "en": "Resets ally’s stat changes.",
+    "ru": "Сбрасывает изменения характеристик союзника.",
+    "ru_fixed": "Сбрасывает статы союзника."
+  }
+}

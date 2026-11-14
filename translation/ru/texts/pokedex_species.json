@@ -1,0 +1,3909 @@
+{
+  "tbl_pokedex_species_00000_1A35814": {
+    "en": "Seed",
+    "ru": "Семя"
+  },
+  "tbl_pokedex_species_00001_1A35838": {
+    "en": "Seed",
+    "ru": "Семя"
+  },
+  "tbl_pokedex_species_00002_1A3585C": {
+    "en": "Lizard",
+    "ru": "Ящерица"
+  },
+  "tbl_pokedex_species_00003_1A35880": {
+    "en": "Flame",
+    "ru": "Пламя"
+  },
+  "tbl_pokedex_species_00004_1A358A4": {
+    "en": "Flame",
+    "ru": "Пламя"
+  },
+  "tbl_pokedex_species_00005_1A358C8": {
+    "en": "Tiny Turtle",
+    "ru": "Крошечная черепаха",
+    "ru_fixed": "Черепашка"
+  },
+  "tbl_pokedex_species_00006_1A358EC": {
+    "en": "Turtle",
+    "ru": "Черепаха"
+  },
+  "tbl_pokedex_species_00007_1A35910": {
+    "en": "Shellfish",
+    "ru": "Моллюск"
+  },
+  "tbl_pokedex_species_00008_1A35934": {
+    "en": "Worm",
+    "ru": "Червь"
+  },
+  "tbl_pokedex_species_00009_1A35958": {
+    "en": "Cocoon",
+    "ru": "Кокон"
+  },
+  "tbl_pokedex_species_00010_1A3597C": {
+    "en": "Butterfly",
+    "ru": "Бабочка"
+  },
+  "tbl_pokedex_species_00011_1A359A0": {
+    "en": "Hairy Bug",
+    "ru": "Волосатый жук",
+    "ru_fixed": "Волос. жук"
+  },
+  "tbl_pokedex_species_00012_1A359C4": {
+    "en": "Cocoon",
+    "ru": "Кокон"
+  },
+  "tbl_pokedex_species_00013_1A359E8": {
+    "en": "Poison Bee",
+    "ru": "Ядовитая пчела",
+    "ru_fixed": "Яд. пчела"
+  },
+  "tbl_pokedex_species_00014_1A35A0C": {
+    "en": "Tiny Bird",
+    "ru": "Крошечная птица",
+    "ru_fixed": "Крош. птица"
+  },
+  "tbl_pokedex_species_00015_1A35A30": {
+    "en": "Bird",
+    "ru": "Птица"
+  },
+  "tbl_pokedex_species_00016_1A35A54": {
+    "en": "Bird",
+    "ru": "Птица"
+  },
+  "tbl_pokedex_species_00017_1A35A78": {
+    "en": "Rat",
+    "ru": "Крыса"
+  },
+  "tbl_pokedex_species_00018_1A35A9C": {
+    "en": "Rat",
+    "ru": "Крыса"
+  },
+  "tbl_pokedex_species_00019_1A35AC0": {
+    "en": "Tiny Bird",
+    "ru": "Крошечная птица",
+    "ru_fixed": "Крош. птица"
+  },
+  "tbl_pokedex_species_00020_1A35AE4": {
+    "en": "Beak",
+    "ru": "Клюв"
+  },
+  "tbl_pokedex_species_00021_1A35B08": {
+    "en": "Snake",
+    "ru": "Змея"
+  },
+  "tbl_pokedex_species_00022_1A35B2C": {
+    "en": "Cobra",
+    "ru": "Кобра"
+  },
+  "tbl_pokedex_species_00023_1A35B50": {
+    "en": "Mouse",
+    "ru": "Мышь"
+  },
+  "tbl_pokedex_species_00024_1A35B74": {
+    "en": "Mouse",
+    "ru": "Мышь"
+  },
+  "tbl_pokedex_species_00025_1A35B98": {
+    "en": "Mouse",
+    "ru": "Мышь"
+  },
+  "tbl_pokedex_species_00026_1A35BBC": {
+    "en": "Mouse",
+    "ru": "Мышь"
+  },
+  "tbl_pokedex_species_00027_1A35BE0": {
+    "en": "Poison Pin",
+    "ru": "Ядовитая игла",
+    "ru_fixed": "Ядов. игла"
+  },
+  "tbl_pokedex_species_00028_1A35C04": {
+    "en": "Poison Pin",
+    "ru": "Ядовитая игла",
+    "ru_fixed": "Ядов. игла"
+  },
+  "tbl_pokedex_species_00029_1A35C28": {
+    "en": "Drill",
+    "ru": "Дрель"
+  },
+  "tbl_pokedex_species_00030_1A35C4C": {
+    "en": "Poison Pin",
+    "ru": "Ядовитая игла",
+    "ru_fixed": "Ядов. игла"
+  },
+  "tbl_pokedex_species_00031_1A35C70": {
+    "en": "Poison Pin",
+    "ru": "Ядовитая игла",
+    "ru_fixed": "Ядов. игла"
+  },
+  "tbl_pokedex_species_00032_1A35C94": {
+    "en": "Drill",
+    "ru": "Дрель"
+  },
+  "tbl_pokedex_species_00033_1A35CB8": {
+    "en": "Fairy",
+    "ru": "Фея"
+  },
+  "tbl_pokedex_species_00034_1A35CDC": {
+    "en": "Fairy",
+    "ru": "Фея"
+  },
+  "tbl_pokedex_species_00035_1A35D00": {
+    "en": "Fox",
+    "ru": "Лис"
+  },
+  "tbl_pokedex_species_00036_1A35D24": {
+    "en": "Fox",
+    "ru": "Лис"
+  },
+  "tbl_pokedex_species_00037_1A35D48": {
+    "en": "Balloon",
+    "ru": "Шар"
+  },
+  "tbl_pokedex_species_00038_1A35D6C": {
+    "en": "Balloon",
+    "ru": "Шар"
+  },
+  "tbl_pokedex_species_00039_1A35D90": {
+    "en": "Bat",
+    "ru": "Летучая мышь",
+    "ru_fixed": "Летуч. мышь"
+  },
+  "tbl_pokedex_species_00040_1A35DB4": {
+    "en": "Bat",
+    "ru": "Летучая мышь",
+    "ru_fixed": "Летуч. мышь"
+  },
+  "tbl_pokedex_species_00041_1A35DD8": {
+    "en": "Weed",
+    "ru": "Сорняк"
+  },
+  "tbl_pokedex_species_00042_1A35DFC": {
+    "en": "Weed",
+    "ru": "Сорняк"
+  },
+  "tbl_pokedex_species_00043_1A35E20": {
+    "en": "Flower",
+    "ru": "Цветок"
+  },
+  "tbl_pokedex_species_00044_1A35E44": {
+    "en": "Mushroom",
+    "ru": "Гриб"
+  },
+  "tbl_pokedex_species_00045_1A35E68": {
+    "en": "Mushroom",
+    "ru": "Гриб"
+  },
+  "tbl_pokedex_species_00046_1A35E8C": {
+    "en": "Insect",
+    "ru": "Насекомое"
+  },
+  "tbl_pokedex_species_00047_1A35EB0": {
+    "en": "Poison Moth",
+    "ru": "Ядовитая моль",
+    "ru_fixed": "Ядов. моль"
+  },
+  "tbl_pokedex_species_00048_1A35ED4": {
+    "en": "Mole",
+    "ru": "Крот"
+  },
+  "tbl_pokedex_species_00049_1A35EF8": {
+    "en": "Mole",
+    "ru": "Крот"
+  },
+  "tbl_pokedex_species_00050_1A35F1C": {
+    "en": "Scratch Cat",
+    "ru": "Царапающий кот",
+    "ru_fixed": "Царап. кот"
+  },
+  "tbl_pokedex_species_00051_1A35F40": {
+    "en": "Classy Cat",
+    "ru": "Элегантный кот",
+    "ru_fixed": "Элег. кот"
+  },
+  "tbl_pokedex_species_00052_1A35F64": {
+    "en": "Duck",
+    "ru": "Утка"
+  },
+  "tbl_pokedex_species_00053_1A35F88": {
+    "en": "Duck",
+    "ru": "Утка"
+  },
+  "tbl_pokedex_species_00054_1A35FAC": {
+    "en": "Pig Monkey",
+    "ru": "Свинья-обезьяна",
+    "ru_fixed": "Свиномакака"
+  },
+  "tbl_pokedex_species_00055_1A35FD0": {
+    "en": "Pig Monkey",
+    "ru": "Свинья-обезьяна",
+    "ru_fixed": "Свиномакака"
+  },
+  "tbl_pokedex_species_00056_1A35FF4": {
+    "en": "Puppy",
+    "ru": "Щенок"
+  },
+  "tbl_pokedex_species_00057_1A36018": {
+    "en": "Legendary",
+    "ru": "Легендарный"
+  },
+  "tbl_pokedex_species_00058_1A3603C": {
+    "en": "Tadpole",
+    "ru": "Головастик"
+  },
+  "tbl_pokedex_species_00059_1A36060": {
+    "en": "Tadpole",
+    "ru": "Головастик"
+  },
+  "tbl_pokedex_species_00060_1A36084": {
+    "en": "Tadpole",
+    "ru": "Головастик"
+  },
+  "tbl_pokedex_species_00061_1A360A8": {
+    "en": "Psi",
+    "ru": "Пси"
+  },
+  "tbl_pokedex_species_00062_1A360CC": {
+    "en": "Psi",
+    "ru": "Пси"
+  },
+  "tbl_pokedex_species_00063_1A360F0": {
+    "en": "Psi",
+    "ru": "Пси"
+  },
+  "tbl_pokedex_species_00064_1A36114": {
+    "en": "Superpower",
+    "ru": "Суперсила"
+  },
+  "tbl_pokedex_species_00065_1A36138": {
+    "en": "Superpower",
+    "ru": "Суперсила"
+  },
+  "tbl_pokedex_species_00066_1A3615C": {
+    "en": "Superpower",
+    "ru": "Суперсила"
+  },
+  "tbl_pokedex_species_00067_1A36180": {
+    "en": "Flower",
+    "ru": "Цветок"
+  },
+  "tbl_pokedex_species_00068_1A361A4": {
+    "en": "Flycatcher",
+    "ru": "Мухолов"
+  },
+  "tbl_pokedex_species_00069_1A361C8": {
+    "en": "Flycatcher",
+    "ru": "Мухолов"
+  },
+  "tbl_pokedex_species_00070_1A361EC": {
+    "en": "Jellyfish",
+    "ru": "Медуза"
+  },
+  "tbl_pokedex_species_00071_1A36210": {
+    "en": "Jellyfish",
+    "ru": "Медуза"
+  },
+  "tbl_pokedex_species_00072_1A36234": {
+    "en": "Rock",
+    "ru": "Камень"
+  },
+  "tbl_pokedex_species_00073_1A36258": {
+    "en": "Rock",
+    "ru": "Камень"
+  },
+  "tbl_pokedex_species_00074_1A3627C": {
+    "en": "Megaton",
+    "ru": "Мегатонный"
+  },
+  "tbl_pokedex_species_00075_1A362A0": {
+    "en": "Fire Horse",
+    "ru": "Огненный конь",
+    "ru_fixed": "Огнен. конь"
+  },
+  "tbl_pokedex_species_00076_1A362C4": {
+    "en": "Fire Horse",
+    "ru": "Огненный конь",
+    "ru_fixed": "Огнен. конь"
+  },
+  "tbl_pokedex_species_00077_1A362E8": {
+    "en": "Dopey",
+    "ru": "Тупица"
+  },
+  "tbl_pokedex_species_00078_1A3630C": {
+    "en": "Hermit Crab",
+    "ru": "Отшельник"
+  },
+  "tbl_pokedex_species_00079_1A36330": {
+    "en": "Magnet",
+    "ru": "Магнит"
+  },
+  "tbl_pokedex_species_00080_1A36354": {
+    "en": "Magnet",
+    "ru": "Магнит"
+  },
+  "tbl_pokedex_species_00081_1A36378": {
+    "en": "Wild Duck",
+    "ru": "Дикая утка"
+  },
+  "tbl_pokedex_species_00082_1A3639C": {
+    "en": "Twin Bird",
+    "ru": "Птица-близнец",
+    "ru_fixed": "Двуглавый"
+  },
+  "tbl_pokedex_species_00083_1A363C0": {
+    "en": "Triple Bird",
+    "ru": "Тройная птица",
+    "ru_fixed": "Трёхглавый"
+  },
+  "tbl_pokedex_species_00084_1A363E4": {
+    "en": "Sea Lion",
+    "ru": "Морской лев"
+  },
+  "tbl_pokedex_species_00085_1A36408": {
+    "en": "Sea Lion",
+    "ru": "Морской лев"
+  },
+  "tbl_pokedex_species_00086_1A3642C": {
+    "en": "Sludge",
+    "ru": "Грязь"
+  },
+  "tbl_pokedex_species_00087_1A36450": {
+    "en": "Sludge",
+    "ru": "Грязь"
+  },
+  "tbl_pokedex_species_00088_1A36474": {
+    "en": "Bivalve",
+    "ru": "Двустворчатый",
+    "ru_fixed": "Моллюск"
+  },
+  "tbl_pokedex_species_00089_1A36498": {
+    "en": "Bivalve",
+    "ru": "Двустворчатый",
+    "ru_fixed": "Моллюск"
+  },
+  "tbl_pokedex_species_00090_1A364BC": {
+    "en": "Gas",
+    "ru": "Газ"
+  },
+  "tbl_pokedex_species_00091_1A364E0": {
+    "en": "Gas",
+    "ru": "Газ"
+  },
+  "tbl_pokedex_species_00092_1A36504": {
+    "en": "Shadow",
+    "ru": "Тень"
+  },
+  "tbl_pokedex_species_00093_1A36528": {
+    "en": "Rock Snake",
+    "ru": "Каменная змея",
+    "ru_fixed": "Камен. змея"
+  },
+  "tbl_pokedex_species_00094_1A3654C": {
+    "en": "Hypnosis",
+    "ru": "Гипноз"
+  },
+  "tbl_pokedex_species_00095_1A36570": {
+    "en": "Hypnosis",
+    "ru": "Гипноз"
+  },
+  "tbl_pokedex_species_00096_1A36594": {
+    "en": "River Crab",
+    "ru": "Речной краб"
+  },
+  "tbl_pokedex_species_00097_1A365B8": {
+    "en": "Pincer",
+    "ru": "Клешня"
+  },
+  "tbl_pokedex_species_00098_1A365DC": {
+    "en": "Ball",
+    "ru": "Шар"
+  },
+  "tbl_pokedex_species_00099_1A36600": {
+    "en": "Ball",
+    "ru": "Шар"
+  },
+  "tbl_pokedex_species_00100_1A36624": {
+    "en": "Egg",
+    "ru": "Яйцо"
+  },
+  "tbl_pokedex_species_00101_1A36648": {
+    "en": "Coconut",
+    "ru": "Кокосовый"
+  },
+  "tbl_pokedex_species_00102_1A3666C": {
+    "en": "Lonely",
+    "ru": "Одинокий"
+  },
+  "tbl_pokedex_species_00103_1A36690": {
+    "en": "Bone Keeper",
+    "ru": "Хранитель костей",
+    "ru_fixed": "Хранитель"
+  },
+  "tbl_pokedex_species_00104_1A366B4": {
+    "en": "Kicking",
+    "ru": "Бьющий"
+  },
+  "tbl_pokedex_species_00105_1A366D8": {
+    "en": "Punching",
+    "ru": "Бьющий"
+  },
+  "tbl_pokedex_species_00106_1A366FC": {
+    "en": "Licking",
+    "ru": "Лижущий"
+  },
+  "tbl_pokedex_species_00107_1A36720": {
+    "en": "Poison Gas",
+    "ru": "Ядовитый газ",
+    "ru_fixed": "Ядов. газ"
+  },
+  "tbl_pokedex_species_00108_1A36744": {
+    "en": "Poison Gas",
+    "ru": "Ядовитый газ",
+    "ru_fixed": "Ядов. газ"
+  },
+  "tbl_pokedex_species_00109_1A36768": {
+    "en": "Spikes",
+    "ru": "Шипы"
+  },
+  "tbl_pokedex_species_00110_1A3678C": {
+    "en": "Drill",
+    "ru": "Дрель"
+  },
+  "tbl_pokedex_species_00111_1A367B0": {
+    "en": "Egg",
+    "ru": "Яйцо"
+  },
+  "tbl_pokedex_species_00112_1A367D4": {
+    "en": "Vine",
+    "ru": "Лоза"
+  },
+  "tbl_pokedex_species_00113_1A367F8": {
+    "en": "Parent",
+    "ru": "Родитель"
+  },
+  "tbl_pokedex_species_00114_1A3681C": {
+    "en": "Dragon",
+    "ru": "Дракон"
+  },
+  "tbl_pokedex_species_00115_1A36840": {
+    "en": "Dragon",
+    "ru": "Дракон"
+  },
+  "tbl_pokedex_species_00116_1A36864": {
+    "en": "Goldfish",
+    "ru": "Золотая рыбка",
+    "ru_fixed": "Зол. рыбка"
+  },
+  "tbl_pokedex_species_00117_1A36888": {
+    "en": "Goldfish",
+    "ru": "Золотая рыбка",
+    "ru_fixed": "Зол. рыбка"
+  },
+  "tbl_pokedex_species_00118_1A368AC": {
+    "en": "Star Shape",
+    "ru": "Форма звезды",
+    "ru_fixed": "Звёздочка"
+  },
+  "tbl_pokedex_species_00119_1A368D0": {
+    "en": "Mysterious",
+    "ru": "Загадочный"
+  },
+  "tbl_pokedex_species_00120_1A368F4": {
+    "en": "Barrier",
+    "ru": "Барьер"
+  },
+  "tbl_pokedex_species_00121_1A36918": {
+    "en": "Mantis",
+    "ru": "Богомол"
+  },
+  "tbl_pokedex_species_00122_1A3693C": {
+    "en": "Human Shape",
+    "ru": "Человеческая форма",
+    "ru_fixed": "Гуманоид"
+  },
+  "tbl_pokedex_species_00123_1A36960": {
+    "en": "Electric",
+    "ru": "Электрический",
+    "ru_fixed": "Электрич."
+  },
+  "tbl_pokedex_species_00124_1A36984": {
+    "en": "Spitfire",
+    "ru": "Огнемёт"
+  },
+  "tbl_pokedex_species_00125_1A369A8": {
+    "en": "Stag Beetle",
+    "ru": "Жук-рогач"
+  },
+  "tbl_pokedex_species_00126_1A369CC": {
+    "en": "Wild Bull",
+    "ru": "Дикий бык"
+  },
+  "tbl_pokedex_species_00127_1A369F0": {
+    "en": "Fish",
+    "ru": "Рыба"
+  },
+  "tbl_pokedex_species_00128_1A36A14": {
+    "en": "Atrocious",
+    "ru": "Ужасный"
+  },
+  "tbl_pokedex_species_00129_1A36A38": {
+    "en": "Transport",
+    "ru": "Транспорт"
+  },
+  "tbl_pokedex_species_00130_1A36A5C": {
+    "en": "Transform",
+    "ru": "Трансформация",
+    "ru_fixed": "Превращение"
+  },
+  "tbl_pokedex_species_00131_1A36A80": {
+    "en": "Evolution",
+    "ru": "Эволюция"
+  },
+  "tbl_pokedex_species_00132_1A36AA4": {
+    "en": "Bubble Jet",
+    "ru": "Пузырьковый струй",
+    "ru_fixed": "Пузыремёт"
+  },
+  "tbl_pokedex_species_00133_1A36AC8": {
+    "en": "Lightning",
+    "ru": "Молния"
+  },
+  "tbl_pokedex_species_00134_1A36AEC": {
+    "en": "Flame",
+    "ru": "Пламя"
+  },
+  "tbl_pokedex_species_00135_1A36B10": {
+    "en": "Virtual",
+    "ru": "Виртуальный"
+  },
+  "tbl_pokedex_species_00136_1A36B34": {
+    "en": "Spiral",
+    "ru": "Спираль"
+  },
+  "tbl_pokedex_species_00137_1A36B58": {
+    "en": "Spiral",
+    "ru": "Спираль"
+  },
+  "tbl_pokedex_species_00138_1A36B7C": {
+    "en": "Shellfish",
+    "ru": "Моллюск"
+  },
+  "tbl_pokedex_species_00139_1A36BA0": {
+    "en": "Shellfish",
+    "ru": "Моллюск"
+  },
+  "tbl_pokedex_species_00140_1A36BC4": {
+    "en": "Fossil",
+    "ru": "Окаменелость",
+    "ru_fixed": "Ископаемое"
+  },
+  "tbl_pokedex_species_00141_1A36BE8": {
+    "en": "Sleeping",
+    "ru": "Спящий"
+  },
+  "tbl_pokedex_species_00142_1A36C0C": {
+    "en": "Freeze",
+    "ru": "Заморозка"
+  },
+  "tbl_pokedex_species_00143_1A36C30": {
+    "en": "Electric",
+    "ru": "Электрический",
+    "ru_fixed": "Электрич."
+  },
+  "tbl_pokedex_species_00144_1A36C54": {
+    "en": "Flame",
+    "ru": "Пламя"
+  },
+  "tbl_pokedex_species_00145_1A36C78": {
+    "en": "Dragon",
+    "ru": "Дракон"
+  },
+  "tbl_pokedex_species_00146_1A36C9C": {
+    "en": "Dragon",
+    "ru": "Дракон"
+  },
+  "tbl_pokedex_species_00147_1A36CC0": {
+    "en": "Dragon",
+    "ru": "Дракон"
+  },
+  "tbl_pokedex_species_00148_1A36CE4": {
+    "en": "Genetic",
+    "ru": "Генетический",
+    "ru_fixed": "Генетич."
+  },
+  "tbl_pokedex_species_00149_1A36D08": {
+    "en": "New Species",
+    "ru": "Новый вид"
+  },
+  "tbl_pokedex_species_00150_1A36D2C": {
+    "en": "Leaf",
+    "ru": "Лист"
+  },
+  "tbl_pokedex_species_00151_1A36D50": {
+    "en": "Leaf",
+    "ru": "Лист"
+  },
+  "tbl_pokedex_species_00152_1A36D74": {
+    "en": "Herb",
+    "ru": "Трава"
+  },
+  "tbl_pokedex_species_00153_1A36D98": {
+    "en": "Fire Mouse",
+    "ru": "Огненная мышь",
+    "ru_fixed": "Огнен. мышь"
+  },
+  "tbl_pokedex_species_00154_1A36DBC": {
+    "en": "Volcano",
+    "ru": "Вулкан"
+  },
+  "tbl_pokedex_species_00155_1A36DE0": {
+    "en": "Volcano",
+    "ru": "Вулкан"
+  },
+  "tbl_pokedex_species_00156_1A36E04": {
+    "en": "Big Jaw",
+    "ru": "Большая челюсть",
+    "ru_fixed": "Бол. пасть"
+  },
+  "tbl_pokedex_species_00157_1A36E28": {
+    "en": "Big Jaw",
+    "ru": "Большая челюсть",
+    "ru_fixed": "Бол. пасть"
+  },
+  "tbl_pokedex_species_00158_1A36E4C": {
+    "en": "Big Jaw",
+    "ru": "Большая челюсть",
+    "ru_fixed": "Бол. пасть"
+  },
+  "tbl_pokedex_species_00159_1A36E70": {
+    "en": "Scout",
+    "ru": "Разведчик"
+  },
+  "tbl_pokedex_species_00160_1A36E94": {
+    "en": "Long Body",
+    "ru": "Длинное тело",
+    "ru_fixed": "Длин. тело"
+  },
+  "tbl_pokedex_species_00161_1A36EB8": {
+    "en": "Owl",
+    "ru": "Сова"
+  },
+  "tbl_pokedex_species_00162_1A36EDC": {
+    "en": "Owl",
+    "ru": "Сова"
+  },
+  "tbl_pokedex_species_00163_1A36F00": {
+    "en": "Five Star",
+    "ru": "Пять звёзд"
+  },
+  "tbl_pokedex_species_00164_1A36F24": {
+    "en": "Five Star",
+    "ru": "Пять звёзд"
+  },
+  "tbl_pokedex_species_00165_1A36F48": {
+    "en": "String Spit",
+    "ru": "Плевок нитью",
+    "ru_fixed": "Нитеплюй"
+  },
+  "tbl_pokedex_species_00166_1A36F6C": {
+    "en": "Long Leg",
+    "ru": "Длинноногий"
+  },
+  "tbl_pokedex_species_00167_1A36F90": {
+    "en": "Bat",
+    "ru": "Летучая мышь",
+    "ru_fixed": "Летуч. мышь"
+  },
+  "tbl_pokedex_species_00168_1A36FB4": {
+    "en": "Angler",
+    "ru": "Удильщик"
+  },
+  "tbl_pokedex_species_00169_1A36FD8": {
+    "en": "Light",
+    "ru": "Свет"
+  },
+  "tbl_pokedex_species_00170_1A36FFC": {
+    "en": "Tiny Mouse",
+    "ru": "Крошечная мышь",
+    "ru_fixed": "Крош. мышь"
+  },
+  "tbl_pokedex_species_00171_1A37020": {
+    "en": "Star Shape",
+    "ru": "Форма звезды",
+    "ru_fixed": "Звёздочка"
+  },
+  "tbl_pokedex_species_00172_1A37044": {
+    "en": "Balloon",
+    "ru": "Шар"
+  },
+  "tbl_pokedex_species_00173_1A37068": {
+    "en": "Spike Ball",
+    "ru": "Шипастый шар",
+    "ru_fixed": "Шипаст. шар"
+  },
+  "tbl_pokedex_species_00174_1A3708C": {
+    "en": "Happiness",
+    "ru": "Счастье"
+  },
+  "tbl_pokedex_species_00175_1A370B0": {
+    "en": "Tiny Bird",
+    "ru": "Крошечная птица",
+    "ru_fixed": "Крош. птица"
+  },
+  "tbl_pokedex_species_00176_1A370D4": {
+    "en": "Mystic",
+    "ru": "Мистик"
+  },
+  "tbl_pokedex_species_00177_1A370F8": {
+    "en": "Wool",
+    "ru": "Шерсть"
+  },
+  "tbl_pokedex_species_00178_1A3711C": {
+    "en": "Wool",
+    "ru": "Шерсть"
+  },
+  "tbl_pokedex_species_00179_1A37140": {
+    "en": "Light",
+    "ru": "Свет"
+  },
+  "tbl_pokedex_species_00180_1A37164": {
+    "en": "Flower",
+    "ru": "Цветок"
+  },
+  "tbl_pokedex_species_00181_1A37188": {
+    "en": "Aqua Mouse",
+    "ru": "Водяная мышь",
+    "ru_fixed": "Водян. мышь"
+  },
+  "tbl_pokedex_species_00182_1A371AC": {
+    "en": "Aqua Rabbit",
+    "ru": "Водяной кролик",
+    "ru_fixed": "Водокролик"
+  },
+  "tbl_pokedex_species_00183_1A371D0": {
+    "en": "Imitation",
+    "ru": "Имитация"
+  },
+  "tbl_pokedex_species_00184_1A371F4": {
+    "en": "Frog",
+    "ru": "Лягушка"
+  },
+  "tbl_pokedex_species_00185_1A37218": {
+    "en": "Cottonweed",
+    "ru": "Хлопковая трава",
+    "ru_fixed": "Пух-трава"
+  },
+  "tbl_pokedex_species_00186_1A3723C": {
+    "en": "Cottonweed",
+    "ru": "Хлопковая трава",
+    "ru_fixed": "Пух-трава"
+  },
+  "tbl_pokedex_species_00187_1A37260": {
+    "en": "Cottonweed",
+    "ru": "Хлопковый сорняк",
+    "ru_fixed": "Пух-трава"
+  },
+  "tbl_pokedex_species_00188_1A37284": {
+    "en": "Long Tail",
+    "ru": "Длинный хвост",
+    "ru_fixed": "Длин. хвост"
+  },
+  "tbl_pokedex_species_00189_1A372A8": {
+    "en": "Seed",
+    "ru": "Семя"
+  },
+  "tbl_pokedex_species_00190_1A372CC": {
+    "en": "Sun",
+    "ru": "Солнце"
+  },
+  "tbl_pokedex_species_00191_1A372F0": {
+    "en": "Clear Wing",
+    "ru": "Прозрачное крыло",
+    "ru_fixed": "Стеклокрыл"
+  },
+  "tbl_pokedex_species_00192_1A37314": {
+    "en": "Water Fish",
+    "ru": "Водяная Рыба",
+    "ru_fixed": "Водян. рыба"
+  },
+  "tbl_pokedex_species_00193_1A37338": {
+    "en": "Water Fish",
+    "ru": "Водяная Рыба",
+    "ru_fixed": "Водян. рыба"
+  },
+  "tbl_pokedex_species_00194_1A3735C": {
+    "en": "Sun",
+    "ru": "Солнце"
+  },
+  "tbl_pokedex_species_00195_1A37380": {
+    "en": "Moonlight",
+    "ru": "Лунный свет"
+  },
+  "tbl_pokedex_species_00196_1A373A4": {
+    "en": "Darkness",
+    "ru": "Тьма"
+  },
+  "tbl_pokedex_species_00197_1A373C8": {
+    "en": "Royal",
+    "ru": "Королевский"
+  },
+  "tbl_pokedex_species_00198_1A373EC": {
+    "en": "Screech",
+    "ru": "Визг"
+  },
+  "tbl_pokedex_species_00199_1A37410": {
+    "en": "Symbol",
+    "ru": "Символ"
+  },
+  "tbl_pokedex_species_00200_1A37434": {
+    "en": "Patient",
+    "ru": "Терпеливый"
+  },
+  "tbl_pokedex_species_00201_1A37458": {
+    "en": "Long Neck",
+    "ru": "Длинная шея"
+  },
+  "tbl_pokedex_species_00202_1A3747C": {
+    "en": "Bagworm",
+    "ru": "Мешочник"
+  },
+  "tbl_pokedex_species_00203_1A374A0": {
+    "en": "Bagworm",
+    "ru": "Мешочник"
+  },
+  "tbl_pokedex_species_00204_1A374C4": {
+    "en": "Land Snake",
+    "ru": "Наземная змея",
+    "ru_fixed": "Сухоп. змея"
+  },
+  "tbl_pokedex_species_00205_1A374E8": {
+    "en": "Flyscorpion",
+    "ru": "Летучий скорпион",
+    "ru_fixed": "Скорпиолёт"
+  },
+  "tbl_pokedex_species_00206_1A3750C": {
+    "en": "Iron Snake",
+    "ru": "Железная змея",
+    "ru_fixed": "Желез. змея"
+  },
+  "tbl_pokedex_species_00207_1A37530": {
+    "en": "Fairy",
+    "ru": "Фея"
+  },
+  "tbl_pokedex_species_00208_1A37554": {
+    "en": "Fairy",
+    "ru": "Фея"
+  },
+  "tbl_pokedex_species_00209_1A37578": {
+    "en": "Balloon",
+    "ru": "Шар"
+  },
+  "tbl_pokedex_species_00210_1A3759C": {
+    "en": "Scissors",
+    "ru": "Ножницы"
+  },
+  "tbl_pokedex_species_00211_1A375C0": {
+    "en": "Mold",
+    "ru": "Плесень"
+  },
+  "tbl_pokedex_species_00212_1A375E4": {
+    "en": "Single Horn",
+    "ru": "Одиночный рог",
+    "ru_fixed": "Одиноч. рог"
+  },
+  "tbl_pokedex_species_00213_1A37608": {
+    "en": "Sharp Claw",
+    "ru": "Острый Коготь",
+    "ru_fixed": "Когтистый"
+  },
+  "tbl_pokedex_species_00214_1A3762C": {
+    "en": "Little Bear",
+    "ru": "Маленький медведь",
+    "ru_fixed": "Медвежонок"
+  },
+  "tbl_pokedex_species_00215_1A37650": {
+    "en": "Hibernator",
+    "ru": "Спящий"
+  },
+  "tbl_pokedex_species_00216_1A37674": {
+    "en": "Lava",
+    "ru": "Лава"
+  },
+  "tbl_pokedex_species_00217_1A37698": {
+    "en": "Lava",
+    "ru": "Лава"
+  },
+  "tbl_pokedex_species_00218_1A376BC": {
+    "en": "Pig",
+    "ru": "Свинья"
+  },
+  "tbl_pokedex_species_00219_1A376E0": {
+    "en": "Swine",
+    "ru": "Свин"
+  },
+  "tbl_pokedex_species_00220_1A37704": {
+    "en": "Coral",
+    "ru": "Коралл"
+  },
+  "tbl_pokedex_species_00221_1A37728": {
+    "en": "Jet",
+    "ru": "Джет"
+  },
+  "tbl_pokedex_species_00222_1A3774C": {
+    "en": "Jet",
+    "ru": "Джет"
+  },
+  "tbl_pokedex_species_00223_1A37770": {
+    "en": "Delivery",
+    "ru": "Доставка"
+  },
+  "tbl_pokedex_species_00224_1A37794": {
+    "en": "Kite",
+    "ru": "Воздушный змей",
+    "ru_fixed": "Возд. змей"
+  },
+  "tbl_pokedex_species_00225_1A377B8": {
+    "en": "Armor Bird",
+    "ru": "Бронированная птица",
+    "ru_fixed": "Бронептица"
+  },
+  "tbl_pokedex_species_00226_1A377DC": {
+    "en": "Dark",
+    "ru": "Тьма"
+  },
+  "tbl_pokedex_species_00227_1A37800": {
+    "en": "Dark",
+    "ru": "Тьма"
+  },
+  "tbl_pokedex_species_00228_1A37824": {
+    "en": "Dragon",
+    "ru": "Дракон"
+  },
+  "tbl_pokedex_species_00229_1A37848": {
+    "en": "Long Nose",
+    "ru": "Длинный нос"
+  },
+  "tbl_pokedex_species_00230_1A3786C": {
+    "en": "Armor",
+    "ru": "Броня"
+  },
+  "tbl_pokedex_species_00231_1A37890": {
+    "en": "Virtual",
+    "ru": "Виртуальный"
+  },
+  "tbl_pokedex_species_00232_1A378B4": {
+    "en": "Big Horn",
+    "ru": "Большой рог"
+  },
+  "tbl_pokedex_species_00233_1A378D8": {
+    "en": "Painter",
+    "ru": "Художник"
+  },
+  "tbl_pokedex_species_00234_1A378FC": {
+    "en": "Scuffle",
+    "ru": "Драчливый"
+  },
+  "tbl_pokedex_species_00235_1A37920": {
+    "en": "Handstand",
+    "ru": "Стойка на руках",
+    "ru_fixed": "На руках"
+  },
+  "tbl_pokedex_species_00236_1A37944": {
+    "en": "Kiss",
+    "ru": "Поцелуй"
+  },
+  "tbl_pokedex_species_00237_1A37968": {
+    "en": "Electric",
+    "ru": "Электрический",
+    "ru_fixed": "Электрич."
+  },
+  "tbl_pokedex_species_00238_1A3798C": {
+    "en": "Live Coal",
+    "ru": "Живой уголь"
+  },
+  "tbl_pokedex_species_00239_1A379B0": {
+    "en": "Milk Cow",
+    "ru": "Молочная корова",
+    "ru_fixed": "Мол. корова"
+  },
+  "tbl_pokedex_species_00240_1A379D4": {
+    "en": "Happiness",
+    "ru": "Счастье"
+  },
+  "tbl_pokedex_species_00241_1A379F8": {
+    "en": "Thunder",
+    "ru": "Громовой"
+  },
+  "tbl_pokedex_species_00242_1A37A1C": {
+    "en": "Volcano",
+    "ru": "Вулкан"
+  },
+  "tbl_pokedex_species_00243_1A37A40": {
+    "en": "Aurora",
+    "ru": "Аврора"
+  },
+  "tbl_pokedex_species_00244_1A37A64": {
+    "en": "Rock Skin",
+    "ru": "Каменная кожа",
+    "ru_fixed": "Камен. кожа"
+  },
+  "tbl_pokedex_species_00245_1A37A88": {
+    "en": "Hard Shell",
+    "ru": "Твёрдый панцирь",
+    "ru_fixed": "Тв. панцирь"
+  },
+  "tbl_pokedex_species_00246_1A37AAC": {
+    "en": "Armor",
+    "ru": "Броня"
+  },
+  "tbl_pokedex_species_00247_1A37AD0": {
+    "en": "Diving",
+    "ru": "Ныряющий"
+  },
+  "tbl_pokedex_species_00248_1A37AF4": {
+    "en": "Rainbow",
+    "ru": "Радужный"
+  },
+  "tbl_pokedex_species_00249_1A37B18": {
+    "en": "Time Travel",
+    "ru": "Путешествие во времени",
+    "ru_fixed": "Хронопутник"
+  },
+  "tbl_pokedex_species_00250_1A37B3C": {
+    "en": "Wood Gecko",
+    "ru": "Древесный Геккон",
+    "ru_fixed": "Геккон"
+  },
+  "tbl_pokedex_species_00251_1A37B60": {
+    "en": "Wood Gecko",
+    "ru": "Древесный Геккон",
+    "ru_fixed": "Геккон"
+  },
+  "tbl_pokedex_species_00252_1A37B84": {
+    "en": "Forest",
+    "ru": "Лес"
+  },
+  "tbl_pokedex_species_00253_1A37BA8": {
+    "en": "Chick",
+    "ru": "Цыпленок"
+  },
+  "tbl_pokedex_species_00254_1A37BCC": {
+    "en": "Young Fowl",
+    "ru": "Молодая птица",
+    "ru_fixed": "Цыплёнок"
+  },
+  "tbl_pokedex_species_00255_1A37BF0": {
+    "en": "Blaze",
+    "ru": "Пламя"
+  },
+  "tbl_pokedex_species_00256_1A37C14": {
+    "en": "Mud Fish",
+    "ru": "Грязевой"
+  },
+  "tbl_pokedex_species_00257_1A37C38": {
+    "en": "Mud Fish",
+    "ru": "Грязевой"
+  },
+  "tbl_pokedex_species_00258_1A37C5C": {
+    "en": "Mud Fish",
+    "ru": "Грязевой"
+  },
+  "tbl_pokedex_species_00259_1A37C80": {
+    "en": "Bite",
+    "ru": "Укус"
+  },
+  "tbl_pokedex_species_00260_1A37CA4": {
+    "en": "Bite",
+    "ru": "Укус"
+  },
+  "tbl_pokedex_species_00261_1A37CC8": {
+    "en": "Tinyraccoon",
+    "ru": "Крошечный енот",
+    "ru_fixed": "Крош. енот"
+  },
+  "tbl_pokedex_species_00262_1A37CEC": {
+    "en": "Rushing",
+    "ru": "Стремительный",
+    "ru_fixed": "Мчащийся"
+  },
+  "tbl_pokedex_species_00263_1A37D10": {
+    "en": "Worm",
+    "ru": "Червь"
+  },
+  "tbl_pokedex_species_00264_1A37D34": {
+    "en": "Cocoon",
+    "ru": "Кокон"
+  },
+  "tbl_pokedex_species_00265_1A37D58": {
+    "en": "Butterfly",
+    "ru": "Бабочка"
+  },
+  "tbl_pokedex_species_00266_1A37D7C": {
+    "en": "Cocoon",
+    "ru": "Кокон"
+  },
+  "tbl_pokedex_species_00267_1A37DA0": {
+    "en": "Poison Moth",
+    "ru": "Ядовитая моль",
+    "ru_fixed": "Ядов. моль"
+  },
+  "tbl_pokedex_species_00268_1A37DC4": {
+    "en": "Water Weed",
+    "ru": "Водоросль"
+  },
+  "tbl_pokedex_species_00269_1A37DE8": {
+    "en": "Jolly",
+    "ru": "Веселый"
+  },
+  "tbl_pokedex_species_00270_1A37E0C": {
+    "en": "Carefree",
+    "ru": "Беззаботный"
+  },
+  "tbl_pokedex_species_00271_1A37E30": {
+    "en": "Acorn",
+    "ru": "Жёлудь"
+  },
+  "tbl_pokedex_species_00272_1A37E54": {
+    "en": "Wily",
+    "ru": "Хитрый"
+  },
+  "tbl_pokedex_species_00273_1A37E78": {
+    "en": "Wicked",
+    "ru": "Злобный"
+  },
+  "tbl_pokedex_species_00274_1A37E9C": {
+    "en": "Tinyswallow",
+    "ru": "Крошечная ласточка",
+    "ru_fixed": "Ласточка"
+  },
+  "tbl_pokedex_species_00275_1A37EC0": {
+    "en": "Swallow",
+    "ru": "Ласточка"
+  },
+  "tbl_pokedex_species_00276_1A37EE4": {
+    "en": "Seagull",
+    "ru": "Чайка"
+  },
+  "tbl_pokedex_species_00277_1A37F08": {
+    "en": "Water Bird",
+    "ru": "Водяная Птица",
+    "ru_fixed": "Вод. птица"
+  },
+  "tbl_pokedex_species_00278_1A37F2C": {
+    "en": "Feeling",
+    "ru": "Чувство"
+  },
+  "tbl_pokedex_species_00279_1A37F50": {
+    "en": "Emotion",
+    "ru": "Эмоция"
+  },
+  "tbl_pokedex_species_00280_1A37F74": {
+    "en": "Embrace",
+    "ru": "Объятие"
+  },
+  "tbl_pokedex_species_00281_1A37F98": {
+    "en": "Pond Skater",
+    "ru": "Водомерка"
+  },
+  "tbl_pokedex_species_00282_1A37FBC": {
+    "en": "Eyeball",
+    "ru": "Глазное яблоко",
+    "ru_fixed": "Глазастик"
+  },
+  "tbl_pokedex_species_00283_1A37FE0": {
+    "en": "Mushroom",
+    "ru": "Гриб"
+  },
+  "tbl_pokedex_species_00284_1A38004": {
+    "en": "Mushroom",
+    "ru": "Гриб"
+  },
+  "tbl_pokedex_species_00285_1A38028": {
+    "en": "Slacker",
+    "ru": "Лентяй"
+  },
+  "tbl_pokedex_species_00286_1A3804C": {
+    "en": "Wild Monkey",
+    "ru": "Дикая обезьяна",
+    "ru_fixed": "Дик. макака"
+  },
+  "tbl_pokedex_species_00287_1A38070": {
+    "en": "Lazy",
+    "ru": "Ленивый"
+  },
+  "tbl_pokedex_species_00288_1A38094": {
+    "en": "Trainee",
+    "ru": "Стажёр"
+  },
+  "tbl_pokedex_species_00289_1A380B8": {
+    "en": "Ninja",
+    "ru": "Ниндзя"
+  },
+  "tbl_pokedex_species_00290_1A380DC": {
+    "en": "Shed",
+    "ru": "Сброс"
+  },
+  "tbl_pokedex_species_00291_1A38100": {
+    "en": "Whisper",
+    "ru": "Шёпот"
+  },
+  "tbl_pokedex_species_00292_1A38124": {
+    "en": "Big Voice",
+    "ru": "Громкий голос",
+    "ru_fixed": "Громогласый"
+  },
+  "tbl_pokedex_species_00293_1A38148": {
+    "en": "Loud Noise",
+    "ru": "Громкий шум"
+  },
+  "tbl_pokedex_species_00294_1A3816C": {
+    "en": "Guts",
+    "ru": "Дух"
+  },
+  "tbl_pokedex_species_00295_1A38190": {
+    "en": "Arm Thrust",
+    "ru": "Силовой Удар",
+    "ru_fixed": "Силов. удар"
+  },
+  "tbl_pokedex_species_00296_1A381B4": {
+    "en": "Polka Dot",
+    "ru": "Горошек"
+  },
+  "tbl_pokedex_species_00297_1A381D8": {
+    "en": "Compass",
+    "ru": "Компас"
+  },
+  "tbl_pokedex_species_00298_1A381FC": {
+    "en": "Kitten",
+    "ru": "Котенок"
+  },
+  "tbl_pokedex_species_00299_1A38220": {
+    "en": "Prim",
+    "ru": "Чопорный"
+  },
+  "tbl_pokedex_species_00300_1A38244": {
+    "en": "Darkness",
+    "ru": "Тьма"
+  },
+  "tbl_pokedex_species_00301_1A38268": {
+    "en": "Deceiver",
+    "ru": "Обманщик"
+  },
+  "tbl_pokedex_species_00302_1A3828C": {
+    "en": "Iron Armor",
+    "ru": "Железная броня",
+    "ru_fixed": "Жел. броня"
+  },
+  "tbl_pokedex_species_00303_1A382B0": {
+    "en": "Iron Armor",
+    "ru": "Железная броня",
+    "ru_fixed": "Жел. броня"
+  },
+  "tbl_pokedex_species_00304_1A382D4": {
+    "en": "Iron Armor",
+    "ru": "Железная броня",
+    "ru_fixed": "Жел. броня"
+  },
+  "tbl_pokedex_species_00305_1A382F8": {
+    "en": "Meditate",
+    "ru": "Медитация"
+  },
+  "tbl_pokedex_species_00306_1A3831C": {
+    "en": "Meditate",
+    "ru": "Медитация"
+  },
+  "tbl_pokedex_species_00307_1A38340": {
+    "en": "Lightning",
+    "ru": "Молния"
+  },
+  "tbl_pokedex_species_00308_1A38364": {
+    "en": "Discharge",
+    "ru": "Разряд"
+  },
+  "tbl_pokedex_species_00309_1A38388": {
+    "en": "Cheering",
+    "ru": "Подбадривающий",
+    "ru_fixed": "Болельщик"
+  },
+  "tbl_pokedex_species_00310_1A383AC": {
+    "en": "Cheering",
+    "ru": "Подбадривание",
+    "ru_fixed": "Болельщик"
+  },
+  "tbl_pokedex_species_00311_1A383D0": {
+    "en": "Firefly",
+    "ru": "Светлячок"
+  },
+  "tbl_pokedex_species_00312_1A383F4": {
+    "en": "Firefly",
+    "ru": "Светлячок"
+  },
+  "tbl_pokedex_species_00313_1A38418": {
+    "en": "Thorn",
+    "ru": "Шип"
+  },
+  "tbl_pokedex_species_00314_1A3843C": {
+    "en": "Stomach",
+    "ru": "Желудок"
+  },
+  "tbl_pokedex_species_00315_1A38460": {
+    "en": "Poison Bag",
+    "ru": "Ядовитый мешок",
+    "ru_fixed": "Яд. мешок"
+  },
+  "tbl_pokedex_species_00316_1A38484": {
+    "en": "Savage",
+    "ru": "Дикий"
+  },
+  "tbl_pokedex_species_00317_1A384A8": {
+    "en": "Brutal",
+    "ru": "Жестокий"
+  },
+  "tbl_pokedex_species_00318_1A384CC": {
+    "en": "Ball Whale",
+    "ru": "Шаровый кит"
+  },
+  "tbl_pokedex_species_00319_1A384F0": {
+    "en": "Float Whale",
+    "ru": "Плавающий кит",
+    "ru_fixed": "Плав. кит"
+  },
+  "tbl_pokedex_species_00320_1A38514": {
+    "en": "Numb",
+    "ru": "Онемение"
+  },
+  "tbl_pokedex_species_00321_1A38538": {
+    "en": "Eruption",
+    "ru": "Извержение"
+  },
+  "tbl_pokedex_species_00322_1A3855C": {
+    "en": "Coal",
+    "ru": "Уголь"
+  },
+  "tbl_pokedex_species_00323_1A38580": {
+    "en": "Bounce",
+    "ru": "Прыжок"
+  },
+  "tbl_pokedex_species_00324_1A385A4": {
+    "en": "Manipulate",
+    "ru": "Манипуляция"
+  },
+  "tbl_pokedex_species_00325_1A385C8": {
+    "en": "Spot Panda",
+    "ru": "Пятнистая панда",
+    "ru_fixed": "Пятн. панда"
+  },
+  "tbl_pokedex_species_00326_1A385EC": {
+    "en": "Ant Pit",
+    "ru": "Муравьиная яма",
+    "ru_fixed": "Мурав. яма"
+  },
+  "tbl_pokedex_species_00327_1A38610": {
+    "en": "Vibration",
+    "ru": "Вибрация"
+  },
+  "tbl_pokedex_species_00328_1A38634": {
+    "en": "Mystic",
+    "ru": "Мистический"
+  },
+  "tbl_pokedex_species_00329_1A38658": {
+    "en": "Cactus",
+    "ru": "Кактус"
+  },
+  "tbl_pokedex_species_00330_1A3867C": {
+    "en": "Scarecrow",
+    "ru": "Пугало"
+  },
+  "tbl_pokedex_species_00331_1A386A0": {
+    "en": "Cotton Bird",
+    "ru": "Хлопковая птица",
+    "ru_fixed": "Пух-птица"
+  },
+  "tbl_pokedex_species_00332_1A386C4": {
+    "en": "Humming",
+    "ru": "Жужжание"
+  },
+  "tbl_pokedex_species_00333_1A386E8": {
+    "en": "Cat Ferret",
+    "ru": "Кошкохорёк"
+  },
+  "tbl_pokedex_species_00334_1A3870C": {
+    "en": "Fang Snake",
+    "ru": "Клыкастая змея",
+    "ru_fixed": "Клык. змея"
+  },
+  "tbl_pokedex_species_00335_1A38730": {
+    "en": "Meteorite",
+    "ru": "Метеорит"
+  },
+  "tbl_pokedex_species_00336_1A38754": {
+    "en": "Meteorite",
+    "ru": "Метеорит"
+  },
+  "tbl_pokedex_species_00337_1A38778": {
+    "en": "Whiskers",
+    "ru": "Усач"
+  },
+  "tbl_pokedex_species_00338_1A3879C": {
+    "en": "Whiskers",
+    "ru": "Усач"
+  },
+  "tbl_pokedex_species_00339_1A387C0": {
+    "en": "Ruffian",
+    "ru": "Хулиган"
+  },
+  "tbl_pokedex_species_00340_1A387E4": {
+    "en": "Rogue",
+    "ru": "Плут"
+  },
+  "tbl_pokedex_species_00341_1A38808": {
+    "en": "Clay Doll",
+    "ru": "Глиняная кукла",
+    "ru_fixed": "Глин. кукла"
+  },
+  "tbl_pokedex_species_00342_1A3882C": {
+    "en": "Clay Doll",
+    "ru": "Глиняная кукла",
+    "ru_fixed": "Глин. кукла"
+  },
+  "tbl_pokedex_species_00343_1A38850": {
+    "en": "Sea Lily",
+    "ru": "Морская лилия",
+    "ru_fixed": "Мор. лилия"
+  },
+  "tbl_pokedex_species_00344_1A38874": {
+    "en": "Barnacle",
+    "ru": "Усоногий рак",
+    "ru_fixed": "Усоног. рак"
+  },
+  "tbl_pokedex_species_00345_1A38898": {
+    "en": "Old Shrimp",
+    "ru": "Старая креветка",
+    "ru_fixed": "Пракреветка"
+  },
+  "tbl_pokedex_species_00346_1A388BC": {
+    "en": "Plate",
+    "ru": "Пластина"
+  },
+  "tbl_pokedex_species_00347_1A388E0": {
+    "en": "Fish",
+    "ru": "Рыба"
+  },
+  "tbl_pokedex_species_00348_1A38904": {
+    "en": "Tender",
+    "ru": "Нежный"
+  },
+  "tbl_pokedex_species_00349_1A38928": {
+    "en": "Weather",
+    "ru": "Погода"
+  },
+  "tbl_pokedex_species_00350_1A3894C": {
+    "en": "Color Swap",
+    "ru": "Смена цвета"
+  },
+  "tbl_pokedex_species_00351_1A38970": {
+    "en": "Puppet",
+    "ru": "Кукла"
+  },
+  "tbl_pokedex_species_00352_1A38994": {
+    "en": "Marionette",
+    "ru": "Марионетка"
+  },
+  "tbl_pokedex_species_00353_1A389B8": {
+    "en": "Requiem",
+    "ru": "Реквием"
+  },
+  "tbl_pokedex_species_00354_1A389DC": {
+    "en": "Beckon",
+    "ru": "Манящий"
+  },
+  "tbl_pokedex_species_00355_1A38A00": {
+    "en": "Fruit",
+    "ru": "Фрукт"
+  },
+  "tbl_pokedex_species_00356_1A38A24": {
+    "en": "Wind Chime",
+    "ru": "Ветряной колокольчик",
+    "ru_fixed": "Колокольчик"
+  },
+  "tbl_pokedex_species_00357_1A38A48": {
+    "en": "Disaster",
+    "ru": "Бедствие"
+  },
+  "tbl_pokedex_species_00358_1A38A6C": {
+    "en": "Bright",
+    "ru": "Яркий"
+  },
+  "tbl_pokedex_species_00359_1A38A90": {
+    "en": "Snow Hat",
+    "ru": "Снежная шапка",
+    "ru_fixed": "Снеж. шапка"
+  },
+  "tbl_pokedex_species_00360_1A38AB4": {
+    "en": "Face",
+    "ru": "Лицо"
+  },
+  "tbl_pokedex_species_00361_1A38AD8": {
+    "en": "Clap",
+    "ru": "Хлопок"
+  },
+  "tbl_pokedex_species_00362_1A38AFC": {
+    "en": "Ball Roll",
+    "ru": "Мяч-каток"
+  },
+  "tbl_pokedex_species_00363_1A38B20": {
+    "en": "Ice Break",
+    "ru": "Ледолом"
+  },
+  "tbl_pokedex_species_00364_1A38B44": {
+    "en": "Bivalve",
+    "ru": "Двустворчатый",
+    "ru_fixed": "Моллюск"
+  },
+  "tbl_pokedex_species_00365_1A38B68": {
+    "en": "Deep Sea",
+    "ru": "Глубокое море",
+    "ru_fixed": "Глубины"
+  },
+  "tbl_pokedex_species_00366_1A38B8C": {
+    "en": "South Sea",
+    "ru": "Южное море"
+  },
+  "tbl_pokedex_species_00367_1A38BB0": {
+    "en": "Longevity",
+    "ru": "Долголетие"
+  },
+  "tbl_pokedex_species_00368_1A38BD4": {
+    "en": "Rendezvous",
+    "ru": "Свидание"
+  },
+  "tbl_pokedex_species_00369_1A38BF8": {
+    "en": "Rock Head",
+    "ru": "Каменная голова",
+    "ru_fixed": "Твердолоб"
+  },
+  "tbl_pokedex_species_00370_1A38C1C": {
+    "en": "Endurance",
+    "ru": "Выносливость",
+    "ru_fixed": "Стойкость"
+  },
+  "tbl_pokedex_species_00371_1A38C40": {
+    "en": "Dragon",
+    "ru": "Дракон"
+  },
+  "tbl_pokedex_species_00372_1A38C64": {
+    "en": "Iron Ball",
+    "ru": "Железный шар",
+    "ru_fixed": "Желез. шар"
+  },
+  "tbl_pokedex_species_00373_1A38C88": {
+    "en": "Iron Claw",
+    "ru": "Железный коготь",
+    "ru_fixed": "Жел. коготь"
+  },
+  "tbl_pokedex_species_00374_1A38CAC": {
+    "en": "Iron Leg",
+    "ru": "Железная нога",
+    "ru_fixed": "Желез. нога"
+  },
+  "tbl_pokedex_species_00375_1A38CD0": {
+    "en": "Rock Peak",
+    "ru": "Горная вершина",
+    "ru_fixed": "Горный пик"
+  },
+  "tbl_pokedex_species_00376_1A38CF4": {
+    "en": "Iceberg",
+    "ru": "Айсберг"
+  },
+  "tbl_pokedex_species_00377_1A38D18": {
+    "en": "Iron",
+    "ru": "Железо"
+  },
+  "tbl_pokedex_species_00378_1A38D3C": {
+    "en": "Eon",
+    "ru": "Эон"
+  },
+  "tbl_pokedex_species_00379_1A38D60": {
+    "en": "Eon",
+    "ru": "Эон"
+  },
+  "tbl_pokedex_species_00380_1A38D84": {
+    "en": "Sea Basin",
+    "ru": "Морской бассейн",
+    "ru_fixed": "Мор. чаша"
+  },
+  "tbl_pokedex_species_00381_1A38DA8": {
+    "en": "Continent",
+    "ru": "Континент"
+  },
+  "tbl_pokedex_species_00382_1A38DCC": {
+    "en": "Sky High",
+    "ru": "Небесная высь",
+    "ru_fixed": "Небес. высь"
+  },
+  "tbl_pokedex_species_00383_1A38DF0": {
+    "en": "Wish",
+    "ru": "Желание"
+  },
+  "tbl_pokedex_species_00384_1A38E14": {
+    "en": "DNA",
+    "ru": "ДНК"
+  },
+  "tbl_pokedex_species_00385_1A38E38": {
+    "en": "Tiny Leaf",
+    "ru": "Крошечный лист",
+    "ru_fixed": "Крош. лист"
+  },
+  "tbl_pokedex_species_00386_1A38E5C": {
+    "en": "Grove",
+    "ru": "Роща"
+  },
+  "tbl_pokedex_species_00387_1A38E80": {
+    "en": "Continent",
+    "ru": "Континент"
+  },
+  "tbl_pokedex_species_00388_1A38EA4": {
+    "en": "Chimp",
+    "ru": "Шимпанзе"
+  },
+  "tbl_pokedex_species_00389_1A38EC8": {
+    "en": "Playful",
+    "ru": "Игривый"
+  },
+  "tbl_pokedex_species_00390_1A38EEC": {
+    "en": "Flame",
+    "ru": "Пламя"
+  },
+  "tbl_pokedex_species_00391_1A38F10": {
+    "en": "Penguin",
+    "ru": "Пингвин"
+  },
+  "tbl_pokedex_species_00392_1A38F34": {
+    "en": "Penguin",
+    "ru": "Пингвин"
+  },
+  "tbl_pokedex_species_00393_1A38F58": {
+    "en": "Emperor",
+    "ru": "Император"
+  },
+  "tbl_pokedex_species_00394_1A38F7C": {
+    "en": "Starling",
+    "ru": "Скворец"
+  },
+  "tbl_pokedex_species_00395_1A38FA0": {
+    "en": "Starling",
+    "ru": "Скворец"
+  },
+  "tbl_pokedex_species_00396_1A38FC4": {
+    "en": "Predator",
+    "ru": "Хищник"
+  },
+  "tbl_pokedex_species_00397_1A38FE8": {
+    "en": "Plump Mouse",
+    "ru": "Пухлая Мышь"
+  },
+  "tbl_pokedex_species_00398_1A3900C": {
+    "en": "Beaver",
+    "ru": "Бобр"
+  },
+  "tbl_pokedex_species_00399_1A39030": {
+    "en": "Cricket",
+    "ru": "Сверчок"
+  },
+  "tbl_pokedex_species_00400_1A39054": {
+    "en": "Cricket",
+    "ru": "Сверчок"
+  },
+  "tbl_pokedex_species_00401_1A39078": {
+    "en": "Flash",
+    "ru": "Вспышка"
+  },
+  "tbl_pokedex_species_00402_1A3909C": {
+    "en": "Spark",
+    "ru": "Искра"
+  },
+  "tbl_pokedex_species_00403_1A390C0": {
+    "en": "Gleam Eyes",
+    "ru": "Сияющие глаза",
+    "ru_fixed": "Яркоглаз"
+  },
+  "tbl_pokedex_species_00404_1A390E4": {
+    "en": "Bud",
+    "ru": "Почка"
+  },
+  "tbl_pokedex_species_00405_1A39108": {
+    "en": "Bouqet",
+    "ru": "Букет"
+  },
+  "tbl_pokedex_species_00406_1A3912C": {
+    "en": "Head Butt",
+    "ru": "Удар Головой",
+    "ru_fixed": "Таран"
+  },
+  "tbl_pokedex_species_00407_1A39150": {
+    "en": "Head Butt",
+    "ru": "Удар Головой",
+    "ru_fixed": "Таран"
+  },
+  "tbl_pokedex_species_00408_1A39174": {
+    "en": "Shield",
+    "ru": "Щит"
+  },
+  "tbl_pokedex_species_00409_1A39198": {
+    "en": "Shield",
+    "ru": "Щит"
+  },
+  "tbl_pokedex_species_00410_1A391BC": {
+    "en": "Bagworm",
+    "ru": "Мешочник"
+  },
+  "tbl_pokedex_species_00411_1A391E0": {
+    "en": "Bagworm",
+    "ru": "Мешочник"
+  },
+  "tbl_pokedex_species_00412_1A39204": {
+    "en": "Moth",
+    "ru": "Моль"
+  },
+  "tbl_pokedex_species_00413_1A39228": {
+    "en": "Tiny Bee",
+    "ru": "Крошечная пчела",
+    "ru_fixed": "Крош. пчела"
+  },
+  "tbl_pokedex_species_00414_1A3924C": {
+    "en": "Beehive",
+    "ru": "Улей"
+  },
+  "tbl_pokedex_species_00415_1A39270": {
+    "en": "EleSquirrel",
+    "ru": "Электробелочка",
+    "ru_fixed": "Белка-искра"
+  },
+  "tbl_pokedex_species_00416_1A39294": {
+    "en": "Sea Weasel",
+    "ru": "Морская ласка",
+    "ru_fixed": "Мор. ласка"
+  },
+  "tbl_pokedex_species_00417_1A392B8": {
+    "en": "Sea Weasel",
+    "ru": "Морская ласка",
+    "ru_fixed": "Мор. ласка"
+  },
+  "tbl_pokedex_species_00418_1A392DC": {
+    "en": "Cherry",
+    "ru": "Вишня"
+  },
+  "tbl_pokedex_species_00419_1A39300": {
+    "en": "Blossom",
+    "ru": "Цветущий"
+  },
+  "tbl_pokedex_species_00420_1A39324": {
+    "en": "Sea Slug",
+    "ru": "Морской слизень",
+    "ru_fixed": "Слизень"
+  },
+  "tbl_pokedex_species_00421_1A39348": {
+    "en": "Sea Slug",
+    "ru": "Морской слизень",
+    "ru_fixed": "Слизень"
+  },
+  "tbl_pokedex_species_00422_1A3936C": {
+    "en": "Long Tail",
+    "ru": "Длинный хвост",
+    "ru_fixed": "Длин. хвост"
+  },
+  "tbl_pokedex_species_00423_1A39390": {
+    "en": "Balloon",
+    "ru": "Шар"
+  },
+  "tbl_pokedex_species_00424_1A393B4": {
+    "en": "Blimp",
+    "ru": "Дирижабль"
+  },
+  "tbl_pokedex_species_00425_1A393D8": {
+    "en": "Rabbit",
+    "ru": "Кролик"
+  },
+  "tbl_pokedex_species_00426_1A393FC": {
+    "en": "Rabbit",
+    "ru": "Кролик"
+  },
+  "tbl_pokedex_species_00427_1A39420": {
+    "en": "Magical",
+    "ru": "Волшебный"
+  },
+  "tbl_pokedex_species_00428_1A39444": {
+    "en": "Big Boss",
+    "ru": "Большой Босс",
+    "ru_fixed": "Главарь"
+  },
+  "tbl_pokedex_species_00429_1A39468": {
+    "en": "Catty",
+    "ru": "Кошачий"
+  },
+  "tbl_pokedex_species_00430_1A3948C": {
+    "en": "Tiger Cat",
+    "ru": "Тигровый кот",
+    "ru_fixed": "Тигров. кот"
+  },
+  "tbl_pokedex_species_00431_1A394B0": {
+    "en": "Bell",
+    "ru": "Колокол"
+  },
+  "tbl_pokedex_species_00432_1A394D4": {
+    "en": "Skunk",
+    "ru": "Скунс"
+  },
+  "tbl_pokedex_species_00433_1A394F8": {
+    "en": "Skunk",
+    "ru": "Скунс"
+  },
+  "tbl_pokedex_species_00434_1A3951C": {
+    "en": "Bronze",
+    "ru": "Бронза"
+  },
+  "tbl_pokedex_species_00435_1A39540": {
+    "en": "Bronze Bell",
+    "ru": "Бронзовый Колокол",
+    "ru_fixed": "Колокол"
+  },
+  "tbl_pokedex_species_00436_1A39564": {
+    "en": "Bonsai",
+    "ru": "Бонсай"
+  },
+  "tbl_pokedex_species_00437_1A39588": {
+    "en": "Mime",
+    "ru": "Мим"
+  },
+  "tbl_pokedex_species_00438_1A395AC": {
+    "en": "Playhouse",
+    "ru": "Игровой домик",
+    "ru_fixed": "Игр. домик"
+  },
+  "tbl_pokedex_species_00439_1A395D0": {
+    "en": "Music Note",
+    "ru": "Музыкальная нота",
+    "ru_fixed": "Музык. нота"
+  },
+  "tbl_pokedex_species_00440_1A395F4": {
+    "en": "Forbidden",
+    "ru": "Запретный"
+  },
+  "tbl_pokedex_species_00441_1A39618": {
+    "en": "Land Shark",
+    "ru": "Сухопутная акула",
+    "ru_fixed": "Сух. акула"
+  },
+  "tbl_pokedex_species_00442_1A3963C": {
+    "en": "Cave",
+    "ru": "Пещера"
+  },
+  "tbl_pokedex_species_00443_1A39660": {
+    "en": "Mach",
+    "ru": "Мах"
+  },
+  "tbl_pokedex_species_00444_1A39684": {
+    "en": "Big Eater",
+    "ru": "Обжора"
+  },
+  "tbl_pokedex_species_00445_1A396A8": {
+    "en": "Emanation",
+    "ru": "Эманация"
+  },
+  "tbl_pokedex_species_00446_1A396CC": {
+    "en": "Aura",
+    "ru": "Аура"
+  },
+  "tbl_pokedex_species_00447_1A396F0": {
+    "en": "Hippo",
+    "ru": "Бегемот"
+  },
+  "tbl_pokedex_species_00448_1A39714": {
+    "en": "Heavyweight",
+    "ru": "Тяжеловес"
+  },
+  "tbl_pokedex_species_00449_1A39738": {
+    "en": "Scorpion",
+    "ru": "Скорпион"
+  },
+  "tbl_pokedex_species_00450_1A3975C": {
+    "en": "Ogre Scorpi",
+    "ru": "Скорпионище"
+  },
+  "tbl_pokedex_species_00451_1A39780": {
+    "en": "Toxic Mouth",
+    "ru": "Ядовитая пасть",
+    "ru_fixed": "Яд. пасть"
+  },
+  "tbl_pokedex_species_00452_1A397A4": {
+    "en": "Toxic Mouth",
+    "ru": "Ядовитая пасть",
+    "ru_fixed": "Яд. пасть"
+  },
+  "tbl_pokedex_species_00453_1A397C8": {
+    "en": "Bug Catcher",
+    "ru": "Ловец жуков"
+  },
+  "tbl_pokedex_species_00454_1A397EC": {
+    "en": "Wing Fish",
+    "ru": "Крылатая рыба",
+    "ru_fixed": "Летуч. рыба"
+  },
+  "tbl_pokedex_species_00455_1A39810": {
+    "en": "Neon",
+    "ru": "Неон"
+  },
+  "tbl_pokedex_species_00456_1A39834": {
+    "en": "Kite",
+    "ru": "Воздушный змей",
+    "ru_fixed": "Возд. змей"
+  },
+  "tbl_pokedex_species_00457_1A39858": {
+    "en": "Frost Tree",
+    "ru": "Морозное дерево",
+    "ru_fixed": "Иней-древо"
+  },
+  "tbl_pokedex_species_00458_1A3987C": {
+    "en": "Frost Tree",
+    "ru": "Морозное дерево",
+    "ru_fixed": "Иней-древо"
+  },
+  "tbl_pokedex_species_00459_1A398A0": {
+    "en": "Sharp Claw",
+    "ru": "Острый коготь",
+    "ru_fixed": "Когтистый"
+  },
+  "tbl_pokedex_species_00460_1A398C4": {
+    "en": "Magnet Area",
+    "ru": "Магнитная Зона",
+    "ru_fixed": "Магн. зона"
+  },
+  "tbl_pokedex_species_00461_1A398E8": {
+    "en": "Licking",
+    "ru": "Лижущий"
+  },
+  "tbl_pokedex_species_00462_1A3990C": {
+    "en": "Drill",
+    "ru": "Бур"
+  },
+  "tbl_pokedex_species_00463_1A39930": {
+    "en": "Vine",
+    "ru": "Лоза"
+  },
+  "tbl_pokedex_species_00464_1A39954": {
+    "en": "Thunderbolt",
+    "ru": "Громовой удар",
+    "ru_fixed": "Молния"
+  },
+  "tbl_pokedex_species_00465_1A39978": {
+    "en": "Blast",
+    "ru": "Взрыв"
+  },
+  "tbl_pokedex_species_00466_1A3999C": {
+    "en": "Jubilee",
+    "ru": "Юбилейный"
+  },
+  "tbl_pokedex_species_00467_1A399C0": {
+    "en": "Ogre Darner",
+    "ru": "Стрекозище"
+  },
+  "tbl_pokedex_species_00468_1A399E4": {
+    "en": "Verdant",
+    "ru": "Зелёный"
+  },
+  "tbl_pokedex_species_00469_1A39A08": {
+    "en": "Fresh Snow",
+    "ru": "Свежий снег"
+  },
+  "tbl_pokedex_species_00470_1A39A2C": {
+    "en": "Fang Scorpi",
+    "ru": "Клыкастый Скорпион",
+    "ru_fixed": "Скорпион"
+  },
+  "tbl_pokedex_species_00471_1A39A50": {
+    "en": "Twin Tusk",
+    "ru": "Двойной бивень",
+    "ru_fixed": "Двубивень"
+  },
+  "tbl_pokedex_species_00472_1A39A74": {
+    "en": "Virtual",
+    "ru": "Виртуальный"
+  },
+  "tbl_pokedex_species_00473_1A39A98": {
+    "en": "Blade",
+    "ru": "Лезвие"
+  },
+  "tbl_pokedex_species_00474_1A39ABC": {
+    "en": "Compass",
+    "ru": "Компас"
+  },
+  "tbl_pokedex_species_00475_1A39AE0": {
+    "en": "Gripper",
+    "ru": "Хвататель"
+  },
+  "tbl_pokedex_species_00476_1A39B04": {
+    "en": "Snow Land",
+    "ru": "Снежная земля",
+    "ru_fixed": "Снеж. земля"
+  },
+  "tbl_pokedex_species_00477_1A39B28": {
+    "en": "Plasma",
+    "ru": "Плазма"
+  },
+  "tbl_pokedex_species_00478_1A39B4C": {
+    "en": "Knowledge",
+    "ru": "Знание"
+  },
+  "tbl_pokedex_species_00479_1A39B70": {
+    "en": "Emotion",
+    "ru": "Эмоция"
+  },
+  "tbl_pokedex_species_00480_1A39B94": {
+    "en": "Willpower",
+    "ru": "Сила воли"
+  },
+  "tbl_pokedex_species_00481_1A39BB8": {
+    "en": "Temporal",
+    "ru": "Временной"
+  },
+  "tbl_pokedex_species_00482_1A39BDC": {
+    "en": "Spatial",
+    "ru": "Пространственный",
+    "ru_fixed": "Простран."
+  },
+  "tbl_pokedex_species_00483_1A39C00": {
+    "en": "Lava Dome",
+    "ru": "Лавовый купол",
+    "ru_fixed": "Лав. купол"
+  },
+  "tbl_pokedex_species_00484_1A39C24": {
+    "en": "Colossal",
+    "ru": "Колоссальный",
+    "ru_fixed": "Колосс"
+  },
+  "tbl_pokedex_species_00485_1A39C48": {
+    "en": "Renegade",
+    "ru": "Ренегат"
+  },
+  "tbl_pokedex_species_00486_1A39C6C": {
+    "en": "Lunar",
+    "ru": "Лунный"
+  },
+  "tbl_pokedex_species_00487_1A39C90": {
+    "en": "Sea Drifter",
+    "ru": "Морской скиталец",
+    "ru_fixed": "Дрейфун"
+  },
+  "tbl_pokedex_species_00488_1A39CB4": {
+    "en": "Seafaring",
+    "ru": "Мореплаватель",
+    "ru_fixed": "Мореход"
+  },
+  "tbl_pokedex_species_00489_1A39CD8": {
+    "en": "Pitch-Black",
+    "ru": "Чёрный как смоль",
+    "ru_fixed": "Чернее ночи"
+  },
+  "tbl_pokedex_species_00490_1A39CFC": {
+    "en": "Gratitude",
+    "ru": "Благодарность",
+    "ru_fixed": "Благодарн."
+  },
+  "tbl_pokedex_species_00491_1A39D20": {
+    "en": "Alpha",
+    "ru": "Альфа"
+  },
+  "tbl_pokedex_species_00492_1A39D44": {
+    "en": "Victory",
+    "ru": "Победа"
+  },
+  "tbl_pokedex_species_00493_1A39D68": {
+    "en": "Grass Snake",
+    "ru": "Травяная змея",
+    "ru_fixed": "Трав. змея"
+  },
+  "tbl_pokedex_species_00494_1A39D8C": {
+    "en": "Grass Snake",
+    "ru": "Травяная змея",
+    "ru_fixed": "Трав. змея"
+  },
+  "tbl_pokedex_species_00495_1A39DB0": {
+    "en": "Regal",
+    "ru": "Королевский"
+  },
+  "tbl_pokedex_species_00496_1A39DD4": {
+    "en": "Fire Pig",
+    "ru": "Огненная свинья",
+    "ru_fixed": "Огн. свинья"
+  },
+  "tbl_pokedex_species_00497_1A39DF8": {
+    "en": "Fire Pig",
+    "ru": "Огненная свинья",
+    "ru_fixed": "Огн. свинья"
+  },
+  "tbl_pokedex_species_00498_1A39E1C": {
+    "en": "M. Fire Pig",
+    "ru": "М. Огненная свинья",
+    "ru_fixed": "Огн. хряк"
+  },
+  "tbl_pokedex_species_00499_1A39E40": {
+    "en": "Sea Otter",
+    "ru": "Морская Выдра",
+    "ru_fixed": "Выдра"
+  },
+  "tbl_pokedex_species_00500_1A39E64": {
+    "en": "Discipline",
+    "ru": "Дисциплина"
+  },
+  "tbl_pokedex_species_00501_1A39E88": {
+    "en": "Formidable",
+    "ru": "Грозный"
+  },
+  "tbl_pokedex_species_00502_1A39EAC": {
+    "en": "Scout",
+    "ru": "Разведчик"
+  },
+  "tbl_pokedex_species_00503_1A39ED0": {
+    "en": "Lookout",
+    "ru": "Дозорный"
+  },
+  "tbl_pokedex_species_00504_1A39EF4": {
+    "en": "Puppy",
+    "ru": "Щенок"
+  },
+  "tbl_pokedex_species_00505_1A39F18": {
+    "en": "Loyal Dog",
+    "ru": "Преданный пёс",
+    "ru_fixed": "Предан. пёс"
+  },
+  "tbl_pokedex_species_00506_1A39F3C": {
+    "en": "Big-Hearted",
+    "ru": "Великодушный",
+    "ru_fixed": "Великодуш."
+  },
+  "tbl_pokedex_species_00507_1A39F60": {
+    "en": "Devious",
+    "ru": "Коварный"
+  },
+  "tbl_pokedex_species_00508_1A39F84": {
+    "en": "Cruel",
+    "ru": "Жестокий"
+  },
+  "tbl_pokedex_species_00509_1A39FA8": {
+    "en": "GrassMonkey",
+    "ru": "Травяная обезьяна",
+    "ru_fixed": "Травомакака"
+  },
+  "tbl_pokedex_species_00510_1A39FCC": {
+    "en": "ThornMonkey",
+    "ru": "Колючая обезьяна",
+    "ru_fixed": "Шипомакака"
+  },
+  "tbl_pokedex_species_00511_1A39FF0": {
+    "en": "High Temp",
+    "ru": "Высокая температура",
+    "ru_fixed": "Жара"
+  },
+  "tbl_pokedex_species_00512_1A3A014": {
+    "en": "Ember",
+    "ru": "Уголёк"
+  },
+  "tbl_pokedex_species_00513_1A3A038": {
+    "en": "Spray",
+    "ru": "Распыление"
+  },
+  "tbl_pokedex_species_00514_1A3A05C": {
+    "en": "Geyser",
+    "ru": "Гейзер"
+  },
+  "tbl_pokedex_species_00515_1A3A080": {
+    "en": "Dream Eater",
+    "ru": "Пожиратель снов",
+    "ru_fixed": "Сноед"
+  },
+  "tbl_pokedex_species_00516_1A3A0A4": {
+    "en": "Drowsing",
+    "ru": "Дремлющий"
+  },
+  "tbl_pokedex_species_00517_1A3A0C8": {
+    "en": "Tiny Pigeon",
+    "ru": "Крошечный голубь",
+    "ru_fixed": "Голубок"
+  },
+  "tbl_pokedex_species_00518_1A3A0EC": {
+    "en": "Wild Pigeon",
+    "ru": "Дикий голубь",
+    "ru_fixed": "Дик. голубь"
+  },
+  "tbl_pokedex_species_00519_1A3A110": {
+    "en": "Proud",
+    "ru": "Гордый"
+  },
+  "tbl_pokedex_species_00520_1A3A134": {
+    "en": "Electrified",
+    "ru": "Наэлектризованный",
+    "ru_fixed": "Наэлектр."
+  },
+  "tbl_pokedex_species_00521_1A3A158": {
+    "en": "Thunderbolt",
+    "ru": "Громовой удар",
+    "ru_fixed": "Молния"
+  },
+  "tbl_pokedex_species_00522_1A3A17C": {
+    "en": "Mantle",
+    "ru": "Мантия"
+  },
+  "tbl_pokedex_species_00523_1A3A1A0": {
+    "en": "Ore",
+    "ru": "Руда"
+  },
+  "tbl_pokedex_species_00524_1A3A1C4": {
+    "en": "Compressed",
+    "ru": "Сжатый"
+  },
+  "tbl_pokedex_species_00525_1A3A1E8": {
+    "en": "Bat",
+    "ru": "Летучая мышь",
+    "ru_fixed": "Летуч. мышь"
+  },
+  "tbl_pokedex_species_00526_1A3A20C": {
+    "en": "Courting",
+    "ru": "Ухаживающий"
+  },
+  "tbl_pokedex_species_00527_1A3A230": {
+    "en": "Mole",
+    "ru": "Крот"
+  },
+  "tbl_pokedex_species_00528_1A3A254": {
+    "en": "Subterrene",
+    "ru": "Подземный"
+  },
+  "tbl_pokedex_species_00529_1A3A278": {
+    "en": "Hearing",
+    "ru": "Слух"
+  },
+  "tbl_pokedex_species_00530_1A3A29C": {
+    "en": "Muscular",
+    "ru": "Мускулистый"
+  },
+  "tbl_pokedex_species_00531_1A3A2C0": {
+    "en": "Muscular",
+    "ru": "Мускулистый"
+  },
+  "tbl_pokedex_species_00532_1A3A2E4": {
+    "en": "Muscular",
+    "ru": "Мускулистый"
+  },
+  "tbl_pokedex_species_00533_1A3A308": {
+    "en": "Tadpole",
+    "ru": "Головастик"
+  },
+  "tbl_pokedex_species_00534_1A3A32C": {
+    "en": "Vibration",
+    "ru": "Вибрация"
+  },
+  "tbl_pokedex_species_00535_1A3A350": {
+    "en": "Vibration",
+    "ru": "Вибрация"
+  },
+  "tbl_pokedex_species_00536_1A3A374": {
+    "en": "Judo",
+    "ru": "Дзюдо"
+  },
+  "tbl_pokedex_species_00537_1A3A398": {
+    "en": "Karate",
+    "ru": "Каратэ"
+  },
+  "tbl_pokedex_species_00538_1A3A3BC": {
+    "en": "Sewing",
+    "ru": "Шитьё"
+  },
+  "tbl_pokedex_species_00539_1A3A3E0": {
+    "en": "LeafWrapped",
+    "ru": "Лиственный"
+  },
+  "tbl_pokedex_species_00540_1A3A404": {
+    "en": "Nurturing",
+    "ru": "Заботливый"
+  },
+  "tbl_pokedex_species_00541_1A3A428": {
+    "en": "Centipede",
+    "ru": "Сороконожка"
+  },
+  "tbl_pokedex_species_00542_1A3A44C": {
+    "en": "Curlipede",
+    "ru": "Сворачивающийся",
+    "ru_fixed": "Скрутоножка"
+  },
+  "tbl_pokedex_species_00543_1A3A470": {
+    "en": "Megapede",
+    "ru": "Мегасороконожка",
+    "ru_fixed": "Великоножка"
+  },
+  "tbl_pokedex_species_00544_1A3A494": {
+    "en": "Cotton Puff",
+    "ru": "Хлопковый пух",
+    "ru_fixed": "Хлопк. пух"
+  },
+  "tbl_pokedex_species_00545_1A3A4B8": {
+    "en": "Windveiled",
+    "ru": "Ветроукрытый",
+    "ru_fixed": "Ветроукрыт."
+  },
+  "tbl_pokedex_species_00546_1A3A4DC": {
+    "en": "Bulb",
+    "ru": "Луковица"
+  },
+  "tbl_pokedex_species_00547_1A3A500": {
+    "en": "Flowering",
+    "ru": "Цветущий"
+  },
+  "tbl_pokedex_species_00548_1A3A524": {
+    "en": "Hostile",
+    "ru": "Враждебный"
+  },
+  "tbl_pokedex_species_00549_1A3A548": {
+    "en": "Desert Croc",
+    "ru": "Пустынный крок",
+    "ru_fixed": "Крокодил"
+  },
+  "tbl_pokedex_species_00550_1A3A56C": {
+    "en": "Desert Croc",
+    "ru": "Пустынный крок",
+    "ru_fixed": "Крокодил"
+  },
+  "tbl_pokedex_species_00551_1A3A590": {
+    "en": "Intimidate",
+    "ru": "Запугивание"
+  },
+  "tbl_pokedex_species_00552_1A3A5B4": {
+    "en": "Zen Charm",
+    "ru": "Дзен-Шарм"
+  },
+  "tbl_pokedex_species_00553_1A3A5D8": {
+    "en": "Blazing",
+    "ru": "Пылающий"
+  },
+  "tbl_pokedex_species_00554_1A3A5FC": {
+    "en": "Cactus",
+    "ru": "Кактус"
+  },
+  "tbl_pokedex_species_00555_1A3A620": {
+    "en": "Rock Inn",
+    "ru": "Каменный постоялый двор",
+    "ru_fixed": "Кам. приют"
+  },
+  "tbl_pokedex_species_00556_1A3A644": {
+    "en": "Stone Home",
+    "ru": "Каменный дом",
+    "ru_fixed": "Камен. дом"
+  },
+  "tbl_pokedex_species_00557_1A3A668": {
+    "en": "Shedding",
+    "ru": "Линька"
+  },
+  "tbl_pokedex_species_00558_1A3A68C": {
+    "en": "Hoodlum",
+    "ru": "Хулиган"
+  },
+  "tbl_pokedex_species_00559_1A3A6B0": {
+    "en": "Avianoid",
+    "ru": "Птицеподобный",
+    "ru_fixed": "Птицеподоб."
+  },
+  "tbl_pokedex_species_00560_1A3A6D4": {
+    "en": "Spirit",
+    "ru": "Дух"
+  },
+  "tbl_pokedex_species_00561_1A3A6F8": {
+    "en": "Coffin",
+    "ru": "Гроб"
+  },
+  "tbl_pokedex_species_00562_1A3A71C": {
+    "en": "Prototurtle",
+    "ru": "Проточерепаха",
+    "ru_fixed": "Прачерепаха"
+  },
+  "tbl_pokedex_species_00563_1A3A740": {
+    "en": "Prototurtle",
+    "ru": "Проточерепаха",
+    "ru_fixed": "Прачерепаха"
+  },
+  "tbl_pokedex_species_00564_1A3A764": {
+    "en": "First Bird",
+    "ru": "Первая птица",
+    "ru_fixed": "Праптица"
+  },
+  "tbl_pokedex_species_00565_1A3A788": {
+    "en": "First Bird",
+    "ru": "Первая птица",
+    "ru_fixed": "Праптица"
+  },
+  "tbl_pokedex_species_00566_1A3A7AC": {
+    "en": "Trash Bag",
+    "ru": "Мусорный мешок",
+    "ru_fixed": "Мусорник"
+  },
+  "tbl_pokedex_species_00567_1A3A7D0": {
+    "en": "Trash Heap",
+    "ru": "Мусорная куча",
+    "ru_fixed": "Свалка"
+  },
+  "tbl_pokedex_species_00568_1A3A7F4": {
+    "en": "Tricky Fox",
+    "ru": "Хитрый Лис"
+  },
+  "tbl_pokedex_species_00569_1A3A818": {
+    "en": "IllusionFox",
+    "ru": "Лис-иллюзия"
+  },
+  "tbl_pokedex_species_00570_1A3A83C": {
+    "en": "Chinchilla",
+    "ru": "Шиншилла"
+  },
+  "tbl_pokedex_species_00571_1A3A860": {
+    "en": "Scarf",
+    "ru": "Шарф"
+  },
+  "tbl_pokedex_species_00572_1A3A884": {
+    "en": "Fixation",
+    "ru": "Фиксация"
+  },
+  "tbl_pokedex_species_00573_1A3A8A8": {
+    "en": "Manipulate",
+    "ru": "Манипуляция"
+  },
+  "tbl_pokedex_species_00574_1A3A8CC": {
+    "en": "Astral Body",
+    "ru": "Астральное тело",
+    "ru_fixed": "Астр. тело"
+  },
+  "tbl_pokedex_species_00575_1A3A8F0": {
+    "en": "Cell",
+    "ru": "Клетка"
+  },
+  "tbl_pokedex_species_00576_1A3A914": {
+    "en": "Mitosis",
+    "ru": "Митоз"
+  },
+  "tbl_pokedex_species_00577_1A3A938": {
+    "en": "Multiplying",
+    "ru": "Размножение"
+  },
+  "tbl_pokedex_species_00578_1A3A95C": {
+    "en": "Water Bird",
+    "ru": "Водяная Птица",
+    "ru_fixed": "Вод. птица"
+  },
+  "tbl_pokedex_species_00579_1A3A980": {
+    "en": "White Bird",
+    "ru": "Белая Птица"
+  },
+  "tbl_pokedex_species_00580_1A3A9A4": {
+    "en": "Fresh Snow",
+    "ru": "Свежий снег"
+  },
+  "tbl_pokedex_species_00581_1A3A9C8": {
+    "en": "Icy Snow",
+    "ru": "Ледяной снег",
+    "ru_fixed": "Ледян. снег"
+  },
+  "tbl_pokedex_species_00582_1A3A9EC": {
+    "en": "Snowstorm",
+    "ru": "Снежная буря",
+    "ru_fixed": "Метель"
+  },
+  "tbl_pokedex_species_00583_1A3AA10": {
+    "en": "Season",
+    "ru": "Сезон"
+  },
+  "tbl_pokedex_species_00584_1A3AA34": {
+    "en": "Season",
+    "ru": "Сезон"
+  },
+  "tbl_pokedex_species_00585_1A3AA58": {
+    "en": "SkySquirrel",
+    "ru": "Небесная белка",
+    "ru_fixed": "Летяга"
+  },
+  "tbl_pokedex_species_00586_1A3AA7C": {
+    "en": "Clamping",
+    "ru": "Сжимающий"
+  },
+  "tbl_pokedex_species_00587_1A3AAA0": {
+    "en": "Cavalry",
+    "ru": "Кавалерия"
+  },
+  "tbl_pokedex_species_00588_1A3AAC4": {
+    "en": "Mushroom",
+    "ru": "Гриб"
+  },
+  "tbl_pokedex_species_00589_1A3AAE8": {
+    "en": "Mushroom",
+    "ru": "Гриб"
+  },
+  "tbl_pokedex_species_00590_1A3AB0C": {
+    "en": "Floating",
+    "ru": "Парящий"
+  },
+  "tbl_pokedex_species_00591_1A3AB30": {
+    "en": "Floating",
+    "ru": "Парящий"
+  },
+  "tbl_pokedex_species_00592_1A3AB54": {
+    "en": "Caring",
+    "ru": "Заботливый"
+  },
+  "tbl_pokedex_species_00593_1A3AB78": {
+    "en": "Attaching",
+    "ru": "Прикрепление",
+    "ru_fixed": "Прилипала"
+  },
+  "tbl_pokedex_species_00594_1A3AB9C": {
+    "en": "EleSpider",
+    "ru": "Электропаук"
+  },
+  "tbl_pokedex_species_00595_1A3ABC0": {
+    "en": "Thorn Seed",
+    "ru": "Семя Шипов"
+  },
+  "tbl_pokedex_species_00596_1A3ABE4": {
+    "en": "Thorn Pod",
+    "ru": "Шипованный стручок",
+    "ru_fixed": "Стручок"
+  },
+  "tbl_pokedex_species_00597_1A3AC08": {
+    "en": "Gear",
+    "ru": "Шестерня"
+  },
+  "tbl_pokedex_species_00598_1A3AC2C": {
+    "en": "Gear",
+    "ru": "Шестерня"
+  },
+  "tbl_pokedex_species_00599_1A3AC50": {
+    "en": "Gear",
+    "ru": "Шестерня"
+  },
+  "tbl_pokedex_species_00600_1A3AC74": {
+    "en": "EleFish",
+    "ru": "Электрическая рыба",
+    "ru_fixed": "Электрорыба"
+  },
+  "tbl_pokedex_species_00601_1A3AC98": {
+    "en": "EleFish",
+    "ru": "Электрическая рыба",
+    "ru_fixed": "Электрорыба"
+  },
+  "tbl_pokedex_species_00602_1A3ACBC": {
+    "en": "EleFish",
+    "ru": "Электрическая рыба",
+    "ru_fixed": "Электрорыба"
+  },
+  "tbl_pokedex_species_00603_1A3ACE0": {
+    "en": "Cerebral",
+    "ru": "Мозговой"
+  },
+  "tbl_pokedex_species_00604_1A3AD04": {
+    "en": "Cerebral",
+    "ru": "Мозговой"
+  },
+  "tbl_pokedex_species_00605_1A3AD28": {
+    "en": "Candle",
+    "ru": "Свеча"
+  },
+  "tbl_pokedex_species_00606_1A3AD4C": {
+    "en": "Lamp",
+    "ru": "Лампа"
+  },
+  "tbl_pokedex_species_00607_1A3AD70": {
+    "en": "Luring",
+    "ru": "Приманка"
+  },
+  "tbl_pokedex_species_00608_1A3AD94": {
+    "en": "Tusk",
+    "ru": "Клык"
+  },
+  "tbl_pokedex_species_00609_1A3ADB8": {
+    "en": "Axe Jaw",
+    "ru": "Топорная челюсть",
+    "ru_fixed": "Секач"
+  },
+  "tbl_pokedex_species_00610_1A3ADDC": {
+    "en": "Axe Jaw",
+    "ru": "Топорная челюсть",
+    "ru_fixed": "Секач"
+  },
+  "tbl_pokedex_species_00611_1A3AE00": {
+    "en": "Chill",
+    "ru": "Холод"
+  },
+  "tbl_pokedex_species_00612_1A3AE24": {
+    "en": "Freezing",
+    "ru": "Замораживающий",
+    "ru_fixed": "Морозящий"
+  },
+  "tbl_pokedex_species_00613_1A3AE48": {
+    "en": "Crystallize",
+    "ru": "Кристаллизация",
+    "ru_fixed": "Кристаллиз."
+  },
+  "tbl_pokedex_species_00614_1A3AE6C": {
+    "en": "Snail",
+    "ru": "Улитка"
+  },
+  "tbl_pokedex_species_00615_1A3AE90": {
+    "en": "Shell Out",
+    "ru": "Выброс раковины",
+    "ru_fixed": "Из раковины"
+  },
+  "tbl_pokedex_species_00616_1A3AEB4": {
+    "en": "Trap",
+    "ru": "Ловушка"
+  },
+  "tbl_pokedex_species_00617_1A3AED8": {
+    "en": "Martial Art",
+    "ru": "Боевое искусство",
+    "ru_fixed": "Кунг-фу"
+  },
+  "tbl_pokedex_species_00618_1A3AEFC": {
+    "en": "Martial Art",
+    "ru": "Боевое искусство",
+    "ru_fixed": "Кунг-фу"
+  },
+  "tbl_pokedex_species_00619_1A3AF20": {
+    "en": "Cave",
+    "ru": "Пещера"
+  },
+  "tbl_pokedex_species_00620_1A3AF44": {
+    "en": "Automaton",
+    "ru": "Автоматон"
+  },
+  "tbl_pokedex_species_00621_1A3AF68": {
+    "en": "Automaton",
+    "ru": "Автоматон"
+  },
+  "tbl_pokedex_species_00622_1A3AF8C": {
+    "en": "Sharp Blade",
+    "ru": "Острый Клинок",
+    "ru_fixed": "Клинок"
+  },
+  "tbl_pokedex_species_00623_1A3AFB0": {
+    "en": "Sword Blade",
+    "ru": "Меч-Клинок"
+  },
+  "tbl_pokedex_species_00624_1A3AFD4": {
+    "en": "Bash Buffal",
+    "ru": "Буйный Буйвол",
+    "ru_fixed": "Буйвол"
+  },
+  "tbl_pokedex_species_00625_1A3AFF8": {
+    "en": "Eaglet",
+    "ru": "Орлёнок"
+  },
+  "tbl_pokedex_species_00626_1A3B01C": {
+    "en": "Valiant",
+    "ru": "Доблестный"
+  },
+  "tbl_pokedex_species_00627_1A3B040": {
+    "en": "Diapered",
+    "ru": "В подгузнике",
+    "ru_fixed": "В подгузн."
+  },
+  "tbl_pokedex_species_00628_1A3B064": {
+    "en": "BoneVulture",
+    "ru": "Костяной Стервятник",
+    "ru_fixed": "Костегриф"
+  },
+  "tbl_pokedex_species_00629_1A3B088": {
+    "en": "Anteater",
+    "ru": "Муравьед"
+  },
+  "tbl_pokedex_species_00630_1A3B0AC": {
+    "en": "Iron Ant",
+    "ru": "Железный муравей",
+    "ru_fixed": "Муравей"
+  },
+  "tbl_pokedex_species_00631_1A3B0D0": {
+    "en": "Irate",
+    "ru": "Разъярённый"
+  },
+  "tbl_pokedex_species_00632_1A3B0F4": {
+    "en": "Hostile",
+    "ru": "Враждебный"
+  },
+  "tbl_pokedex_species_00633_1A3B118": {
+    "en": "Brutal",
+    "ru": "Жестокий"
+  },
+  "tbl_pokedex_species_00634_1A3B13C": {
+    "en": "Torch",
+    "ru": "Факел"
+  },
+  "tbl_pokedex_species_00635_1A3B160": {
+    "en": "Sun",
+    "ru": "Солнце"
+  },
+  "tbl_pokedex_species_00636_1A3B184": {
+    "en": "Iron Will",
+    "ru": "Железная воля",
+    "ru_fixed": "Жел. воля"
+  },
+  "tbl_pokedex_species_00637_1A3B1A8": {
+    "en": "Cavern",
+    "ru": "Пещерный"
+  },
+  "tbl_pokedex_species_00638_1A3B1CC": {
+    "en": "Grassland",
+    "ru": "Луговой"
+  },
+  "tbl_pokedex_species_00639_1A3B1F0": {
+    "en": "Cyclone",
+    "ru": "Циклон"
+  },
+  "tbl_pokedex_species_00640_1A3B214": {
+    "en": "Bolt Strike",
+    "ru": "Удар молнии"
+  },
+  "tbl_pokedex_species_00641_1A3B238": {
+    "en": "Vast White",
+    "ru": "Безбрежная Белизна",
+    "ru_fixed": "Белизна"
+  },
+  "tbl_pokedex_species_00642_1A3B25C": {
+    "en": "Deep Black",
+    "ru": "Глубокая Чернота",
+    "ru_fixed": "Чернота"
+  },
+  "tbl_pokedex_species_00643_1A3B280": {
+    "en": "Abundance",
+    "ru": "Изобилие"
+  },
+  "tbl_pokedex_species_00644_1A3B2A4": {
+    "en": "Boundary",
+    "ru": "Граница"
+  },
+  "tbl_pokedex_species_00645_1A3B2C8": {
+    "en": "Colt",
+    "ru": "Жеребёнок"
+  },
+  "tbl_pokedex_species_00646_1A3B2EC": {
+    "en": "Melody",
+    "ru": "Мелодия"
+  },
+  "tbl_pokedex_species_00647_1A3B310": {
+    "en": "Paleozoic",
+    "ru": "Палеозойский",
+    "ru_fixed": "Палеозой"
+  },
+  "tbl_pokedex_species_00648_1A3B334": {
+    "en": "Spiny Nut",
+    "ru": "Колючий орех",
+    "ru_fixed": "Колюч. орех"
+  },
+  "tbl_pokedex_species_00649_1A3B358": {
+    "en": "Spiny Armor",
+    "ru": "Шипастая броня",
+    "ru_fixed": "Шип. броня"
+  },
+  "tbl_pokedex_species_00650_1A3B37C": {
+    "en": "Spiny Armor",
+    "ru": "Шипастая Броня",
+    "ru_fixed": "Шип. броня"
+  },
+  "tbl_pokedex_species_00651_1A3B3A0": {
+    "en": "Fox",
+    "ru": "Лис"
+  },
+  "tbl_pokedex_species_00652_1A3B3C4": {
+    "en": "Fox",
+    "ru": "Лис"
+  },
+  "tbl_pokedex_species_00653_1A3B3E8": {
+    "en": "Fox",
+    "ru": "Лис"
+  },
+  "tbl_pokedex_species_00654_1A3B40C": {
+    "en": "Bubble Frog",
+    "ru": "Пузырная лягушка",
+    "ru_fixed": "Пуз. жаба"
+  },
+  "tbl_pokedex_species_00655_1A3B430": {
+    "en": "Bubble Frog",
+    "ru": "Пузырная лягушка",
+    "ru_fixed": "Пуз. жаба"
+  },
+  "tbl_pokedex_species_00656_1A3B454": {
+    "en": "Ninja",
+    "ru": "Ниндзя"
+  },
+  "tbl_pokedex_species_00657_1A3B478": {
+    "en": "Digging",
+    "ru": "Копающий"
+  },
+  "tbl_pokedex_species_00658_1A3B49C": {
+    "en": "Digging",
+    "ru": "Копающий"
+  },
+  "tbl_pokedex_species_00659_1A3B4C0": {
+    "en": "Tiny Robin",
+    "ru": "Крошечная малиновка",
+    "ru_fixed": "Малиновка"
+  },
+  "tbl_pokedex_species_00660_1A3B4E4": {
+    "en": "Ember",
+    "ru": "Уголёк"
+  },
+  "tbl_pokedex_species_00661_1A3B508": {
+    "en": "Scorching",
+    "ru": "Обжигающий"
+  },
+  "tbl_pokedex_species_00662_1A3B52C": {
+    "en": "Scatterdust",
+    "ru": "Пылевой разброс",
+    "ru_fixed": "Пылеразброс"
+  },
+  "tbl_pokedex_species_00663_1A3B550": {
+    "en": "Scatterdust",
+    "ru": "Пылевой разброс",
+    "ru_fixed": "Пылеразброс"
+  },
+  "tbl_pokedex_species_00664_1A3B574": {
+    "en": "Scale",
+    "ru": "Чешуя"
+  },
+  "tbl_pokedex_species_00665_1A3B598": {
+    "en": "Lion Cub",
+    "ru": "Львёнок"
+  },
+  "tbl_pokedex_species_00666_1A3B5BC": {
+    "en": "Royal",
+    "ru": "Королевский"
+  },
+  "tbl_pokedex_species_00667_1A3B5E0": {
+    "en": "SingleBloom",
+    "ru": "Одиночный Цветок",
+    "ru_fixed": "Одиноцвет"
+  },
+  "tbl_pokedex_species_00668_1A3B604": {
+    "en": "SingleBloom",
+    "ru": "Одиночный Цветок",
+    "ru_fixed": "Одиноцвет"
+  },
+  "tbl_pokedex_species_00669_1A3B628": {
+    "en": "Garden",
+    "ru": "Сад"
+  },
+  "tbl_pokedex_species_00670_1A3B64C": {
+    "en": "Mount",
+    "ru": "Гора"
+  },
+  "tbl_pokedex_species_00671_1A3B670": {
+    "en": "Mount",
+    "ru": "Гора"
+  },
+  "tbl_pokedex_species_00672_1A3B694": {
+    "en": "Playful",
+    "ru": "Игривый"
+  },
+  "tbl_pokedex_species_00673_1A3B6B8": {
+    "en": "Daunting",
+    "ru": "Грозный"
+  },
+  "tbl_pokedex_species_00674_1A3B6DC": {
+    "en": "Poodle",
+    "ru": "Пудель"
+  },
+  "tbl_pokedex_species_00675_1A3B700": {
+    "en": "Restraint",
+    "ru": "Сдержанность",
+    "ru_fixed": "Выдержка"
+  },
+  "tbl_pokedex_species_00676_1A3B724": {
+    "en": "Constraint",
+    "ru": "Ограничение"
+  },
+  "tbl_pokedex_species_00677_1A3B748": {
+    "en": "Sword",
+    "ru": "Меч"
+  },
+  "tbl_pokedex_species_00678_1A3B76C": {
+    "en": "Sword",
+    "ru": "Меч"
+  },
+  "tbl_pokedex_species_00679_1A3B790": {
+    "en": "Royal Sword",
+    "ru": "Королевский Меч",
+    "ru_fixed": "Корол. меч"
+  },
+  "tbl_pokedex_species_00680_1A3B7B4": {
+    "en": "Perfume",
+    "ru": "Духи"
+  },
+  "tbl_pokedex_species_00681_1A3B7D8": {
+    "en": "Fragrance",
+    "ru": "Аромат"
+  },
+  "tbl_pokedex_species_00682_1A3B7FC": {
+    "en": "CottonCandy",
+    "ru": "Сахарная Вата",
+    "ru_fixed": "Сахар. вата"
+  },
+  "tbl_pokedex_species_00683_1A3B820": {
+    "en": "Meringue",
+    "ru": "Безе"
+  },
+  "tbl_pokedex_species_00684_1A3B844": {
+    "en": "Revolving",
+    "ru": "Вращение"
+  },
+  "tbl_pokedex_species_00685_1A3B868": {
+    "en": "Overturning",
+    "ru": "Опрокидывание",
+    "ru_fixed": "Переворот"
+  },
+  "tbl_pokedex_species_00686_1A3B88C": {
+    "en": "Two-Handed",
+    "ru": "Двуручный"
+  },
+  "tbl_pokedex_species_00687_1A3B8B0": {
+    "en": "Collective",
+    "ru": "Коллектив"
+  },
+  "tbl_pokedex_species_00688_1A3B8D4": {
+    "en": "Mock Kelp",
+    "ru": "Ложная водоросль",
+    "ru_fixed": "Водоросль"
+  },
+  "tbl_pokedex_species_00689_1A3B8F8": {
+    "en": "Mock Kelp",
+    "ru": "Ложная водоросль",
+    "ru_fixed": "Водоросль"
+  },
+  "tbl_pokedex_species_00690_1A3B91C": {
+    "en": "Water Gun",
+    "ru": "Водомёт"
+  },
+  "tbl_pokedex_species_00691_1A3B940": {
+    "en": "Howitzer",
+    "ru": "Гаубица"
+  },
+  "tbl_pokedex_species_00692_1A3B964": {
+    "en": "Generator",
+    "ru": "Генератор"
+  },
+  "tbl_pokedex_species_00693_1A3B988": {
+    "en": "Generator",
+    "ru": "Генератор"
+  },
+  "tbl_pokedex_species_00694_1A3B9AC": {
+    "en": "Royal Heir",
+    "ru": "Королевский наследник",
+    "ru_fixed": "Наследник"
+  },
+  "tbl_pokedex_species_00695_1A3B9D0": {
+    "en": "Despot",
+    "ru": "Деспот"
+  },
+  "tbl_pokedex_species_00696_1A3B9F4": {
+    "en": "Tundra",
+    "ru": "Тундра"
+  },
+  "tbl_pokedex_species_00697_1A3BA18": {
+    "en": "Tundra",
+    "ru": "Тундра"
+  },
+  "tbl_pokedex_species_00698_1A3BA3C": {
+    "en": "Intertwine",
+    "ru": "Переплетение",
+    "ru_fixed": "Сплетение"
+  },
+  "tbl_pokedex_species_00699_1A3BA60": {
+    "en": "Wrestling",
+    "ru": "Борьба"
+  },
+  "tbl_pokedex_species_00700_1A3BA84": {
+    "en": "Antenna",
+    "ru": "Антенна"
+  },
+  "tbl_pokedex_species_00701_1A3BAA8": {
+    "en": "Jewel",
+    "ru": "Драгоценность",
+    "ru_fixed": "Самоцвет"
+  },
+  "tbl_pokedex_species_00702_1A3BACC": {
+    "en": "Soft Tissue",
+    "ru": "Мягкая ткань",
+    "ru_fixed": "Мягк. ткань"
+  },
+  "tbl_pokedex_species_00703_1A3BAF0": {
+    "en": "Soft Tissue",
+    "ru": "Мягкая ткань",
+    "ru_fixed": "Мягк. ткань"
+  },
+  "tbl_pokedex_species_00704_1A3BB14": {
+    "en": "Dragon",
+    "ru": "Дракон"
+  },
+  "tbl_pokedex_species_00705_1A3BB38": {
+    "en": "Key Ring",
+    "ru": "Связка ключей",
+    "ru_fixed": "Ключница"
+  },
+  "tbl_pokedex_species_00706_1A3BB5C": {
+    "en": "Stump",
+    "ru": "Пень"
+  },
+  "tbl_pokedex_species_00707_1A3BB80": {
+    "en": "Elder Tree",
+    "ru": "Старое дерево",
+    "ru_fixed": "Ст. древо"
+  },
+  "tbl_pokedex_species_00708_1A3BBA4": {
+    "en": "Pumpkin",
+    "ru": "Тыква"
+  },
+  "tbl_pokedex_species_00709_1A3BBC8": {
+    "en": "Pumpkin",
+    "ru": "Тыква"
+  },
+  "tbl_pokedex_species_00710_1A3BBEC": {
+    "en": "Ice Chunk",
+    "ru": "Ледяной осколок",
+    "ru_fixed": "Льдинка"
+  },
+  "tbl_pokedex_species_00711_1A3BC10": {
+    "en": "Iceberg",
+    "ru": "Айсберг"
+  },
+  "tbl_pokedex_species_00712_1A3BC34": {
+    "en": "Sound Wave",
+    "ru": "Звуковая волна",
+    "ru_fixed": "Звук. волна"
+  },
+  "tbl_pokedex_species_00713_1A3BC58": {
+    "en": "Sound Wave",
+    "ru": "Звуковая волна",
+    "ru_fixed": "Звук. волна"
+  },
+  "tbl_pokedex_species_00714_1A3BC7C": {
+    "en": "Life",
+    "ru": "Жизнь"
+  },
+  "tbl_pokedex_species_00715_1A3BCA0": {
+    "en": "Destruction",
+    "ru": "Разрушение"
+  },
+  "tbl_pokedex_species_00716_1A3BCC4": {
+    "en": "Order",
+    "ru": "Порядок"
+  },
+  "tbl_pokedex_species_00717_1A3BCE8": {
+    "en": "Jewel",
+    "ru": "Драгоценность",
+    "ru_fixed": "Самоцвет"
+  },
+  "tbl_pokedex_species_00718_1A3BD0C": {
+    "en": "Mischief",
+    "ru": "Озорство"
+  },
+  "tbl_pokedex_species_00719_1A3BD30": {
+    "en": "Steam",
+    "ru": "Пар"
+  },
+  "tbl_pokedex_species_00720_1A3BD54": {
+    "en": "Grass Quill",
+    "ru": "Травопёрый"
+  },
+  "tbl_pokedex_species_00721_1A3BD78": {
+    "en": "Blade Quill",
+    "ru": "Клинкопёрый"
+  },
+  "tbl_pokedex_species_00722_1A3BD9C": {
+    "en": "Arrow Quill",
+    "ru": "Стрелопёрый"
+  },
+  "tbl_pokedex_species_00723_1A3BDC0": {
+    "en": "Fire Cat",
+    "ru": "Огненный Кот",
+    "ru_fixed": "Огнекот"
+  },
+  "tbl_pokedex_species_00724_1A3BDE4": {
+    "en": "Fire Cat",
+    "ru": "Огненный Кот",
+    "ru_fixed": "Огнекот"
+  },
+  "tbl_pokedex_species_00725_1A3BE08": {
+    "en": "Heel",
+    "ru": "Пятка"
+  },
+  "tbl_pokedex_species_00726_1A3BE2C": {
+    "en": "Sea Lion",
+    "ru": "Морской лев"
+  },
+  "tbl_pokedex_species_00727_1A3BE50": {
+    "en": "Popstar",
+    "ru": "Поп-звезда"
+  },
+  "tbl_pokedex_species_00728_1A3BE74": {
+    "en": "Soloist",
+    "ru": "Солист"
+  },
+  "tbl_pokedex_species_00729_1A3BE98": {
+    "en": "Woodpecker",
+    "ru": "Дятел"
+  },
+  "tbl_pokedex_species_00730_1A3BEBC": {
+    "en": "Bugle Beak",
+    "ru": "Горновой клюв",
+    "ru_fixed": "Горн-клюв"
+  },
+  "tbl_pokedex_species_00731_1A3BEE0": {
+    "en": "Cannon",
+    "ru": "Пушка"
+  },
+  "tbl_pokedex_species_00732_1A3BF04": {
+    "en": "Loitering",
+    "ru": "Слоняющийся"
+  },
+  "tbl_pokedex_species_00733_1A3BF28": {
+    "en": "Stakeout",
+    "ru": "Наблюдение"
+  },
+  "tbl_pokedex_species_00734_1A3BF4C": {
+    "en": "Larva",
+    "ru": "Личинка"
+  },
+  "tbl_pokedex_species_00735_1A3BF70": {
+    "en": "Battery",
+    "ru": "Батарея"
+  },
+  "tbl_pokedex_species_00736_1A3BF94": {
+    "en": "Stag Beetle",
+    "ru": "Жук-олень"
+  },
+  "tbl_pokedex_species_00737_1A3BFB8": {
+    "en": "Boxing",
+    "ru": "Боксёр"
+  },
+  "tbl_pokedex_species_00738_1A3BFDC": {
+    "en": "Woolly Crab",
+    "ru": "Шерстистый краб",
+    "ru_fixed": "Шерст. краб"
+  },
+  "tbl_pokedex_species_00739_1A3C000": {
+    "en": "Dancing",
+    "ru": "Танцующий"
+  },
+  "tbl_pokedex_species_00740_1A3C024": {
+    "en": "Bee Fly",
+    "ru": "Пчелиная муха",
+    "ru_fixed": "Пчеломуха"
+  },
+  "tbl_pokedex_species_00741_1A3C048": {
+    "en": "Bee Fly",
+    "ru": "Пчелиная муха",
+    "ru_fixed": "Пчеломуха"
+  },
+  "tbl_pokedex_species_00742_1A3C06C": {
+    "en": "Puppy",
+    "ru": "Щенок"
+  },
+  "tbl_pokedex_species_00743_1A3C090": {
+    "en": "Wolf",
+    "ru": "Волк"
+  },
+  "tbl_pokedex_species_00744_1A3C0B4": {
+    "en": "Small Fry",
+    "ru": "Мелкая рыбёшка",
+    "ru_fixed": "Мелюзга"
+  },
+  "tbl_pokedex_species_00745_1A3C0D8": {
+    "en": "Brutal Star",
+    "ru": "Жестокая звезда",
+    "ru_fixed": "Злая звезда"
+  },
+  "tbl_pokedex_species_00746_1A3C0FC": {
+    "en": "Brutal Star",
+    "ru": "Жестокая звезда",
+    "ru_fixed": "Злая звезда"
+  },
+  "tbl_pokedex_species_00747_1A3C120": {
+    "en": "Donkey",
+    "ru": "Осёл"
+  },
+  "tbl_pokedex_species_00748_1A3C144": {
+    "en": "Draft Horse",
+    "ru": "Ломовая лошадь",
+    "ru_fixed": "Тяжеловоз"
+  },
+  "tbl_pokedex_species_00749_1A3C168": {
+    "en": "WaterBubble",
+    "ru": "Водяной пузырь",
+    "ru_fixed": "Вод. пузырь"
+  },
+  "tbl_pokedex_species_00750_1A3C18C": {
+    "en": "WaterBubble",
+    "ru": "Водяной пузырь",
+    "ru_fixed": "Вод. пузырь"
+  },
+  "tbl_pokedex_species_00751_1A3C1B0": {
+    "en": "SickleGrass",
+    "ru": "Серповая Трава",
+    "ru_fixed": "Серп-трава"
+  },
+  "tbl_pokedex_species_00752_1A3C1D4": {
+    "en": "BloomSickle",
+    "ru": "Цветущий Серп",
+    "ru_fixed": "Цветосерп"
+  },
+  "tbl_pokedex_species_00753_1A3C1F8": {
+    "en": "Illuminate",
+    "ru": "Освещение"
+  },
+  "tbl_pokedex_species_00754_1A3C21C": {
+    "en": "Illuminate",
+    "ru": "Освещение"
+  },
+  "tbl_pokedex_species_00755_1A3C240": {
+    "en": "ToxicLizard",
+    "ru": "Ядовитая ящерица",
+    "ru_fixed": "Яд. ящерица"
+  },
+  "tbl_pokedex_species_00756_1A3C264": {
+    "en": "ToxicLizard",
+    "ru": "Ядовитая ящерица",
+    "ru_fixed": "Яд. ящерица"
+  },
+  "tbl_pokedex_species_00757_1A3C288": {
+    "en": "Flailing",
+    "ru": "Размахивание",
+    "ru_fixed": "Размахиван."
+  },
+  "tbl_pokedex_species_00758_1A3C2AC": {
+    "en": "Strong Arm",
+    "ru": "Сильная рука",
+    "ru_fixed": "Сильн. рука"
+  },
+  "tbl_pokedex_species_00759_1A3C2D0": {
+    "en": "Fruit",
+    "ru": "Фрукт"
+  },
+  "tbl_pokedex_species_00760_1A3C2F4": {
+    "en": "Fruit",
+    "ru": "Фрукт"
+  },
+  "tbl_pokedex_species_00761_1A3C318": {
+    "en": "Fruit",
+    "ru": "Фрукт"
+  },
+  "tbl_pokedex_species_00762_1A3C33C": {
+    "en": "Posy Picker",
+    "ru": "Сборщик Букетов",
+    "ru_fixed": "Цветочница"
+  },
+  "tbl_pokedex_species_00763_1A3C360": {
+    "en": "Sage",
+    "ru": "Мудрец"
+  },
+  "tbl_pokedex_species_00764_1A3C384": {
+    "en": "Teamwork",
+    "ru": "Командная работа",
+    "ru_fixed": "Сыгранность"
+  },
+  "tbl_pokedex_species_00765_1A3C3A8": {
+    "en": "Turn Tail",
+    "ru": "Поворот хвоста",
+    "ru_fixed": "Беглец"
+  },
+  "tbl_pokedex_species_00766_1A3C3CC": {
+    "en": "Hard Scale",
+    "ru": "Твёрдая чешуя",
+    "ru_fixed": "Тв. чешуя"
+  },
+  "tbl_pokedex_species_00767_1A3C3F0": {
+    "en": "Sand Heap",
+    "ru": "Песчаная куча",
+    "ru_fixed": "Бархан"
+  },
+  "tbl_pokedex_species_00768_1A3C414": {
+    "en": "Sand Castle",
+    "ru": "Песочный Замок",
+    "ru_fixed": "Песч. замок"
+  },
+  "tbl_pokedex_species_00769_1A3C438": {
+    "en": "SeaCucumber",
+    "ru": "Морской Огурец",
+    "ru_fixed": "Мор. огурец"
+  },
+  "tbl_pokedex_species_00770_1A3C45C": {
+    "en": "Synthetic",
+    "ru": "Синтетический",
+    "ru_fixed": "Синтетич."
+  },
+  "tbl_pokedex_species_00771_1A3C480": {
+    "en": "Synthetic",
+    "ru": "Синтетический",
+    "ru_fixed": "Синтетич."
+  },
+  "tbl_pokedex_species_00772_1A3C4A4": {
+    "en": "Meteor",
+    "ru": "Метеор"
+  },
+  "tbl_pokedex_species_00773_1A3C4C8": {
+    "en": "Drowsing",
+    "ru": "Дремлющий"
+  },
+  "tbl_pokedex_species_00774_1A3C4EC": {
+    "en": "BlastTurtle",
+    "ru": "Взрывная Черепаха",
+    "ru_fixed": "Черепаха"
+  },
+  "tbl_pokedex_species_00775_1A3C510": {
+    "en": "Roly-Poly",
+    "ru": "Колобок"
+  },
+  "tbl_pokedex_species_00776_1A3C534": {
+    "en": "Disguise",
+    "ru": "Маскировка"
+  },
+  "tbl_pokedex_species_00777_1A3C558": {
+    "en": "Gnash Teeth",
+    "ru": "Скрежет Зубов",
+    "ru_fixed": "Скрежет"
+  },
+  "tbl_pokedex_species_00778_1A3C57C": {
+    "en": "Placid",
+    "ru": "Спокойный"
+  },
+  "tbl_pokedex_species_00779_1A3C5A0": {
+    "en": "Sea Creeper",
+    "ru": "Морской Ползун",
+    "ru_fixed": "Мор. ползун"
+  },
+  "tbl_pokedex_species_00780_1A3C5C4": {
+    "en": "Scaly",
+    "ru": "Чешуйчатый"
+  },
+  "tbl_pokedex_species_00781_1A3C5E8": {
+    "en": "Scaly",
+    "ru": "Чешуйчатый"
+  },
+  "tbl_pokedex_species_00782_1A3C60C": {
+    "en": "Scaly",
+    "ru": "Чешуйный"
+  },
+  "tbl_pokedex_species_00783_1A3C630": {
+    "en": "Land Spirit",
+    "ru": "Дух земли"
+  },
+  "tbl_pokedex_species_00784_1A3C654": {
+    "en": "Land Spirit",
+    "ru": "Дух земли"
+  },
+  "tbl_pokedex_species_00785_1A3C678": {
+    "en": "Land Spirit",
+    "ru": "Дух земли"
+  },
+  "tbl_pokedex_species_00786_1A3C69C": {
+    "en": "Land Spirit",
+    "ru": "Дух земли"
+  },
+  "tbl_pokedex_species_00787_1A3C6C0": {
+    "en": "Nebula",
+    "ru": "Туманность"
+  },
+  "tbl_pokedex_species_00788_1A3C6E4": {
+    "en": "Protostar",
+    "ru": "Протозвезда"
+  },
+  "tbl_pokedex_species_00789_1A3C708": {
+    "en": "Sunne",
+    "ru": "Солнце"
+  },
+  "tbl_pokedex_species_00790_1A3C72C": {
+    "en": "Moone",
+    "ru": "Луна"
+  },
+  "tbl_pokedex_species_00791_1A3C750": {
+    "en": "Parasite",
+    "ru": "Паразит"
+  },
+  "tbl_pokedex_species_00792_1A3C774": {
+    "en": "Swollen",
+    "ru": "Раздутый"
+  },
+  "tbl_pokedex_species_00793_1A3C798": {
+    "en": "Lissome",
+    "ru": "Гибкий"
+  },
+  "tbl_pokedex_species_00794_1A3C7BC": {
+    "en": "Glowing",
+    "ru": "Светящийся"
+  },
+  "tbl_pokedex_species_00795_1A3C7E0": {
+    "en": "Launch",
+    "ru": "Запуск"
+  },
+  "tbl_pokedex_species_00796_1A3C804": {
+    "en": "Drawn Sword",
+    "ru": "Обнажённый меч",
+    "ru_fixed": "Обнаж. меч"
+  },
+  "tbl_pokedex_species_00797_1A3C828": {
+    "en": "Junkivor",
+    "ru": "Мусорщик"
+  },
+  "tbl_pokedex_species_00798_1A3C84C": {
+    "en": "Prism",
+    "ru": "Призма"
+  },
+  "tbl_pokedex_species_00799_1A3C870": {
+    "en": "Artificial",
+    "ru": "Искусственный",
+    "ru_fixed": "Искусств."
+  },
+  "tbl_pokedex_species_00800_1A3C894": {
+    "en": "Gloomdwell",
+    "ru": "Мракожитель"
+  },
+  "tbl_pokedex_species_00801_1A3C8B8": {
+    "en": "Poison Pin",
+    "ru": "Ядовитая игла",
+    "ru_fixed": "Ядов. игла"
+  },
+  "tbl_pokedex_species_00802_1A3C8DC": {
+    "en": "Poison Pin",
+    "ru": "Ядовитая игла",
+    "ru_fixed": "Ядов. игла"
+  },
+  "tbl_pokedex_species_00803_1A3C900": {
+    "en": "Rampart",
+    "ru": "Вал"
+  },
+  "tbl_pokedex_species_00804_1A3C924": {
+    "en": "Fireworks",
+    "ru": "Фейерверк"
+  },
+  "tbl_pokedex_species_00805_1A3C948": {
+    "en": "Thunderclap",
+    "ru": "Раскат грома",
+    "ru_fixed": "Удар грома"
+  },
+  "tbl_pokedex_species_00806_1A3C96C": {
+    "en": "Hex Nut",
+    "ru": "Гайка"
+  },
+  "tbl_pokedex_species_00807_1A3C990": {
+    "en": "Hex Nut",
+    "ru": "Гайка"
+  },
+  "tbl_pokedex_species_00808_1A3C9B4": {
+    "en": "Chimp",
+    "ru": "Шимпанзе"
+  },
+  "tbl_pokedex_species_00809_1A3C9D8": {
+    "en": "Beat",
+    "ru": "Бит"
+  },
+  "tbl_pokedex_species_00810_1A3C9FC": {
+    "en": "Drummer",
+    "ru": "Барабанщик"
+  },
+  "tbl_pokedex_species_00811_1A3CA20": {
+    "en": "Rabbit",
+    "ru": "Кролик"
+  },
+  "tbl_pokedex_species_00812_1A3CA44": {
+    "en": "Rabbit",
+    "ru": "Кролик"
+  },
+  "tbl_pokedex_species_00813_1A3CA68": {
+    "en": "Striker",
+    "ru": "Нападающий"
+  },
+  "tbl_pokedex_species_00814_1A3CA8C": {
+    "en": "WaterLizard",
+    "ru": "Водяная ящерица",
+    "ru_fixed": "Тритон"
+  },
+  "tbl_pokedex_species_00815_1A3CAB0": {
+    "en": "WaterLizard",
+    "ru": "Водяная ящерица",
+    "ru_fixed": "Тритон"
+  },
+  "tbl_pokedex_species_00816_1A3CAD4": {
+    "en": "SecretAgent",
+    "ru": "Секретный агент",
+    "ru_fixed": "Секр. агент"
+  },
+  "tbl_pokedex_species_00817_1A3CAF8": {
+    "en": "Cheeky",
+    "ru": "Нахальный"
+  },
+  "tbl_pokedex_species_00818_1A3CB1C": {
+    "en": "Greedy",
+    "ru": "Жадный"
+  },
+  "tbl_pokedex_species_00819_1A3CB40": {
+    "en": "Tiny Bird",
+    "ru": "Крошечная птица",
+    "ru_fixed": "Крош. птица"
+  },
+  "tbl_pokedex_species_00820_1A3CB64": {
+    "en": "Raven",
+    "ru": "Ворон"
+  },
+  "tbl_pokedex_species_00821_1A3CB88": {
+    "en": "Raven",
+    "ru": "Ворон"
+  },
+  "tbl_pokedex_species_00822_1A3CBAC": {
+    "en": "Larva",
+    "ru": "Личинка"
+  },
+  "tbl_pokedex_species_00823_1A3CBD0": {
+    "en": "Radome",
+    "ru": "Радар"
+  },
+  "tbl_pokedex_species_00824_1A3CBF4": {
+    "en": "Seven Spot",
+    "ru": "Семь пятен"
+  },
+  "tbl_pokedex_species_00825_1A3CC18": {
+    "en": "Fox",
+    "ru": "Лис"
+  },
+  "tbl_pokedex_species_00826_1A3CC3C": {
+    "en": "Fox",
+    "ru": "Лис"
+  },
+  "tbl_pokedex_species_00827_1A3CC60": {
+    "en": "Flowering",
+    "ru": "Цветущий"
+  },
+  "tbl_pokedex_species_00828_1A3CC84": {
+    "en": "CottonBloom",
+    "ru": "Хлопковый цветок",
+    "ru_fixed": "Хлопкоцвет"
+  },
+  "tbl_pokedex_species_00829_1A3CCA8": {
+    "en": "Sheep",
+    "ru": "Овца"
+  },
+  "tbl_pokedex_species_00830_1A3CCCC": {
+    "en": "Sheep",
+    "ru": "Овца"
+  },
+  "tbl_pokedex_species_00831_1A3CCF0": {
+    "en": "Snapping",
+    "ru": "Щелчок"
+  },
+  "tbl_pokedex_species_00832_1A3CD14": {
+    "en": "Bite",
+    "ru": "Укус"
+  },
+  "tbl_pokedex_species_00833_1A3CD38": {
+    "en": "Puppy",
+    "ru": "Щенок"
+  },
+  "tbl_pokedex_species_00834_1A3CD5C": {
+    "en": "Dog",
+    "ru": "Собака"
+  },
+  "tbl_pokedex_species_00835_1A3CD80": {
+    "en": "Coal",
+    "ru": "Уголь"
+  },
+  "tbl_pokedex_species_00836_1A3CDA4": {
+    "en": "Coal",
+    "ru": "Уголь"
+  },
+  "tbl_pokedex_species_00837_1A3CDC8": {
+    "en": "Coal",
+    "ru": "Уголь"
+  },
+  "tbl_pokedex_species_00838_1A3CDEC": {
+    "en": "Apple Core",
+    "ru": "Яблочный огрызок",
+    "ru_fixed": "Огрызок"
+  },
+  "tbl_pokedex_species_00839_1A3CE10": {
+    "en": "Apple Wing",
+    "ru": "Яблочное крыло",
+    "ru_fixed": "Ябл. крыло"
+  },
+  "tbl_pokedex_species_00840_1A3CE34": {
+    "en": "AppleNectar",
+    "ru": "Яблочный нектар",
+    "ru_fixed": "Ябл. нектар"
+  },
+  "tbl_pokedex_species_00841_1A3CE58": {
+    "en": "Sand Snake",
+    "ru": "Песчаная змея",
+    "ru_fixed": "Песч. змея"
+  },
+  "tbl_pokedex_species_00842_1A3CE7C": {
+    "en": "Sand Snake",
+    "ru": "Песчаная змея",
+    "ru_fixed": "Песч. змея"
+  },
+  "tbl_pokedex_species_00843_1A3CEA0": {
+    "en": "Gulp",
+    "ru": "Глоток"
+  },
+  "tbl_pokedex_species_00844_1A3CEC4": {
+    "en": "Rush",
+    "ru": "Рывок"
+  },
+  "tbl_pokedex_species_00845_1A3CEE8": {
+    "en": "Skewer",
+    "ru": "Вертел"
+  },
+  "tbl_pokedex_species_00846_1A3CF0C": {
+    "en": "Baby",
+    "ru": "Малыш"
+  },
+  "tbl_pokedex_species_00847_1A3CF30": {
+    "en": "Punk",
+    "ru": "Панк"
+  },
+  "tbl_pokedex_species_00848_1A3CF54": {
+    "en": "Radiator",
+    "ru": "Радиатор"
+  },
+  "tbl_pokedex_species_00849_1A3CF78": {
+    "en": "Radiator",
+    "ru": "Радиатор"
+  },
+  "tbl_pokedex_species_00850_1A3CF9C": {
+    "en": "Tantrum",
+    "ru": "Истерика"
+  },
+  "tbl_pokedex_species_00851_1A3CFC0": {
+    "en": "Tantrum",
+    "ru": "Истерика"
+  },
+  "tbl_pokedex_species_00852_1A3CFE4": {
+    "en": "Black Tea",
+    "ru": "Чёрный чай"
+  },
+  "tbl_pokedex_species_00853_1A3D008": {
+    "en": "Black Tea",
+    "ru": "Чёрный чай"
+  },
+  "tbl_pokedex_species_00854_1A3D02C": {
+    "en": "Calm",
+    "ru": "Спокойствие"
+  },
+  "tbl_pokedex_species_00855_1A3D050": {
+    "en": "Serene",
+    "ru": "Безмятежный"
+  },
+  "tbl_pokedex_species_00856_1A3D074": {
+    "en": "Silent",
+    "ru": "Тихий"
+  },
+  "tbl_pokedex_species_00857_1A3D098": {
+    "en": "Wily",
+    "ru": "Хитрый"
+  },
+  "tbl_pokedex_species_00858_1A3D0BC": {
+    "en": "Devious",
+    "ru": "Коварный"
+  },
+  "tbl_pokedex_species_00859_1A3D0E0": {
+    "en": "Bulk Up",
+    "ru": "Накопление"
+  },
+  "tbl_pokedex_species_00860_1A3D104": {
+    "en": "Blocking",
+    "ru": "Блокировка"
+  },
+  "tbl_pokedex_species_00861_1A3D128": {
+    "en": "Viking",
+    "ru": "Викинг"
+  },
+  "tbl_pokedex_species_00862_1A3D14C": {
+    "en": "Coral",
+    "ru": "Коралл"
+  },
+  "tbl_pokedex_species_00863_1A3D170": {
+    "en": "Wild Duck",
+    "ru": "Дикая утка"
+  },
+  "tbl_pokedex_species_00864_1A3D194": {
+    "en": "Comedian",
+    "ru": "Комедиант"
+  },
+  "tbl_pokedex_species_00865_1A3D1B8": {
+    "en": "Grudge",
+    "ru": "Обида"
+  },
+  "tbl_pokedex_species_00866_1A3D1DC": {
+    "en": "Cream",
+    "ru": "Крем"
+  },
+  "tbl_pokedex_species_00867_1A3D200": {
+    "en": "Cream",
+    "ru": "Крем"
+  },
+  "tbl_pokedex_species_00868_1A3D224": {
+    "en": "Formation",
+    "ru": "Формирование",
+    "ru_fixed": "Строй"
+  },
+  "tbl_pokedex_species_00869_1A3D248": {
+    "en": "Sea Urchin",
+    "ru": "Морской ёж"
+  },
+  "tbl_pokedex_species_00870_1A3D26C": {
+    "en": "Worm",
+    "ru": "Червь"
+  },
+  "tbl_pokedex_species_00871_1A3D290": {
+    "en": "Frost Moth",
+    "ru": "Морозная моль",
+    "ru_fixed": "Мороз. моль"
+  },
+  "tbl_pokedex_species_00872_1A3D2B4": {
+    "en": "Big Rock",
+    "ru": "Большой камень",
+    "ru_fixed": "Валун"
+  },
+  "tbl_pokedex_species_00873_1A3D2D8": {
+    "en": "Penguin",
+    "ru": "Пингвин"
+  },
+  "tbl_pokedex_species_00874_1A3D2FC": {
+    "en": "Emotion",
+    "ru": "Эмоция"
+  },
+  "tbl_pokedex_species_00875_1A3D320": {
+    "en": "Two-Sided",
+    "ru": "Двусторонний",
+    "ru_fixed": "Двуликий"
+  },
+  "tbl_pokedex_species_00876_1A3D344": {
+    "en": "Copperderm",
+    "ru": "Медный слон"
+  },
+  "tbl_pokedex_species_00877_1A3D368": {
+    "en": "Copperderm",
+    "ru": "Медный слон"
+  },
+  "tbl_pokedex_species_00878_1A3D38C": {
+    "en": "Fossil",
+    "ru": "Окаменелость",
+    "ru_fixed": "Ископаемое"
+  },
+  "tbl_pokedex_species_00879_1A3D3B0": {
+    "en": "Fossil",
+    "ru": "Окаменелость",
+    "ru_fixed": "Ископаемое"
+  },
+  "tbl_pokedex_species_00880_1A3D3D4": {
+    "en": "Fossil",
+    "ru": "Окаменелость",
+    "ru_fixed": "Ископаемое"
+  },
+  "tbl_pokedex_species_00881_1A3D3F8": {
+    "en": "Fossil",
+    "ru": "Окаменелость",
+    "ru_fixed": "Ископаемое"
+  },
+  "tbl_pokedex_species_00882_1A3D41C": {
+    "en": "Alloy",
+    "ru": "Сплав"
+  },
+  "tbl_pokedex_species_00883_1A3D440": {
+    "en": "Lingering",
+    "ru": "Затяжной"
+  },
+  "tbl_pokedex_species_00884_1A3D464": {
+    "en": "Caretaker",
+    "ru": "Опекун"
+  },
+  "tbl_pokedex_species_00885_1A3D488": {
+    "en": "Stealth",
+    "ru": "Скрытность"
+  },
+  "tbl_pokedex_species_00886_1A3D4AC": {
+    "en": "Warrior",
+    "ru": "Воин"
+  },
+  "tbl_pokedex_species_00887_1A3D4D0": {
+    "en": "Warrior",
+    "ru": "Воин"
+  },
+  "tbl_pokedex_species_00888_1A3D4F4": {
+    "en": "Gigantic",
+    "ru": "Гигантский"
+  },
+  "tbl_pokedex_species_00889_1A3D518": {
+    "en": "Wushu",
+    "ru": "Ушу"
+  },
+  "tbl_pokedex_species_00890_1A3D53C": {
+    "en": "Wushu",
+    "ru": "Ушу"
+  },
+  "tbl_pokedex_species_00891_1A3D560": {
+    "en": "RogueMonkey",
+    "ru": "Обезьяна-разбойник",
+    "ru_fixed": "Макака-вор"
+  },
+  "tbl_pokedex_species_00892_1A3D584": {
+    "en": "Electron",
+    "ru": "Электрон"
+  },
+  "tbl_pokedex_species_00893_1A3D5A8": {
+    "en": "Dragon Orb",
+    "ru": "Драконий шар",
+    "ru_fixed": "Дракон. шар"
+  },
+  "tbl_pokedex_species_00894_1A3D5CC": {
+    "en": "Wild Horse",
+    "ru": "Дикая лошадь",
+    "ru_fixed": "Мустанг"
+  },
+  "tbl_pokedex_species_00895_1A3D5F0": {
+    "en": "Swift Horse",
+    "ru": "Быстрый конь",
+    "ru_fixed": "Скакун"
+  },
+  "tbl_pokedex_species_00896_1A3D614": {
+    "en": "King",
+    "ru": "Король"
+  },
+  "tbl_pokedex_species_00897_1A3D638": {
+    "en": "Big Horn",
+    "ru": "Большой Рог"
+  },
+  "tbl_pokedex_species_00898_1A3D65C": {
+    "en": "Axe",
+    "ru": "Топор"
+  },
+  "tbl_pokedex_species_00899_1A3D680": {
+    "en": "Peat",
+    "ru": "Торф"
+  },
+  "tbl_pokedex_species_00900_1A3D6A4": {
+    "en": "Big Fish",
+    "ru": "Большая рыба",
+    "ru_fixed": "Рыбина"
+  },
+  "tbl_pokedex_species_00901_1A3D6C8": {
+    "en": "Free Climb",
+    "ru": "Свободный подъём",
+    "ru_fixed": "Скалолаз"
+  },
+  "tbl_pokedex_species_00902_1A3D6EC": {
+    "en": "Pin Cluster",
+    "ru": "Игольчатый кластер",
+    "ru_fixed": "Игольник"
+  },
+  "tbl_pokedex_species_00903_1A3D710": {
+    "en": "Love-Hate",
+    "ru": "Любовь-гнев"
+  }
+}

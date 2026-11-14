@@ -1,0 +1,2082 @@
+{
+  "tbl_battle_messages_00000_3FB248": {
+    "en": "\\\\1D: [rival] and\n\\\\08, come back!",
+    "ru": "\\\\1D: [rival] и\n\\\\08, вернитесь!"
+  },
+  "tbl_battle_messages_00001_3FB265": {
+    "en": "\\\\00 gained[player]\n\\\\34 Exp. Points!\n\n",
+    "ru": "\\\\00 получил [player]\nочков опыта: \\\\34!"
+  },
+  "tbl_battle_messages_00002_3FB283": {
+    "en": " a boosted",
+    "ru": " усиленный"
+  },
+  "tbl_battle_messages_00003_3FB28E": {
+    "en": "\\\\00 grew to\nLv. [player]![wait_sound]\n\n",
+    "ru": "\\\\00 вырос до Ур.\n[player]![wait_sound]"
+  },
+  "tbl_battle_messages_00004_3FB2A4": {
+    "en": "\\\\00 learned\n[player]![wait_sound]\n\n",
+    "ru": "\\\\00 выучил [player]![wait_sound]"
+  },
+  "tbl_battle_messages_00005_3FB2B6": {
+    "en": "\\\\00 is trying to\nlearn [player].\n\n",
+    "ru": "\\\\00 пытается выучить\n[player]."
+  },
+  "tbl_battle_messages_00006_3FB2D1": {
+    "en": "But, \\\\00 can’t learn\nmore than four moves.\n\n",
+    "ru": "Но \\\\00 не может выучить\nбольше четырёх приёмов."
+  },
+  "tbl_battle_messages_00007_3FB2FC": {
+    "en": "Delete a move to make\nroom for [player]?",
+    "ru": "Удалить приём, чтобы освободить\nместо для [player]?"
+  },
+  "tbl_battle_messages_00008_3FB31F": {
+    "en": "\\\\00 forgot\n[player].\n\n",
+    "ru": "\\\\00 забыл [player]."
+  },
+  "tbl_battle_messages_00009_3FB32E": {
+    "en": "\\CC0820Stop learning\n[player]?",
+    "ru": "\\CC0820 Прекратить изучение [player]?"
+  },
+  "tbl_battle_messages_00010_3FB343": {
+    "en": "\\\\00 did not learn\n[player].\n\n",
+    "ru": "\\\\00 не выучил [player]."
+  },
+  "tbl_battle_messages_00011_3FB359": {
+    "en": "Use next Pokémon?",
+    "ru": "Использовать следующего\nпокемона?"
+  },
+  "tbl_battle_messages_00012_3FB36B": {
+    "en": "\\\\0F’s\nattack missed!",
+    "ru": "Атака \\\\0F промахнулась!"
+  },
+  "tbl_battle_messages_00013_3FB37F": {
+    "en": "\\\\10\nprotected itself!",
+    "ru": "\\\\10 защитился!"
+  },
+  "tbl_battle_messages_00014_3FB394": {
+    "en": "\\\\10 avoided\ndamage with \\\\19!",
+    "ru": "\\\\10 избежал урона с\nпомощью \\\\19!"
+  },
+  "tbl_battle_messages_00015_3FB3AF": {
+    "en": "\\\\10 avoids Ground\nmoves with \\\\19!",
+    "ru": "\\\\10 избегает Земляных атак\nс помощью \\\\19!"
+  },
+  "tbl_battle_messages_00016_3FB3D3": {
+    "en": "\\\\10 avoided\nthe attack!",
+    "ru": "\\\\10 избежал атаки!"
+  },
+  "tbl_battle_messages_00017_3FB400": {
+    "en": "\\\\0F\nfainted!\n\n",
+    "ru": "\\\\0F потерял сознание!"
+  },
+  "tbl_battle_messages_00018_3FB40D": {
+    "en": "\\\\10\nfainted!\n\n",
+    "ru": "\\\\10 потерял сознание!"
+  },
+  "tbl_battle_messages_00019_3FB41A": {
+    "en": "\\\\23 got $\\\\00\nfor winning!\n\n",
+    "ru": "\\\\23 получает\n$\\\\00!"
+  },
+  "tbl_battle_messages_00020_3FB433": {
+    "en": "\\\\23 is out of\nusable Pokémon!\n\n",
+    "ru": "\\\\23: все покемоны\nбез сил!"
+  },
+  "tbl_battle_messages_00021_3FB451": {
+    "en": "\\\\23 panicked and lost $\\\\00\\.\n\n\\. \\. \\. \\.\n\n\\\\23 whited out![pause]",
+    "ru": "\\\\23 в панике теряет $\\\\00\\.\\p\\. \\. \\. \\.\\p\\\\23 без сознания![pause]"
+  },
+  "tbl_battle_messages_00022_3FB484": {
+    "en": "\\\\23 is out of\nusable Pokémon!\n\nPlayer lost against\n\\\\1C \\\\1D![pause]",
+    "ru": "У \\\\23 нет боевых\nпокемонов!\\pПобеда за соперником:\n\\\\1C \\\\1D![pause]"
+  },
+  "tbl_battle_messages_00023_3FB4BE": {
+    "en": "\\\\23 paid $\\\\00 as the prize\nmoney\\.\n\n\\. \\. \\. \\.\n\n\\\\23 whited out![pause]",
+    "ru": "\\\\23 платит $\\\\00\nпризовых\\.\\p\\. \\. \\. \\.\\p\\\\23 без сознания![pause]"
+  },
+  "tbl_battle_messages_00000_3FB500": {
+    "en": " out![pause]",
+    "ru": " Вон![pause]"
+  },
+  "tbl_battle_messages_00001_3FB508": {
+    "en": "\\\\13 prevents\nescape with \\\\1A!\n\n",
+    "ru": "\\\\13 мешает бегству с\nпомощью \\\\1A!"
+  },
+  "tbl_battle_messages_00002_3FB525": {
+    "en": "Can’t escape!\n\n",
+    "ru": "Нельзя сбежать!"
+  },
+  "tbl_battle_messages_00003_3FB534": {
+    "en": "\\\\0F can’t escape!",
+    "ru": "\\\\0F не может сбежать!"
+  },
+  "tbl_battle_messages_00004_3FB545": {
+    "en": "Hit \\\\00 time(s)!",
+    "ru": "Попаданий: \\\\00 раз!"
+  },
+  "tbl_battle_messages_00005_3FB555": {
+    "en": "\\\\11\nfell asleep!",
+    "ru": "\\\\11 уснул!"
+  },
+  "tbl_battle_messages_00006_3FB565": {
+    "en": "\\\\13’s \\\\1A\nmade \\\\11 sleep!",
+    "ru": "\\\\13: \\\\1A!\n\\\\11 засыпает!"
+  },
+  "tbl_battle_messages_00007_3FB57C": {
+    "en": "\\\\10 is\nalready asleep!",
+    "ru": "\\\\10 уже спит!"
+  },
+  "tbl_battle_messages_00008_3FB592": {
+    "en": "\\\\0F is\nalready asleep!",
+    "ru": "\\\\0F уже спит!"
+  },
+  "tbl_battle_messages_00009_3FB5A8": {
+    "en": "\\\\10\nwasn’t affected!",
+    "ru": "На \\\\10 это не\nподействовало!"
+  },
+  "tbl_battle_messages_00010_3FB5BC": {
+    "en": "\\\\11\nwas poisoned!",
+    "ru": "\\\\11 был отравлен!"
+  },
+  "tbl_battle_messages_00011_3FB5CD": {
+    "en": "\\\\13’s \\\\1A\npoisoned \\\\11!",
+    "ru": "\\\\13: \\\\1A!\n\\\\11 отравлен!"
+  },
+  "tbl_battle_messages_00012_3FB5E2": {
+    "en": "\\\\0F is hurt\nby poison!",
+    "ru": "\\\\0F страдает от яда!"
+  },
+  "tbl_battle_messages_00013_3FB5F8": {
+    "en": "\\\\10 is already\npoisoned.",
+    "ru": "\\\\10 уже отравлен."
+  },
+  "tbl_battle_messages_00014_3FB610": {
+    "en": "\\\\11 is badly\npoisoned!",
+    "ru": "\\\\11 сильно отравлен!"
+  },
+  "tbl_battle_messages_00015_3FB626": {
+    "en": "\\\\10 had its\nenergy drained!",
+    "ru": "\\\\10 потерял энергию!"
+  },
+  "tbl_battle_messages_00016_3FB641": {
+    "en": "\\\\11 was burned!",
+    "ru": "\\\\11 получил ожог!"
+  },
+  "tbl_battle_messages_00017_3FB650": {
+    "en": "\\\\13’s \\\\1A\nburned \\\\11!",
+    "ru": "\\\\13: \\\\1A!\n\\\\11 обожжён!"
+  },
+  "tbl_battle_messages_00018_3FB663": {
+    "en": "\\\\0F is hurt\nby its burn!",
+    "ru": "\\\\0F страдает от ожога!"
+  },
+  "tbl_battle_messages_00019_3FB67B": {
+    "en": "\\\\10 already\nhas a burn.",
+    "ru": "\\\\10 уже обожжён."
+  },
+  "tbl_battle_messages_00020_3FB692": {
+    "en": "\\\\11 was\nfrozen solid!",
+    "ru": "\\\\11 был заморожен!"
+  },
+  "tbl_battle_messages_00021_3FB6A7": {
+    "en": "\\\\13’s \\\\1A\nfroze \\\\11 solid!",
+    "ru": "\\\\13: \\\\1A!\n\\\\11 заморожен!"
+  },
+  "tbl_battle_messages_00022_3FB6BF": {
+    "en": "\\\\0F is\nfrozen solid!",
+    "ru": "\\\\0F заморожен!"
+  },
+  "tbl_battle_messages_00023_3FB6D3": {
+    "en": "\\\\10 thawed out!   ",
+    "ru": "\\\\10 оттаял! "
+  },
+  "tbl_battle_messages_00024_3FB6E5": {
+    "en": "\\\\0F thawed out!   ",
+    "ru": "\\\\0F оттаял! "
+  },
+  "tbl_battle_messages_00025_3FB6F7": {
+    "en": "\\\\0F was\ndefrosted by \\\\14!",
+    "ru": "\\\\0F был разморожен\n\\\\14!"
+  },
+  "tbl_battle_messages_00026_3FB70F": {
+    "en": "\\\\11 is paralyzed!\nIt may be unable to move!",
+    "ru": "\\\\11 парализован! Возможно,\nон не сможет двигаться!"
+  },
+  "tbl_battle_messages_00027_3FB73A": {
+    "en": "\\\\13’s \\\\1A\nparalyzed \\\\11!\\lIt may be unable to move!",
+    "ru": "\\\\13: \\\\1A!\n\\\\11 парализован!\\lОн может застыть на месте!"
+  },
+  "tbl_battle_messages_00028_3FB76A": {
+    "en": "\\\\0F is paralyzed!\nIt can’t move!",
+    "ru": "\\\\0F парализован! Он не\nможет двигаться!"
+  },
+  "tbl_battle_messages_00029_3FB78A": {
+    "en": "\\\\10 is\nalready paralyzed!",
+    "ru": "\\\\10 уже парализован!"
+  },
+  "tbl_battle_messages_00030_3FB7A3": {
+    "en": "\\\\10 was\nhealed of paralysis!",
+    "ru": "\\\\10 излечился от паралича!"
+  },
+  "tbl_battle_messages_00031_3FB7BF": {
+    "en": "\\\\10’s\ndream was eaten!",
+    "ru": "Сон \\\\10 был съеден!"
+  },
+  "tbl_battle_messages_00032_3FB7D5": {
+    "en": "\\\\0F’s \\\\00\nwon’t go higher!",
+    "ru": "\\\\0F: \\\\00\nбольше не растёт!"
+  },
+  "tbl_battle_messages_00033_3FB7EE": {
+    "en": "\\\\10’s \\\\00\nwon’t go lower!",
+    "ru": "\\\\10: \\\\00\nбольше не падает!"
+  },
+  "tbl_battle_messages_00034_3FB806": {
+    "en": "Your team’s \\\\00\nstopped working!",
+    "ru": "\\\\00 твоей команды перестал\nдействовать!"
+  },
+  "tbl_battle_messages_00035_3FB826": {
+    "en": "The foe’s \\\\00\nstopped working!",
+    "ru": "\\\\00 противника перестал\nдействовать!"
+  },
+  "tbl_battle_messages_00036_3FB844": {
+    "en": "\\\\0F is\nconfused!",
+    "ru": "\\\\0F в замешательстве!"
+  },
+  "tbl_battle_messages_00037_3FB854": {
+    "en": "\\\\0F snapped\nout of confusion!",
+    "ru": "\\\\0F вышел из\nзамешательства!"
+  },
+  "tbl_battle_messages_00038_3FB871": {
+    "en": "\\\\11 became\nconfused!",
+    "ru": "\\\\11 пришёл в\nзамешательство!"
+  },
+  "tbl_battle_messages_00039_3FB885": {
+    "en": "\\\\10 is\nalready confused!",
+    "ru": "\\\\10 уже в замешательстве!"
+  },
+  "tbl_battle_messages_00040_3FB89D": {
+    "en": "\\\\10\nfell in love!",
+    "ru": "\\\\10 влюбился!"
+  },
+  "tbl_battle_messages_00041_3FB8AE": {
+    "en": "\\\\0F is in love\nwith \\\\13!",
+    "ru": "\\\\0F влюблён в \\\\13!"
+  },
+  "tbl_battle_messages_00042_3FB8C5": {
+    "en": "\\\\0F is\nimmobilized by love!",
+    "ru": "\\\\0F обездвижен любовью!"
+  },
+  "tbl_battle_messages_00043_3FB8E0": {
+    "en": "\\\\10 was\nblown away!",
+    "ru": "\\\\10 был сдут!"
+  },
+  "tbl_battle_messages_00044_3FB8F3": {
+    "en": "\\\\0F transformed\ninto the \\\\00 type!",
+    "ru": "\\\\0F превратился в тип\n\\\\00!"
+  },
+  "tbl_battle_messages_00045_3FB914": {
+    "en": "\\\\0F flinched!",
+    "ru": "\\\\0F вздрогнул!"
+  },
+  "tbl_battle_messages_00046_3FB921": {
+    "en": "\\\\10 regained\nhealth!",
+    "ru": "\\\\10 восстановил здоровье!"
+  },
+  "tbl_battle_messages_00047_3FB935": {
+    "en": "\\\\10’s\nHP is full!",
+    "ru": "ОЗ \\\\10 полон!"
+  },
+  "tbl_battle_messages_00048_3FB946": {
+    "en": "\\\\2A’s \\\\14\nraised Sp. Def!",
+    "ru": "\\\\2A \\\\14 повысил Сп.\nЗащ!"
+  },
+  "tbl_battle_messages_00049_3FB95E": {
+    "en": "\\\\2A’s \\\\14\nraised Sp. Def a little!",
+    "ru": "\\\\2A \\\\14 немного\nповысил Сп. Защ!"
+  },
+  "tbl_battle_messages_00050_3FB97F": {
+    "en": "\\\\2A’s \\\\14\nraised Defense!",
+    "ru": "\\\\2A \\\\14 повысил\nЗащиту!"
+  },
+  "tbl_battle_messages_00051_3FB997": {
+    "en": "\\\\2A’s \\\\14\nraised Defense a little!",
+    "ru": "\\\\2A \\\\14 немного\nповысил Защиту!"
+  },
+  "tbl_battle_messages_00052_3FB9B8": {
+    "en": "\\\\38 team is covered\nby a veil!",
+    "ru": "\\\\38 покемоны под защитой\nзавесы!"
+  },
+  "tbl_battle_messages_00053_3FB9D6": {
+    "en": "l!",
+    "ru": "л!"
+  },
+  "tbl_battle_messages_00054_3FB9D9": {
+    "en": "\\\\10’s party is\nprotected by Safeguard!",
+    "ru": "Команда \\\\10 защищена\nБезопасностью!"
+  },
+  "tbl_battle_messages_00055_3FB9FF": {
+    "en": "\\\\38 team is no longer\nprotected by Safeguard!",
+    "ru": "\\\\38 покемоны больше не под\nзащитой Безопасности!"
+  },
+  "tbl_battle_messages_00056_3FBA2C": {
+    "en": "d!",
+    "ru": "д!"
+  },
+  "tbl_battle_messages_00057_3FBA2F": {
+    "en": "\\\\0F went\nto sleep!",
+    "ru": "\\\\0F уснул!"
+  },
+  "tbl_battle_messages_00058_3FBA41": {
+    "en": "\\\\0F slept and\nbecame healthy!",
+    "ru": "\\\\0F поспал и стал\nздоровым!"
+  },
+  "tbl_battle_messages_00059_3FBA5E": {
+    "en": "\\\\0F whipped\nup a whirlwind!",
+    "ru": "\\\\0F поднял вихрь!"
+  },
+  "tbl_battle_messages_00060_3FBA79": {
+    "en": "\\\\0F took\nin sunlight!",
+    "ru": "\\\\0F впитал солнечный свет!"
+  },
+  "tbl_battle_messages_00061_3FBA8E": {
+    "en": "\\\\0F lowered\nits head!",
+    "ru": "\\\\0F опустил голову!"
+  },
+  "tbl_battle_messages_00062_3FBAB2": {
+    "en": "\\\\0F flew\nup high!",
+    "ru": "\\\\0F взлетел высоко!"
+  },
+  "tbl_battle_messages_00063_3FBAC3": {
+    "en": "\\\\0F dug a hole!",
+    "ru": "\\\\0F вырыл нору!"
+  },
+  "tbl_battle_messages_00064_3FBAD2": {
+    "en": "\\\\0F hid\nunderwater!",
+    "ru": "\\\\0F спрятался под водой!"
+  },
+  "tbl_battle_messages_00065_3FBAE5": {
+    "en": "\\\\0F sprang up!",
+    "ru": "\\\\0F подпрыгнул!"
+  },
+  "tbl_battle_messages_00066_3FBAF3": {
+    "en": "\\\\10 was squeezed\nby \\\\0F’s Bind!",
+    "ru": "\\\\10 был сжат Биндом\n\\\\0F!"
+  },
+  "tbl_battle_messages_00067_3FBB11": {
+    "en": "\\\\10 was trapped\nin the vortex!",
+    "ru": "\\\\10 попал в водоворот!"
+  },
+  "tbl_battle_messages_00068_3FBB2F": {
+    "en": "\\\\10 was trapped\nby \\\\14!",
+    "ru": "\\\\10 был пойман в ловушку\n\\\\14!"
+  },
+  "tbl_battle_messages_00069_3FBB4C": {
+    "en": "\\\\10 was Wrapped by\n\\\\0F!",
+    "ru": "\\\\10 был опутан \\\\0F!"
+  },
+  "tbl_battle_messages_00070_3FBB62": {
+    "en": "\\\\0F Clamped\n\\\\10!",
+    "ru": "\\\\0F зажал \\\\10!"
+  },
+  "tbl_battle_messages_00071_3FBB71": {
+    "en": "\\\\0F is hurt\nby \\\\00!",
+    "ru": "\\\\0F страдает от \\\\00!"
+  },
+  "tbl_battle_messages_00072_3FBB83": {
+    "en": "\\\\0F was freed\nfrom \\\\00!",
+    "ru": "\\\\0F освободился от\n\\\\00!"
+  },
+  "tbl_battle_messages_00073_3FBB99": {
+    "en": "\\\\0F kept going\nand crashed!",
+    "ru": "\\\\0F не остановился и\nврезался!"
+  },
+  "tbl_battle_messages_00074_3FBBB4": {
+    "en": "\\\\2A became\nshrouded in Mist!",
+    "ru": "\\\\2A окутался туманом!"
+  },
+  "tbl_battle_messages_00075_3FBBD0": {
+    "en": "\\\\13 is protected\nby Mist!",
+    "ru": "\\\\13 защищён туманом!"
+  },
+  "tbl_battle_messages_00076_3FBBE9": {
+    "en": "\\\\0F is getting\npumped!",
+    "ru": "\\\\0F набирается сил!"
+  },
+  "tbl_battle_messages_00077_3FBBFF": {
+    "en": "\\\\0F is hit\nwith recoil!",
+    "ru": "\\\\0F получил отдачу!"
+  },
+  "tbl_battle_messages_00078_3FBC16": {
+    "en": "\\\\0F protected\nitself!",
+    "ru": "\\\\0F защитился!"
+  },
+  "tbl_battle_messages_00079_3FBC2B": {
+    "en": "\\\\0F is buffeted\nby the sandstorm!",
+    "ru": "\\\\0F страдает от песчаной\nбури!"
+  },
+  "tbl_battle_messages_00080_3FBC4C": {
+    "en": "\\\\0F is pelted\nby Hail!",
+    "ru": "\\\\0F страдает от града!"
+  },
+  "tbl_battle_messages_00081_3FBC62": {
+    "en": "\\\\28’s \\\\00\nwore off!",
+    "ru": "\\\\28 \\\\00 рассеялся!"
+  },
+  "tbl_battle_messages_00082_3FBC74": {
+    "en": "\\\\10 was seeded!",
+    "ru": "\\\\10 был засеян!"
+  },
+  "tbl_battle_messages_00083_3FBC83": {
+    "en": "\\\\10 evaded\nthe attack!",
+    "ru": "\\\\10 уклонился от атаки!"
+  },
+  "tbl_battle_messages_00084_3FBC99": {
+    "en": "\\\\0F’s health is\nsapped by Leech Seed!",
+    "ru": "Здоровье \\\\0F высасывается\nПиявкой-семенем!"
+  },
+  "tbl_battle_messages_00085_3FBCBE": {
+    "en": "\\\\0F is fast\nasleep.",
+    "ru": "\\\\0F крепко спит."
+  },
+  "tbl_battle_messages_00086_3FBCD1": {
+    "en": "\\\\0F woke up!",
+    "ru": "\\\\0F проснулся!"
+  },
+  "tbl_battle_messages_00087_3FBCDD": {
+    "en": "But \\\\13’s Uproar\nkept it awake!",
+    "ru": "Но шум \\\\13 не дал ему\nуснуть!"
+  },
+  "tbl_battle_messages_00088_3FBCFC": {
+    "en": "\\\\0F woke up\nin the Uproar!",
+    "ru": "\\\\0F проснулся из-за шума!"
+  },
+  "tbl_battle_messages_00089_3FBD16": {
+    "en": "\\\\0F caused\nan Uproar!",
+    "ru": "\\\\0F поднял шум!"
+  },
+  "tbl_battle_messages_00090_3FBD2B": {
+    "en": "\\\\0F is making\nan Uproar!",
+    "ru": "\\\\0F шумит!"
+  },
+  "tbl_battle_messages_00091_3FBD43": {
+    "en": "\\\\0F calmed down.",
+    "ru": "\\\\0F успокоился."
+  },
+  "tbl_battle_messages_00092_3FBD53": {
+    "en": "But \\\\10 can’t\nsleep in an Uproar!",
+    "ru": "Но \\\\10 не может уснуть\nиз-за шума!"
+  },
+  "tbl_battle_messages_00093_3FBD74": {
+    "en": "\\\\0F Stockpiled\n\\\\00!",
+    "ru": "\\\\0F накопил \\\\00!"
+  },
+  "tbl_battle_messages_00094_3FBD86": {
+    "en": "\\\\0F can’t\nStockpile any more!",
+    "ru": "\\\\0F больше не может\nнакапливать!"
+  },
+  "tbl_battle_messages_00095_3FBDA3": {
+    "en": "But \\\\10 can’t\nsleep in an Uproar!",
+    "ru": "Но \\\\10 не может уснуть\nиз-за шума!"
+  },
+  "tbl_battle_messages_00096_3FBDC4": {
+    "en": "But the Uproar kept\n\\\\10 awake!",
+    "ru": "Но шум не давал \\\\10\nуснуть!"
+  },
+  "tbl_battle_messages_00097_3FBDE2": {
+    "en": "\\\\10 stayed awake\nusing its \\\\19!",
+    "ru": "\\\\10 не уснул благодаря\n\\\\19!"
+  },
+  "tbl_battle_messages_00098_3FBE00": {
+    "en": "\\\\0F is storing\nenergy!",
+    "ru": "\\\\0F накапливает энергию!"
+  },
+  "tbl_battle_messages_00099_3FBE16": {
+    "en": "\\\\0F unleashed\nenergy!",
+    "ru": "\\\\0F высвободил энергию!"
+  },
+  "tbl_battle_messages_00100_3FBE2B": {
+    "en": "\\\\0F became\nconfused due to fatigue!",
+    "ru": "\\\\0F пришёл в\nзамешательство от усталости!"
+  },
+  "tbl_battle_messages_00101_3FBE4E": {
+    "en": "\\\\23 picked up\n$\\\\00!\n\n",
+    "ru": "\\\\23 подбирает\n$\\\\00!"
+  },
+  "tbl_battle_messages_00102_3FBE61": {
+    "en": "\\\\10 is\nunaffected!",
+    "ru": "На \\\\10 это не действует!"
+  },
+  "tbl_battle_messages_00103_3FBE73": {
+    "en": "\\\\0F transformed\ninto \\\\00!",
+    "ru": "\\\\0F превратился в\n\\\\00!"
+  },
+  "tbl_battle_messages_00104_3FBE8B": {
+    "en": "\\\\0F made\na Substitute!",
+    "ru": "\\\\0F создал Замену!"
+  },
+  "tbl_battle_messages_00105_3FBEA1": {
+    "en": "\\\\0F already\nhas a Substitute!",
+    "ru": "У \\\\0F уже есть Замена!"
+  },
+  "tbl_battle_messages_00106_3FBEBE": {
+    "en": "The Substitute took damage\nfor \\\\10!\n\n",
+    "ru": "Замена приняла урон за\n\\\\10!"
+  },
+  "tbl_battle_messages_00107_3FBEE2": {
+    "en": "\\\\10’s\nSubstitute faded!\n\n",
+    "ru": "Замена \\\\10 исчезла!"
+  },
+  "tbl_battle_messages_00108_3FBEFA": {
+    "en": "\\\\0F must\nrecharge!",
+    "ru": "\\\\0F должен перезарядиться!"
+  },
+  "tbl_battle_messages_00109_3FBF0C": {
+    "en": "\\\\10’s Rage\nis building!",
+    "ru": "Ярость \\\\10 нарастает!"
+  },
+  "tbl_battle_messages_00110_3FBF23": {
+    "en": "\\\\10’s \\\\00\nwas disabled!",
+    "ru": "\\\\10 \\\\00 был\nобездвижен!"
+  },
+  "tbl_battle_messages_00111_3FBF39": {
+    "en": "\\\\0F is disabled\nno more!",
+    "ru": "\\\\0F больше не обездвижен!"
+  },
+  "tbl_battle_messages_00112_3FBF51": {
+    "en": "\\\\10 got\nan Encore!",
+    "ru": "\\\\10 получил вызов на бис!"
+  },
+  "tbl_battle_messages_00113_3FBF63": {
+    "en": "\\\\0F’s Encore\nended!",
+    "ru": "Вызов на бис \\\\0F\nзакончился!"
+  },
+  "tbl_battle_messages_00114_3FBF76": {
+    "en": "\\\\0F took aim\nat \\\\10!",
+    "ru": "\\\\0F прицелился в\n\\\\10!"
+  },
+  "tbl_battle_messages_00115_3FBF89": {
+    "en": "\\\\0F Sketched\n\\\\00!",
+    "ru": "\\\\0F срисовал \\\\00!"
+  },
+  "tbl_battle_messages_00116_3FBF99": {
+    "en": "\\\\0F is trying\nto take its foe with it!",
+    "ru": "\\\\0F пытается утащить\nпротивника с собой!"
+  },
+  "tbl_battle_messages_00117_3FBFBF": {
+    "en": "\\\\10 took\n\\\\0F with it!",
+    "ru": "\\\\10 утащил \\\\0F с\nсобой!"
+  },
+  "tbl_battle_messages_00118_3FBFD3": {
+    "en": "Reduced \\\\10’s\n\\\\00 by [player]!",
+    "ru": "У \\\\10 приём \\\\00\nтеряет [player] РР!"
+  },
+  "tbl_battle_messages_00119_3FBFEA": {
+    "en": "\\\\0F stole\n\\\\10’s \\\\16!",
+    "ru": "\\\\0F крадёт\nу \\\\10: \\\\16!"
+  },
+  "tbl_battle_messages_00120_3FC011": {
+    "en": "\\\\10 fell into\na Nightmare!",
+    "ru": "\\\\10 попал в Кошмар!"
+  },
+  "tbl_battle_messages_00121_3FC02B": {
+    "en": "\\\\0F is locked\nin a Nightmare!",
+    "ru": "\\\\0F во власти Кошмара!"
+  },
+  "tbl_battle_messages_00122_3FC048": {
+    "en": "\\\\0F cut its own HP\nand laid a Curse on\\l\\\\10!",
+    "ru": "\\\\0F пожертвовал своим ОЗ и\nналожил проклятие на \\\\10!"
+  },
+  "tbl_battle_messages_00123_3FC072": {
+    "en": "\\\\0F is afflicted\nby the Curse!",
+    "ru": "\\\\0F страдает от проклятия!"
+  },
+  "tbl_battle_messages_00124_3FC090": {
+    "en": "Spikes were scattered all around\nthe opposing team!",
+    "ru": "Шипы разбросаны вокруг команды\nпротивника!"
+  },
+  "tbl_battle_messages_00125_3FC0DC": {
+    "en": "\\\\0F identified\n\\\\10!",
+    "ru": "\\\\0F опознал \\\\10!"
+  },
+  "tbl_battle_messages_00126_3FC0EE": {
+    "en": "\\\\0F’s Perish count\nfell to \\\\00!",
+    "ru": "Счётчик Гибели \\\\0F упал до\n\\\\00!"
+  },
+  "tbl_battle_messages_00127_3FC10C": {
+    "en": "\\\\0F braced\nitself!",
+    "ru": "\\\\0F собрался с силами!"
+  },
+  "tbl_battle_messages_00128_3FC11E": {
+    "en": "\\\\10 endured\nthe hit!",
+    "ru": "\\\\10 выдержал удар!"
+  },
+  "tbl_battle_messages_00129_3FC132": {
+    "en": "Magnitude \\\\00!",
+    "ru": "Магнитуда \\\\00!"
+  },
+  "tbl_battle_messages_00130_3FC140": {
+    "en": "\\\\0F cut its own HP\nand maximized Attack!",
+    "ru": "\\\\0F пожертвовал своим ОЗ и\nмаксимально повысил Атаку!"
+  },
+  "tbl_battle_messages_00131_3FC168": {
+    "en": "\\\\0F copied\n\\\\10’s stat changes!",
+    "ru": "\\\\0F скопировал изменения\nхарактеристик \\\\10!"
+  },
+  "tbl_battle_messages_00132_3FC185": {
+    "en": "\\\\0F got free of\n\\\\10’s \\\\00!",
+    "ru": "\\\\0F освободился от\n\\\\10 \\\\00!"
+  },
+  "tbl_battle_messages_00133_3FC19D": {
+    "en": "\\\\0F shed\nLeech Seed!",
+    "ru": "\\\\0F сбросил Пиявку-семя!"
+  },
+  "tbl_battle_messages_00134_3FC1C6": {
+    "en": "\\\\0F fled from\nbattle!",
+    "ru": "\\\\0F сбежал из боя!"
+  },
+  "tbl_battle_messages_00135_3FC1DB": {
+    "en": "\\\\0F foresaw\nan attack!",
+    "ru": "\\\\0F предвидел атаку!"
+  },
+  "tbl_battle_messages_00136_3FC1F1": {
+    "en": "\\\\10 took the\n\\\\00 attack!",
+    "ru": "\\\\10 принял атаку\n\\\\00!"
+  },
+  "tbl_battle_messages_00137_3FC208": {
+    "en": "\\\\0F chose\n\\\\14 as its destiny!",
+    "ru": "\\\\0F выбрал \\\\14 своей\nсудьбой!"
+  },
+  "tbl_battle_messages_00138_3FC224": {
+    "en": "\\\\00’s attack!",
+    "ru": "Атака \\\\00!"
+  },
+  "tbl_battle_messages_00139_3FC231": {
+    "en": "\\\\10 became the\ncenter of attention!",
+    "ru": "\\\\10 стал центром внимания!"
+  },
+  "tbl_battle_messages_00140_3FC254": {
+    "en": "\\\\0F began\ncharging power!",
+    "ru": "\\\\0F начал накапливать\nэнергию!"
+  },
+  "tbl_battle_messages_00141_3FC26D": {
+    "en": "Nature Power turned into\n\\\\14!",
+    "ru": "Сила природы превратилась в\n\\\\14!"
+  },
+  "tbl_battle_messages_00142_3FC28A": {
+    "en": "\\\\0F’s status\nreturned to normal!",
+    "ru": "Статус \\\\0F вернулся в\nнорму!"
+  },
+  "tbl_battle_messages_00143_3FC2AA": {
+    "en": "\\\\10 was subjected\nto Torment!",
+    "ru": "\\\\10 был подвергнут\nМучению!"
+  },
+  "tbl_battle_messages_00144_3FC2C7": {
+    "en": "\\\\0F is tightening\nits focus!",
+    "ru": "\\\\0F сосредотачивается!"
+  },
+  "tbl_battle_messages_00145_3FC2E3": {
+    "en": "\\\\10 fell for\nthe Taunt!",
+    "ru": "\\\\10 поддался Насмешке!"
+  },
+  "tbl_battle_messages_00146_3FC2FA": {
+    "en": "\\\\0F is ready to\nhelp \\\\10!",
+    "ru": "\\\\0F готов помочь\n\\\\10!"
+  },
+  "tbl_battle_messages_00147_3FC312": {
+    "en": "\\\\0F switched\nitems with its opponent!",
+    "ru": "\\\\0F обменялся предметами с\nпротивником!"
+  },
+  "tbl_battle_messages_00148_3FC337": {
+    "en": "\\\\0F obtained\n\\\\00.",
+    "ru": "\\\\0F получил \\\\00."
+  },
+  "tbl_battle_messages_00149_3FC347": {
+    "en": "\\\\10 obtained\n[player].",
+    "ru": "\\\\10 получил [player]."
+  },
+  "tbl_battle_messages_00150_3FC357": {
+    "en": "\\\\0F obtained\n\\\\00.\n\n\\\\10 obtained\n[player].",
+    "ru": "\\\\0F получил \\\\00.\n\\\\10 получил [player]."
+  },
+  "tbl_battle_messages_00151_3FC377": {
+    "en": "\\\\0F copied\n\\\\10’s \\\\19!",
+    "ru": "\\\\0F перенимает\nу \\\\10: \\\\19!"
+  },
+  "tbl_battle_messages_00152_3FC38A": {
+    "en": "\\\\0F made a Wish!",
+    "ru": "\\\\0F загадал желание!"
+  },
+  "tbl_battle_messages_00153_3FC39A": {
+    "en": "\\\\00’s Wish\ncame true!",
+    "ru": "Желание \\\\00 сбылось!"
+  },
+  "tbl_battle_messages_00154_3FC3AF": {
+    "en": "\\\\0F planted its\nroots!",
+    "ru": "\\\\0F пустил корни!"
+  },
+  "tbl_battle_messages_00155_3FC3C5": {
+    "en": "\\\\0F absorbed\nnutrients with its roots!",
+    "ru": "\\\\0F впитал питательные\nвещества корнями!"
+  },
+  "tbl_battle_messages_00156_3FC3EB": {
+    "en": "\\\\10 anchored\nitself with its roots!",
+    "ru": "\\\\10 закрепился корнями!"
+  },
+  "tbl_battle_messages_00157_3FC40E": {
+    "en": "\\\\0F made\n\\\\10 drowsy!",
+    "ru": "\\\\0F навеял сонливость на\n\\\\10!"
+  },
+  "tbl_battle_messages_00158_3FC421": {
+    "en": "\\\\0F knocked off\n\\\\10’s \\\\16!",
+    "ru": "\\\\0F выбивает\nу \\\\10: \\\\16!"
+  },
+  "tbl_battle_messages_00159_3FC439": {
+    "en": "\\\\0F swapped\nabilities with its opponent!",
+    "ru": "\\\\0F обменялся\nспособностями с противником!"
+  },
+  "tbl_battle_messages_00160_3FC461": {
+    "en": "\\\\0F sealed the\nopponent’s move(s)!",
+    "ru": "\\\\0F запечатал приёмы\nпротивника!"
+  },
+  "tbl_battle_messages_00161_3FC483": {
+    "en": "\\\\0F wants the\nopponent to bear a Grudge!",
+    "ru": "\\\\0F хочет, чтобы противник\nзатаил обиду!"
+  },
+  "tbl_battle_messages_00162_3FC4AB": {
+    "en": "\\\\0F’s \\\\00\nlost all its PP due to the Grudge!",
+    "ru": "\\\\0F \\\\00 потерял все\nРР из-за Обиды!"
+  },
+  "tbl_battle_messages_00163_3FC4D6": {
+    "en": "\\\\0F shrouded\nitself in \\\\14!",
+    "ru": "\\\\0F окутался \\\\14!"
+  },
+  "tbl_battle_messages_00164_3FC4F0": {
+    "en": "\\\\0F’s \\\\14\nwas bounced back by Magic Coat!",
+    "ru": "\\\\0F \\\\14 был отражён\nВолшебным покровом!"
+  },
+  "tbl_battle_messages_00165_3FC518": {
+    "en": "\\\\0F waits for its foe\nto make a move!",
+    "ru": "\\\\0F ждёт хода противника!"
+  },
+  "tbl_battle_messages_00166_3FC53D": {
+    "en": "\\\\10 Snatched\n\\\\13’s move!",
+    "ru": "\\\\10 украл приём \\\\13!"
+  },
+  "tbl_battle_messages_00167_3FC554": {
+    "en": "Electricity’s power was\nweakened!",
+    "ru": "Сила Электричества ослабла!"
+  },
+  "tbl_battle_messages_00168_3FC576": {
+    "en": "Fire’s power was\nweakened!",
+    "ru": "Сила Огня ослабла!"
+  },
+  "tbl_battle_messages_00169_3FC591": {
+    "en": "\\\\0F found\none \\\\16!",
+    "ru": "\\\\0F нашёл один \\\\16!"
+  },
+  "tbl_battle_messages_00170_3FC5A2": {
+    "en": "A soothing aroma wafted\nthrough the area!",
+    "ru": "По округе разлился успокаивающий\nаромат!"
+  },
+  "tbl_battle_messages_00171_3FC5CC": {
+    "en": "Items can’t be used now.\\CC0840",
+    "ru": "Сейчас нельзя использовать\nпредметы.\\CC0840"
+  },
+  "tbl_battle_messages_00172_3FC5E8": {
+    "en": "For \\\\13,\n\\\\16 \\\\00",
+    "ru": "Для \\\\13, \\\\16\n\\\\00"
+  },
+  "tbl_battle_messages_00173_3FC60C": {
+    "en": "\\\\0F lost its\nfocus and couldn’t move!",
+    "ru": "\\\\0F потерял концентрацию и\nне смог двигаться!"
+  },
+  "tbl_battle_messages_00174_3FC631": {
+    "en": "\\\\10 was\ndragged out!\n\n",
+    "ru": "\\\\10 был вытащен!"
+  },
+  "tbl_battle_messages_00175_3FC646": {
+    "en": "The wall shattered!",
+    "ru": "Стена разбилась!"
+  },
+  "tbl_battle_messages_00176_3FC65A": {
+    "en": "But it had no effect!",
+    "ru": "Но это не подействовало!"
+  },
+  "tbl_battle_messages_00177_3FC670": {
+    "en": "\\\\12 has no\nmoves left!\n\n",
+    "ru": "У \\\\12 не осталось приёмов!"
+  },
+  "tbl_battle_messages_00178_3FC687": {
+    "en": "\\\\12’s \\\\14\nis disabled!\n\n",
+    "ru": "\\\\12 \\\\14 обездвижен!"
+  },
+  "tbl_battle_messages_00179_3FC69D": {
+    "en": "\\\\12 can’t use the same\nmove in a row due to the Torment!\n\n",
+    "ru": "\\\\12: из-за Мучения нельзя\nповторить тот же приём!"
+  },
+  "tbl_battle_messages_00180_3FC6D6": {
+    "en": "\\\\12 can’t use\n\\\\14 after the Taunt!\n\n",
+    "ru": "\\\\12 не может использовать\n\\\\14 после Насмешки!"
+  },
+  "tbl_battle_messages_00181_3FC6F8": {
+    "en": "\\\\12 can’t use the\nsealed \\\\14!\n\n",
+    "ru": "\\\\12 не может использовать\nзапечатанный \\\\14!"
+  },
+  "tbl_battle_messages_00182_3FC715": {
+    "en": "\\\\13’s \\\\1A\nmade it rain!",
+    "ru": "\\\\13: \\\\1A\nвызывает дождь!"
+  },
+  "tbl_battle_messages_00183_3FC72B": {
+    "en": "\\\\13’s \\\\1A\nraised its Speed!",
+    "ru": "\\\\13: \\\\1A\nповышает Скорость!"
+  },
+  "tbl_battle_messages_00184_3FC745": {
+    "en": "\\\\10 was protected\nby \\\\19!",
+    "ru": "\\\\10 был защищён\n\\\\19!"
+  },
+  "tbl_battle_messages_00185_3FC75D": {
+    "en": "\\\\10’s \\\\19\nprevents \\\\0F\\lfrom using \\\\14!",
+    "ru": "\\\\10: \\\\19!\n\\\\0F не может\\lиспользовать \\\\14!"
+  },
+  "tbl_battle_messages_00186_3FC780": {
+    "en": "\\\\10 restored HP\nusing its \\\\19!",
+    "ru": "\\\\10 восстановил ОЗ с\nпомощью \\\\19!"
+  },
+  "tbl_battle_messages_00187_3FC79D": {
+    "en": "\\\\10’s \\\\19\nmade \\\\14 useless!",
+    "ru": "\\\\10: \\\\19!\nПриём \\\\14 бесполезен!"
+  },
+  "tbl_battle_messages_00188_3FC7B6": {
+    "en": "\\\\10’s \\\\19\nmade it the \\\\00 type!",
+    "ru": "\\\\10: \\\\19!\nТеперь его тип: \\\\00!"
+  },
+  "tbl_battle_messages_00189_3FC7D3": {
+    "en": "\\\\11’s \\\\19\nprevents paralysis!",
+    "ru": "\\\\11: \\\\19\nзащищает от паралича!"
+  },
+  "tbl_battle_messages_00190_3FC7EF": {
+    "en": "\\\\10’s \\\\19\nprevents romance!",
+    "ru": "\\\\10: \\\\19\nзащищает от влюблённости!"
+  },
+  "tbl_battle_messages_00191_3FC809": {
+    "en": "\\\\11’s \\\\19\nprevents poisoning!",
+    "ru": "\\\\11: \\\\19\nзащищает от отравления!"
+  },
+  "tbl_battle_messages_00192_3FC825": {
+    "en": "\\\\10’s \\\\19\nprevents confusion!",
+    "ru": "\\\\10: \\\\19\nне даёт запутаться!"
+  },
+  "tbl_battle_messages_00193_3FC841": {
+    "en": "\\\\10’s \\\\19\nraised its Fire power!",
+    "ru": "\\\\10 \\\\19 усилил его\nсилу Огня!"
+  },
+  "tbl_battle_messages_00194_3FC860": {
+    "en": "\\\\10 anchors\nitself!",
+    "ru": "\\\\10 закрепляется корнями!"
+  },
+  "tbl_battle_messages_00195_3FC873": {
+    "en": "ith \\\\19!",
+    "ru": "ит \\\\19!"
+  },
+  "tbl_battle_messages_00196_3FC87B": {
+    "en": "\\\\13’s \\\\1A\ncuts \\\\10’s Attack!",
+    "ru": "\\\\13: \\\\1A!\n\\\\10 теряет в Атаке!"
+  },
+  "tbl_battle_messages_00197_3FC895": {
+    "en": "\\\\13’s \\\\1A\nprevents stat loss!",
+    "ru": "\\\\13: \\\\1A\nне даёт ослабнуть!"
+  },
+  "tbl_battle_messages_00198_3FC8B1": {
+    "en": "\\\\10’s \\\\19\nhurt \\\\0F!",
+    "ru": "\\\\10 \\\\19 ранил\n\\\\0F!"
+  },
+  "tbl_battle_messages_00199_3FC8C2": {
+    "en": "\\\\13 traced\n\\\\00’s [player]!",
+    "ru": "\\\\13 скопировал \\\\00\n[player]!"
+  },
+  "tbl_battle_messages_00200_3FC8D5": {
+    "en": "\\\\11’s \\\\1B\nprevents burns!",
+    "ru": "\\\\11: \\\\1B\nзащищает от ожогов!"
+  },
+  "tbl_battle_messages_00201_3FC8ED": {
+    "en": "\\\\10’s \\\\19\nblocks \\\\14!",
+    "ru": "\\\\10: \\\\19\nблокирует приём \\\\14!"
+  },
+  "tbl_battle_messages_00202_3FC900": {
+    "en": "\\\\13’s \\\\1A\nblocks \\\\14!",
+    "ru": "\\\\1A блокирует\n\\\\14!",
+    "note": "\\\\13 (whose ability) dropped: the 19-byte slot cannot hold it, and the CFRU ability pop-up shows it."
+  },
+  "tbl_battle_messages_00203_3FC913": {
+    "en": "\\\\0F’s \\\\18\nrestored its HP!",
+    "ru": "\\\\0F: \\\\18\nвосстанавливает ОЗ!"
+  },
+  "tbl_battle_messages_00204_3FC92C": {
+    "en": " little!",
+    "ru": " слегка!"
+  },
+  "tbl_battle_messages_00205_3FC935": {
+    "en": "\\\\13’s \\\\1A\nwhipped up a sandstorm!",
+    "ru": "\\\\13: \\\\1A\nподнимает песчаную бурю!"
+  },
+  "tbl_battle_messages_00206_3FC955": {
+    "en": "\\\\13’s \\\\1A\nintensified the sun’s rays!",
+    "ru": "\\\\13: \\\\1A\nусиливает солнечные лучи!"
+  },
+  "tbl_battle_messages_00207_3FC979": {
+    "en": "\\\\13’s \\\\1A\nprevents \\\\00 loss!",
+    "ru": "\\\\13: \\\\1A\n\\\\00 не снижается!"
+  },
+  "tbl_battle_messages_00208_3FC993": {
+    "en": "\\\\10’s \\\\19\ninfatuated \\\\0F!",
+    "ru": "\\\\10: \\\\19!\n\\\\0F влюбляется!"
+  },
+  "tbl_battle_messages_00209_3FC9AA": {
+    "en": "\\\\10’s \\\\19\nmade \\\\14 ineffective!",
+    "ru": "\\\\10: \\\\19!\nПриём \\\\14 не действует!"
+  },
+  "tbl_battle_messages_00210_3FC9C7": {
+    "en": "\\\\13’s \\\\1A\ncured its \\\\00 problem!",
+    "ru": "\\\\13: \\\\1A\nснимает статус: \\\\00!"
+  },
+  "tbl_battle_messages_00211_3FC9E5": {
+    "en": "It sucked up the\nLiquid Ooze!",
+    "ru": "Он всосал Жидкую слизь!"
+  },
+  "tbl_battle_messages_00212_3FCA03": {
+    "en": "\\\\13 transformed!",
+    "ru": "\\\\13 превратился!"
+  },
+  "tbl_battle_messages_00213_3FCA13": {
+    "en": "\\\\10 took the\nattack!",
+    "ru": "\\\\10 принял атаку!"
+  },
+  "tbl_battle_messages_00214_3FCA27": {
+    "en": "ack!",
+    "ru": "Ак!"
+  },
+  "tbl_battle_messages_00215_3FCA2C": {
+    "en": "\\\\00’s \\\\17\nprevents switching!\n\n",
+    "ru": "\\\\00 \\\\17\nпредотвращает замену!"
+  },
+  "tbl_battle_messages_00216_3FCA49": {
+    "en": "\\\\10’s \\\\19\nprevented \\\\13’s\\l\\\\00 from working!",
+    "ru": "\\\\10: \\\\19!\n\\\\13: \\\\00\\lне срабатывает!"
+  },
+  "tbl_battle_messages_00217_3FCA71": {
+    "en": "\\\\13’s \\\\1A\nmade it ineffective!",
+    "ru": "\\\\13: \\\\1A!\nПриём не действует!"
+  },
+  "tbl_battle_messages_00218_3FCA8E": {
+    "en": "\\\\11’s \\\\1B\nprevents flinching!",
+    "ru": "\\\\11: \\\\1B\nзащищает от вздрагивания!"
+  },
+  "tbl_battle_messages_00219_3FCAAA": {
+    "en": "\\\\0F’s \\\\18\nprevents \\\\10’s\\l\\\\19 from working!",
+    "ru": "\\\\0F: \\\\18!\n\\\\10: \\\\19\\lне срабатывает!"
+  },
+  "tbl_battle_messages_00220_3FCAD1": {
+    "en": "\\\\13’s \\\\1A\ncured its \\\\00 problem!",
+    "ru": "\\\\13: \\\\1A\nвылечено: \\\\00!"
+  },
+  "tbl_battle_messages_00221_3FCAEF": {
+    "en": "\\\\13’s \\\\1A\nhad no effect on \\\\11!",
+    "ru": "\\\\13: \\\\1A!\n\\\\11 невосприимчив!"
+  },
+  "tbl_battle_messages_00222_3FCB0C": {
+    "en": "\\\\0F is too scared to move!",
+    "ru": "\\\\0F слишком напуган, чтобы\nдвигаться!"
+  },
+  "tbl_battle_messages_00223_3FCB26": {
+    "en": "Ghost: Get out\\.\\. Get out\\.\\.",
+    "ru": "Призрак: Уходи\\.\\. Уходи\\.\\."
+  },
+  "tbl_battle_messages_00224_3FCB41": {
+    "en": "sharply ",
+    "ru": "резко "
+  },
+  "tbl_battle_messages_00225_3FCB4A": {
+    "en": "rose!",
+    "ru": "выросла!"
+  },
+  "tbl_battle_messages_00226_3FCB50": {
+    "en": "harshly ",
+    "ru": "сильно "
+  },
+  "tbl_battle_messages_00227_3FCB59": {
+    "en": "fell!",
+    "ru": "упала!"
+  },
+  "tbl_battle_messages_00228_3FCB5F": {
+    "en": "\\\\0F’s \\\\00\n[player]",
+    "ru": "\\\\0F: \\\\00\n[player]"
+  },
+  "tbl_battle_messages_00229_3FCB6A": {
+    "en": "\\\\10’s \\\\00\n[player]",
+    "ru": "\\\\10: \\\\00\n[player]"
+  },
+  "tbl_battle_messages_00230_3FCB75": {
+    "en": "Using \\\\16, the \\\\00 of\n\\\\13 [player]",
+    "ru": "Используя \\\\16, \\\\00\n\\\\13 [player]"
+  },
+  "tbl_battle_messages_00231_3FCB8F": {
+    "en": "\\\\0F’s \\\\00\n[player]",
+    "ru": "\\\\0F: \\\\00\n[player]"
+  },
+  "tbl_battle_messages_00232_3FCB9A": {
+    "en": "\\\\10’s \\\\00\n[player]",
+    "ru": "\\\\10: \\\\00\n[player]"
+  },
+  "tbl_battle_messages_00233_3FCBA5": {
+    "en": "\\\\0F’s stats won’t\ngo any higher!",
+    "ru": "Характеристики \\\\0F больше\nне растут!"
+  },
+  "tbl_battle_messages_00234_3FCBC5": {
+    "en": "\\\\10’s stats won’t\ngo any lower!",
+    "ru": "Характеристики \\\\10 больше\nне падают!"
+  },
+  "tbl_battle_messages_00235_3FCBE4": {
+    "en": "A critical hit!",
+    "ru": "Критический удар!",
+    "ru_fixed": "Критич. удар!"
+  },
+  "tbl_battle_messages_00236_3FCBF4": {
+    "en": "It’s a one-hit KO!",
+    "ru": "Поражение с одного удара!"
+  },
+  "tbl_battle_messages_00237_3FCC07": {
+    "en": "\\CC08201, \\CC080F2, and\\CC080F\\. \\CC080F\\. \\CC080F\\. \\CC080F\\CC103100Poof!\n\n",
+    "ru": "\\CC08201, \\CC080F2, и\\CC080F\\. \\CC080F\\. \\CC080F\\. \\CC080F\\CC103100Пуф!"
+  },
+  "tbl_battle_messages_00238_3FCC33": {
+    "en": "And\\.\n\n",
+    "ru": "И\\."
+  },
+  "tbl_battle_messages_00239_3FCC39": {
+    "en": "HM moves can’t be\nforgotten now.\n\n",
+    "ru": "Сейчас нельзя забыть ПМ-приёмы."
+  },
+  "tbl_battle_messages_00240_3FCC5B": {
+    "en": "It’s not very effective\\.",
+    "ru": "Это не очень эффективно\\."
+  },
+  "tbl_battle_messages_00241_3FCC74": {
+    "en": "It’s super effective!",
+    "ru": "Это очень эффективно!"
+  },
+  "tbl_battle_messages_00242_3FCC8A": {
+    "en": "\\CC101100Got away safely!\n\n",
+    "ru": "\\CC101100Благополучно сбежал!"
+  },
+  "tbl_battle_messages_00243_3FCCA0": {
+    "en": "\\CC101100\\\\0F fled\nusing its \\\\16!\n\n",
+    "ru": "\\CC101100\\\\0F сбежал, используя свою\n\\\\16!"
+  },
+  "tbl_battle_messages_00244_3FCCBB": {
+    "en": "\\CC101100\\\\0F fled\nusing \\\\18!\n\n",
+    "ru": "\\CC101100\\\\0F сбежал, используя\n\\\\18!"
+  },
+  "tbl_battle_messages_00245_3FCCD2": {
+    "en": "\\CC101100Wild \\\\00 fled!",
+    "ru": "\\CC101100Дикий \\\\00 сбежал!"
+  },
+  "tbl_battle_messages_00246_3FCCE4": {
+    "en": "Player defeated\n\\\\20!",
+    "ru": "Игрок победил \\\\20!"
+  },
+  "tbl_battle_messages_00247_3FCCF8": {
+    "en": "Player beat \\\\20\nand \\\\21!",
+    "ru": "Игрок победил \\\\20 и\n\\\\21!"
+  },
+  "tbl_battle_messages_00248_3FCD0F": {
+    "en": "Player lost against\n\\\\20!",
+    "ru": "Игрок проиграл \\\\20!"
+  },
+  "tbl_battle_messages_00249_3FCD27": {
+    "en": "Player lost to \\\\20\nand \\\\21!",
+    "ru": "Игрок проиграл \\\\20 и\n\\\\21!"
+  },
+  "tbl_battle_messages_00250_3FCD41": {
+    "en": "Player battled to a draw against\n\\\\20!",
+    "ru": "Игрок сыграл вничью против\n\\\\20!"
+  },
+  "tbl_battle_messages_00251_3FCD66": {
+    "en": "Player battled to a draw against\n\\\\20 and \\\\21!",
+    "ru": "Игрок сыграл вничью против\n\\\\20 и \\\\21!"
+  },
+  "tbl_battle_messages_00252_3FCD92": {
+    "en": "\\CC101100\\\\20 fled!",
+    "ru": "\\CC101100\\\\20 сбежал!"
+  },
+  "tbl_battle_messages_00253_3FCD9F": {
+    "en": "\\CC101100\\\\20 and\n\\\\21 fled!",
+    "ru": "\\CC101100\\\\20 и \\\\21 сбежали!"
+  },
+  "tbl_battle_messages_00254_3FCDB3": {
+    "en": "No! There’s no running\nfrom a Trainer battle!\n\n",
+    "ru": "Нет! От боя с тренером не\nубежать!"
+  },
+  "tbl_battle_messages_00255_3FCDE2": {
+    "en": "Can’t escape!\n\n",
+    "ru": "Нельзя сбежать!"
+  },
+  "tbl_battle_messages_00256_3FCDF2": {
+    "en": "But nothing happened!",
+    "ru": "Но ничего не произошло!"
+  },
+  "tbl_battle_messages_00257_3FCE08": {
+    "en": "But it failed!",
+    "ru": "Но не получилось!"
+  },
+  "tbl_battle_messages_00258_3FCE17": {
+    "en": "It hurt itself in its\nconfusion!",
+    "ru": "Он поранился в замешательстве!"
+  },
+  "tbl_battle_messages_00259_3FCE38": {
+    "en": "The Mirror Move failed!",
+    "ru": "Отражение не удалось!"
+  },
+  "tbl_battle_messages_00260_3FCE50": {
+    "en": "It started to rain!",
+    "ru": "Пошёл дождь!"
+  },
+  "tbl_battle_messages_00261_3FCE64": {
+    "en": "A downpour started!",
+    "ru": "Начался ливень!"
+  },
+  "tbl_battle_messages_00262_3FCE78": {
+    "en": "Rain continues to fall.",
+    "ru": "Дождь продолжается."
+  },
+  "tbl_battle_messages_00263_3FCE90": {
+    "en": "The downpour continues.",
+    "ru": "Ливень продолжается."
+  },
+  "tbl_battle_messages_00264_3FCEA8": {
+    "en": "The rain stopped.",
+    "ru": "Дождь прекратился."
+  },
+  "tbl_battle_messages_00265_3FCEBA": {
+    "en": "A sandstorm brewed!",
+    "ru": "Поднялась песчаная буря!"
+  },
+  "tbl_battle_messages_00266_3FCECE": {
+    "en": "The sandstorm rages.",
+    "ru": "Бушует песчаная буря."
+  },
+  "tbl_battle_messages_00267_3FCEE3": {
+    "en": "The sandstorm subsided.",
+    "ru": "Песчаная буря утихла."
+  },
+  "tbl_battle_messages_00268_3FCEFB": {
+    "en": "The sunlight got bright!",
+    "ru": "Солнечный свет стал ярче!"
+  },
+  "tbl_battle_messages_00269_3FCF14": {
+    "en": "The sunlight is strong.",
+    "ru": "Солнечный свет силён."
+  },
+  "tbl_battle_messages_00270_3FCF2C": {
+    "en": "The sunlight faded.",
+    "ru": "Солнечный свет померк."
+  },
+  "tbl_battle_messages_00271_3FCF40": {
+    "en": "It started to hail!",
+    "ru": "Пошёл град!"
+  },
+  "tbl_battle_messages_00272_3FCF54": {
+    "en": "Hail continues to fall.",
+    "ru": "Продолжает идти град."
+  },
+  "tbl_battle_messages_00273_3FCF6C": {
+    "en": "The hail stopped.",
+    "ru": "Град прекратился."
+  },
+  "tbl_battle_messages_00274_3FCF7E": {
+    "en": "But it failed to Spit Up\na thing!",
+    "ru": "Но выплюнуть было нечего!"
+  },
+  "tbl_battle_messages_00275_3FCFA0": {
+    "en": "But it failed to Swallow\na thing!",
+    "ru": "Но проглотить было нечего!"
+  },
+  "tbl_battle_messages_00276_3FCFC2": {
+    "en": "The wind turned into a\nHeat Wave!",
+    "ru": "Ветер превратился в Волну жара!"
+  },
+  "tbl_battle_messages_00277_3FCFE4": {
+    "en": "All stat changes were\neliminated!",
+    "ru": "Все изменения характеристик\nустранены!"
+  },
+  "tbl_battle_messages_00278_3FD006": {
+    "en": "Coins scattered everywhere!",
+    "ru": "Монеты разлетелись повсюду!"
+  },
+  "tbl_battle_messages_00279_3FD022": {
+    "en": "It was too weak to make\na Substitute!",
+    "ru": "Он был слишком слаб, чтобы\nсоздать Замену!"
+  },
+  "tbl_battle_messages_00280_3FD048": {
+    "en": "The battlers shared\ntheir pain!",
+    "ru": "Сражающиеся разделили боль!"
+  },
+  "tbl_battle_messages_00281_3FD068": {
+    "en": "A bell chimed!",
+    "ru": "Прозвенел колокольчик!"
+  },
+  "tbl_battle_messages_00282_3FD077": {
+    "en": "All affected Pokémon will\nfaint in three turns!",
+    "ru": "Все задетые покемоны потеряют\nсознание через три хода!"
+  },
+  "tbl_battle_messages_00283_3FD0A7": {
+    "en": "There’s no PP left for\nthis move!\n\n",
+    "ru": "У этого приёма не осталось РР!"
+  },
+  "tbl_battle_messages_00284_3FD0CA": {
+    "en": "But there was no PP left\nfor the move!",
+    "ru": "Но у этой атаки не осталось РР!"
+  },
+  "tbl_battle_messages_00285_3FD0F1": {
+    "en": "\\\\0F ignored\norders while asleep!",
+    "ru": "\\\\0F проигнорировал приказы\nво сне!"
+  },
+  "tbl_battle_messages_00286_3FD111": {
+    "en": "\\\\0F ignored\norders!",
+    "ru": "\\\\0F проигнорировал\nприказы!"
+  },
+  "tbl_battle_messages_00287_3FD124": {
+    "en": "\\\\0F began to nap!",
+    "ru": "\\\\0F начал дремать!"
+  },
+  "tbl_battle_messages_00288_3FD135": {
+    "en": "\\\\0F is\nloafing around!",
+    "ru": "\\\\0F бездельничает!"
+  },
+  "tbl_battle_messages_00289_3FD14B": {
+    "en": "\\\\0F won’t\nobey!",
+    "ru": "\\\\0F не слушается!"
+  },
+  "tbl_battle_messages_00290_3FD15A": {
+    "en": "\\\\0F turned away!",
+    "ru": "\\\\0F отвернулся!"
+  },
+  "tbl_battle_messages_00291_3FD16A": {
+    "en": "\\\\0F pretended\nnot to notice!",
+    "ru": "\\\\0F сделал вид, что не\nзаметил!"
+  },
+  "tbl_battle_messages_00292_3FD186": {
+    "en": "\\\\1C \\\\1D is\nabout to use [player].\n\nWill \\\\23 change\nPokémon?",
+    "ru": "\\\\1C \\\\1D\nсобирается выпустить [player].\\pСменит ли \\\\23\nпокемона?"
+  },
+  "tbl_battle_messages_00293_3FD1B8": {
+    "en": "\\\\0F learned\n\\\\00!",
+    "ru": "\\\\0F выучил \\\\00!"
+  },
+  "tbl_battle_messages_00294_3FD1C7": {
+    "en": "You defeated\n\\\\1C \\\\1D!\n\n",
+    "ru": "Победа над соперником:\n\\\\1C \\\\1D!"
+  },
+  "tbl_battle_messages_00295_3FD1DF": {
+    "en": "\\\\23 threw a ROCK\nat the [rival]!",
+    "ru": "\\\\23 бросает камень в\n[rival]!"
+  },
+  "tbl_battle_messages_00296_3FD1FA": {
+    "en": "\\\\23 threw some Bait\nat the [rival]!",
+    "ru": "\\\\23 бросает приманку в\n[rival]!"
+  },
+  "tbl_battle_messages_00297_3FD218": {
+    "en": "[rival] is watching\ncarefully!",
+    "ru": "[rival] внимательно наблюдает!"
+  },
+  "tbl_battle_messages_00298_3FD232": {
+    "en": "[rival] is angry!",
+    "ru": "[rival] злится!"
+  },
+  "tbl_battle_messages_00299_3FD23F": {
+    "en": "[rival] is eating!",
+    "ru": "[rival] ест!"
+  },
+  "tbl_battle_messages_00300_3FD24D": {
+    "en": "\\CC104200Announcer: You’re out of\nSafari Balls! Game over!\n\n",
+    "ru": "\\CC104200Ведущий: У тебя закончились\nСафари-шары! Игра окончена!"
+  },
+  "tbl_battle_messages_00301_3FD284": {
+    "en": "Wild [rival] appeared!\n\n",
+    "ru": "Появился дикий [rival]!"
+  },
+  "tbl_battle_messages_00302_3FD297": {
+    "en": "Wild [rival] appeared!\n\n",
+    "ru": "Появился дикий [rival]!"
+  },
+  "tbl_battle_messages_00303_3FD2AA": {
+    "en": "Wild [rival] appeared!\\CC087F",
+    "ru": "Появился дикий [rival]!\\CC087F"
+  },
+  "tbl_battle_messages_00304_3FD2BF": {
+    "en": "Wild [rival] and\n\\\\08 appeared!\n\n",
+    "ru": "Появились дикие [rival] и\n\\\\08!"
+  },
+  "tbl_battle_messages_00305_3FD2D9": {
+    "en": "The Ghost appeared!\n\nDarn!\nThe Ghost can’t be ID’d!\n\n",
+    "ru": "Появился Призрак! Чёрт! Призрака\nнельзя опознать!"
+  },
+  "tbl_battle_messages_00306_3FD30D": {
+    "en": "The Ghost appeared!\n\n",
+    "ru": "Появился Призрак!"
+  },
+  "tbl_battle_messages_00307_3FD322": {
+    "en": "Silph Scope unveiled the Ghost’s\nidentity!",
+    "ru": "Силф-скоп раскрыл личность\nПризрака!"
+  },
+  "tbl_battle_messages_00308_3FD34D": {
+    "en": "The Ghost was [rival]!\n\n\n",
+    "ru": "Призраком был [rival]!"
+  },
+  "tbl_battle_messages_00309_3FD361": {
+    "en": "k!\n\n\n",
+    "ru": "к!"
+  },
+  "tbl_battle_messages_00310_3FD366": {
+    "en": "\\\\1C \\\\1D\nwould like to battle!\n\n",
+    "ru": "\\\\1C \\\\1D\\nхочет сразиться!"
+  },
+  "tbl_battle_messages_00311_3FD383": {
+    "en": "\\\\20\nwants to battle!",
+    "ru": "\\\\20\\nхочет сразиться!"
+  },
+  "tbl_battle_messages_00312_3FD397": {
+    "en": "\\\\20 and \\\\21\nwant to battle!",
+    "ru": "\\\\20 и \\\\21 хотят\nсразиться!"
+  },
+  "tbl_battle_messages_00313_3FD3B1": {
+    "en": "\\\\1C \\\\1D sent\nout [rival]!\\CC083C",
+    "ru": "\\\\1C \\\\1D\nвыводит [rival]!\\CC083C"
+  },
+  "tbl_battle_messages_00314_3FD3C7": {
+    "en": "\\\\1C \\\\1D sent\nout [rival] and \\\\08!\\CC083C",
+    "ru": "\\\\1C \\\\1D\nвыводит [rival] и \\\\08!\\CC083C"
+  },
+  "tbl_battle_messages_00315_3FD3E4": {
+    "en": "\\\\1C \\\\1D sent\nout \\\\00!",
+    "ru": "\\\\1C \\\\1D\nвыводит \\\\00!"
+  },
+  "tbl_battle_messages_00316_3FD3F7": {
+    "en": "\\\\20 sent out\n[rival]!",
+    "ru": "\\\\20 выводит\\n[rival]!"
+  },
+  "tbl_battle_messages_00317_3FD407": {
+    "en": "\\\\20 sent out\n[rival] and \\\\08!",
+    "ru": "\\\\20 выводит\\n[rival] и \\\\08!"
+  },
+  "tbl_battle_messages_00318_3FD41E": {
+    "en": "\\\\20 sent out \\\\0A!\n\\\\21 sent out \\\\0C!",
+    "ru": "\\\\20 выводит \\\\0A!\\n\\\\21 выводит \\\\0C!"
+  },
+  "tbl_battle_messages_00319_3FD43E": {
+    "en": "\\\\20 sent out\n\\\\00!",
+    "ru": "\\\\20 выводит\\n\\\\00!"
+  },
+  "tbl_battle_messages_00320_3FD44E": {
+    "en": "\\\\22 sent out\n\\\\00!",
+    "ru": "\\\\22 выводит\\n\\\\00!"
+  },
+  "tbl_battle_messages_00321_3FD45E": {
+    "en": "Go! [kun]!",
+    "ru": "Вперёд, [kun]!"
+  },
+  "tbl_battle_messages_00322_3FD466": {
+    "en": "Go! [kun] and\n\\\\07!",
+    "ru": "Вперёд, [kun] и \\\\07!"
+  },
+  "tbl_battle_messages_00323_3FD475": {
+    "en": "Go! \\\\00!",
+    "ru": "Вперёд, \\\\00!"
+  },
+  "tbl_battle_messages_00324_3FD47D": {
+    "en": "Do it! \\\\00!",
+    "ru": "Давай, \\\\00!"
+  },
+  "tbl_battle_messages_00325_3FD488": {
+    "en": "Go for it, \\\\00!",
+    "ru": "Вперёд, \\\\00!"
+  },
+  "tbl_battle_messages_00326_3FD497": {
+    "en": "Your foe’s weak!\nGet ’em, \\\\00!",
+    "ru": "Противник слаб! Вперёд,\n\\\\00!"
+  },
+  "tbl_battle_messages_00327_3FD4B5": {
+    "en": "\\\\1F sent out \\\\0B!\nGo! \\\\09!",
+    "ru": "\\\\1F выпустил \\\\0B!\nВперёд, \\\\09!"
+  },
+  "tbl_battle_messages_00328_3FD4CD": {
+    "en": "\\\\00, that’s enough!\nCome back!",
+    "ru": "\\\\00, достаточно! Вернись!"
+  },
+  "tbl_battle_messages_00329_3FD4EB": {
+    "en": "\\\\00, come back!",
+    "ru": "\\\\00, вернись!"
+  },
+  "tbl_battle_messages_00330_3FD4FA": {
+    "en": "\\\\00, OK!\nCome back!",
+    "ru": "\\\\00, хорошо! Вернись!"
+  },
+  "tbl_battle_messages_00331_3FD50D": {
+    "en": "\\\\00, good!\nCome back!",
+    "ru": "\\\\00, молодец! Вернись!"
+  },
+  "tbl_battle_messages_00332_3FD522": {
+    "en": "\\\\1C \\\\1D\nwithdrew \\\\00!",
+    "ru": "\\\\1C \\\\1D\nотзывает \\\\00!"
+  },
+  "tbl_battle_messages_00333_3FD535": {
+    "en": "\\\\20 withdrew\n\\\\00!",
+    "ru": "\\\\20 отозвал \\\\00!"
+  },
+  "tbl_battle_messages_00334_3FD545": {
+    "en": "\\\\22 withdrew\n\\\\00!",
+    "ru": "\\\\22 отозвал \\\\00!"
+  },
+  "tbl_battle_messages_00335_3FD555": {
+    "en": "Wild ",
+    "ru": "Дик. "
+  },
+  "tbl_battle_messages_00336_3FD55B": {
+    "en": "Foe ",
+    "ru": "Противник ",
+    "ru_fixed": "Враг"
+  },
+  "tbl_battle_messages_00337_3FD560": {
+    "en": "Foe",
+    "ru": "Противник"
+  },
+  "tbl_battle_messages_00338_3FD564": {
+    "en": "Ally",
+    "ru": "Союзник"
+  },
+  "tbl_battle_messages_00339_3FD569": {
+    "en": "Foe",
+    "ru": "Противник"
+  },
+  "tbl_battle_messages_00340_3FD56D": {
+    "en": "Ally",
+    "ru": "Союзник"
+  },
+  "tbl_battle_messages_00341_3FD572": {
+    "en": "Foe",
+    "ru": "Противник"
+  },
+  "tbl_battle_messages_00342_3FD576": {
+    "en": "Ally",
+    "ru": "Союзник"
+  },
+  "tbl_battle_messages_00343_3FD57B": {
+    "en": "\\\\0F used\n[player]",
+    "ru": "\\\\0F использовал [player]"
+  },
+  "tbl_battle_messages_00344_3FD590": {
+    "en": "HP",
+    "ru": "ОЗ"
+  },
+  "tbl_battle_messages_00345_3FD593": {
+    "en": "Attack",
+    "ru": "Атака"
+  },
+  "tbl_battle_messages_00346_3FD59A": {
+    "en": "Defense",
+    "ru": "Защита"
+  },
+  "tbl_battle_messages_00347_3FD5A2": {
+    "en": "Speed",
+    "ru": "Скорость"
+  },
+  "tbl_battle_messages_00348_3FD5A8": {
+    "en": "Sp. Atk",
+    "ru": "Сп. Атк"
+  },
+  "tbl_battle_messages_00349_3FD5B0": {
+    "en": "Sp. Def",
+    "ru": "Сп. Защ"
+  },
+  "tbl_battle_messages_00350_3FD5B8": {
+    "en": "accuracy",
+    "ru": "точность"
+  },
+  "tbl_battle_messages_00351_3FD5C1": {
+    "en": "evasiveness",
+    "ru": "увёртливость"
+  },
+  "tbl_battle_messages_00352_3FD5F0": {
+    "en": "was too spicy!",
+    "ru": "был слишком острым!"
+  },
+  "tbl_battle_messages_00353_3FD5FF": {
+    "en": "was too dry!",
+    "ru": "был слишком сухим!"
+  },
+  "tbl_battle_messages_00354_3FD60C": {
+    "en": "was too sweet!",
+    "ru": "был слишком сладким!"
+  },
+  "tbl_battle_messages_00355_3FD61B": {
+    "en": "was too bitter!",
+    "ru": "был слишком горьким!"
+  },
+  "tbl_battle_messages_00356_3FD62B": {
+    "en": "was too sour!",
+    "ru": "был слишком кислым!"
+  },
+  "tbl_battle_messages_00357_3FD650": {
+    "en": "\\\\23 used\n\\\\16!",
+    "ru": "\\\\23 применяет\n\\\\16!"
+  },
+  "tbl_battle_messages_00358_3FD65C": {
+    "en": "The old man used\n\\\\16!",
+    "ru": "Старик использовал \\\\16!"
+  },
+  "tbl_battle_messages_00359_3FD671": {
+    "en": "The Poké Dude used\n\\\\16!",
+    "ru": "Поке-парень использовал\n\\\\16!"
+  },
+  "tbl_battle_messages_00360_3FD688": {
+    "en": "\\\\1C \\\\1D\nused \\\\16!",
+    "ru": "\\\\1C \\\\1D\nприменяет \\\\16!"
+  },
+  "tbl_battle_messages_00361_3FD697": {
+    "en": "The Trainer blocked the Ball!",
+    "ru": "Тренер заблокировал шар!"
+  },
+  "tbl_battle_messages_00362_3FD6B5": {
+    "en": "Don’t be a thief!",
+    "ru": "Не будь вором!"
+  },
+  "tbl_battle_messages_00363_3FD6C7": {
+    "en": "It dodged the thrown Ball!\nThis Pokémon can’t be caught!",
+    "ru": "Он увернулся от брошенного шара!\nЭтого покемона нельзя поймать!"
+  },
+  "tbl_battle_messages_00364_3FD700": {
+    "en": "You missed the Pokémon!",
+    "ru": "Промах! Покемон не задет!"
+  },
+  "tbl_battle_messages_00365_3FD718": {
+    "en": "Oh, no!\nThe Pokémon broke free!",
+    "ru": "О нет! Покемон вырвался!"
+  },
+  "tbl_battle_messages_00366_3FD738": {
+    "en": "Aww!\nIt appeared to be caught!",
+    "ru": "Ох! Казалось, он пойман!"
+  },
+  "tbl_battle_messages_00367_3FD757": {
+    "en": "Aargh!\nAlmost had it!",
+    "ru": "Ах! Почти поймал!"
+  },
+  "tbl_battle_messages_00368_3FD76D": {
+    "en": "Shoot!\nIt was so close, too!",
+    "ru": "Чёрт! И ведь было так близко!"
+  },
+  "tbl_battle_messages_00369_3FD7A2": {
+    "en": "Gotcha!\n\\\\3A was caught![wait_sound]\\CC0B4201\n\n",
+    "ru": "Есть! \\\\3A пойман![wait_sound]\\CC0B4201"
+  },
+  "tbl_battle_messages_00370_3FD7C0": {
+    "en": "Gotcha!\n\\\\3A was caught![wait_sound]\\CC0B4201\\CC087F",
+    "ru": "Есть! \\\\3A пойман![wait_sound]\\CC0B4201\\CC087F"
+  },
+  "tbl_battle_messages_00371_3FD7E0": {
+    "en": "Give a nickname to the\ncaptured \\\\3A?",
+    "ru": "Дать прозвище пойманному\n\\\\3A?"
+  },
+  "tbl_battle_messages_00372_3FD804": {
+    "en": "[rival] was sent to\n\\\\27 PC.",
+    "ru": "[rival] отправлен в ПК\n\\\\27."
+  },
+  "tbl_battle_messages_00373_3FD81A": {
+    "en": "someone’s",
+    "ru": "чей-то"
+  },
+  "tbl_battle_messages_00374_3FD824": {
+    "en": "Bill’s",
+    "ru": "Билла"
+  },
+  "tbl_battle_messages_00375_3FD82B": {
+    "en": "\\\\3A’s data was\nadded to the Pokédex.\n\n",
+    "ru": "Данные \\\\3A добавлены в\nПокедекс."
+  },
+  "tbl_battle_messages_00376_3FD850": {
+    "en": "It is raining.",
+    "ru": "Идёт дождь."
+  },
+  "tbl_battle_messages_00377_3FD85F": {
+    "en": "A sandstorm is raging.",
+    "ru": "Бушует песчаная буря."
+  },
+  "tbl_battle_messages_00378_3FD876": {
+    "en": "The Box is full!\nYou can’t catch any more!\n\n",
+    "ru": "Ящик полон! Больше ловить\nнельзя!"
+  },
+  "tbl_battle_messages_00379_3FD8A2": {
+    "en": "Enigma Berry",
+    "ru": "Загадочная ягода"
+  },
+  "tbl_battle_messages_00380_3FD8AF": {
+    "en": " Berry",
+    "ru": " Ягода"
+  },
+  "tbl_battle_messages_00381_3FD8B9": {
+    "en": "\\\\13’s \\\\16\ncured paralysis!",
+    "ru": "\\\\13: \\\\16\nлечит паралич!"
+  },
+  "tbl_battle_messages_00382_3FD8D2": {
+    "en": "\\\\13’s \\\\16\ncured poison!",
+    "ru": "\\\\13: \\\\16\nлечит отравление!"
+  },
+  "tbl_battle_messages_00383_3FD8E8": {
+    "en": "\\\\13’s \\\\16\nhealed its burn!",
+    "ru": "\\\\13: \\\\16\nлечит ожог!"
+  },
+  "tbl_battle_messages_00384_3FD901": {
+    "en": "\\\\13’s \\\\16\ndefrosted it!",
+    "ru": "\\\\13 \\\\16 разморозил\nего!"
+  },
+  "tbl_battle_messages_00385_3FD917": {
+    "en": "\\\\13’s \\\\16\nwoke it from its sleep!",
+    "ru": "\\\\13: \\\\16\nбудит его!"
+  },
+  "tbl_battle_messages_00386_3FD937": {
+    "en": "\\\\13’s \\\\16\nsnapped it out of confusion!",
+    "ru": "\\\\13: \\\\16\nснимает замешательство!"
+  },
+  "tbl_battle_messages_00387_3FD95C": {
+    "en": "\\\\13’s \\\\16\ncured its \\\\00 problem!",
+    "ru": "\\\\13: \\\\16\nснимает статус: \\\\00!"
+  },
+  "tbl_battle_messages_00388_3FD97A": {
+    "en": "\\\\13’s \\\\16\nnormalized its status!",
+    "ru": "\\\\13: \\\\16\nвозвращает статус в норму!"
+  },
+  "tbl_battle_messages_00389_3FD999": {
+    "en": "\\\\13’s \\\\16\nrestored health!",
+    "ru": "\\\\13: \\\\16\nвосстанавливает здоровье!"
+  },
+  "tbl_battle_messages_00390_3FD9B2": {
+    "en": "\\\\13’s \\\\16\nrestored \\\\00’s PP!",
+    "ru": "\\\\13: \\\\16\nвосполняет РР: \\\\00!"
+  },
+  "tbl_battle_messages_00391_3FD9CC": {
+    "en": "\\\\13’s \\\\16\nrestored its status!",
+    "ru": "\\\\13: \\\\16\nвосстанавливает статус!"
+  },
+  "tbl_battle_messages_00392_3FD9E9": {
+    "en": "\\\\13’s \\\\16\nrestored its HP!",
+    "ru": "\\\\13: \\\\16\nвосстанавливает ОЗ!"
+  },
+  "tbl_battle_messages_00393_3FDA02": {
+    "en": " little!",
+    "ru": " слегка!"
+  },
+  "tbl_battle_messages_00394_3FDA0B": {
+    "en": "\\\\16’s effect allows only\n\\\\14 to be used!\n\n",
+    "ru": "Эффект \\\\16 позволяет\nиспользовать только \\\\14!"
+  },
+  "tbl_battle_messages_00395_3FDA33": {
+    "en": "\\\\10 hung on\nusing its \\\\16!",
+    "ru": "\\\\10 удержался благодаря\n\\\\16!"
+  },
+  "tbl_battle_messages_00396_3FDA4D": {
+    "en": "\\\\23 played the \\\\16.\n\nNow, that’s a catchy tune!",
+    "ru": "\\\\23 играет на \\\\16.\nВот это запоминающаяся мелодия!"
+  },
+  "tbl_battle_messages_00397_3FDA7A": {
+    "en": "\\\\23 played the\n\\\\16.",
+    "ru": "\\\\23 играет на\n\\\\16."
+  },
+  "tbl_battle_messages_00398_3FDA8C": {
+    "en": "The Pokémon hearing the Flute\nawoke!",
+    "ru": "Покемон, услышавший Флейту,\nпроснулся!"
+  },
+  "tbl_battle_messages_00399_3FDAB1": {
+    "en": "You throw a Ball now, right?\nI\\. I’ll do my best!",
+    "ru": "Ты ведь сейчас бросишь Покебол?\nЯ\\. Я сделаю всё возможное!"
+  },
+  "tbl_battle_messages_00400_3FDAE2": {
+    "en": "Log: Oh, for Pete’s sake\\.\nSo pushy, as always.\n\n\\\\23.\n\nYou’ve never had a Pokémon battle\nbefore, have you?\n\nA Pokémon battle is when Trainers\npit their Pokémon against each\\lother.\n\n",
+    "ru": "Лог: Ох, ну сколько можно\\.\nВечно он так напирает.\n\n\\\\23.\n\nТебе ведь ещё не доводилось\nучаствовать в бою покемонов?\n\nВ бою покемонов тренеры\nвыставляют своих покемонов\\lдруг против друга.\n\n"
+  },
+  "tbl_battle_messages_00401_3FDB92": {
+    "en": "The Trainer that makes the other\nTrainer’s Pokémon faint by lowering\\ltheir HP to \\qo0,\\qc wins.\n\n",
+    "ru": "Побеждает тренер, который\nсведёт ОЗ всех покемонов\\lсоперника к \\qo0\\qc.\n\n"
+  },
+  "tbl_battle_messages_00402_3FDBEF": {
+    "en": "But rather than talking about it,\nyou’ll learn more from experience.\n\nTry battling and see for yourself.\n\n",
+    "ru": "Но лучше один раз попробовать,\nчем сто раз услышать.\n\nСразись — и всё поймёшь.\n\n"
+  },
+  "tbl_battle_messages_00403_3FDC58": {
+    "en": "Log: Inflicting damage on the foe\nis the key to any battle.\n\n",
+    "ru": "Лог: Наносить урон противнику —\nвот ключ к любому бою.\n\n"
+  },
+  "tbl_battle_messages_00404_3FDC95": {
+    "en": "Log: Lowering the foe’s stats\nwill put you at an advantage.\n\n",
+    "ru": "Лог: Понижая характеристики\nврага, получаешь преимущество.\n\n"
+  },
+  "tbl_battle_messages_00405_3FDCD2": {
+    "en": "Log: Keep your eyes on your\nPokémon’s HP.\n\nIt will faint if the HP drops to\n\\qo0.\\qc\n\n",
+    "ru": "Лог: Следи за ОЗ своего\nпокемона.\n\nЕсли ОЗ упадут до \\qo0\\qc, покемон\nпотеряет сознание.\n\n"
+  },
+  "tbl_battle_messages_00406_3FDD23": {
+    "en": "Log: No! There’s no running away\nfrom a Trainer Pokémon battle!\n\n",
+    "ru": "Лог: Нет! От боя с тренером\nне убежать!\n\n"
+  },
+  "tbl_battle_messages_00407_3FDD64": {
+    "en": "Log: Hm! Excellent!\n\nIf you win, you earn prize money,\nand your Pokémon will grow!\n\nBattle other Trainers and make\nyour Pokémon strong!\n\n",
+    "ru": "Лог: Хм! Превосходно!\n\nПобеда приносит деньги,\nа твои покемоны растут!\n\nСражайся с другими тренерами\nи делай покемонов сильнее!\n\n"
+  },
+  "tbl_battle_messages_00408_3FDDEB": {
+    "en": "Log: Hm\\.\nHow disappointing\\.\n\nIf you win, you earn prize money,\nand your Pokémon grow.\n\nBut if you lose, \\\\23, you end\nup paying prize money\\.\n\nHowever, since you had no warning\nthis time, I’ll pay for you.\n\nBut things won’t be this way once\nyou step outside these doors.\n\nThat’s why you must strengthen your\nPokémon by battling wild Pokémon.\n\n",
+    "ru": "Лог: Хм\\.\nКак досадно\\.\n\nПобеда приносит деньги,\nа твои покемоны растут.\n\nНо если проиграешь, \\\\23,\nплатить придётся тебе\\.\n\nВпрочем, в этот раз тебя никто\nне предупредил, так что плачу я.\n\nНо за этими дверями всё будет\nуже не так.\n\nПоэтому укрепляй своих покемонов\nв боях с дикими покемонами.\n\n"
+  },
+  "tbl_battle_messages_00409_3FE672": {
+    "en": "What?\n[buffer1] is evolving!",
+    "ru": "Что? [buffer1] эволюционирует!"
+  },
+  "tbl_battle_messages_00410_3FE688": {
+    "en": "Congratulations! Your [buffer1]\nevolved into [buffer2]![wait_sound]\n\n",
+    "ru": "Поздравляем! Твой [buffer1]\nэволюционировал в [buffer2]![wait_sound]"
+  },
+  "tbl_battle_messages_00411_3FE6B5": {
+    "en": "Huh? [buffer1]\nstopped evolving!\n\n",
+    "ru": "А? [buffer1] перестал\nэволюционировать!"
+  },
+  "tbl_battle_messages_00412_3FE6D5": {
+    "en": "What will\n\\\\12 do?",
+    "ru": "Что будет делать\n\\\\12?"
+  },
+  "tbl_battle_messages_00413_3FE6E6": {
+    "en": "What will \\\\23\nthrow?",
+    "ru": "Что бросит \\\\23?"
+  },
+  "tbl_battle_messages_00414_3FE6FA": {
+    "en": "What will the\nold man do?",
+    "ru": "Что будет делать старик?"
+  },
+  "tbl_battle_messages_00415_3FE714": {
+    "en": "\\CC0810Link standby\\.",
+    "ru": "\\CC0810 Ожидание связи\\."
+  },
+  "tbl_battle_messages_00416_3FE766": {
+    "en": "PP ",
+    "ru": "РР "
+  },
+  "tbl_battle_messages_00417_3FE76A": {
+    "en": "Type/",
+    "ru": "Тип/"
+  },
+  "tbl_battle_messages_00000_800880": {
+    "en": "It had no effect on\n\\\\10\\.",
+    "ru": "Это не подействовало на\n\\\\10\\."
+  },
+  "tbl_battle_messages_00000_8BD140": {
+    "en": "A wild [rival] appeared!\n\n",
+    "ru": "Появился дикий [rival]!"
+  },
+  "tbl_battle_messages_00000_8BD155": {
+    "en": "The wild ",
+    "ru": "Дикий "
+  },
+  "tbl_battle_messages_00000_9066D0": {
+    "en": "\\\\10 can no longer \nescape!",
+    "ru": "\\\\10 больше не может\nсбежать!",
+    "ru_fixed": "\\\\10 не может сбежать!"
+  },
+  "tbl_battle_messages_00000_906D20": {
+    "en": "\\\\0F is exerting\nits pressure!",
+    "ru": "\\\\0F оказывает давление!"
+  },
+  "tbl_battle_messages_00000_965BE8": {
+    "en": "\\\\0F’s ability\nbecame \\\\19!",
+    "ru": "\\\\0F: способность\nтеперь \\\\19!"
+  },
+  "tbl_battle_messages_00001_965C00": {
+    "en": "\\\\10’s \\\\19\nmaxed its \\\\00!",
+    "ru": "\\\\10: \\\\19!\n\\\\00 — на максимуме!"
+  },
+  "tbl_battle_messages_00002_965C16": {
+    "en": "\\\\13’s illusion\nwore off!",
+    "ru": "\\\\13: иллюзия\nрассеялась!"
+  },
+  "tbl_battle_messages_00003_965C2E": {
+    "en": "It had no effect on\n\\\\10\\.",
+    "ru": "\\\\10: не\nподействовало\\."
+  },
+  "tbl_battle_messages_00004_965C46": {
+    "en": "\\\\10’s disguise\nserved as its decoy!",
+    "ru": "\\\\10: маскировка\nпослужила приманкой!"
+  },
+  "tbl_battle_messages_00005_965C69": {
+    "en": "\\\\10’s disguise\nwas busted!",
+    "ru": "Маскировка \\\\10 была\nразоблачена!"
+  },
+  "tbl_battle_messages_00006_965C83": {
+    "en": "\\\\13 took over \n\\\\11’s \\\\1B!",
+    "ru": "\\\\13 перенимает\nу \\\\11: \\\\1B!"
+  },
+  "tbl_battle_messages_00007_965C9A": {
+    "en": "\\\\13’s \\\\1A\nsharply raised its \\\\00!",
+    "ru": "\\\\13 \\\\1A резко\nповысил его \\\\00!"
+  },
+  "tbl_battle_messages_00000_9678F0": {
+    "en": "\\\\13\nfainted!\\l",
+    "ru": "\\\\13 потерял\nсознание!\\l"
+  },
+  "tbl_battle_messages_00000_A37710": {
+    "en": "The effects of weather\ndisappeared.",
+    "ru": "Эффекты погоды исчезли."
+  },
+  "tbl_battle_messages_00001_A37734": {
+    "en": "\\\\13 is exerting\nits pressure!",
+    "ru": "\\\\13 оказывает давление!"
+  },
+  "tbl_battle_messages_00002_A37751": {
+    "en": "\\\\13 breaks\nthe mold!",
+    "ru": "\\\\13 ломает шаблон!"
+  },
+  "tbl_battle_messages_00000_A4A922": {
+    "en": "It’s not very effective on\n\\\\10\\.",
+    "ru": "Это не очень эффективно против\n\\\\10\\."
+  },
+  "tbl_battle_messages_00001_A4A941": {
+    "en": "It’s not very effective on \\\\3D\n\\\\3B and \\\\3C\\.",
+    "ru": "Не очень эффективно против:\n\\\\3D\\\\3B и \\\\3C\\."
+  },
+  "tbl_battle_messages_00002_A4A96A": {
+    "en": "It had no effect on \\\\3D\n\\\\3B and \\\\3C\\.",
+    "ru": "Никакого эффекта:\n\\\\3D\\\\3B и \\\\3C\\."
+  },
+  "tbl_battle_messages_00003_A4A98C": {
+    "en": "[black]\\CC0309A critical hit!",
+    "ru": "[black]\\CC0309 Критический удар!"
+  },
+  "tbl_battle_messages_00004_A4A9A2": {
+    "en": "[black]\\CC0309A critical hit[white2]\\CC0306 on\n\\\\10!",
+    "ru": "[black]\\CC0309 Критический удар[white2]\\CC0306 по \\\\10!"
+  },
+  "tbl_battle_messages_00000_A4AEE1": {
+    "en": "Neither Pokémon can run away!",
+    "ru": "Ни один покемон\nне может сбежать!"
+  },
+  "tbl_battle_messages_00001_A4AEFF": {
+    "en": "\\\\10 can no longer\nescape!",
+    "ru": "\\\\10 больше не может\nсбежать!"
+  },
+  "tbl_battle_messages_00000_A4B23C": {
+    "en": "\\\\11 got frostbite!",
+    "ru": "\\\\11 получил обморожение!"
+  },
+  "tbl_battle_messages_00001_A4B24E": {
+    "en": "\\\\0F is hurt\nby its frostbite!",
+    "ru": "\\\\0F страдает от\nобморожения!"
+  },
+  "tbl_battle_messages_00002_A4B26B": {
+    "en": "\\\\0F’s frostbite\nwas cured by \\\\14!",
+    "ru": "Обморожение \\\\0F излечено\n\\\\14!"
+  },
+  "tbl_battle_messages_00003_A4B28B": {
+    "en": "\\\\10’s frostbite\nwas cured!",
+    "ru": "Обморожение \\\\10 излечено!"
+  },
+  "tbl_battle_messages_00004_A4B2A5": {
+    "en": "\\\\0F’s frostbite\nwas cured!",
+    "ru": "Обморожение \\\\0F излечено!"
+  },
+  "tbl_battle_messages_00005_A4B2BF": {
+    "en": "\\\\13’s \\\\16\ncured its frostbite!",
+    "ru": "\\\\13: \\\\16\nлечит обморожение!"
+  },
+  "tbl_battle_messages_00006_A4B2DC": {
+    "en": "\\\\13’s stats were\nnot lowered!",
+    "ru": "Характеристики \\\\13 не были\nпонижены!"
+  },
+  "tbl_battle_messages_00007_A4B2F9": {
+    "en": "\\\\13’s \\\\00\nwas not lowered!",
+    "ru": "\\\\13 \\\\00 не был\nпонижен!"
+  },
+  "tbl_battle_messages_00008_A4B312": {
+    "en": "\\\\13 doesn’t\nbecome confused!",
+    "ru": "\\\\13 не приходит в\nзамешательство!"
+  },
+  "tbl_battle_messages_00009_A4B32E": {
+    "en": "\\\\13 blocks\n\\\\14!",
+    "ru": "\\\\13 блокирует \\\\14!"
+  },
+  "tbl_battle_messages_00010_A4B33C": {
+    "en": "But \\\\10’s aura\nprevents transformation!",
+    "ru": "Но аура \\\\10 мешает\nпревращению!"
+  },
+  "tbl_battle_messages_00011_A4B363": {
+    "en": "But \\\\10’s aura\nblocked the move!",
+    "ru": "Но аура \\\\10 заблокировала\nатаку!"
+  },
+  "tbl_battle_messages_00012_A4B383": {
+    "en": "\\\\37 team’s \\\\00\nwore off!",
+    "ru": "\\\\37 покемоны: \\\\00\nбольше не действует!"
+  },
+  "tbl_battle_messages_00013_A4B39A": {
+    "en": "\\\\14 raised \\\\36\nteam’s \\\\00!",
+    "ru": "\\\\14: \\\\00\n\\\\36 покемонов растёт!"
+  },
+  "tbl_battle_messages_00014_A4B3B2": {
+    "en": "Aurora Veil protects \\\\36 team\nagainst physical and special moves!",
+    "ru": "Вуаль авроры защищает \\\\36\nпокемонов от атакующих приёмов!"
+  },
+  "tbl_battle_messages_00015_A4B3F3": {
+    "en": "\\\\38 team became\nshrouded in Mist!",
+    "ru": "\\\\38 покемоны окутаны\nдымкой!"
+  },
+  "tbl_battle_messages_00016_A4B414": {
+    "en": "\\\\38 team’s \\\\00\nwore off!",
+    "ru": "\\\\38 покемоны: \\\\00\nбольше не действует!"
+  },
+  "tbl_battle_messages_00017_A4B42B": {
+    "en": "\\\\13’s Taunt\nwore off!",
+    "ru": "Насмешка над \\\\13\nрассеялась!"
+  },
+  "tbl_battle_messages_00018_A4B440": {
+    "en": "\\\\38 team’s tailwind\npetered out!",
+    "ru": "\\\\38 покемоны:\nпопутный ветер стих!"
+  },
+  "tbl_battle_messages_00019_A4B460": {
+    "en": "\\\\38 team’s Lucky Chant\nwore off!",
+    "ru": "\\\\38 покемоны: Заговор\nбольше не действует!"
+  },
+  "tbl_battle_messages_00020_A4B480": {
+    "en": "The rainbow on \\\\36 team’s\nside disappeared!",
+    "ru": "Радуга на стороне \\\\36\nпокемонов исчезла!"
+  },
+  "tbl_battle_messages_00021_A4B4AB": {
+    "en": "The sea of fire disappeared from\naround \\\\36 team!",
+    "ru": "Море огня вокруг \\\\36\nпокемонов погасло!"
+  },
+  "tbl_battle_messages_00000_A4C515": {
+    "en": "A wild [rival] appeared!\n\n",
+    "ru": "Появился дикий [rival]!"
+  },
+  "tbl_battle_messages_00001_A4C52A": {
+    "en": "A wild [rival] and\na wild \\\\08 appeared!\n\n",
+    "ru": "Появились дикие [rival] и\n\\\\08!"
+  },
+  "tbl_battle_messages_00002_A4C54D": {
+    "en": "[rival] and \\\\08 attacked!\n\n",
+    "ru": "[rival] и \\\\08 атаковали!"
+  },
+  "tbl_battle_messages_00003_A4C562": {
+    "en": "The Distortion World’s [rival]\nappeared!\n\n",
+    "ru": "Появился [rival] из Мира\nискажений!"
+  },
+  "tbl_battle_messages_00004_A4C587": {
+    "en": "It’s your worst nightmare!\n\n",
+    "ru": "Это твой худший кошмар!"
+  },
+  "tbl_battle_messages_00005_A4C5A3": {
+    "en": "[rival] appeared!\n\n",
+    "ru": "Появился [rival]!"
+  },
+  "tbl_battle_messages_00006_A4C5B1": {
+    "en": "A wild [rival] appeared!\\CC087F",
+    "ru": "Появился дикий [rival]!\\CC087F"
+  },
+  "tbl_battle_messages_00007_A4C5C8": {
+    "en": "A wild [rival] appeared!\n\n",
+    "ru": "Появился дикий [rival]!"
+  },
+  "tbl_battle_messages_00000_A4C636": {
+    "en": "The wild ",
+    "ru": "Дикий "
+  },
+  "tbl_battle_messages_00001_A4C640": {
+    "en": "The Shadow ",
+    "ru": "Тень "
+  },
+  "tbl_battle_messages_00002_A4C64C": {
+    "en": "The opposing",
+    "ru": "Вражеские"
+  },
+  "tbl_battle_messages_00003_A4C659": {
+    "en": "the opposing",
+    "ru": "вражеских"
+  },
+  "tbl_battle_messages_00004_A4C666": {
+    "en": "your",
+    "ru": "твоих"
+  },
+  "tbl_battle_messages_00005_A4C66B": {
+    "en": "Your",
+    "ru": "Твои"
+  },
+  "tbl_battle_messages_00006_A4C670": {
+    "en": "You got $\\\\00\nfor winning!",
+    "ru": "Ты получаешь $\\\\00 за\nпобеду!"
+  },
+  "tbl_battle_messages_00007_A4C689": {
+    "en": "You have no more Pokémon\nthat can fight!\n\n",
+    "ru": "У тебя больше нет покемонов,\nспособных сражаться!"
+  },
+  "tbl_battle_messages_00008_A4C6B3": {
+    "en": "You panicked and lost $\\\\00\\.\n\n\\. \\. \\. \\.\n\nYou were overwhelmed by your\ndefeat![pause]",
+    "ru": "Паника обошлась в $\\\\00\\. \\.\n\\. \\. \\. Тебя поглотило поражение![pause]"
+  },
+  "tbl_battle_messages_00009_A4C6FD": {
+    "en": "You have no more Pokémon\nthat can fight!\n\nYou lost against\n\\\\1C \\\\1D![pause]",
+    "ru": "У тебя больше нет покемонов,\nспособных сражаться!\\pПобеда за соперником:\n\\\\1C \\\\1D![pause]"
+  },
+  "tbl_battle_messages_00010_A4C740": {
+    "en": "You paid $\\\\00 as the prize\nmoney\\.\n\n\\. \\. \\. \\.\n\nYou were overwhelmed by your\ndefeat![pause]",
+    "ru": "Заплачено $\\\\00 призовых\\.\n\n\\. \\. \\. \\.\n\nТебя поглотило поражение![pause]"
+  },
+  "tbl_battle_messages_00011_A4C790": {
+    "en": "You were overwhelmed by your\ndefeat![pause]",
+    "ru": "Тебя поглотило поражение![pause]"
+  },
+  "tbl_battle_messages_00012_A4C859": {
+    "en": "\\CC0505\\CC040D0E0FCatch\\CC1338End",
+    "ru": "\\CC0505\\CC040D0E0FЛовить\\CC1338 Конец"
+  },
+  "tbl_battle_messages_00013_A4C86D": {
+    "en": "[rival] is weak!\nThrow a Ball now!",
+    "ru": "[rival] ослаб! Бросай шар\nсейчас!"
+  },
+  "tbl_battle_messages_00014_A4C88B": {
+    "en": "\\\\1C \\\\1D’s Team",
+    "ru": "Команда \\\\1C \\\\1D"
+  },
+  "tbl_battle_messages_00015_A4C898": {
+    "en": "\\\\20’s Team ",
+    "ru": "Команда \\\\20 "
+  },
+  "tbl_battle_messages_00016_A4C8A3": {
+    "en": "\\\\1C \\\\1D’s Team\n\\\\2E \\\\2F’s Team",
+    "ru": "Команда \\\\1C \\\\1D\nКоманда \\\\2E \\\\2F"
+  },
+  "tbl_battle_messages_00017_A4C8BD": {
+    "en": "\\\\20’s Team\n\\\\21’s Team ",
+    "ru": "Команда \\\\20 · Команда\n\\\\21 "
+  },
+  "tbl_battle_messages_00018_A4C8D2": {
+    "en": "The rest of your team gained Exp.\nPoints thanks to the Exp. Share!",
+    "ru": "Опыт. Дележ: остальная команда\nтоже получила очки опыта!"
+  },
+  "tbl_battle_messages_00019_A4C915": {
+    "en": "frostbite",
+    "ru": "обморожение"
+  },
+  "tbl_battle_messages_00000_1F68219": {
+    "en": "A wild [buffer2] appeared!",
+    "ru": "Появился дикий [buffer2]!"
+  },
+  "tbl_battle_messages_00001_1F6822D": {
+    "en": "Balls Left: [buffer2]    \\btn0CMove \\btn00Ball \\btn04Berry \\btn01Run",
+    "ru": "Осталось шаров: [buffer2]\n\\btn0CАтака \\btn00Шар \\btn04Ягода \\btn01Бегство"
+  },
+  "tbl_battle_messages_00002_1F6825B": {
+    "en": "[buffer2] was caught!",
+    "ru": "[buffer2] пойман!"
+  }
+}

@@ -1,0 +1,3628 @@
+{
+  "language": "ru",
+  "source": "Bulbapedia 'List of Russian Pokémon names' (official spellings)",
+  "note": "National Pokédex 1-905. 14 official names exceed the game's fixed 10-character species-name slot and were given shortened forms; see COMPACT_OVERRIDES in scripts/build_ru_pokemon_names.py.",
+  "count": 905,
+  "names": [
+    {
+      "english": "Bulbasaur",
+      "russian": "Бульбазавр"
+    },
+    {
+      "english": "Ivysaur",
+      "russian": "Айвизавр"
+    },
+    {
+      "english": "Venusaur",
+      "russian": "Венузавр"
+    },
+    {
+      "english": "Charmander",
+      "russian": "Чармандер"
+    },
+    {
+      "english": "Charmeleon",
+      "russian": "Чармелеон"
+    },
+    {
+      "english": "Charizard",
+      "russian": "Чаризард"
+    },
+    {
+      "english": "Squirtle",
+      "russian": "Сквиртл"
+    },
+    {
+      "english": "Wartortle",
+      "russian": "Вартортл"
+    },
+    {
+      "english": "Blastoise",
+      "russian": "Бластойз"
+    },
+    {
+      "english": "Caterpie",
+      "russian": "Катерпи"
+    },
+    {
+      "english": "Metapod",
+      "russian": "Метапод"
+    },
+    {
+      "english": "Butterfree",
+      "russian": "Баттерфри"
+    },
+    {
+      "english": "Weedle",
+      "russian": "Видл"
+    },
+    {
+      "english": "Kakuna",
+      "russian": "Какуна"
+    },
+    {
+      "english": "Beedrill",
+      "russian": "Бидрилл"
+    },
+    {
+      "english": "Pidgey",
+      "russian": "Пиджи"
+    },
+    {
+      "english": "Pidgeotto",
+      "russian": "Пиджеотто"
+    },
+    {
+      "english": "Pidgeot",
+      "russian": "Пиджеот"
+    },
+    {
+      "english": "Rattata",
+      "russian": "Раттата"
+    },
+    {
+      "english": "Raticate",
+      "russian": "Ратикейт"
+    },
+    {
+      "english": "Spearow",
+      "russian": "Спироу"
+    },
+    {
+      "english": "Fearow",
+      "russian": "Фироу"
+    },
+    {
+      "english": "Ekans",
+      "russian": "Эканс"
+    },
+    {
+      "english": "Arbok",
+      "russian": "Арбок"
+    },
+    {
+      "english": "Pikachu",
+      "russian": "Пикачу"
+    },
+    {
+      "english": "Raichu",
+      "russian": "Райчу"
+    },
+    {
+      "english": "Sandshrew",
+      "russian": "Сэндшрю"
+    },
+    {
+      "english": "Sandslash",
+      "russian": "Сэндслэш"
+    },
+    {
+      "english": "Nidoran♀",
+      "russian": "Нидоран"
+    },
+    {
+      "english": "Nidorina",
+      "russian": "Нидорина"
+    },
+    {
+      "english": "Nidoqueen",
+      "russian": "Нидоквин"
+    },
+    {
+      "english": "Nidoran♂",
+      "russian": "Нидоран"
+    },
+    {
+      "english": "Nidorino",
+      "russian": "Нидорино"
+    },
+    {
+      "english": "Nidoking",
+      "russian": "Нидокинг"
+    },
+    {
+      "english": "Clefairy",
+      "russian": "Клефэйри"
+    },
+    {
+      "english": "Clefable",
+      "russian": "Клефейбл"
+    },
+    {
+      "english": "Vulpix",
+      "russian": "Валпикс"
+    },
+    {
+      "english": "Ninetales",
+      "russian": "Найнтэйлс"
+    },
+    {
+      "english": "Jigglypuff",
+      "russian": "Джигглипаф"
+    },
+    {
+      "english": "Wigglytuff",
+      "russian": "Вигглитафф"
+    },
+    {
+      "english": "Zubat",
+      "russian": "Зубат"
+    },
+    {
+      "english": "Golbat",
+      "russian": "Голбат"
+    },
+    {
+      "english": "Oddish",
+      "russian": "Оддиш"
+    },
+    {
+      "english": "Gloom",
+      "russian": "Глум"
+    },
+    {
+      "english": "Vileplume",
+      "russian": "Вайлплюм"
+    },
+    {
+      "english": "Paras",
+      "russian": "Парас"
+    },
+    {
+      "english": "Parasect",
+      "russian": "Парасект"
+    },
+    {
+      "english": "Venonat",
+      "russian": "Венонат"
+    },
+    {
+      "english": "Venomoth",
+      "russian": "Веномот"
+    },
+    {
+      "english": "Diglett",
+      "russian": "Диглетт"
+    },
+    {
+      "english": "Dugtrio",
+      "russian": "Дагтрио"
+    },
+    {
+      "english": "Meowth",
+      "russian": "Мяут"
+    },
+    {
+      "english": "Persian",
+      "russian": "Персиан"
+    },
+    {
+      "english": "Psyduck",
+      "russian": "Псайдак"
+    },
+    {
+      "english": "Golduck",
+      "russian": "Голдак"
+    },
+    {
+      "english": "Mankey",
+      "russian": "Манки"
+    },
+    {
+      "english": "Primeape",
+      "russian": "Праймейп"
+    },
+    {
+      "english": "Growlithe",
+      "russian": "Гроулит"
+    },
+    {
+      "english": "Arcanine",
+      "russian": "Арканайн"
+    },
+    {
+      "english": "Poliwag",
+      "russian": "Поливаг"
+    },
+    {
+      "english": "Poliwhirl",
+      "russian": "Поливирл"
+    },
+    {
+      "english": "Poliwrath",
+      "russian": "Поливрат"
+    },
+    {
+      "english": "Abra",
+      "russian": "Абра"
+    },
+    {
+      "english": "Kadabra",
+      "russian": "Кадабра"
+    },
+    {
+      "english": "Alakazam",
+      "russian": "Алаказам"
+    },
+    {
+      "english": "Machop",
+      "russian": "Мачоп"
+    },
+    {
+      "english": "Machoke",
+      "russian": "Мачоук"
+    },
+    {
+      "english": "Machamp",
+      "russian": "Мачамп"
+    },
+    {
+      "english": "Bellsprout",
+      "russian": "Беллспраут"
+    },
+    {
+      "english": "Weepinbell",
+      "russian": "Випинбелл"
+    },
+    {
+      "english": "Victreebel",
+      "russian": "Виктрибел"
+    },
+    {
+      "english": "Tentacool",
+      "russian": "Тентакул"
+    },
+    {
+      "english": "Tentacruel",
+      "russian": "Тентакрул"
+    },
+    {
+      "english": "Geodude",
+      "russian": "Геодуд"
+    },
+    {
+      "english": "Graveler",
+      "russian": "Гравелер"
+    },
+    {
+      "english": "Golem",
+      "russian": "Голем"
+    },
+    {
+      "english": "Ponyta",
+      "russian": "Понита"
+    },
+    {
+      "english": "Rapidash",
+      "russian": "Рапидаш"
+    },
+    {
+      "english": "Slowpoke",
+      "russian": "Слоупок"
+    },
+    {
+      "english": "Slowbro",
+      "russian": "Слоубро"
+    },
+    {
+      "english": "Magnemite",
+      "russian": "Магнемайт"
+    },
+    {
+      "english": "Magneton",
+      "russian": "Магнетон"
+    },
+    {
+      "english": "Farfetch'd",
+      "russian": "Фарфетчд"
+    },
+    {
+      "english": "Doduo",
+      "russian": "Додуо"
+    },
+    {
+      "english": "Dodrio",
+      "russian": "Додрио"
+    },
+    {
+      "english": "Seel",
+      "russian": "Сил"
+    },
+    {
+      "english": "Dewgong",
+      "russian": "Дьюгонг"
+    },
+    {
+      "english": "Grimer",
+      "russian": "Граймер"
+    },
+    {
+      "english": "Muk",
+      "russian": "Мак"
+    },
+    {
+      "english": "Shellder",
+      "russian": "Шеллдер"
+    },
+    {
+      "english": "Cloyster",
+      "russian": "Клойстер"
+    },
+    {
+      "english": "Gastly",
+      "russian": "Гастли"
+    },
+    {
+      "english": "Haunter",
+      "russian": "Хонтер"
+    },
+    {
+      "english": "Gengar",
+      "russian": "Генгар"
+    },
+    {
+      "english": "Onix",
+      "russian": "Оникс"
+    },
+    {
+      "english": "Drowzee",
+      "russian": "Драузи"
+    },
+    {
+      "english": "Hypno",
+      "russian": "Гипно"
+    },
+    {
+      "english": "Krabby",
+      "russian": "Крабби"
+    },
+    {
+      "english": "Kingler",
+      "russian": "Кинглер"
+    },
+    {
+      "english": "Voltorb",
+      "russian": "Волторб"
+    },
+    {
+      "english": "Electrode",
+      "russian": "Электрод"
+    },
+    {
+      "english": "Exeggcute",
+      "russian": "Эксегкьют"
+    },
+    {
+      "english": "Exeggutor",
+      "russian": "Экзегкьютр"
+    },
+    {
+      "english": "Cubone",
+      "russian": "Кьюбон"
+    },
+    {
+      "english": "Marowak",
+      "russian": "Маровак"
+    },
+    {
+      "english": "Hitmonlee",
+      "russian": "Хитмонли"
+    },
+    {
+      "english": "Hitmonchan",
+      "russian": "Хитмончан"
+    },
+    {
+      "english": "Lickitung",
+      "russian": "Ликитанг"
+    },
+    {
+      "english": "Koffing",
+      "russian": "Коффинг"
+    },
+    {
+      "english": "Weezing",
+      "russian": "Визинг"
+    },
+    {
+      "english": "Rhyhorn",
+      "russian": "Райхорн"
+    },
+    {
+      "english": "Rhydon",
+      "russian": "Райдон"
+    },
+    {
+      "english": "Chansey",
+      "russian": "Ченси"
+    },
+    {
+      "english": "Tangela",
+      "russian": "Тангела"
+    },
+    {
+      "english": "Kangaskhan",
+      "russian": "Кангасхан"
+    },
+    {
+      "english": "Horsea",
+      "russian": "Хорси"
+    },
+    {
+      "english": "Seadra",
+      "russian": "Сидра"
+    },
+    {
+      "english": "Goldeen",
+      "russian": "Голдин"
+    },
+    {
+      "english": "Seaking",
+      "russian": "Сикинг"
+    },
+    {
+      "english": "Staryu",
+      "russian": "Старью"
+    },
+    {
+      "english": "Starmie",
+      "russian": "Старми"
+    },
+    {
+      "english": "Mr. Mime",
+      "russian": "М-р Майм"
+    },
+    {
+      "english": "Scyther",
+      "russian": "Скайтер"
+    },
+    {
+      "english": "Jynx",
+      "russian": "Джинкс"
+    },
+    {
+      "english": "Electabuzz",
+      "russian": "Электабазз"
+    },
+    {
+      "english": "Magmar",
+      "russian": "Магмар"
+    },
+    {
+      "english": "Pinsir",
+      "russian": "Пинсир"
+    },
+    {
+      "english": "Tauros",
+      "russian": "Таурос"
+    },
+    {
+      "english": "Magikarp",
+      "russian": "Мэджикарп"
+    },
+    {
+      "english": "Gyarados",
+      "russian": "Гиарадос"
+    },
+    {
+      "english": "Lapras",
+      "russian": "Лапрас"
+    },
+    {
+      "english": "Ditto",
+      "russian": "Дитто"
+    },
+    {
+      "english": "Eevee",
+      "russian": "Иви"
+    },
+    {
+      "english": "Vaporeon",
+      "russian": "Вапореон"
+    },
+    {
+      "english": "Jolteon",
+      "russian": "Джолтеон"
+    },
+    {
+      "english": "Flareon",
+      "russian": "Флареон"
+    },
+    {
+      "english": "Porygon",
+      "russian": "Поригон"
+    },
+    {
+      "english": "Omanyte",
+      "russian": "Оманайт"
+    },
+    {
+      "english": "Omastar",
+      "russian": "Омастар"
+    },
+    {
+      "english": "Kabuto",
+      "russian": "Кабуто"
+    },
+    {
+      "english": "Kabutops",
+      "russian": "Кабутопс"
+    },
+    {
+      "english": "Aerodactyl",
+      "russian": "Аэродактил"
+    },
+    {
+      "english": "Snorlax",
+      "russian": "Снорлакс"
+    },
+    {
+      "english": "Articuno",
+      "russian": "Артикуно"
+    },
+    {
+      "english": "Zapdos",
+      "russian": "Запдос"
+    },
+    {
+      "english": "Moltres",
+      "russian": "Молтрес"
+    },
+    {
+      "english": "Dratini",
+      "russian": "Дратини"
+    },
+    {
+      "english": "Dragonair",
+      "russian": "Драгонэйр"
+    },
+    {
+      "english": "Dragonite",
+      "russian": "Драгонайт"
+    },
+    {
+      "english": "Mewtwo",
+      "russian": "Мьюту"
+    },
+    {
+      "english": "Mew",
+      "russian": "Мью"
+    },
+    {
+      "english": "Chikorita",
+      "russian": "Чикорита"
+    },
+    {
+      "english": "Bayleef",
+      "russian": "Бэйлиф"
+    },
+    {
+      "english": "Meganium",
+      "russian": "Меганиум"
+    },
+    {
+      "english": "Cyndaquil",
+      "russian": "Синдаквил"
+    },
+    {
+      "english": "Quilava",
+      "russian": "Квилава"
+    },
+    {
+      "english": "Typhlosion",
+      "russian": "Тайфложн"
+    },
+    {
+      "english": "Totodile",
+      "russian": "Тотодайл"
+    },
+    {
+      "english": "Croconaw",
+      "russian": "Кроконав"
+    },
+    {
+      "english": "Feraligatr",
+      "russian": "Фералигатр"
+    },
+    {
+      "english": "Sentret",
+      "russian": "Сентрет"
+    },
+    {
+      "english": "Furret",
+      "russian": "Фуррет"
+    },
+    {
+      "english": "Hoothoot",
+      "russian": "Хутхут"
+    },
+    {
+      "english": "Noctowl",
+      "russian": "Ноктоул"
+    },
+    {
+      "english": "Ledyba",
+      "russian": "Ледиба"
+    },
+    {
+      "english": "Ledian",
+      "russian": "Ледиан"
+    },
+    {
+      "english": "Spinarak",
+      "russian": "Спинарак"
+    },
+    {
+      "english": "Ariados",
+      "russian": "Ариадос"
+    },
+    {
+      "english": "Crobat",
+      "russian": "Кробат"
+    },
+    {
+      "english": "Chinchou",
+      "russian": "Чинчоу"
+    },
+    {
+      "english": "Lanturn",
+      "russian": "Лантурн"
+    },
+    {
+      "english": "Pichu",
+      "russian": "Пичу"
+    },
+    {
+      "english": "Cleffa",
+      "russian": "Клеффа"
+    },
+    {
+      "english": "Igglybuff",
+      "russian": "Игглибафф"
+    },
+    {
+      "english": "Togepi",
+      "russian": "Тогэпи"
+    },
+    {
+      "english": "Togetic",
+      "russian": "Тогэтик"
+    },
+    {
+      "english": "Natu",
+      "russian": "Нату"
+    },
+    {
+      "english": "Xatu",
+      "russian": "Ксату"
+    },
+    {
+      "english": "Mareep",
+      "russian": "Марип"
+    },
+    {
+      "english": "Flaaffy",
+      "russian": "Флааффи"
+    },
+    {
+      "english": "Ampharos",
+      "russian": "Амфарос"
+    },
+    {
+      "english": "Bellossom",
+      "russian": "Беллосом"
+    },
+    {
+      "english": "Marill",
+      "russian": "Мэрилл"
+    },
+    {
+      "english": "Azumarill",
+      "russian": "Азумарилл"
+    },
+    {
+      "english": "Sudowoodo",
+      "russian": "Судовуду"
+    },
+    {
+      "english": "Politoed",
+      "russian": "Политоед"
+    },
+    {
+      "english": "Hoppip",
+      "russian": "Хоппип"
+    },
+    {
+      "english": "Skiploom",
+      "russian": "Скиплум"
+    },
+    {
+      "english": "Jumpluff",
+      "russian": "Джамплафф"
+    },
+    {
+      "english": "Aipom",
+      "russian": "Эйпом"
+    },
+    {
+      "english": "Sunkern",
+      "russian": "Санкерн"
+    },
+    {
+      "english": "Sunflora",
+      "russian": "Санфлора"
+    },
+    {
+      "english": "Yanma",
+      "russian": "Янма"
+    },
+    {
+      "english": "Wooper",
+      "russian": "Вупер"
+    },
+    {
+      "english": "Quagsire",
+      "russian": "Квагсайр"
+    },
+    {
+      "english": "Espeon",
+      "russian": "Эспеон"
+    },
+    {
+      "english": "Umbreon",
+      "russian": "Амбреон"
+    },
+    {
+      "english": "Murkrow",
+      "russian": "Муркроу"
+    },
+    {
+      "english": "Slowking",
+      "russian": "Слоукинг"
+    },
+    {
+      "english": "Misdreavus",
+      "russian": "Мисдривус"
+    },
+    {
+      "english": "Unown",
+      "russian": "Аноун"
+    },
+    {
+      "english": "Wobbuffet",
+      "russian": "Воббаффет"
+    },
+    {
+      "english": "Girafarig",
+      "russian": "Жирафариг"
+    },
+    {
+      "english": "Pineco",
+      "russian": "Пайнеко"
+    },
+    {
+      "english": "Forretress",
+      "russian": "Форретресс"
+    },
+    {
+      "english": "Dunsparce",
+      "russian": "Данспарс"
+    },
+    {
+      "english": "Gligar",
+      "russian": "Глайгар"
+    },
+    {
+      "english": "Steelix",
+      "russian": "Стиликс"
+    },
+    {
+      "english": "Snubbull",
+      "russian": "Снаббулл"
+    },
+    {
+      "english": "Granbull",
+      "russian": "Грэнбулл"
+    },
+    {
+      "english": "Qwilfish",
+      "russian": "Квилфиш"
+    },
+    {
+      "english": "Scizor",
+      "russian": "Сизор"
+    },
+    {
+      "english": "Shuckle",
+      "russian": "Шакл"
+    },
+    {
+      "english": "Heracross",
+      "russian": "Геракросс"
+    },
+    {
+      "english": "Sneasel",
+      "russian": "Снизел"
+    },
+    {
+      "english": "Teddiursa",
+      "russian": "Теддиурса"
+    },
+    {
+      "english": "Ursaring",
+      "russian": "Урсаринг"
+    },
+    {
+      "english": "Slugma",
+      "russian": "Слагма"
+    },
+    {
+      "english": "Magcargo",
+      "russian": "Магкарго"
+    },
+    {
+      "english": "Swinub",
+      "russian": "Свинуб"
+    },
+    {
+      "english": "Piloswine",
+      "russian": "Пилосвайн"
+    },
+    {
+      "english": "Corsola",
+      "russian": "Корсола"
+    },
+    {
+      "english": "Remoraid",
+      "russian": "Реморэйд"
+    },
+    {
+      "english": "Octillery",
+      "russian": "Октиллери"
+    },
+    {
+      "english": "Delibird",
+      "russian": "Делибёрд"
+    },
+    {
+      "english": "Mantine",
+      "russian": "Мантайн"
+    },
+    {
+      "english": "Skarmory",
+      "russian": "Скармори"
+    },
+    {
+      "english": "Houndour",
+      "russian": "Хандор"
+    },
+    {
+      "english": "Houndoom",
+      "russian": "Хандум"
+    },
+    {
+      "english": "Kingdra",
+      "russian": "Кингдра"
+    },
+    {
+      "english": "Phanpy",
+      "russian": "Фэнпи"
+    },
+    {
+      "english": "Donphan",
+      "russian": "Донфэн"
+    },
+    {
+      "english": "Porygon2",
+      "russian": "Поригон-2"
+    },
+    {
+      "english": "Stantler",
+      "russian": "Стантлер"
+    },
+    {
+      "english": "Smeargle",
+      "russian": "Смиргл"
+    },
+    {
+      "english": "Tyrogue",
+      "russian": "Тайрог"
+    },
+    {
+      "english": "Hitmontop",
+      "russian": "Хитмонтоп"
+    },
+    {
+      "english": "Smoochum",
+      "russian": "Смучум"
+    },
+    {
+      "english": "Elekid",
+      "russian": "Элекид"
+    },
+    {
+      "english": "Magby",
+      "russian": "Магби"
+    },
+    {
+      "english": "Miltank",
+      "russian": "Милтанк"
+    },
+    {
+      "english": "Blissey",
+      "russian": "Блисси"
+    },
+    {
+      "english": "Raikou",
+      "russian": "Райку"
+    },
+    {
+      "english": "Entei",
+      "russian": "Энтей"
+    },
+    {
+      "english": "Suicune",
+      "russian": "Суикун"
+    },
+    {
+      "english": "Larvitar",
+      "russian": "Ларвитар"
+    },
+    {
+      "english": "Pupitar",
+      "russian": "Пьюпитар"
+    },
+    {
+      "english": "Tyranitar",
+      "russian": "Тиранитар"
+    },
+    {
+      "english": "Lugia",
+      "russian": "Лугиа"
+    },
+    {
+      "english": "Ho-Oh",
+      "russian": "Хо-Ох"
+    },
+    {
+      "english": "Celebi",
+      "russian": "Селеби"
+    },
+    {
+      "english": "Treecko",
+      "russian": "Трико"
+    },
+    {
+      "english": "Grovyle",
+      "russian": "Гровайл"
+    },
+    {
+      "english": "Sceptile",
+      "russian": "Септайл"
+    },
+    {
+      "english": "Torchic",
+      "russian": "Торчик"
+    },
+    {
+      "english": "Combusken",
+      "russian": "Комбаскен"
+    },
+    {
+      "english": "Blaziken",
+      "russian": "Блейзикен"
+    },
+    {
+      "english": "Mudkip",
+      "russian": "Мадкип"
+    },
+    {
+      "english": "Marshtomp",
+      "russian": "Марштомп"
+    },
+    {
+      "english": "Swampert",
+      "russian": "Свамперт"
+    },
+    {
+      "english": "Poochyena",
+      "russian": "Пучиена"
+    },
+    {
+      "english": "Mightyena",
+      "russian": "Майтиена"
+    },
+    {
+      "english": "Zigzagoon",
+      "russian": "Зигзагун"
+    },
+    {
+      "english": "Linoone",
+      "russian": "Лайнун"
+    },
+    {
+      "english": "Wurmple",
+      "russian": "Вурмпл"
+    },
+    {
+      "english": "Silcoon",
+      "russian": "Силкун"
+    },
+    {
+      "english": "Beautifly",
+      "russian": "Бьютифлай"
+    },
+    {
+      "english": "Cascoon",
+      "russian": "Каскун"
+    },
+    {
+      "english": "Dustox",
+      "russian": "Дастокс"
+    },
+    {
+      "english": "Lotad",
+      "russian": "Лотад"
+    },
+    {
+      "english": "Lombre",
+      "russian": "Ломбрэ"
+    },
+    {
+      "english": "Ludicolo",
+      "russian": "Лудиколо"
+    },
+    {
+      "english": "Seedot",
+      "russian": "Сидот"
+    },
+    {
+      "english": "Nuzleaf",
+      "russian": "Назлиф"
+    },
+    {
+      "english": "Shiftry",
+      "russian": "Шифтри"
+    },
+    {
+      "english": "Taillow",
+      "russian": "Тэйллоу"
+    },
+    {
+      "english": "Swellow",
+      "russian": "Свеллоу"
+    },
+    {
+      "english": "Wingull",
+      "russian": "Вингалл"
+    },
+    {
+      "english": "Pelipper",
+      "russian": "Пелиппер"
+    },
+    {
+      "english": "Ralts",
+      "russian": "Ролтс"
+    },
+    {
+      "english": "Kirlia",
+      "russian": "Кирлия"
+    },
+    {
+      "english": "Gardevoir",
+      "russian": "Гардевойр"
+    },
+    {
+      "english": "Surskit",
+      "russian": "Сурскит"
+    },
+    {
+      "english": "Masquerain",
+      "russian": "Маскерейн"
+    },
+    {
+      "english": "Shroomish",
+      "russian": "Шрумиш"
+    },
+    {
+      "english": "Breloom",
+      "russian": "Брелум"
+    },
+    {
+      "english": "Slakoth",
+      "russian": "Слакот"
+    },
+    {
+      "english": "Vigoroth",
+      "russian": "Вигорот"
+    },
+    {
+      "english": "Slaking",
+      "russian": "Слакинг"
+    },
+    {
+      "english": "Nincada",
+      "russian": "Нинкада"
+    },
+    {
+      "english": "Ninjask",
+      "russian": "Нинджаск"
+    },
+    {
+      "english": "Shedinja",
+      "russian": "Шединья"
+    },
+    {
+      "english": "Whismur",
+      "russian": "Визмур"
+    },
+    {
+      "english": "Loudred",
+      "russian": "Лаудред"
+    },
+    {
+      "english": "Exploud",
+      "russian": "Эксплауд"
+    },
+    {
+      "english": "Makuhita",
+      "russian": "Макухита"
+    },
+    {
+      "english": "Hariyama",
+      "russian": "Харияма"
+    },
+    {
+      "english": "Azurill",
+      "russian": "Азурилл"
+    },
+    {
+      "english": "Nosepass",
+      "russian": "Ноузпасс"
+    },
+    {
+      "english": "Skitty",
+      "russian": "Скитти"
+    },
+    {
+      "english": "Delcatty",
+      "russian": "Делкатти"
+    },
+    {
+      "english": "Sableye",
+      "russian": "Сэйблай"
+    },
+    {
+      "english": "Mawile",
+      "russian": "Мавайл"
+    },
+    {
+      "english": "Aron",
+      "russian": "Арон"
+    },
+    {
+      "english": "Lairon",
+      "russian": "Лайрон"
+    },
+    {
+      "english": "Aggron",
+      "russian": "Аггрон"
+    },
+    {
+      "english": "Meditite",
+      "russian": "Медитайт"
+    },
+    {
+      "english": "Medicham",
+      "russian": "Медичам"
+    },
+    {
+      "english": "Electrike",
+      "russian": "Электрайк"
+    },
+    {
+      "english": "Manectric",
+      "russian": "Манектрик"
+    },
+    {
+      "english": "Plusle",
+      "russian": "Пласл"
+    },
+    {
+      "english": "Minun",
+      "russian": "Майнун"
+    },
+    {
+      "english": "Volbeat",
+      "russian": "Волбит"
+    },
+    {
+      "english": "Illumise",
+      "russian": "Иллюмайз"
+    },
+    {
+      "english": "Roselia",
+      "russian": "Розелия"
+    },
+    {
+      "english": "Gulpin",
+      "russian": "Гальпин"
+    },
+    {
+      "english": "Swalot",
+      "russian": "Свалот"
+    },
+    {
+      "english": "Carvanha",
+      "russian": "Карванья"
+    },
+    {
+      "english": "Sharpedo",
+      "russian": "Шарпедо"
+    },
+    {
+      "english": "Wailmer",
+      "russian": "Вэйлмер"
+    },
+    {
+      "english": "Wailord",
+      "russian": "Вэйлорд"
+    },
+    {
+      "english": "Numel",
+      "russian": "Намел"
+    },
+    {
+      "english": "Camerupt",
+      "russian": "Камерапт"
+    },
+    {
+      "english": "Torkoal",
+      "russian": "Торкол"
+    },
+    {
+      "english": "Spoink",
+      "russian": "Споинк"
+    },
+    {
+      "english": "Grumpig",
+      "russian": "Грампиг"
+    },
+    {
+      "english": "Spinda",
+      "russian": "Спинда"
+    },
+    {
+      "english": "Trapinch",
+      "russian": "Трапинч"
+    },
+    {
+      "english": "Vibrava",
+      "russian": "Вибрава"
+    },
+    {
+      "english": "Flygon",
+      "russian": "Флайгон"
+    },
+    {
+      "english": "Cacnea",
+      "russian": "Какнея"
+    },
+    {
+      "english": "Cacturne",
+      "russian": "Кактурн"
+    },
+    {
+      "english": "Swablu",
+      "russian": "Сваблу"
+    },
+    {
+      "english": "Altaria",
+      "russian": "Алтария"
+    },
+    {
+      "english": "Zangoose",
+      "russian": "Зангус"
+    },
+    {
+      "english": "Seviper",
+      "russian": "Севайпер"
+    },
+    {
+      "english": "Lunatone",
+      "russian": "Лунатон"
+    },
+    {
+      "english": "Solrock",
+      "russian": "Солрок"
+    },
+    {
+      "english": "Barboach",
+      "russian": "Барбоч"
+    },
+    {
+      "english": "Whiscash",
+      "russian": "Вискаш"
+    },
+    {
+      "english": "Corphish",
+      "russian": "Корфиш"
+    },
+    {
+      "english": "Crawdaunt",
+      "russian": "Крадонт"
+    },
+    {
+      "english": "Baltoy",
+      "russian": "Балтой"
+    },
+    {
+      "english": "Claydol",
+      "russian": "Клэйдол"
+    },
+    {
+      "english": "Lileep",
+      "russian": "Лилип"
+    },
+    {
+      "english": "Cradily",
+      "russian": "Крадили"
+    },
+    {
+      "english": "Anorith",
+      "russian": "Анорит"
+    },
+    {
+      "english": "Armaldo",
+      "russian": "Армальдо"
+    },
+    {
+      "english": "Feebas",
+      "russian": "Фибас"
+    },
+    {
+      "english": "Milotic",
+      "russian": "Майлотик"
+    },
+    {
+      "english": "Castform",
+      "russian": "Кастформ"
+    },
+    {
+      "english": "Kecleon",
+      "russian": "Кеклеон"
+    },
+    {
+      "english": "Shuppet",
+      "russian": "Шаппет"
+    },
+    {
+      "english": "Banette",
+      "russian": "Банетт"
+    },
+    {
+      "english": "Duskull",
+      "russian": "Даскалл"
+    },
+    {
+      "english": "Dusclops",
+      "russian": "Дасклопс"
+    },
+    {
+      "english": "Tropius",
+      "russian": "Тропиус"
+    },
+    {
+      "english": "Chimecho",
+      "russian": "Чаймеко"
+    },
+    {
+      "english": "Absol",
+      "russian": "Абсол"
+    },
+    {
+      "english": "Wynaut",
+      "russian": "Вайнот"
+    },
+    {
+      "english": "Snorunt",
+      "russian": "Снорант"
+    },
+    {
+      "english": "Glalie",
+      "russian": "Глейли"
+    },
+    {
+      "english": "Spheal",
+      "russian": "Сфил"
+    },
+    {
+      "english": "Sealeo",
+      "russian": "Силео"
+    },
+    {
+      "english": "Walrein",
+      "russian": "Валрейн"
+    },
+    {
+      "english": "Clamperl",
+      "russian": "Кламперл"
+    },
+    {
+      "english": "Huntail",
+      "russian": "Хантейл"
+    },
+    {
+      "english": "Gorebyss",
+      "russian": "Горбисс"
+    },
+    {
+      "english": "Relicanth",
+      "russian": "Реликант"
+    },
+    {
+      "english": "Luvdisc",
+      "russian": "Лавдиск"
+    },
+    {
+      "english": "Bagon",
+      "russian": "Бейгон"
+    },
+    {
+      "english": "Shelgon",
+      "russian": "Шелгон"
+    },
+    {
+      "english": "Salamence",
+      "russian": "Саламенс"
+    },
+    {
+      "english": "Beldum",
+      "russian": "Белдам"
+    },
+    {
+      "english": "Metang",
+      "russian": "Метанг"
+    },
+    {
+      "english": "Metagross",
+      "russian": "Метагросс"
+    },
+    {
+      "english": "Regirock",
+      "russian": "Реджирок"
+    },
+    {
+      "english": "Regice",
+      "russian": "Реджайс"
+    },
+    {
+      "english": "Registeel",
+      "russian": "Реджистил"
+    },
+    {
+      "english": "Latias",
+      "russian": "Латиас"
+    },
+    {
+      "english": "Latios",
+      "russian": "Латиос"
+    },
+    {
+      "english": "Kyogre",
+      "russian": "Кайогр"
+    },
+    {
+      "english": "Groudon",
+      "russian": "Граудон"
+    },
+    {
+      "english": "Rayquaza",
+      "russian": "Райкваза"
+    },
+    {
+      "english": "Jirachi",
+      "russian": "Джирачи"
+    },
+    {
+      "english": "Deoxys",
+      "russian": "Деоксис"
+    },
+    {
+      "english": "Turtwig",
+      "russian": "Тортвиг"
+    },
+    {
+      "english": "Grotle",
+      "russian": "Гротл"
+    },
+    {
+      "english": "Torterra",
+      "russian": "Тортерра"
+    },
+    {
+      "english": "Chimchar",
+      "russian": "Чимчар"
+    },
+    {
+      "english": "Monferno",
+      "russian": "Монферно"
+    },
+    {
+      "english": "Infernape",
+      "russian": "Инфернейп"
+    },
+    {
+      "english": "Piplup",
+      "russian": "Пиплап"
+    },
+    {
+      "english": "Prinplup",
+      "russian": "Принплап"
+    },
+    {
+      "english": "Empoleon",
+      "russian": "Эмполеон"
+    },
+    {
+      "english": "Starly",
+      "russian": "Старли"
+    },
+    {
+      "english": "Staravia",
+      "russian": "Старавия"
+    },
+    {
+      "english": "Staraptor",
+      "russian": "Стараптор"
+    },
+    {
+      "english": "Bidoof",
+      "russian": "Бидуф"
+    },
+    {
+      "english": "Bibarel",
+      "russian": "Бибарел"
+    },
+    {
+      "english": "Kricketot",
+      "russian": "Крикетот"
+    },
+    {
+      "english": "Kricketune",
+      "russian": "Крикетун"
+    },
+    {
+      "english": "Shinx",
+      "russian": "Шинкс"
+    },
+    {
+      "english": "Luxio",
+      "russian": "Лаксио"
+    },
+    {
+      "english": "Luxray",
+      "russian": "Лаксрэй"
+    },
+    {
+      "english": "Budew",
+      "russian": "Бадью"
+    },
+    {
+      "english": "Roserade",
+      "russian": "Розрейд"
+    },
+    {
+      "english": "Cranidos",
+      "russian": "Кранидос"
+    },
+    {
+      "english": "Rampardos",
+      "russian": "Рэмпардос"
+    },
+    {
+      "english": "Shieldon",
+      "russian": "Шилдон"
+    },
+    {
+      "english": "Bastiodon",
+      "russian": "Бастиодон"
+    },
+    {
+      "english": "Burmy",
+      "russian": "Бурми"
+    },
+    {
+      "english": "Wormadam",
+      "russian": "Вормадам"
+    },
+    {
+      "english": "Mothim",
+      "russian": "Мотим"
+    },
+    {
+      "english": "Combee",
+      "russian": "Комби"
+    },
+    {
+      "english": "Vespiquen",
+      "russian": "Веспиквен"
+    },
+    {
+      "english": "Pachirisu",
+      "russian": "Пачирису"
+    },
+    {
+      "english": "Buizel",
+      "russian": "Буизел"
+    },
+    {
+      "english": "Floatzel",
+      "russian": "Флоатзель"
+    },
+    {
+      "english": "Cherubi",
+      "russian": "Чераби"
+    },
+    {
+      "english": "Cherrim",
+      "russian": "Черрим"
+    },
+    {
+      "english": "Shellos",
+      "russian": "Шеллос"
+    },
+    {
+      "english": "Gastrodon",
+      "russian": "Гастродон"
+    },
+    {
+      "english": "Ambipom",
+      "russian": "Амбипом"
+    },
+    {
+      "english": "Drifloon",
+      "russian": "Дрифлун"
+    },
+    {
+      "english": "Drifblim",
+      "russian": "Дрифблим"
+    },
+    {
+      "english": "Buneary",
+      "russian": "Бунири"
+    },
+    {
+      "english": "Lopunny",
+      "russian": "Лопанни"
+    },
+    {
+      "english": "Mismagius",
+      "russian": "Мисмагиус"
+    },
+    {
+      "english": "Honchkrow",
+      "russian": "Хончкроу"
+    },
+    {
+      "english": "Glameow",
+      "russian": "Глеймяу"
+    },
+    {
+      "english": "Purugly",
+      "russian": "Парагли"
+    },
+    {
+      "english": "Chingling",
+      "russian": "Чинглинг"
+    },
+    {
+      "english": "Stunky",
+      "russian": "Станки"
+    },
+    {
+      "english": "Skuntank",
+      "russian": "Скантанк"
+    },
+    {
+      "english": "Bronzor",
+      "russian": "Бронзор"
+    },
+    {
+      "english": "Bronzong",
+      "russian": "Бронзонг"
+    },
+    {
+      "english": "Bonsly",
+      "russian": "Бонслай"
+    },
+    {
+      "english": "Mime Jr.",
+      "russian": "Майм-Джун"
+    },
+    {
+      "english": "Happiny",
+      "russian": "Хаппини"
+    },
+    {
+      "english": "Chatot",
+      "russian": "Чатот"
+    },
+    {
+      "english": "Spiritomb",
+      "russian": "Спиритум"
+    },
+    {
+      "english": "Gible",
+      "russian": "Гибл"
+    },
+    {
+      "english": "Gabite",
+      "russian": "Габайт"
+    },
+    {
+      "english": "Garchomp",
+      "russian": "Гарчомп"
+    },
+    {
+      "english": "Munchlax",
+      "russian": "Манчлакс"
+    },
+    {
+      "english": "Riolu",
+      "russian": "Риолу"
+    },
+    {
+      "english": "Lucario",
+      "russian": "Лукарио"
+    },
+    {
+      "english": "Hippopotas",
+      "russian": "Гиппопотас"
+    },
+    {
+      "english": "Hippowdon",
+      "russian": "Гипподон"
+    },
+    {
+      "english": "Skorupi",
+      "russian": "Скорупи"
+    },
+    {
+      "english": "Drapion",
+      "russian": "Драпион"
+    },
+    {
+      "english": "Croagunk",
+      "russian": "Кроганк"
+    },
+    {
+      "english": "Toxicroak",
+      "russian": "Токсикроук"
+    },
+    {
+      "english": "Carnivine",
+      "russian": "Карнивайн"
+    },
+    {
+      "english": "Finneon",
+      "russian": "Финнеон"
+    },
+    {
+      "english": "Lumineon",
+      "russian": "Люминеон"
+    },
+    {
+      "english": "Mantyke",
+      "russian": "Мантайк"
+    },
+    {
+      "english": "Snover",
+      "russian": "Сноувер"
+    },
+    {
+      "english": "Abomasnow",
+      "russian": "Абомасноу"
+    },
+    {
+      "english": "Weavile",
+      "russian": "Вивайл"
+    },
+    {
+      "english": "Magnezone",
+      "russian": "Магнезон"
+    },
+    {
+      "english": "Lickilicky",
+      "russian": "Ликилики"
+    },
+    {
+      "english": "Rhyperior",
+      "russian": "Райпериор"
+    },
+    {
+      "english": "Tangrowth",
+      "russian": "Тэнгроут"
+    },
+    {
+      "english": "Electivire",
+      "russian": "Элективайр"
+    },
+    {
+      "english": "Magmortar",
+      "russian": "Магмортар"
+    },
+    {
+      "english": "Togekiss",
+      "russian": "Тогекисс"
+    },
+    {
+      "english": "Yanmega",
+      "russian": "Янмега"
+    },
+    {
+      "english": "Leafeon",
+      "russian": "Лифеон"
+    },
+    {
+      "english": "Glaceon",
+      "russian": "Глейсеон"
+    },
+    {
+      "english": "Gliscor",
+      "russian": "Глайскор"
+    },
+    {
+      "english": "Mamoswine",
+      "russian": "Мамосвайн"
+    },
+    {
+      "english": "Porygon-Z",
+      "russian": "Поригон-Z"
+    },
+    {
+      "english": "Gallade",
+      "russian": "Галлейд"
+    },
+    {
+      "english": "Probopass",
+      "russian": "Пробопасс"
+    },
+    {
+      "english": "Dusknoir",
+      "russian": "Даскнуар"
+    },
+    {
+      "english": "Froslass",
+      "russian": "Фросласс"
+    },
+    {
+      "english": "Rotom",
+      "russian": "Ротом"
+    },
+    {
+      "english": "Uxie",
+      "russian": "Юкси"
+    },
+    {
+      "english": "Mesprit",
+      "russian": "Месприт"
+    },
+    {
+      "english": "Azelf",
+      "russian": "Азелф"
+    },
+    {
+      "english": "Dialga",
+      "russian": "Диалга"
+    },
+    {
+      "english": "Palkia",
+      "russian": "Палкия"
+    },
+    {
+      "english": "Heatran",
+      "russian": "Хитран"
+    },
+    {
+      "english": "Regigigas",
+      "russian": "Реджигигас"
+    },
+    {
+      "english": "Giratina",
+      "russian": "Гиратина"
+    },
+    {
+      "english": "Cresselia",
+      "russian": "Кресселия"
+    },
+    {
+      "english": "Phione",
+      "russian": "Фиона"
+    },
+    {
+      "english": "Manaphy",
+      "russian": "Манафи"
+    },
+    {
+      "english": "Darkrai",
+      "russian": "Даркрай"
+    },
+    {
+      "english": "Shaymin",
+      "russian": "Шеймин"
+    },
+    {
+      "english": "Arceus",
+      "russian": "Аркеус"
+    },
+    {
+      "english": "Victini",
+      "russian": "Виктини"
+    },
+    {
+      "english": "Snivy",
+      "russian": "Снайви"
+    },
+    {
+      "english": "Servine",
+      "russian": "Сервайн"
+    },
+    {
+      "english": "Serperior",
+      "russian": "Серпериор"
+    },
+    {
+      "english": "Tepig",
+      "russian": "Тепиг"
+    },
+    {
+      "english": "Pignite",
+      "russian": "Пигнайт"
+    },
+    {
+      "english": "Emboar",
+      "russian": "Эмбор"
+    },
+    {
+      "english": "Oshawott",
+      "russian": "Ошавотт"
+    },
+    {
+      "english": "Dewott",
+      "russian": "Девотт"
+    },
+    {
+      "english": "Samurott",
+      "russian": "Самуротт"
+    },
+    {
+      "english": "Patrat",
+      "russian": "Патрат"
+    },
+    {
+      "english": "Watchog",
+      "russian": "Уочхог"
+    },
+    {
+      "english": "Lillipup",
+      "russian": "Лиллипап"
+    },
+    {
+      "english": "Herdier",
+      "russian": "Хардиер"
+    },
+    {
+      "english": "Stoutland",
+      "russian": "Стаутлэнд"
+    },
+    {
+      "english": "Purrloin",
+      "russian": "Пуррлойн"
+    },
+    {
+      "english": "Liepard",
+      "russian": "Лайпард"
+    },
+    {
+      "english": "Pansage",
+      "russian": "Пансейдж"
+    },
+    {
+      "english": "Simisage",
+      "russian": "Симисейдж"
+    },
+    {
+      "english": "Pansear",
+      "russian": "Пансир"
+    },
+    {
+      "english": "Simisear",
+      "russian": "Симисир"
+    },
+    {
+      "english": "Panpour",
+      "russian": "Панпур"
+    },
+    {
+      "english": "Simipour",
+      "russian": "Симипур"
+    },
+    {
+      "english": "Munna",
+      "russian": "Мунна"
+    },
+    {
+      "english": "Musharna",
+      "russian": "Мушарна"
+    },
+    {
+      "english": "Pidove",
+      "russian": "Пидав"
+    },
+    {
+      "english": "Tranquill",
+      "russian": "Транквилл"
+    },
+    {
+      "english": "Unfezant",
+      "russian": "Унфезант"
+    },
+    {
+      "english": "Blitzle",
+      "russian": "Блитцл"
+    },
+    {
+      "english": "Zebstrika",
+      "russian": "Зебстрика"
+    },
+    {
+      "english": "Roggenrola",
+      "russian": "Роггенрола"
+    },
+    {
+      "english": "Boldore",
+      "russian": "Болдор"
+    },
+    {
+      "english": "Gigalith",
+      "russian": "Гигалит"
+    },
+    {
+      "english": "Woobat",
+      "russian": "Вубат"
+    },
+    {
+      "english": "Swoobat",
+      "russian": "Свубат"
+    },
+    {
+      "english": "Drilbur",
+      "russian": "Дрилбур"
+    },
+    {
+      "english": "Excadrill",
+      "russian": "Экскадрилл"
+    },
+    {
+      "english": "Audino",
+      "russian": "Одино"
+    },
+    {
+      "english": "Timburr",
+      "russian": "Тимбёрр"
+    },
+    {
+      "english": "Gurdurr",
+      "russian": "Гурдурр"
+    },
+    {
+      "english": "Conkeldurr",
+      "russian": "Конкельдур"
+    },
+    {
+      "english": "Tympole",
+      "russian": "Тимпоул"
+    },
+    {
+      "english": "Palpitoad",
+      "russian": "Палпитоуд"
+    },
+    {
+      "english": "Seismitoad",
+      "russian": "Сейсмитоуд"
+    },
+    {
+      "english": "Throh",
+      "russian": "Трох"
+    },
+    {
+      "english": "Sawk",
+      "russian": "Суок"
+    },
+    {
+      "english": "Sewaddle",
+      "russian": "Севаддл"
+    },
+    {
+      "english": "Swadloon",
+      "russian": "Свадлун"
+    },
+    {
+      "english": "Leavanny",
+      "russian": "Ливанни"
+    },
+    {
+      "english": "Venipede",
+      "russian": "Венипид"
+    },
+    {
+      "english": "Whirlipede",
+      "russian": "Вирлипид"
+    },
+    {
+      "english": "Scolipede",
+      "russian": "Сколипид"
+    },
+    {
+      "english": "Cottonee",
+      "russian": "Коттони"
+    },
+    {
+      "english": "Whimsicott",
+      "russian": "Вимсикотт"
+    },
+    {
+      "english": "Petilil",
+      "russian": "Петилил"
+    },
+    {
+      "english": "Lilligant",
+      "russian": "Лиллигант"
+    },
+    {
+      "english": "Basculin",
+      "russian": "Баскулин"
+    },
+    {
+      "english": "Sandile",
+      "russian": "Сэндайл"
+    },
+    {
+      "english": "Krokorok",
+      "russian": "Крокорок"
+    },
+    {
+      "english": "Krookodile",
+      "russian": "Крукодайл"
+    },
+    {
+      "english": "Darumaka",
+      "russian": "Дарумака"
+    },
+    {
+      "english": "Darmanitan",
+      "russian": "Дарманитан"
+    },
+    {
+      "english": "Maractus",
+      "russian": "Марактус"
+    },
+    {
+      "english": "Dwebble",
+      "russian": "Двеббл"
+    },
+    {
+      "english": "Crustle",
+      "russian": "Крастл"
+    },
+    {
+      "english": "Scraggy",
+      "russian": "Скрэгги"
+    },
+    {
+      "english": "Scrafty",
+      "russian": "Скрафти"
+    },
+    {
+      "english": "Sigilyph",
+      "russian": "Сигилиф"
+    },
+    {
+      "english": "Yamask",
+      "russian": "Ямаск"
+    },
+    {
+      "english": "Cofagrigus",
+      "russian": "Кофагригус"
+    },
+    {
+      "english": "Tirtouga",
+      "russian": "Тиртуга"
+    },
+    {
+      "english": "Carracosta",
+      "russian": "Карракоста"
+    },
+    {
+      "english": "Archen",
+      "russian": "Аркен"
+    },
+    {
+      "english": "Archeops",
+      "russian": "Аркеопс"
+    },
+    {
+      "english": "Trubbish",
+      "russian": "Траббиш"
+    },
+    {
+      "english": "Garbodor",
+      "russian": "Гарбодор"
+    },
+    {
+      "english": "Zorua",
+      "russian": "Зоруа"
+    },
+    {
+      "english": "Zoroark",
+      "russian": "Зороарк"
+    },
+    {
+      "english": "Minccino",
+      "russian": "Минччино"
+    },
+    {
+      "english": "Cinccino",
+      "russian": "Чинччино"
+    },
+    {
+      "english": "Gothita",
+      "russian": "Гофита"
+    },
+    {
+      "english": "Gothorita",
+      "russian": "Гофорита"
+    },
+    {
+      "english": "Gothitelle",
+      "russian": "Гофителль"
+    },
+    {
+      "english": "Solosis",
+      "russian": "Солосис"
+    },
+    {
+      "english": "Duosion",
+      "russian": "Дуожн"
+    },
+    {
+      "english": "Reuniclus",
+      "russian": "Реюниклюс"
+    },
+    {
+      "english": "Ducklett",
+      "russian": "Даклетт"
+    },
+    {
+      "english": "Swanna",
+      "russian": "Суанна"
+    },
+    {
+      "english": "Vanillite",
+      "russian": "Ваниллайт"
+    },
+    {
+      "english": "Vanillish",
+      "russian": "Ваниллиш"
+    },
+    {
+      "english": "Vanilluxe",
+      "russian": "Ваниллюкс"
+    },
+    {
+      "english": "Deerling",
+      "russian": "Дирлинг"
+    },
+    {
+      "english": "Sawsbuck",
+      "russian": "Сосбак"
+    },
+    {
+      "english": "Emolga",
+      "russian": "Эмолга"
+    },
+    {
+      "english": "Karrablast",
+      "russian": "Каррабласт"
+    },
+    {
+      "english": "Escavalier",
+      "russian": "Эскавальер"
+    },
+    {
+      "english": "Foongus",
+      "russian": "Фунгус"
+    },
+    {
+      "english": "Amoonguss",
+      "russian": "Амунгус"
+    },
+    {
+      "english": "Frillish",
+      "russian": "Фриллиш"
+    },
+    {
+      "english": "Jellicent",
+      "russian": "Джеллисент"
+    },
+    {
+      "english": "Alomomola",
+      "russian": "Аломомола"
+    },
+    {
+      "english": "Joltik",
+      "russian": "Джолтик"
+    },
+    {
+      "english": "Galvantula",
+      "russian": "Галвантула"
+    },
+    {
+      "english": "Ferroseed",
+      "russian": "Ферросид"
+    },
+    {
+      "english": "Ferrothorn",
+      "russian": "Ферроторн"
+    },
+    {
+      "english": "Klink",
+      "russian": "Клинк"
+    },
+    {
+      "english": "Klang",
+      "russian": "Кланг"
+    },
+    {
+      "english": "Klinklang",
+      "russian": "Клинкланг"
+    },
+    {
+      "english": "Tynamo",
+      "russian": "Тинамо"
+    },
+    {
+      "english": "Eelektrik",
+      "russian": "Электрик"
+    },
+    {
+      "english": "Eelektross",
+      "russian": "Электросс"
+    },
+    {
+      "english": "Elgyem",
+      "russian": "Элгием"
+    },
+    {
+      "english": "Beheeyem",
+      "russian": "Бехийем"
+    },
+    {
+      "english": "Litwick",
+      "russian": "Литвик"
+    },
+    {
+      "english": "Lampent",
+      "russian": "Лампент"
+    },
+    {
+      "english": "Chandelure",
+      "russian": "Шанделюр"
+    },
+    {
+      "english": "Axew",
+      "russian": "Эксью"
+    },
+    {
+      "english": "Fraxure",
+      "russian": "Фрэкшур"
+    },
+    {
+      "english": "Haxorus",
+      "russian": "Хаксорус"
+    },
+    {
+      "english": "Cubchoo",
+      "russian": "Кабчу"
+    },
+    {
+      "english": "Beartic",
+      "russian": "Бертик"
+    },
+    {
+      "english": "Cryogonal",
+      "russian": "Криогонал"
+    },
+    {
+      "english": "Shelmet",
+      "russian": "Шелмет"
+    },
+    {
+      "english": "Accelgor",
+      "russian": "Акселгор"
+    },
+    {
+      "english": "Stunfisk",
+      "russian": "Станфиск"
+    },
+    {
+      "english": "Mienfoo",
+      "russian": "Минфу"
+    },
+    {
+      "english": "Mienshao",
+      "russian": "Миншао"
+    },
+    {
+      "english": "Druddigon",
+      "russian": "Драддигон"
+    },
+    {
+      "english": "Golett",
+      "russian": "Голетт"
+    },
+    {
+      "english": "Golurk",
+      "russian": "Голарк"
+    },
+    {
+      "english": "Pawniard",
+      "russian": "Поуниард"
+    },
+    {
+      "english": "Bisharp",
+      "russian": "Бишарп"
+    },
+    {
+      "english": "Bouffalant",
+      "russian": "Буффалант"
+    },
+    {
+      "english": "Rufflet",
+      "russian": "Раффлет"
+    },
+    {
+      "english": "Braviary",
+      "russian": "Бревиари"
+    },
+    {
+      "english": "Vullaby",
+      "russian": "Виллаби"
+    },
+    {
+      "english": "Mandibuzz",
+      "russian": "Мандибазз"
+    },
+    {
+      "english": "Heatmor",
+      "russian": "Хитмор"
+    },
+    {
+      "english": "Durant",
+      "russian": "Дюрант"
+    },
+    {
+      "english": "Deino",
+      "russian": "Дейно"
+    },
+    {
+      "english": "Zweilous",
+      "russian": "Цвайлос"
+    },
+    {
+      "english": "Hydreigon",
+      "russian": "Хайдрайгон"
+    },
+    {
+      "english": "Larvesta",
+      "russian": "Ларвеста"
+    },
+    {
+      "english": "Volcarona",
+      "russian": "Волкарона"
+    },
+    {
+      "english": "Cobalion",
+      "russian": "Кобалион"
+    },
+    {
+      "english": "Terrakion",
+      "russian": "Терракион"
+    },
+    {
+      "english": "Virizion",
+      "russian": "Вирижион"
+    },
+    {
+      "english": "Tornadus",
+      "russian": "Торнадус"
+    },
+    {
+      "english": "Thundurus",
+      "russian": "Тандурус"
+    },
+    {
+      "english": "Reshiram",
+      "russian": "Реширам"
+    },
+    {
+      "english": "Zekrom",
+      "russian": "Зекром"
+    },
+    {
+      "english": "Landorus",
+      "russian": "Ландорус"
+    },
+    {
+      "english": "Kyurem",
+      "russian": "Курем"
+    },
+    {
+      "english": "Keldeo",
+      "russian": "Кельдио"
+    },
+    {
+      "english": "Meloetta",
+      "russian": "Мелоэтта"
+    },
+    {
+      "english": "Genesect",
+      "russian": "Дженесект"
+    },
+    {
+      "english": "Chespin",
+      "russian": "Чеспин"
+    },
+    {
+      "english": "Quilladin",
+      "russian": "Квилладин"
+    },
+    {
+      "english": "Chesnaught",
+      "russian": "Чеснот"
+    },
+    {
+      "english": "Fennekin",
+      "russian": "Феннекин"
+    },
+    {
+      "english": "Braixen",
+      "russian": "Брейксен"
+    },
+    {
+      "english": "Delphox",
+      "russian": "Делфокс"
+    },
+    {
+      "english": "Froakie",
+      "russian": "Фроки"
+    },
+    {
+      "english": "Frogadier",
+      "russian": "Фрогадир"
+    },
+    {
+      "english": "Greninja",
+      "russian": "Грениндзя"
+    },
+    {
+      "english": "Bunnelby",
+      "russian": "Баннелби"
+    },
+    {
+      "english": "Diggersby",
+      "russian": "Диггерсби"
+    },
+    {
+      "english": "Fletchling",
+      "russian": "Флетчлинг"
+    },
+    {
+      "english": "Fletchinder",
+      "russian": "Флетчиндер"
+    },
+    {
+      "english": "Talonflame",
+      "russian": "Талонфлейм"
+    },
+    {
+      "english": "Scatterbug",
+      "russian": "Скаттербаг"
+    },
+    {
+      "english": "Spewpa",
+      "russian": "Спьюпа"
+    },
+    {
+      "english": "Vivillon",
+      "russian": "Вивийон"
+    },
+    {
+      "english": "Litleo",
+      "russian": "Литлео"
+    },
+    {
+      "english": "Pyroar",
+      "russian": "Пироар"
+    },
+    {
+      "english": "Flabébé",
+      "russian": "Флабебе"
+    },
+    {
+      "english": "Floette",
+      "russian": "Флоэтт"
+    },
+    {
+      "english": "Florges",
+      "russian": "Флоржес"
+    },
+    {
+      "english": "Skiddo",
+      "russian": "Скиддо"
+    },
+    {
+      "english": "Gogoat",
+      "russian": "Гогоут"
+    },
+    {
+      "english": "Pancham",
+      "russian": "Панчам"
+    },
+    {
+      "english": "Pangoro",
+      "russian": "Пангоро"
+    },
+    {
+      "english": "Furfrou",
+      "russian": "Фурфру"
+    },
+    {
+      "english": "Espurr",
+      "russian": "Эспурр"
+    },
+    {
+      "english": "Meowstic",
+      "russian": "Мяустик"
+    },
+    {
+      "english": "Honedge",
+      "russian": "Хонедж"
+    },
+    {
+      "english": "Doublade",
+      "russian": "Дублейд"
+    },
+    {
+      "english": "Aegislash",
+      "russian": "Иджислаш"
+    },
+    {
+      "english": "Spritzee",
+      "russian": "Спритци"
+    },
+    {
+      "english": "Aromatisse",
+      "russian": "Ароматисс"
+    },
+    {
+      "english": "Swirlix",
+      "russian": "Свирликс"
+    },
+    {
+      "english": "Slurpuff",
+      "russian": "Слёрпафф"
+    },
+    {
+      "english": "Inkay",
+      "russian": "Инкей"
+    },
+    {
+      "english": "Malamar",
+      "russian": "Маламар"
+    },
+    {
+      "english": "Binacle",
+      "russian": "Байнакл"
+    },
+    {
+      "english": "Barbaracle",
+      "russian": "Барберакл"
+    },
+    {
+      "english": "Skrelp",
+      "russian": "Скрелп"
+    },
+    {
+      "english": "Dragalge",
+      "russian": "Драгалджи"
+    },
+    {
+      "english": "Clauncher",
+      "russian": "Клаунчер"
+    },
+    {
+      "english": "Clawitzer",
+      "russian": "Кловитцер"
+    },
+    {
+      "english": "Helioptile",
+      "russian": "Хелиоптайл"
+    },
+    {
+      "english": "Heliolisk",
+      "russian": "Хелиолиск"
+    },
+    {
+      "english": "Tyrunt",
+      "russian": "Тайрант"
+    },
+    {
+      "english": "Tyrantrum",
+      "russian": "Тайрантрам"
+    },
+    {
+      "english": "Amaura",
+      "russian": "Амаура"
+    },
+    {
+      "english": "Aurorus",
+      "russian": "Аврорус"
+    },
+    {
+      "english": "Sylveon",
+      "russian": "Сильвеон"
+    },
+    {
+      "english": "Hawlucha",
+      "russian": "Хавлуча"
+    },
+    {
+      "english": "Dedenne",
+      "russian": "Деденне"
+    },
+    {
+      "english": "Carbink",
+      "russian": "Карбинк"
+    },
+    {
+      "english": "Goomy",
+      "russian": "Гуми"
+    },
+    {
+      "english": "Sliggoo",
+      "russian": "Слиггу"
+    },
+    {
+      "english": "Goodra",
+      "russian": "Гудра"
+    },
+    {
+      "english": "Klefki",
+      "russian": "Клефки"
+    },
+    {
+      "english": "Phantump",
+      "russian": "Фантамп"
+    },
+    {
+      "english": "Trevenant",
+      "russian": "Тревенант"
+    },
+    {
+      "english": "Pumpkaboo",
+      "russian": "Пампкабу"
+    },
+    {
+      "english": "Gourgeist",
+      "russian": "Гургайст"
+    },
+    {
+      "english": "Bergmite",
+      "russian": "Бергмайт"
+    },
+    {
+      "english": "Avalugg",
+      "russian": "Авалагг"
+    },
+    {
+      "english": "Noibat",
+      "russian": "Нойбат"
+    },
+    {
+      "english": "Noivern",
+      "russian": "Нойверн"
+    },
+    {
+      "english": "Xerneas",
+      "russian": "Зирнис"
+    },
+    {
+      "english": "Yveltal",
+      "russian": "Ивелтал"
+    },
+    {
+      "english": "Zygarde",
+      "russian": "Зайгард"
+    },
+    {
+      "english": "Diancie",
+      "russian": "Дианси"
+    },
+    {
+      "english": "Hoopa",
+      "russian": "Хуппа"
+    },
+    {
+      "english": "Volcanion",
+      "russian": "Вулканион"
+    },
+    {
+      "english": "Rowlet",
+      "russian": "Раулет"
+    },
+    {
+      "english": "Dartrix",
+      "russian": "Дартрикс"
+    },
+    {
+      "english": "Decidueye",
+      "russian": "Десиджуай"
+    },
+    {
+      "english": "Litten",
+      "russian": "Литтен"
+    },
+    {
+      "english": "Torracat",
+      "russian": "Торракат"
+    },
+    {
+      "english": "Incineroar",
+      "russian": "Инсинероар"
+    },
+    {
+      "english": "Popplio",
+      "russian": "Попплио"
+    },
+    {
+      "english": "Brionne",
+      "russian": "Брионн"
+    },
+    {
+      "english": "Primarina",
+      "russian": "Примарина"
+    },
+    {
+      "english": "Pikipek",
+      "russian": "Пикипек"
+    },
+    {
+      "english": "Trumbeak",
+      "russian": "Трамбик"
+    },
+    {
+      "english": "Toucannon",
+      "russian": "Туканнон"
+    },
+    {
+      "english": "Yungoos",
+      "russian": "Янгус"
+    },
+    {
+      "english": "Gumshoos",
+      "russian": "Гамшус"
+    },
+    {
+      "english": "Grubbin",
+      "russian": "Граббин"
+    },
+    {
+      "english": "Charjabug",
+      "russian": "Чарьябаг"
+    },
+    {
+      "english": "Vikavolt",
+      "russian": "Викаволт"
+    },
+    {
+      "english": "Crabrawler",
+      "russian": "Крабролер"
+    },
+    {
+      "english": "Crabominable",
+      "russian": "Крабминабл"
+    },
+    {
+      "english": "Oricorio",
+      "russian": "Орикорио"
+    },
+    {
+      "english": "Cutiefly",
+      "russian": "Кьютифлай"
+    },
+    {
+      "english": "Ribombee",
+      "russian": "Рибомби"
+    },
+    {
+      "english": "Rockruff",
+      "russian": "Рокрафф"
+    },
+    {
+      "english": "Lycanroc",
+      "russian": "Лайканрок"
+    },
+    {
+      "english": "Wishiwashi",
+      "russian": "Вишиваши"
+    },
+    {
+      "english": "Mareanie",
+      "russian": "Марини"
+    },
+    {
+      "english": "Toxapex",
+      "russian": "Токсапекс"
+    },
+    {
+      "english": "Mudbray",
+      "russian": "Мадбрей"
+    },
+    {
+      "english": "Mudsdale",
+      "russian": "Мадсдэйл"
+    },
+    {
+      "english": "Dewpider",
+      "russian": "Дупайдер"
+    },
+    {
+      "english": "Araquanid",
+      "russian": "Аракванид"
+    },
+    {
+      "english": "Fomantis",
+      "russian": "Фомантис"
+    },
+    {
+      "english": "Lurantis",
+      "russian": "Лурантис"
+    },
+    {
+      "english": "Morelull",
+      "russian": "Морилалл"
+    },
+    {
+      "english": "Shiinotic",
+      "russian": "Шинатик"
+    },
+    {
+      "english": "Salandit",
+      "russian": "Саландит"
+    },
+    {
+      "english": "Salazzle",
+      "russian": "Салаззл"
+    },
+    {
+      "english": "Stufful",
+      "russian": "Стаффул"
+    },
+    {
+      "english": "Bewear",
+      "russian": "Бевеар"
+    },
+    {
+      "english": "Bounsweet",
+      "russian": "Баунсвит"
+    },
+    {
+      "english": "Steenee",
+      "russian": "Стини"
+    },
+    {
+      "english": "Tsareena",
+      "russian": "Царина"
+    },
+    {
+      "english": "Comfey",
+      "russian": "Комфей"
+    },
+    {
+      "english": "Oranguru",
+      "russian": "Орангуру"
+    },
+    {
+      "english": "Passimian",
+      "russian": "Пассимиан"
+    },
+    {
+      "english": "Wimpod",
+      "russian": "Вимпод"
+    },
+    {
+      "english": "Golisopod",
+      "russian": "Голисопод"
+    },
+    {
+      "english": "Sandygast",
+      "russian": "Сэндигаст"
+    },
+    {
+      "english": "Palossand",
+      "russian": "Палоссэнд"
+    },
+    {
+      "english": "Pyukumuku",
+      "russian": "Пьюкумуку"
+    },
+    {
+      "english": "Type: Null",
+      "russian": "Тип: Ноль"
+    },
+    {
+      "english": "Silvally",
+      "russian": "Силвалли"
+    },
+    {
+      "english": "Minior",
+      "russian": "Миниор"
+    },
+    {
+      "english": "Komala",
+      "russian": "Комала"
+    },
+    {
+      "english": "Turtonator",
+      "russian": "Тартонэйтр"
+    },
+    {
+      "english": "Togedemaru",
+      "russian": "Тогедемару"
+    },
+    {
+      "english": "Mimikyu",
+      "russian": "Мимикью"
+    },
+    {
+      "english": "Bruxish",
+      "russian": "Браксиш"
+    },
+    {
+      "english": "Drampa",
+      "russian": "Дрампа"
+    },
+    {
+      "english": "Dhelmise",
+      "russian": "Делмайз"
+    },
+    {
+      "english": "Jangmo-o",
+      "russian": "Джангмо-о"
+    },
+    {
+      "english": "Hakamo-o",
+      "russian": "Хакамо-о"
+    },
+    {
+      "english": "Kommo-o",
+      "russian": "Коммо-о"
+    },
+    {
+      "english": "Tapu Koko",
+      "russian": "Тапу Коко"
+    },
+    {
+      "english": "Tapu Lele",
+      "russian": "Тапу Леле"
+    },
+    {
+      "english": "Tapu Bulu",
+      "russian": "Тапу Булу"
+    },
+    {
+      "english": "Tapu Fini",
+      "russian": "Тапу Фини"
+    },
+    {
+      "english": "Cosmog",
+      "russian": "Космог"
+    },
+    {
+      "english": "Cosmoem",
+      "russian": "Космоем"
+    },
+    {
+      "english": "Solgaleo",
+      "russian": "Солгалео"
+    },
+    {
+      "english": "Lunala",
+      "russian": "Лунала"
+    },
+    {
+      "english": "Nihilego",
+      "russian": "Нигилего"
+    },
+    {
+      "english": "Buzzwole",
+      "russian": "Баззвол"
+    },
+    {
+      "english": "Pheromosa",
+      "russian": "Феромоса"
+    },
+    {
+      "english": "Xurkitree",
+      "russian": "Заркитри"
+    },
+    {
+      "english": "Celesteela",
+      "russian": "Селестила"
+    },
+    {
+      "english": "Kartana",
+      "russian": "Картана"
+    },
+    {
+      "english": "Guzzlord",
+      "russian": "Газзлорд"
+    },
+    {
+      "english": "Necrozma",
+      "russian": "Некрозма"
+    },
+    {
+      "english": "Magearna",
+      "russian": "Магирна"
+    },
+    {
+      "english": "Marshadow",
+      "russian": "Маршадоу"
+    },
+    {
+      "english": "Poipole",
+      "russian": "Пойпол"
+    },
+    {
+      "english": "Naganadel",
+      "russian": "Наганадел"
+    },
+    {
+      "english": "Stakataka",
+      "russian": "Стакатака"
+    },
+    {
+      "english": "Blacephalon",
+      "russian": "Бласефалон"
+    },
+    {
+      "english": "Zeraora",
+      "russian": "Зераора"
+    },
+    {
+      "english": "Meltan",
+      "russian": "Мелтан"
+    },
+    {
+      "english": "Melmetal",
+      "russian": "Мелметал"
+    },
+    {
+      "english": "Grookey",
+      "russian": "Груки"
+    },
+    {
+      "english": "Thwackey",
+      "russian": "Тваки"
+    },
+    {
+      "english": "Rillaboom",
+      "russian": "Риллабум"
+    },
+    {
+      "english": "Scorbunny",
+      "russian": "Скорбанни"
+    },
+    {
+      "english": "Raboot",
+      "russian": "Рабут"
+    },
+    {
+      "english": "Cinderace",
+      "russian": "Синдерэйс"
+    },
+    {
+      "english": "Sobble",
+      "russian": "Соббл"
+    },
+    {
+      "english": "Drizzile",
+      "russian": "Дриззайл"
+    },
+    {
+      "english": "Inteleon",
+      "russian": "Интелеон"
+    },
+    {
+      "english": "Skwovet",
+      "russian": "Сквовет"
+    },
+    {
+      "english": "Greedent",
+      "russian": "Гридент"
+    },
+    {
+      "english": "Rookidee",
+      "russian": "Рукиди"
+    },
+    {
+      "english": "Corvisquire",
+      "russian": "Корвисквай"
+    },
+    {
+      "english": "Corviknight",
+      "russian": "Корвинайт"
+    },
+    {
+      "english": "Blipbug",
+      "russian": "Блипбаг"
+    },
+    {
+      "english": "Dottler",
+      "russian": "Доттлер"
+    },
+    {
+      "english": "Orbeetle",
+      "russian": "Орбитл"
+    },
+    {
+      "english": "Nickit",
+      "russian": "Никит"
+    },
+    {
+      "english": "Thievul",
+      "russian": "Тивул"
+    },
+    {
+      "english": "Gossifleur",
+      "russian": "Госсифлёр"
+    },
+    {
+      "english": "Eldegoss",
+      "russian": "Эльдегосс"
+    },
+    {
+      "english": "Wooloo",
+      "russian": "Вулу"
+    },
+    {
+      "english": "Dubwool",
+      "russian": "Дабвул"
+    },
+    {
+      "english": "Chewtle",
+      "russian": "Чутл"
+    },
+    {
+      "english": "Drednaw",
+      "russian": "Дрэдно"
+    },
+    {
+      "english": "Yamper",
+      "russian": "Ямпер"
+    },
+    {
+      "english": "Boltund",
+      "russian": "Болтанд"
+    },
+    {
+      "english": "Rolycoly",
+      "russian": "Роликоли"
+    },
+    {
+      "english": "Carkol",
+      "russian": "Каркол"
+    },
+    {
+      "english": "Coalossal",
+      "russian": "Коалоссал"
+    },
+    {
+      "english": "Applin",
+      "russian": "Апплин"
+    },
+    {
+      "english": "Flapple",
+      "russian": "Флаппл"
+    },
+    {
+      "english": "Appletun",
+      "russian": "Апплтун"
+    },
+    {
+      "english": "Silicobra",
+      "russian": "Силикобра"
+    },
+    {
+      "english": "Sandaconda",
+      "russian": "Сандаконда"
+    },
+    {
+      "english": "Cramorant",
+      "russian": "Краморант"
+    },
+    {
+      "english": "Arrokuda",
+      "russian": "Аррокуда"
+    },
+    {
+      "english": "Barraskewda",
+      "russian": "Барраскюда"
+    },
+    {
+      "english": "Toxel",
+      "russian": "Токсел"
+    },
+    {
+      "english": "Toxtricity",
+      "russian": "Токстрисит"
+    },
+    {
+      "english": "Sizzlipede",
+      "russian": "Сиззлипед"
+    },
+    {
+      "english": "Centiskorch",
+      "russian": "Сентискорч"
+    },
+    {
+      "english": "Clobbopus",
+      "russian": "Клоббопус"
+    },
+    {
+      "english": "Grapploct",
+      "russian": "Грапплокт"
+    },
+    {
+      "english": "Sinistea",
+      "russian": "Синисти"
+    },
+    {
+      "english": "Polteageist",
+      "russian": "Полтигейст"
+    },
+    {
+      "english": "Hatenna",
+      "russian": "Хатенна"
+    },
+    {
+      "english": "Hattrem",
+      "russian": "Хаттрем"
+    },
+    {
+      "english": "Hatterene",
+      "russian": "Хаттерин"
+    },
+    {
+      "english": "Impidimp",
+      "russian": "Импидимп"
+    },
+    {
+      "english": "Morgrem",
+      "russian": "Моргрем"
+    },
+    {
+      "english": "Grimmsnarl",
+      "russian": "Гриммснарл"
+    },
+    {
+      "english": "Obstagoon",
+      "russian": "Обстагун"
+    },
+    {
+      "english": "Perrserker",
+      "russian": "Перрсеркер"
+    },
+    {
+      "english": "Cursola",
+      "russian": "Курсола"
+    },
+    {
+      "english": "Sirfetch'd",
+      "russian": "Сирфетчд"
+    },
+    {
+      "english": "Mr. Rime",
+      "russian": "М-р Райм"
+    },
+    {
+      "english": "Runerigus",
+      "russian": "Рунеригус"
+    },
+    {
+      "english": "Milcery",
+      "russian": "Милсери"
+    },
+    {
+      "english": "Alcremie",
+      "russian": "Алкреми"
+    },
+    {
+      "english": "Falinks",
+      "russian": "Фалинкс"
+    },
+    {
+      "english": "Pincurchin",
+      "russian": "Пинкурчин"
+    },
+    {
+      "english": "Snom",
+      "russian": "Сном"
+    },
+    {
+      "english": "Frosmoth",
+      "russian": "Фросмот"
+    },
+    {
+      "english": "Stonjourner",
+      "russian": "Стонжорнер"
+    },
+    {
+      "english": "Eiscue",
+      "russian": "Айскью"
+    },
+    {
+      "english": "Indeedee",
+      "russian": "Индиди"
+    },
+    {
+      "english": "Morpeko",
+      "russian": "Морпеко"
+    },
+    {
+      "english": "Cufant",
+      "russian": "Куфант"
+    },
+    {
+      "english": "Copperajah",
+      "russian": "Коппераджа"
+    },
+    {
+      "english": "Dracozolt",
+      "russian": "Дракозолт"
+    },
+    {
+      "english": "Arctozolt",
+      "russian": "Арктозолт"
+    },
+    {
+      "english": "Dracovish",
+      "russian": "Драковиш"
+    },
+    {
+      "english": "Arctovish",
+      "russian": "Арктовиш"
+    },
+    {
+      "english": "Duraludon",
+      "russian": "Дюралюдон"
+    },
+    {
+      "english": "Dreepy",
+      "russian": "Дрипи"
+    },
+    {
+      "english": "Drakloak",
+      "russian": "Драклоак"
+    },
+    {
+      "english": "Dragapult",
+      "russian": "Драгапульт"
+    },
+    {
+      "english": "Zacian",
+      "russian": "Зэйшиан"
+    },
+    {
+      "english": "Zamazenta",
+      "russian": "Земазента"
+    },
+    {
+      "english": "Eternatus",
+      "russian": "Этернатус"
+    },
+    {
+      "english": "Kubfu",
+      "russian": "Кабфу"
+    },
+    {
+      "english": "Urshifu",
+      "russian": "Уршифу"
+    },
+    {
+      "english": "Zarude",
+      "russian": "Заруд"
+    },
+    {
+      "english": "Regieleki",
+      "russian": "Реджилеки"
+    },
+    {
+      "english": "Regidrago",
+      "russian": "Реджидраго"
+    },
+    {
+      "english": "Glastrier",
+      "russian": "Гластрир"
+    },
+    {
+      "english": "Spectrier",
+      "russian": "Спектрир"
+    },
+    {
+      "english": "Calyrex",
+      "russian": "Калирекс"
+    },
+    {
+      "english": "Wyrdeer",
+      "russian": "Вирдир"
+    },
+    {
+      "english": "Kleavor",
+      "russian": "Кливор"
+    },
+    {
+      "english": "Ursaluna",
+      "russian": "Урсалуна"
+    },
+    {
+      "english": "Basculegion",
+      "russian": "Баскулджен"
+    },
+    {
+      "english": "Sneasler",
+      "russian": "Снизлер"
+    },
+    {
+      "english": "Overqwil",
+      "russian": "Оверквил"
+    },
+    {
+      "english": "Enamorus",
+      "russian": "Энаморус"
+    }
+  ]
+}

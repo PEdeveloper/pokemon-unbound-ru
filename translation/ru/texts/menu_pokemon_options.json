@@ -1,0 +1,30 @@
+{
+  "tbl_menu_pokemon_options_00001_41698D": {
+    "en": "Switch",
+    "ru": "Сменить"
+  },
+  "tbl_menu_pokemon_options_00000_416994": {
+    "en": "Summary",
+    "ru": "Сводка"
+  },
+  "tbl_menu_pokemon_options_00007_4169B2": {
+    "en": "Take",
+    "ru": "Взять"
+  },
+  "tbl_menu_pokemon_options_00008_4169B7": {
+    "en": "Read",
+    "ru": "Читать"
+  },
+  "tbl_menu_pokemon_options_00010_4169BC": {
+    "en": "Trade",
+    "ru": "Обмен"
+  },
+  "tbl_menu_pokemon_options_00015_41B6F4": {
+    "en": "Register",
+    "ru": "Зарегистрировать"
+  },
+  "tbl_menu_pokemon_options_00018_A4E1F1": {
+    "en": "Move",
+    "ru": "Переместить"
+  }
+}

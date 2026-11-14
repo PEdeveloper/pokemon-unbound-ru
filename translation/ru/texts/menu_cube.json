@@ -1,0 +1,24 @@
+{
+  "tbl_menu_cube_00000_4162CD": {
+    "en": "Items",
+    "ru": "Предметы",
+    "ru_fixed": "Вещи"
+  },
+  "tbl_menu_cube_00001_4162D3": {
+    "en": "Poké Balls",
+    "ru": "Покеболы"
+  },
+  "tbl_menu_cube_00002_4162DE": {
+    "en": "Key Items",
+    "ru": "Ключ. пред.",
+    "ru_fixed": "Важные"
+  },
+  "tbl_menu_cube_00003_4162E8": {
+    "en": "Deposit Item",
+    "ru": "Положить"
+  },
+  "tbl_menu_cube_00004_4162F5": {
+    "en": "Shut Cube",
+    "ru": "Закрыть Куб"
+  }
+}

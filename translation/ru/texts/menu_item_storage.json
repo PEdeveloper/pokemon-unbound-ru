@@ -1,0 +1,75 @@
+{
+  "tbl_menu_item_storage_00001_417706": {
+    "en": "Deposit Item",
+    "ru": "Положить"
+  },
+  "tbl_menu_item_storage_00000_417713": {
+    "en": "Withdraw Item",
+    "ru": "Взять предмет"
+  },
+  "tbl_menu_item_storage_00000_41772A": {
+    "en": "Store items in the PC.",
+    "ru": "Хранить в ПК"
+  },
+  "tbl_menu_item_storage_00001_417741": {
+    "en": "Take out items from the PC.",
+    "ru": "Взять предметы из ПК."
+  },
+  "tbl_menu_item_storage_00002_417774": {
+    "en": "There are no items.[pause]",
+    "ru": "Нет предметов.[pause]"
+  },
+  "tbl_menu_item_storage_00003_41778A": {
+    "en": "There is no more\nroom in the BAG.",
+    "ru": "В сумке больше нет места."
+  },
+  "tbl_menu_item_storage_00004_4177AC": {
+    "en": "Withdraw how many\n[buffer1](s)?",
+    "ru": "Сколько\n[buffer1] взять?"
+  },
+  "tbl_menu_item_storage_00005_4177C5": {
+    "en": "Withdrew [buffer2]\n[buffer1](s).",
+    "ru": "Взято [buffer2]\n[buffer1](шт.)."
+  },
+  "tbl_menu_item_storage_00006_4177D8": {
+    "en": "Read",
+    "ru": "Читать"
+  },
+  "tbl_menu_item_storage_00007_4177DD": {
+    "en": "Move To Bag",
+    "ru": "Переместить в сумку",
+    "ru_fixed": "В сумку"
+  },
+  "tbl_menu_item_storage_00008_4177E9": {
+    "en": "Give",
+    "ru": "Дать"
+  },
+  "tbl_menu_item_storage_00009_4177EE": {
+    "en": "There’s no Mail here.[pause]",
+    "ru": "Здесь нет почты.[pause]"
+  },
+  "tbl_menu_item_storage_00010_417806": {
+    "en": "What would you like to do with\n[buffer1]’s Mail?",
+    "ru": "Что сделать с письмом\n[buffer1]?"
+  },
+  "tbl_menu_item_storage_00011_417830": {
+    "en": "The message will be lost.\nIs that okay?",
+    "ru": "Сообщение будет потеряно.\nПродолжить?"
+  },
+  "tbl_menu_item_storage_00012_417858": {
+    "en": "The BAG is full.[pause]",
+    "ru": "СУМКА заполнена.[pause]"
+  },
+  "tbl_menu_item_storage_00013_41786B": {
+    "en": "The Mail was returned to the BAG\nwith its message erased.[pause]",
+    "ru": "Письмо было возвращено в СУМКУ\nс удалённым сообщением.[pause]"
+  },
+  "tbl_menu_item_storage_00014_4178A7": {
+    "en": "Withdraw\nItem",
+    "ru": "Взять\nпредмет"
+  },
+  "tbl_menu_item_storage_00015_4178B5": {
+    "en": "Withdraw",
+    "ru": "Взять"
+  }
+}

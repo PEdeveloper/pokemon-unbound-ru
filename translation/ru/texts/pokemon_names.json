@@ -1,0 +1,5155 @@
+{
+  "tbl_pokemon_names_00000_166A98C": {
+    "en": "??????"
+  },
+  "tbl_pokemon_names_00001_166A997": {
+    "en": "Bulbasaur",
+    "ru": "Бульбазавр"
+  },
+  "tbl_pokemon_names_00002_166A9A2": {
+    "en": "Ivysaur",
+    "ru": "Айвизавр"
+  },
+  "tbl_pokemon_names_00003_166A9AD": {
+    "en": "Venusaur",
+    "ru": "Венузавр"
+  },
+  "tbl_pokemon_names_00004_166A9B8": {
+    "en": "Charmander",
+    "ru": "Чармандер"
+  },
+  "tbl_pokemon_names_00005_166A9C3": {
+    "en": "Charmeleon",
+    "ru": "Чармелеон"
+  },
+  "tbl_pokemon_names_00006_166A9CE": {
+    "en": "Charizard",
+    "ru": "Чаризард"
+  },
+  "tbl_pokemon_names_00007_166A9D9": {
+    "en": "Squirtle",
+    "ru": "Сквиртл"
+  },
+  "tbl_pokemon_names_00008_166A9E4": {
+    "en": "Wartortle",
+    "ru": "Вартортл"
+  },
+  "tbl_pokemon_names_00009_166A9EF": {
+    "en": "Blastoise",
+    "ru": "Бластойз"
+  },
+  "tbl_pokemon_names_00010_166A9FA": {
+    "en": "Caterpie",
+    "ru": "Катерпи"
+  },
+  "tbl_pokemon_names_00011_166AA05": {
+    "en": "Metapod",
+    "ru": "Метапод"
+  },
+  "tbl_pokemon_names_00012_166AA10": {
+    "en": "Butterfree",
+    "ru": "Баттерфри"
+  },
+  "tbl_pokemon_names_00013_166AA1B": {
+    "en": "Weedle",
+    "ru": "Видл"
+  },
+  "tbl_pokemon_names_00014_166AA26": {
+    "en": "Kakuna",
+    "ru": "Какуна"
+  },
+  "tbl_pokemon_names_00015_166AA31": {
+    "en": "Beedrill",
+    "ru": "Бидрилл"
+  },
+  "tbl_pokemon_names_00016_166AA3C": {
+    "en": "Pidgey",
+    "ru": "Пиджи"
+  },
+  "tbl_pokemon_names_00017_166AA47": {
+    "en": "Pidgeotto",
+    "ru": "Пиджеотто"
+  },
+  "tbl_pokemon_names_00018_166AA52": {
+    "en": "Pidgeot",
+    "ru": "Пиджеот"
+  },
+  "tbl_pokemon_names_00019_166AA5D": {
+    "en": "Rattata",
+    "ru": "Раттата"
+  },
+  "tbl_pokemon_names_00020_166AA68": {
+    "en": "Raticate",
+    "ru": "Ратикейт"
+  },
+  "tbl_pokemon_names_00021_166AA73": {
+    "en": "Spearow",
+    "ru": "Спироу"
+  },
+  "tbl_pokemon_names_00022_166AA7E": {
+    "en": "Fearow",
+    "ru": "Фироу"
+  },
+  "tbl_pokemon_names_00023_166AA89": {
+    "en": "Ekans",
+    "ru": "Эканс"
+  },
+  "tbl_pokemon_names_00024_166AA94": {
+    "en": "Arbok",
+    "ru": "Арбок"
+  },
+  "tbl_pokemon_names_00025_166AA9F": {
+    "en": "Pikachu",
+    "ru": "Пикачу"
+  },
+  "tbl_pokemon_names_00026_166AAAA": {
+    "en": "Raichu",
+    "ru": "Райчу"
+  },
+  "tbl_pokemon_names_00027_166AAB5": {
+    "en": "Sandshrew",
+    "ru": "Сэндшрю"
+  },
+  "tbl_pokemon_names_00028_166AAC0": {
+    "en": "Sandslash",
+    "ru": "Сэндслэш"
+  },
+  "tbl_pokemon_names_00029_166AACB": {
+    "en": "Nidoran\\sf",
+    "ru": "Нидоран\\sf"
+  },
+  "tbl_pokemon_names_00030_166AAD6": {
+    "en": "Nidorina",
+    "ru": "Нидорина"
+  },
+  "tbl_pokemon_names_00031_166AAE1": {
+    "en": "Nidoqueen",
+    "ru": "Нидоквин"
+  },
+  "tbl_pokemon_names_00032_166AAEC": {
+    "en": "Nidoran\\sm",
+    "ru": "Нидоран\\sm"
+  },
+  "tbl_pokemon_names_00033_166AAF7": {
+    "en": "Nidorino",
+    "ru": "Нидорино"
+  },
+  "tbl_pokemon_names_00034_166AB02": {
+    "en": "Nidoking",
+    "ru": "Нидокинг"
+  },
+  "tbl_pokemon_names_00035_166AB0D": {
+    "en": "Clefairy",
+    "ru": "Клефэйри"
+  },
+  "tbl_pokemon_names_00036_166AB18": {
+    "en": "Clefable",
+    "ru": "Клефейбл"
+  },
+  "tbl_pokemon_names_00037_166AB23": {
+    "en": "Vulpix",
+    "ru": "Валпикс"
+  },
+  "tbl_pokemon_names_00038_166AB2E": {
+    "en": "Ninetales",
+    "ru": "Найнтэйлс"
+  },
+  "tbl_pokemon_names_00039_166AB39": {
+    "en": "Jigglypuff",
+    "ru": "Джигглипаф"
+  },
+  "tbl_pokemon_names_00040_166AB44": {
+    "en": "Wigglytuff",
+    "ru": "Вигглитафф"
+  },
+  "tbl_pokemon_names_00041_166AB4F": {
+    "en": "Zubat",
+    "ru": "Зубат"
+  },
+  "tbl_pokemon_names_00042_166AB5A": {
+    "en": "Golbat",
+    "ru": "Голбат"
+  },
+  "tbl_pokemon_names_00043_166AB65": {
+    "en": "Oddish",
+    "ru": "Оддиш"
+  },
+  "tbl_pokemon_names_00044_166AB70": {
+    "en": "Gloom",
+    "ru": "Глум"
+  },
+  "tbl_pokemon_names_00045_166AB7B": {
+    "en": "Vileplume",
+    "ru": "Вайлплюм"
+  },
+  "tbl_pokemon_names_00046_166AB86": {
+    "en": "Paras",
+    "ru": "Парас"
+  },
+  "tbl_pokemon_names_00047_166AB91": {
+    "en": "Parasect",
+    "ru": "Парасект"
+  },
+  "tbl_pokemon_names_00048_166AB9C": {
+    "en": "Venonat",
+    "ru": "Венонат"
+  },
+  "tbl_pokemon_names_00049_166ABA7": {
+    "en": "Venomoth",
+    "ru": "Веномот"
+  },
+  "tbl_pokemon_names_00050_166ABB2": {
+    "en": "Diglett",
+    "ru": "Диглетт"
+  },
+  "tbl_pokemon_names_00051_166ABBD": {
+    "en": "Dugtrio",
+    "ru": "Дагтрио"
+  },
+  "tbl_pokemon_names_00052_166ABC8": {
+    "en": "Meowth",
+    "ru": "Мяут"
+  },
+  "tbl_pokemon_names_00053_166ABD3": {
+    "en": "Persian",
+    "ru": "Персиан"
+  },
+  "tbl_pokemon_names_00054_166ABDE": {
+    "en": "Psyduck",
+    "ru": "Псайдак"
+  },
+  "tbl_pokemon_names_00055_166ABE9": {
+    "en": "Golduck",
+    "ru": "Голдак"
+  },
+  "tbl_pokemon_names_00056_166ABF4": {
+    "en": "Mankey",
+    "ru": "Манки"
+  },
+  "tbl_pokemon_names_00057_166ABFF": {
+    "en": "Primeape",
+    "ru": "Праймейп"
+  },
+  "tbl_pokemon_names_00058_166AC0A": {
+    "en": "Growlithe",
+    "ru": "Гроулит"
+  },
+  "tbl_pokemon_names_00059_166AC15": {
+    "en": "Arcanine",
+    "ru": "Арканайн"
+  },
+  "tbl_pokemon_names_00060_166AC20": {
+    "en": "Poliwag",
+    "ru": "Поливаг"
+  },
+  "tbl_pokemon_names_00061_166AC2B": {
+    "en": "Poliwhirl",
+    "ru": "Поливирл"
+  },
+  "tbl_pokemon_names_00062_166AC36": {
+    "en": "Poliwrath",
+    "ru": "Поливрат"
+  },
+  "tbl_pokemon_names_00063_166AC41": {
+    "en": "Abra",
+    "ru": "Абра"
+  },
+  "tbl_pokemon_names_00064_166AC4C": {
+    "en": "Kadabra",
+    "ru": "Кадабра"
+  },
+  "tbl_pokemon_names_00065_166AC57": {
+    "en": "Alakazam",
+    "ru": "Алаказам"
+  },
+  "tbl_pokemon_names_00066_166AC62": {
+    "en": "Machop",
+    "ru": "Мачоп"
+  },
+  "tbl_pokemon_names_00067_166AC6D": {
+    "en": "Machoke",
+    "ru": "Мачоук"
+  },
+  "tbl_pokemon_names_00068_166AC78": {
+    "en": "Machamp",
+    "ru": "Мачамп"
+  },
+  "tbl_pokemon_names_00069_166AC83": {
+    "en": "Bellsprout",
+    "ru": "Беллспраут"
+  },
+  "tbl_pokemon_names_00070_166AC8E": {
+    "en": "Weepinbell",
+    "ru": "Випинбелл"
+  },
+  "tbl_pokemon_names_00071_166AC99": {
+    "en": "Victreebel",
+    "ru": "Виктрибел"
+  },
+  "tbl_pokemon_names_00072_166ACA4": {
+    "en": "Tentacool",
+    "ru": "Тентакул"
+  },
+  "tbl_pokemon_names_00073_166ACAF": {
+    "en": "Tentacruel",
+    "ru": "Тентакрул"
+  },
+  "tbl_pokemon_names_00074_166ACBA": {
+    "en": "Geodude",
+    "ru": "Геодуд"
+  },
+  "tbl_pokemon_names_00075_166ACC5": {
+    "en": "Graveler",
+    "ru": "Гравелер"
+  },
+  "tbl_pokemon_names_00076_166ACD0": {
+    "en": "Golem",
+    "ru": "Голем"
+  },
+  "tbl_pokemon_names_00077_166ACDB": {
+    "en": "Ponyta",
+    "ru": "Понита"
+  },
+  "tbl_pokemon_names_00078_166ACE6": {
+    "en": "Rapidash",
+    "ru": "Рапидаш"
+  },
+  "tbl_pokemon_names_00079_166ACF1": {
+    "en": "Slowpoke",
+    "ru": "Слоупок"
+  },
+  "tbl_pokemon_names_00080_166ACFC": {
+    "en": "Slowbro",
+    "ru": "Слоубро"
+  },
+  "tbl_pokemon_names_00081_166AD07": {
+    "en": "Magnemite",
+    "ru": "Магнемайт"
+  },
+  "tbl_pokemon_names_00082_166AD12": {
+    "en": "Magneton",
+    "ru": "Магнетон"
+  },
+  "tbl_pokemon_names_00083_166AD1D": {
+    "en": "Farfetch’d",
+    "ru": "Фарфетчд"
+  },
+  "tbl_pokemon_names_00084_166AD28": {
+    "en": "Doduo",
+    "ru": "Додуо"
+  },
+  "tbl_pokemon_names_00085_166AD33": {
+    "en": "Dodrio",
+    "ru": "Додрио"
+  },
+  "tbl_pokemon_names_00086_166AD3E": {
+    "en": "Seel",
+    "ru": "Сил"
+  },
+  "tbl_pokemon_names_00087_166AD49": {
+    "en": "Dewgong",
+    "ru": "Дьюгонг"
+  },
+  "tbl_pokemon_names_00088_166AD54": {
+    "en": "Grimer",
+    "ru": "Граймер"
+  },
+  "tbl_pokemon_names_00089_166AD5F": {
+    "en": "Muk",
+    "ru": "Мак"
+  },
+  "tbl_pokemon_names_00090_166AD6A": {
+    "en": "Shellder",
+    "ru": "Шеллдер"
+  },
+  "tbl_pokemon_names_00091_166AD75": {
+    "en": "Cloyster",
+    "ru": "Клойстер"
+  },
+  "tbl_pokemon_names_00092_166AD80": {
+    "en": "Gastly",
+    "ru": "Гастли"
+  },
+  "tbl_pokemon_names_00093_166AD8B": {
+    "en": "Haunter",
+    "ru": "Хонтер"
+  },
+  "tbl_pokemon_names_00094_166AD96": {
+    "en": "Gengar",
+    "ru": "Генгар"
+  },
+  "tbl_pokemon_names_00095_166ADA1": {
+    "en": "Onix",
+    "ru": "Оникс"
+  },
+  "tbl_pokemon_names_00096_166ADAC": {
+    "en": "Drowzee",
+    "ru": "Драузи"
+  },
+  "tbl_pokemon_names_00097_166ADB7": {
+    "en": "Hypno",
+    "ru": "Гипно"
+  },
+  "tbl_pokemon_names_00098_166ADC2": {
+    "en": "Krabby",
+    "ru": "Крабби"
+  },
+  "tbl_pokemon_names_00099_166ADCD": {
+    "en": "Kingler",
+    "ru": "Кинглер"
+  },
+  "tbl_pokemon_names_00100_166ADD8": {
+    "en": "Voltorb",
+    "ru": "Волторб"
+  },
+  "tbl_pokemon_names_00101_166ADE3": {
+    "en": "Electrode",
+    "ru": "Электрод"
+  },
+  "tbl_pokemon_names_00102_166ADEE": {
+    "en": "Exeggcute",
+    "ru": "Эксегкьют"
+  },
+  "tbl_pokemon_names_00103_166ADF9": {
+    "en": "Exeggutor",
+    "ru": "Экзегкьютр"
+  },
+  "tbl_pokemon_names_00104_166AE04": {
+    "en": "Cubone",
+    "ru": "Кьюбон"
+  },
+  "tbl_pokemon_names_00105_166AE0F": {
+    "en": "Marowak",
+    "ru": "Маровак"
+  },
+  "tbl_pokemon_names_00106_166AE1A": {
+    "en": "Hitmonlee",
+    "ru": "Хитмонли"
+  },
+  "tbl_pokemon_names_00107_166AE25": {
+    "en": "Hitmonchan",
+    "ru": "Хитмончан"
+  },
+  "tbl_pokemon_names_00108_166AE30": {
+    "en": "Lickitung",
+    "ru": "Ликитанг"
+  },
+  "tbl_pokemon_names_00109_166AE3B": {
+    "en": "Koffing",
+    "ru": "Коффинг"
+  },
+  "tbl_pokemon_names_00110_166AE46": {
+    "en": "Weezing",
+    "ru": "Визинг"
+  },
+  "tbl_pokemon_names_00111_166AE51": {
+    "en": "Rhyhorn",
+    "ru": "Райхорн"
+  },
+  "tbl_pokemon_names_00112_166AE5C": {
+    "en": "Rhydon",
+    "ru": "Райдон"
+  },
+  "tbl_pokemon_names_00113_166AE67": {
+    "en": "Chansey",
+    "ru": "Ченси"
+  },
+  "tbl_pokemon_names_00114_166AE72": {
+    "en": "Tangela",
+    "ru": "Тангела"
+  },
+  "tbl_pokemon_names_00115_166AE7D": {
+    "en": "Kangaskhan",
+    "ru": "Кангасхан"
+  },
+  "tbl_pokemon_names_00116_166AE88": {
+    "en": "Horsea",
+    "ru": "Хорси"
+  },
+  "tbl_pokemon_names_00117_166AE93": {
+    "en": "Seadra",
+    "ru": "Сидра"
+  },
+  "tbl_pokemon_names_00118_166AE9E": {
+    "en": "Goldeen",
+    "ru": "Голдин"
+  },
+  "tbl_pokemon_names_00119_166AEA9": {
+    "en": "Seaking",
+    "ru": "Сикинг"
+  },
+  "tbl_pokemon_names_00120_166AEB4": {
+    "en": "Staryu",
+    "ru": "Старью"
+  },
+  "tbl_pokemon_names_00121_166AEBF": {
+    "en": "Starmie",
+    "ru": "Старми"
+  },
+  "tbl_pokemon_names_00122_166AECA": {
+    "en": "Mr. Mime",
+    "ru": "М-р Майм"
+  },
+  "tbl_pokemon_names_00123_166AED5": {
+    "en": "Scyther",
+    "ru": "Скайтер"
+  },
+  "tbl_pokemon_names_00124_166AEE0": {
+    "en": "Jynx",
+    "ru": "Джинкс"
+  },
+  "tbl_pokemon_names_00125_166AEEB": {
+    "en": "Electabuzz",
+    "ru": "Электабазз"
+  },
+  "tbl_pokemon_names_00126_166AEF6": {
+    "en": "Magmar",
+    "ru": "Магмар"
+  },
+  "tbl_pokemon_names_00127_166AF01": {
+    "en": "Pinsir",
+    "ru": "Пинсир"
+  },
+  "tbl_pokemon_names_00128_166AF0C": {
+    "en": "Tauros",
+    "ru": "Таурос"
+  },
+  "tbl_pokemon_names_00129_166AF17": {
+    "en": "Magikarp",
+    "ru": "Мэджикарп"
+  },
+  "tbl_pokemon_names_00130_166AF22": {
+    "en": "Gyarados",
+    "ru": "Гиарадос"
+  },
+  "tbl_pokemon_names_00131_166AF2D": {
+    "en": "Lapras",
+    "ru": "Лапрас"
+  },
+  "tbl_pokemon_names_00132_166AF38": {
+    "en": "Ditto",
+    "ru": "Дитто"
+  },
+  "tbl_pokemon_names_00133_166AF43": {
+    "en": "Eevee",
+    "ru": "Иви"
+  },
+  "tbl_pokemon_names_00134_166AF4E": {
+    "en": "Vaporeon",
+    "ru": "Вапореон"
+  },
+  "tbl_pokemon_names_00135_166AF59": {
+    "en": "Jolteon",
+    "ru": "Джолтеон"
+  },
+  "tbl_pokemon_names_00136_166AF64": {
+    "en": "Flareon",
+    "ru": "Флареон"
+  },
+  "tbl_pokemon_names_00137_166AF6F": {
+    "en": "Porygon",
+    "ru": "Поригон"
+  },
+  "tbl_pokemon_names_00138_166AF7A": {
+    "en": "Omanyte",
+    "ru": "Оманайт"
+  },
+  "tbl_pokemon_names_00139_166AF85": {
+    "en": "Omastar",
+    "ru": "Омастар"
+  },
+  "tbl_pokemon_names_00140_166AF90": {
+    "en": "Kabuto",
+    "ru": "Кабуто"
+  },
+  "tbl_pokemon_names_00141_166AF9B": {
+    "en": "Kabutops",
+    "ru": "Кабутопс"
+  },
+  "tbl_pokemon_names_00142_166AFA6": {
+    "en": "Aerodactyl",
+    "ru": "Аэродактил"
+  },
+  "tbl_pokemon_names_00143_166AFB1": {
+    "en": "Snorlax",
+    "ru": "Снорлакс"
+  },
+  "tbl_pokemon_names_00144_166AFBC": {
+    "en": "Articuno",
+    "ru": "Артикуно"
+  },
+  "tbl_pokemon_names_00145_166AFC7": {
+    "en": "Zapdos",
+    "ru": "Запдос"
+  },
+  "tbl_pokemon_names_00146_166AFD2": {
+    "en": "Moltres",
+    "ru": "Молтрес"
+  },
+  "tbl_pokemon_names_00147_166AFDD": {
+    "en": "Dratini",
+    "ru": "Дратини"
+  },
+  "tbl_pokemon_names_00148_166AFE8": {
+    "en": "Dragonair",
+    "ru": "Драгонэйр"
+  },
+  "tbl_pokemon_names_00149_166AFF3": {
+    "en": "Dragonite",
+    "ru": "Драгонайт"
+  },
+  "tbl_pokemon_names_00150_166AFFE": {
+    "en": "Mewtwo",
+    "ru": "Мьюту"
+  },
+  "tbl_pokemon_names_00151_166B009": {
+    "en": "Mew",
+    "ru": "Мью"
+  },
+  "tbl_pokemon_names_00152_166B014": {
+    "en": "Chikorita",
+    "ru": "Чикорита"
+  },
+  "tbl_pokemon_names_00153_166B01F": {
+    "en": "Bayleef",
+    "ru": "Бэйлиф"
+  },
+  "tbl_pokemon_names_00154_166B02A": {
+    "en": "Meganium",
+    "ru": "Меганиум"
+  },
+  "tbl_pokemon_names_00155_166B035": {
+    "en": "Cyndaquil",
+    "ru": "Синдаквил"
+  },
+  "tbl_pokemon_names_00156_166B040": {
+    "en": "Quilava",
+    "ru": "Квилава"
+  },
+  "tbl_pokemon_names_00157_166B04B": {
+    "en": "Typhlosion",
+    "ru": "Тайфложн"
+  },
+  "tbl_pokemon_names_00158_166B056": {
+    "en": "Totodile",
+    "ru": "Тотодайл"
+  },
+  "tbl_pokemon_names_00159_166B061": {
+    "en": "Croconaw",
+    "ru": "Кроконав"
+  },
+  "tbl_pokemon_names_00160_166B06C": {
+    "en": "Feraligatr",
+    "ru": "Фералигатр"
+  },
+  "tbl_pokemon_names_00161_166B077": {
+    "en": "Sentret",
+    "ru": "Сентрет"
+  },
+  "tbl_pokemon_names_00162_166B082": {
+    "en": "Furret",
+    "ru": "Фуррет"
+  },
+  "tbl_pokemon_names_00163_166B08D": {
+    "en": "Hoothoot",
+    "ru": "Хутхут"
+  },
+  "tbl_pokemon_names_00164_166B098": {
+    "en": "Noctowl",
+    "ru": "Ноктоул"
+  },
+  "tbl_pokemon_names_00165_166B0A3": {
+    "en": "Ledyba",
+    "ru": "Ледиба"
+  },
+  "tbl_pokemon_names_00166_166B0AE": {
+    "en": "Ledian",
+    "ru": "Ледиан"
+  },
+  "tbl_pokemon_names_00167_166B0B9": {
+    "en": "Spinarak",
+    "ru": "Спинарак"
+  },
+  "tbl_pokemon_names_00168_166B0C4": {
+    "en": "Ariados",
+    "ru": "Ариадос"
+  },
+  "tbl_pokemon_names_00169_166B0CF": {
+    "en": "Crobat",
+    "ru": "Кробат"
+  },
+  "tbl_pokemon_names_00170_166B0DA": {
+    "en": "Chinchou",
+    "ru": "Чинчоу"
+  },
+  "tbl_pokemon_names_00171_166B0E5": {
+    "en": "Lanturn",
+    "ru": "Лантурн"
+  },
+  "tbl_pokemon_names_00172_166B0F0": {
+    "en": "Pichu",
+    "ru": "Пичу"
+  },
+  "tbl_pokemon_names_00173_166B0FB": {
+    "en": "Cleffa",
+    "ru": "Клеффа"
+  },
+  "tbl_pokemon_names_00174_166B106": {
+    "en": "Igglybuff",
+    "ru": "Игглибафф"
+  },
+  "tbl_pokemon_names_00175_166B111": {
+    "en": "Togepi",
+    "ru": "Тогэпи"
+  },
+  "tbl_pokemon_names_00176_166B11C": {
+    "en": "Togetic",
+    "ru": "Тогэтик"
+  },
+  "tbl_pokemon_names_00177_166B127": {
+    "en": "Natu",
+    "ru": "Нату"
+  },
+  "tbl_pokemon_names_00178_166B132": {
+    "en": "Xatu",
+    "ru": "Ксату"
+  },
+  "tbl_pokemon_names_00179_166B13D": {
+    "en": "Mareep",
+    "ru": "Марип"
+  },
+  "tbl_pokemon_names_00180_166B148": {
+    "en": "Flaaffy",
+    "ru": "Флааффи"
+  },
+  "tbl_pokemon_names_00181_166B153": {
+    "en": "Ampharos",
+    "ru": "Амфарос"
+  },
+  "tbl_pokemon_names_00182_166B15E": {
+    "en": "Bellossom",
+    "ru": "Беллосом"
+  },
+  "tbl_pokemon_names_00183_166B169": {
+    "en": "Marill",
+    "ru": "Мэрилл"
+  },
+  "tbl_pokemon_names_00184_166B174": {
+    "en": "Azumarill",
+    "ru": "Азумарилл"
+  },
+  "tbl_pokemon_names_00185_166B17F": {
+    "en": "Sudowoodo",
+    "ru": "Судовуду"
+  },
+  "tbl_pokemon_names_00186_166B18A": {
+    "en": "Politoed",
+    "ru": "Политоед"
+  },
+  "tbl_pokemon_names_00187_166B195": {
+    "en": "Hoppip",
+    "ru": "Хоппип"
+  },
+  "tbl_pokemon_names_00188_166B1A0": {
+    "en": "Skiploom",
+    "ru": "Скиплум"
+  },
+  "tbl_pokemon_names_00189_166B1AB": {
+    "en": "Jumpluff",
+    "ru": "Джамплафф"
+  },
+  "tbl_pokemon_names_00190_166B1B6": {
+    "en": "Aipom",
+    "ru": "Эйпом"
+  },
+  "tbl_pokemon_names_00191_166B1C1": {
+    "en": "Sunkern",
+    "ru": "Санкерн"
+  },
+  "tbl_pokemon_names_00192_166B1CC": {
+    "en": "Sunflora",
+    "ru": "Санфлора"
+  },
+  "tbl_pokemon_names_00193_166B1D7": {
+    "en": "Yanma",
+    "ru": "Янма"
+  },
+  "tbl_pokemon_names_00194_166B1E2": {
+    "en": "Wooper",
+    "ru": "Вупер"
+  },
+  "tbl_pokemon_names_00195_166B1ED": {
+    "en": "Quagsire",
+    "ru": "Квагсайр"
+  },
+  "tbl_pokemon_names_00196_166B1F8": {
+    "en": "Espeon",
+    "ru": "Эспеон"
+  },
+  "tbl_pokemon_names_00197_166B203": {
+    "en": "Umbreon",
+    "ru": "Амбреон"
+  },
+  "tbl_pokemon_names_00198_166B20E": {
+    "en": "Murkrow",
+    "ru": "Муркроу"
+  },
+  "tbl_pokemon_names_00199_166B219": {
+    "en": "Slowking",
+    "ru": "Слоукинг"
+  },
+  "tbl_pokemon_names_00200_166B224": {
+    "en": "Misdreavus",
+    "ru": "Мисдривус"
+  },
+  "tbl_pokemon_names_00201_166B22F": {
+    "en": "Unown",
+    "ru": "Аноун"
+  },
+  "tbl_pokemon_names_00202_166B23A": {
+    "en": "Wobbuffet",
+    "ru": "Воббаффет"
+  },
+  "tbl_pokemon_names_00203_166B245": {
+    "en": "Girafarig",
+    "ru": "Жирафариг"
+  },
+  "tbl_pokemon_names_00204_166B250": {
+    "en": "Pineco",
+    "ru": "Пайнеко"
+  },
+  "tbl_pokemon_names_00205_166B25B": {
+    "en": "Forretress",
+    "ru": "Форретресс"
+  },
+  "tbl_pokemon_names_00206_166B266": {
+    "en": "Dunsparce",
+    "ru": "Данспарс"
+  },
+  "tbl_pokemon_names_00207_166B271": {
+    "en": "Gligar",
+    "ru": "Глайгар"
+  },
+  "tbl_pokemon_names_00208_166B27C": {
+    "en": "Steelix",
+    "ru": "Стиликс"
+  },
+  "tbl_pokemon_names_00209_166B287": {
+    "en": "Snubbull",
+    "ru": "Снаббулл"
+  },
+  "tbl_pokemon_names_00210_166B292": {
+    "en": "Granbull",
+    "ru": "Грэнбулл"
+  },
+  "tbl_pokemon_names_00211_166B29D": {
+    "en": "Qwilfish",
+    "ru": "Квилфиш"
+  },
+  "tbl_pokemon_names_00212_166B2A8": {
+    "en": "Scizor",
+    "ru": "Сизор"
+  },
+  "tbl_pokemon_names_00213_166B2B3": {
+    "en": "Shuckle",
+    "ru": "Шакл"
+  },
+  "tbl_pokemon_names_00214_166B2BE": {
+    "en": "Heracross",
+    "ru": "Геракросс"
+  },
+  "tbl_pokemon_names_00215_166B2C9": {
+    "en": "Sneasel",
+    "ru": "Снизел"
+  },
+  "tbl_pokemon_names_00216_166B2D4": {
+    "en": "Teddiursa",
+    "ru": "Теддиурса"
+  },
+  "tbl_pokemon_names_00217_166B2DF": {
+    "en": "Ursaring",
+    "ru": "Урсаринг"
+  },
+  "tbl_pokemon_names_00218_166B2EA": {
+    "en": "Slugma",
+    "ru": "Слагма"
+  },
+  "tbl_pokemon_names_00219_166B2F5": {
+    "en": "Magcargo",
+    "ru": "Магкарго"
+  },
+  "tbl_pokemon_names_00220_166B300": {
+    "en": "Swinub",
+    "ru": "Свинуб"
+  },
+  "tbl_pokemon_names_00221_166B30B": {
+    "en": "Piloswine",
+    "ru": "Пилосвайн"
+  },
+  "tbl_pokemon_names_00222_166B316": {
+    "en": "Corsola",
+    "ru": "Корсола"
+  },
+  "tbl_pokemon_names_00223_166B321": {
+    "en": "Remoraid",
+    "ru": "Реморэйд"
+  },
+  "tbl_pokemon_names_00224_166B32C": {
+    "en": "Octillery",
+    "ru": "Октиллери"
+  },
+  "tbl_pokemon_names_00225_166B337": {
+    "en": "Delibird",
+    "ru": "Делибёрд"
+  },
+  "tbl_pokemon_names_00226_166B342": {
+    "en": "Mantine",
+    "ru": "Мантайн"
+  },
+  "tbl_pokemon_names_00227_166B34D": {
+    "en": "Skarmory",
+    "ru": "Скармори"
+  },
+  "tbl_pokemon_names_00228_166B358": {
+    "en": "Houndour",
+    "ru": "Хандор"
+  },
+  "tbl_pokemon_names_00229_166B363": {
+    "en": "Houndoom",
+    "ru": "Хандум"
+  },
+  "tbl_pokemon_names_00230_166B36E": {
+    "en": "Kingdra",
+    "ru": "Кингдра"
+  },
+  "tbl_pokemon_names_00231_166B379": {
+    "en": "Phanpy",
+    "ru": "Фэнпи"
+  },
+  "tbl_pokemon_names_00232_166B384": {
+    "en": "Donphan",
+    "ru": "Донфэн"
+  },
+  "tbl_pokemon_names_00233_166B38F": {
+    "en": "Porygon2",
+    "ru": "Поригон-2"
+  },
+  "tbl_pokemon_names_00234_166B39A": {
+    "en": "Stantler",
+    "ru": "Стантлер"
+  },
+  "tbl_pokemon_names_00235_166B3A5": {
+    "en": "Smeargle",
+    "ru": "Смиргл"
+  },
+  "tbl_pokemon_names_00236_166B3B0": {
+    "en": "Tyrogue",
+    "ru": "Тайрог"
+  },
+  "tbl_pokemon_names_00237_166B3BB": {
+    "en": "Hitmontop",
+    "ru": "Хитмонтоп"
+  },
+  "tbl_pokemon_names_00238_166B3C6": {
+    "en": "Smoochum",
+    "ru": "Смучум"
+  },
+  "tbl_pokemon_names_00239_166B3D1": {
+    "en": "Elekid",
+    "ru": "Элекид"
+  },
+  "tbl_pokemon_names_00240_166B3DC": {
+    "en": "Magby",
+    "ru": "Магби"
+  },
+  "tbl_pokemon_names_00241_166B3E7": {
+    "en": "Miltank",
+    "ru": "Милтанк"
+  },
+  "tbl_pokemon_names_00242_166B3F2": {
+    "en": "Blissey",
+    "ru": "Блисси"
+  },
+  "tbl_pokemon_names_00243_166B3FD": {
+    "en": "Raikou",
+    "ru": "Райку"
+  },
+  "tbl_pokemon_names_00244_166B408": {
+    "en": "Entei",
+    "ru": "Энтей"
+  },
+  "tbl_pokemon_names_00245_166B413": {
+    "en": "Suicune",
+    "ru": "Суикун"
+  },
+  "tbl_pokemon_names_00246_166B41E": {
+    "en": "Larvitar",
+    "ru": "Ларвитар"
+  },
+  "tbl_pokemon_names_00247_166B429": {
+    "en": "Pupitar",
+    "ru": "Пьюпитар"
+  },
+  "tbl_pokemon_names_00248_166B434": {
+    "en": "Tyranitar",
+    "ru": "Тиранитар"
+  },
+  "tbl_pokemon_names_00249_166B43F": {
+    "en": "Lugia",
+    "ru": "Лугиа"
+  },
+  "tbl_pokemon_names_00250_166B44A": {
+    "en": "Ho-Oh",
+    "ru": "Хо-Ох"
+  },
+  "tbl_pokemon_names_00251_166B455": {
+    "en": "Celebi",
+    "ru": "Селеби"
+  },
+  "tbl_pokemon_names_00252_166B460": {
+    "en": "Egg",
+    "ru": "Яйцо"
+  },
+  "tbl_pokemon_names_00253_166B46B": {
+    "en": "MISSINGNO.",
+    "ru": "МИССИНГНО."
+  },
+  "tbl_pokemon_names_00254_166B476": {
+    "en": "?"
+  },
+  "tbl_pokemon_names_00255_166B481": {
+    "en": "?"
+  },
+  "tbl_pokemon_names_00256_166B48C": {
+    "en": "?"
+  },
+  "tbl_pokemon_names_00257_166B497": {
+    "en": "?"
+  },
+  "tbl_pokemon_names_00258_166B4A2": {
+    "en": "?"
+  },
+  "tbl_pokemon_names_00259_166B4AD": {
+    "en": "?"
+  },
+  "tbl_pokemon_names_00260_166B4B8": {
+    "en": "?"
+  },
+  "tbl_pokemon_names_00261_166B4C3": {
+    "en": "?"
+  },
+  "tbl_pokemon_names_00262_166B4CE": {
+    "en": "?"
+  },
+  "tbl_pokemon_names_00263_166B4D9": {
+    "en": "?"
+  },
+  "tbl_pokemon_names_00264_166B4E4": {
+    "en": "?"
+  },
+  "tbl_pokemon_names_00265_166B4EF": {
+    "en": "?"
+  },
+  "tbl_pokemon_names_00266_166B4FA": {
+    "en": "?"
+  },
+  "tbl_pokemon_names_00267_166B505": {
+    "en": "?"
+  },
+  "tbl_pokemon_names_00268_166B510": {
+    "en": "?"
+  },
+  "tbl_pokemon_names_00269_166B51B": {
+    "en": "?"
+  },
+  "tbl_pokemon_names_00270_166B526": {
+    "en": "?"
+  },
+  "tbl_pokemon_names_00271_166B531": {
+    "en": "?"
+  },
+  "tbl_pokemon_names_00272_166B53C": {
+    "en": "?"
+  },
+  "tbl_pokemon_names_00273_166B547": {
+    "en": "?"
+  },
+  "tbl_pokemon_names_00274_166B552": {
+    "en": "?"
+  },
+  "tbl_pokemon_names_00275_166B55D": {
+    "en": "?"
+  },
+  "tbl_pokemon_names_00276_166B568": {
+    "en": "?"
+  },
+  "tbl_pokemon_names_00277_166B573": {
+    "en": "Treecko",
+    "ru": "Трико"
+  },
+  "tbl_pokemon_names_00278_166B57E": {
+    "en": "Grovyle",
+    "ru": "Гровайл"
+  },
+  "tbl_pokemon_names_00279_166B589": {
+    "en": "Sceptile",
+    "ru": "Септайл"
+  },
+  "tbl_pokemon_names_00280_166B594": {
+    "en": "Torchic",
+    "ru": "Торчик"
+  },
+  "tbl_pokemon_names_00281_166B59F": {
+    "en": "Combusken",
+    "ru": "Комбаскен"
+  },
+  "tbl_pokemon_names_00282_166B5AA": {
+    "en": "Blaziken",
+    "ru": "Блейзикен"
+  },
+  "tbl_pokemon_names_00283_166B5B5": {
+    "en": "Mudkip",
+    "ru": "Мадкип"
+  },
+  "tbl_pokemon_names_00284_166B5C0": {
+    "en": "Marshtomp",
+    "ru": "Марштомп"
+  },
+  "tbl_pokemon_names_00285_166B5CB": {
+    "en": "Swampert",
+    "ru": "Свамперт"
+  },
+  "tbl_pokemon_names_00286_166B5D6": {
+    "en": "Poochyena",
+    "ru": "Пучиена"
+  },
+  "tbl_pokemon_names_00287_166B5E1": {
+    "en": "Mightyena",
+    "ru": "Майтиена"
+  },
+  "tbl_pokemon_names_00288_166B5EC": {
+    "en": "Zigzagoon",
+    "ru": "Зигзагун"
+  },
+  "tbl_pokemon_names_00289_166B5F7": {
+    "en": "Linoone",
+    "ru": "Лайнун"
+  },
+  "tbl_pokemon_names_00290_166B602": {
+    "en": "Wurmple",
+    "ru": "Вурмпл"
+  },
+  "tbl_pokemon_names_00291_166B60D": {
+    "en": "Silcoon",
+    "ru": "Силкун"
+  },
+  "tbl_pokemon_names_00292_166B618": {
+    "en": "Beautifly",
+    "ru": "Бьютифлай"
+  },
+  "tbl_pokemon_names_00293_166B623": {
+    "en": "Cascoon",
+    "ru": "Каскун"
+  },
+  "tbl_pokemon_names_00294_166B62E": {
+    "en": "Dustox",
+    "ru": "Дастокс"
+  },
+  "tbl_pokemon_names_00295_166B639": {
+    "en": "Lotad",
+    "ru": "Лотад"
+  },
+  "tbl_pokemon_names_00296_166B644": {
+    "en": "Lombre",
+    "ru": "Ломбрэ"
+  },
+  "tbl_pokemon_names_00297_166B64F": {
+    "en": "Ludicolo",
+    "ru": "Лудиколо"
+  },
+  "tbl_pokemon_names_00298_166B65A": {
+    "en": "Seedot",
+    "ru": "Сидот"
+  },
+  "tbl_pokemon_names_00299_166B665": {
+    "en": "Nuzleaf",
+    "ru": "Назлиф"
+  },
+  "tbl_pokemon_names_00300_166B670": {
+    "en": "Shiftry",
+    "ru": "Шифтри"
+  },
+  "tbl_pokemon_names_00301_166B67B": {
+    "en": "Nincada",
+    "ru": "Нинкада"
+  },
+  "tbl_pokemon_names_00302_166B686": {
+    "en": "Ninjask",
+    "ru": "Нинджаск"
+  },
+  "tbl_pokemon_names_00303_166B691": {
+    "en": "Shedinja",
+    "ru": "Шединья"
+  },
+  "tbl_pokemon_names_00304_166B69C": {
+    "en": "Taillow",
+    "ru": "Тэйллоу"
+  },
+  "tbl_pokemon_names_00305_166B6A7": {
+    "en": "Swellow",
+    "ru": "Свеллоу"
+  },
+  "tbl_pokemon_names_00306_166B6B2": {
+    "en": "Shroomish",
+    "ru": "Шрумиш"
+  },
+  "tbl_pokemon_names_00307_166B6BD": {
+    "en": "Breloom",
+    "ru": "Брелум"
+  },
+  "tbl_pokemon_names_00308_166B6C8": {
+    "en": "Spinda",
+    "ru": "Спинда"
+  },
+  "tbl_pokemon_names_00309_166B6D3": {
+    "en": "Wingull",
+    "ru": "Вингалл"
+  },
+  "tbl_pokemon_names_00310_166B6DE": {
+    "en": "Pelipper",
+    "ru": "Пелиппер"
+  },
+  "tbl_pokemon_names_00311_166B6E9": {
+    "en": "Surskit",
+    "ru": "Сурскит"
+  },
+  "tbl_pokemon_names_00312_166B6F4": {
+    "en": "Masquerain",
+    "ru": "Маскерейн"
+  },
+  "tbl_pokemon_names_00313_166B6FF": {
+    "en": "Wailmer",
+    "ru": "Вэйлмер"
+  },
+  "tbl_pokemon_names_00314_166B70A": {
+    "en": "Wailord",
+    "ru": "Вэйлорд"
+  },
+  "tbl_pokemon_names_00315_166B715": {
+    "en": "Skitty",
+    "ru": "Скитти"
+  },
+  "tbl_pokemon_names_00316_166B720": {
+    "en": "Delcatty",
+    "ru": "Делкатти"
+  },
+  "tbl_pokemon_names_00317_166B72B": {
+    "en": "Kecleon",
+    "ru": "Кеклеон"
+  },
+  "tbl_pokemon_names_00318_166B736": {
+    "en": "Baltoy",
+    "ru": "Балтой"
+  },
+  "tbl_pokemon_names_00319_166B741": {
+    "en": "Claydol",
+    "ru": "Клэйдол"
+  },
+  "tbl_pokemon_names_00320_166B74C": {
+    "en": "Nosepass",
+    "ru": "Ноузпасс"
+  },
+  "tbl_pokemon_names_00321_166B757": {
+    "en": "Torkoal",
+    "ru": "Торкол"
+  },
+  "tbl_pokemon_names_00322_166B762": {
+    "en": "Sableye",
+    "ru": "Сэйблай"
+  },
+  "tbl_pokemon_names_00323_166B76D": {
+    "en": "Barboach",
+    "ru": "Барбоч"
+  },
+  "tbl_pokemon_names_00324_166B778": {
+    "en": "Whiscash",
+    "ru": "Вискаш"
+  },
+  "tbl_pokemon_names_00325_166B783": {
+    "en": "Luvdisc",
+    "ru": "Лавдиск"
+  },
+  "tbl_pokemon_names_00326_166B78E": {
+    "en": "Corphish",
+    "ru": "Корфиш"
+  },
+  "tbl_pokemon_names_00327_166B799": {
+    "en": "Crawdaunt",
+    "ru": "Крадонт"
+  },
+  "tbl_pokemon_names_00328_166B7A4": {
+    "en": "Feebas",
+    "ru": "Фибас"
+  },
+  "tbl_pokemon_names_00329_166B7AF": {
+    "en": "Milotic",
+    "ru": "Майлотик"
+  },
+  "tbl_pokemon_names_00330_166B7BA": {
+    "en": "Carvanha",
+    "ru": "Карванья"
+  },
+  "tbl_pokemon_names_00331_166B7C5": {
+    "en": "Sharpedo",
+    "ru": "Шарпедо"
+  },
+  "tbl_pokemon_names_00332_166B7D0": {
+    "en": "Trapinch",
+    "ru": "Трапинч"
+  },
+  "tbl_pokemon_names_00333_166B7DB": {
+    "en": "Vibrava",
+    "ru": "Вибрава"
+  },
+  "tbl_pokemon_names_00334_166B7E6": {
+    "en": "Flygon",
+    "ru": "Флайгон"
+  },
+  "tbl_pokemon_names_00335_166B7F1": {
+    "en": "Makuhita",
+    "ru": "Макухита"
+  },
+  "tbl_pokemon_names_00336_166B7FC": {
+    "en": "Hariyama",
+    "ru": "Харияма"
+  },
+  "tbl_pokemon_names_00337_166B807": {
+    "en": "Electrike",
+    "ru": "Электрайк"
+  },
+  "tbl_pokemon_names_00338_166B812": {
+    "en": "Manectric",
+    "ru": "Манектрик"
+  },
+  "tbl_pokemon_names_00339_166B81D": {
+    "en": "Numel",
+    "ru": "Намел"
+  },
+  "tbl_pokemon_names_00340_166B828": {
+    "en": "Camerupt",
+    "ru": "Камерапт"
+  },
+  "tbl_pokemon_names_00341_166B833": {
+    "en": "Spheal",
+    "ru": "Сфил"
+  },
+  "tbl_pokemon_names_00342_166B83E": {
+    "en": "Sealeo",
+    "ru": "Силео"
+  },
+  "tbl_pokemon_names_00343_166B849": {
+    "en": "Walrein",
+    "ru": "Валрейн"
+  },
+  "tbl_pokemon_names_00344_166B854": {
+    "en": "Cacnea",
+    "ru": "Какнея"
+  },
+  "tbl_pokemon_names_00345_166B85F": {
+    "en": "Cacturne",
+    "ru": "Кактурн"
+  },
+  "tbl_pokemon_names_00346_166B86A": {
+    "en": "Snorunt",
+    "ru": "Снорант"
+  },
+  "tbl_pokemon_names_00347_166B875": {
+    "en": "Glalie",
+    "ru": "Глейли"
+  },
+  "tbl_pokemon_names_00348_166B880": {
+    "en": "Lunatone",
+    "ru": "Лунатон"
+  },
+  "tbl_pokemon_names_00349_166B88B": {
+    "en": "Solrock",
+    "ru": "Солрок"
+  },
+  "tbl_pokemon_names_00350_166B896": {
+    "en": "Azurill",
+    "ru": "Азурилл"
+  },
+  "tbl_pokemon_names_00351_166B8A1": {
+    "en": "Spoink",
+    "ru": "Споинк"
+  },
+  "tbl_pokemon_names_00352_166B8AC": {
+    "en": "Grumpig",
+    "ru": "Грампиг"
+  },
+  "tbl_pokemon_names_00353_166B8B7": {
+    "en": "Plusle",
+    "ru": "Пласл"
+  },
+  "tbl_pokemon_names_00354_166B8C2": {
+    "en": "Minun",
+    "ru": "Майнун"
+  },
+  "tbl_pokemon_names_00355_166B8CD": {
+    "en": "Mawile",
+    "ru": "Мавайл"
+  },
+  "tbl_pokemon_names_00356_166B8D8": {
+    "en": "Meditite",
+    "ru": "Медитайт"
+  },
+  "tbl_pokemon_names_00357_166B8E3": {
+    "en": "Medicham",
+    "ru": "Медичам"
+  },
+  "tbl_pokemon_names_00358_166B8EE": {
+    "en": "Swablu",
+    "ru": "Сваблу"
+  },
+  "tbl_pokemon_names_00359_166B8F9": {
+    "en": "Altaria",
+    "ru": "Алтария"
+  },
+  "tbl_pokemon_names_00360_166B904": {
+    "en": "Wynaut",
+    "ru": "Вайнот"
+  },
+  "tbl_pokemon_names_00361_166B90F": {
+    "en": "Duskull",
+    "ru": "Даскалл"
+  },
+  "tbl_pokemon_names_00362_166B91A": {
+    "en": "Dusclops",
+    "ru": "Дасклопс"
+  },
+  "tbl_pokemon_names_00363_166B925": {
+    "en": "Roselia",
+    "ru": "Розелия"
+  },
+  "tbl_pokemon_names_00364_166B930": {
+    "en": "Slakoth",
+    "ru": "Слакот"
+  },
+  "tbl_pokemon_names_00365_166B93B": {
+    "en": "Vigoroth",
+    "ru": "Вигорот"
+  },
+  "tbl_pokemon_names_00366_166B946": {
+    "en": "Slaking",
+    "ru": "Слакинг"
+  },
+  "tbl_pokemon_names_00367_166B951": {
+    "en": "Gulpin",
+    "ru": "Гальпин"
+  },
+  "tbl_pokemon_names_00368_166B95C": {
+    "en": "Swalot",
+    "ru": "Свалот"
+  },
+  "tbl_pokemon_names_00369_166B967": {
+    "en": "Tropius",
+    "ru": "Тропиус"
+  },
+  "tbl_pokemon_names_00370_166B972": {
+    "en": "Whismur",
+    "ru": "Визмур"
+  },
+  "tbl_pokemon_names_00371_166B97D": {
+    "en": "Loudred",
+    "ru": "Лаудред"
+  },
+  "tbl_pokemon_names_00372_166B988": {
+    "en": "Exploud",
+    "ru": "Эксплауд"
+  },
+  "tbl_pokemon_names_00373_166B993": {
+    "en": "Clamperl",
+    "ru": "Кламперл"
+  },
+  "tbl_pokemon_names_00374_166B99E": {
+    "en": "Huntail",
+    "ru": "Хантейл"
+  },
+  "tbl_pokemon_names_00375_166B9A9": {
+    "en": "Gorebyss",
+    "ru": "Горбисс"
+  },
+  "tbl_pokemon_names_00376_166B9B4": {
+    "en": "Absol",
+    "ru": "Абсол"
+  },
+  "tbl_pokemon_names_00377_166B9BF": {
+    "en": "Shuppet",
+    "ru": "Шаппет"
+  },
+  "tbl_pokemon_names_00378_166B9CA": {
+    "en": "Banette",
+    "ru": "Банетт"
+  },
+  "tbl_pokemon_names_00379_166B9D5": {
+    "en": "Seviper",
+    "ru": "Севайпер"
+  },
+  "tbl_pokemon_names_00380_166B9E0": {
+    "en": "Zangoose",
+    "ru": "Зангус"
+  },
+  "tbl_pokemon_names_00381_166B9EB": {
+    "en": "Relicanth",
+    "ru": "Реликант"
+  },
+  "tbl_pokemon_names_00382_166B9F6": {
+    "en": "Aron",
+    "ru": "Арон"
+  },
+  "tbl_pokemon_names_00383_166BA01": {
+    "en": "Lairon",
+    "ru": "Лайрон"
+  },
+  "tbl_pokemon_names_00384_166BA0C": {
+    "en": "Aggron",
+    "ru": "Аггрон"
+  },
+  "tbl_pokemon_names_00385_166BA17": {
+    "en": "Castform",
+    "ru": "Кастформ"
+  },
+  "tbl_pokemon_names_00386_166BA22": {
+    "en": "Volbeat",
+    "ru": "Волбит"
+  },
+  "tbl_pokemon_names_00387_166BA2D": {
+    "en": "Illumise",
+    "ru": "Иллюмайз"
+  },
+  "tbl_pokemon_names_00388_166BA38": {
+    "en": "Lileep",
+    "ru": "Лилип"
+  },
+  "tbl_pokemon_names_00389_166BA43": {
+    "en": "Cradily",
+    "ru": "Крадили"
+  },
+  "tbl_pokemon_names_00390_166BA4E": {
+    "en": "Anorith",
+    "ru": "Анорит"
+  },
+  "tbl_pokemon_names_00391_166BA59": {
+    "en": "Armaldo",
+    "ru": "Армальдо"
+  },
+  "tbl_pokemon_names_00392_166BA64": {
+    "en": "Ralts",
+    "ru": "Ролтс"
+  },
+  "tbl_pokemon_names_00393_166BA6F": {
+    "en": "Kirlia",
+    "ru": "Кирлия"
+  },
+  "tbl_pokemon_names_00394_166BA7A": {
+    "en": "Gardevoir",
+    "ru": "Гардевойр"
+  },
+  "tbl_pokemon_names_00395_166BA85": {
+    "en": "Bagon",
+    "ru": "Бейгон"
+  },
+  "tbl_pokemon_names_00396_166BA90": {
+    "en": "Shelgon",
+    "ru": "Шелгон"
+  },
+  "tbl_pokemon_names_00397_166BA9B": {
+    "en": "Salamence",
+    "ru": "Саламенс"
+  },
+  "tbl_pokemon_names_00398_166BAA6": {
+    "en": "Beldum",
+    "ru": "Белдам"
+  },
+  "tbl_pokemon_names_00399_166BAB1": {
+    "en": "Metang",
+    "ru": "Метанг"
+  },
+  "tbl_pokemon_names_00400_166BABC": {
+    "en": "Metagross",
+    "ru": "Метагросс"
+  },
+  "tbl_pokemon_names_00401_166BAC7": {
+    "en": "Regirock",
+    "ru": "Реджирок"
+  },
+  "tbl_pokemon_names_00402_166BAD2": {
+    "en": "Regice",
+    "ru": "Реджайс"
+  },
+  "tbl_pokemon_names_00403_166BADD": {
+    "en": "Registeel",
+    "ru": "Реджистил"
+  },
+  "tbl_pokemon_names_00404_166BAE8": {
+    "en": "Kyogre",
+    "ru": "Кайогр"
+  },
+  "tbl_pokemon_names_00405_166BAF3": {
+    "en": "Groudon",
+    "ru": "Граудон"
+  },
+  "tbl_pokemon_names_00406_166BAFE": {
+    "en": "Rayquaza",
+    "ru": "Райкваза"
+  },
+  "tbl_pokemon_names_00407_166BB09": {
+    "en": "Latias",
+    "ru": "Латиас"
+  },
+  "tbl_pokemon_names_00408_166BB14": {
+    "en": "Latios",
+    "ru": "Латиос"
+  },
+  "tbl_pokemon_names_00409_166BB1F": {
+    "en": "Jirachi",
+    "ru": "Джирачи"
+  },
+  "tbl_pokemon_names_00410_166BB2A": {
+    "en": "Deoxys",
+    "ru": "Деоксис"
+  },
+  "tbl_pokemon_names_00411_166BB35": {
+    "en": "Chimecho",
+    "ru": "Чаймеко"
+  },
+  "tbl_pokemon_names_00412_166BB40": {
+    "en": "Bad Egg",
+    "ru": "Плохое Яйцо",
+    "ru_fixed": "Бэд Эгг"
+  },
+  "tbl_pokemon_names_00413_166BB4B": {
+    "en": "Unown B",
+    "ru": "Аноун Б"
+  },
+  "tbl_pokemon_names_00414_166BB56": {
+    "en": "Unown C",
+    "ru": "Аноун Ц"
+  },
+  "tbl_pokemon_names_00415_166BB61": {
+    "en": "Unown D",
+    "ru": "Аноун Д"
+  },
+  "tbl_pokemon_names_00416_166BB6C": {
+    "en": "Unown E",
+    "ru": "Аноун Е"
+  },
+  "tbl_pokemon_names_00417_166BB77": {
+    "en": "Unown F",
+    "ru": "Аноун Ф"
+  },
+  "tbl_pokemon_names_00418_166BB82": {
+    "en": "Unown G",
+    "ru": "Аноун Г"
+  },
+  "tbl_pokemon_names_00419_166BB8D": {
+    "en": "Unown H",
+    "ru": "Аноун Х"
+  },
+  "tbl_pokemon_names_00420_166BB98": {
+    "en": "Unown I",
+    "ru": "Аноун И"
+  },
+  "tbl_pokemon_names_00421_166BBA3": {
+    "en": "Unown J",
+    "ru": "Аноун Ж"
+  },
+  "tbl_pokemon_names_00422_166BBAE": {
+    "en": "Unown K",
+    "ru": "Аноун К"
+  },
+  "tbl_pokemon_names_00423_166BBB9": {
+    "en": "Unown L",
+    "ru": "Аноун Л"
+  },
+  "tbl_pokemon_names_00424_166BBC4": {
+    "en": "Unown M",
+    "ru": "Аноун М"
+  },
+  "tbl_pokemon_names_00425_166BBCF": {
+    "en": "Unown N",
+    "ru": "Аноун Н"
+  },
+  "tbl_pokemon_names_00426_166BBDA": {
+    "en": "Unown O",
+    "ru": "Аноун О"
+  },
+  "tbl_pokemon_names_00427_166BBE5": {
+    "en": "Unown P",
+    "ru": "Аноун П"
+  },
+  "tbl_pokemon_names_00428_166BBF0": {
+    "en": "Unown Q",
+    "ru": "Аноун К"
+  },
+  "tbl_pokemon_names_00429_166BBFB": {
+    "en": "Unown R",
+    "ru": "Аноун Р"
+  },
+  "tbl_pokemon_names_00430_166BC06": {
+    "en": "Unown S",
+    "ru": "Аноун С"
+  },
+  "tbl_pokemon_names_00431_166BC11": {
+    "en": "Unown T",
+    "ru": "Аноун Т"
+  },
+  "tbl_pokemon_names_00432_166BC1C": {
+    "en": "Unown U",
+    "ru": "Аноун У"
+  },
+  "tbl_pokemon_names_00433_166BC27": {
+    "en": "Unown V",
+    "ru": "Аноун В"
+  },
+  "tbl_pokemon_names_00434_166BC32": {
+    "en": "Unown W",
+    "ru": "Аноун В"
+  },
+  "tbl_pokemon_names_00435_166BC3D": {
+    "en": "Unown X",
+    "ru": "Аноун Х"
+  },
+  "tbl_pokemon_names_00436_166BC48": {
+    "en": "Unown Y",
+    "ru": "Аноун У"
+  },
+  "tbl_pokemon_names_00437_166BC53": {
+    "en": "Unown Z",
+    "ru": "Аноун З"
+  },
+  "tbl_pokemon_names_00438_166BC5E": {
+    "en": "Unown !",
+    "ru": "Аноун"
+  },
+  "tbl_pokemon_names_00439_166BC69": {
+    "en": "Unown ?",
+    "ru": "Аноун"
+  },
+  "tbl_pokemon_names_00440_166BC74": {
+    "en": "Turtwig",
+    "ru": "Тортвиг"
+  },
+  "tbl_pokemon_names_00441_166BC7F": {
+    "en": "Grotle",
+    "ru": "Гротл"
+  },
+  "tbl_pokemon_names_00442_166BC8A": {
+    "en": "Torterra",
+    "ru": "Тортерра"
+  },
+  "tbl_pokemon_names_00443_166BC95": {
+    "en": "Chimchar",
+    "ru": "Чимчар"
+  },
+  "tbl_pokemon_names_00444_166BCA0": {
+    "en": "Monferno",
+    "ru": "Монферно"
+  },
+  "tbl_pokemon_names_00445_166BCAB": {
+    "en": "Infernape",
+    "ru": "Инфернейп"
+  },
+  "tbl_pokemon_names_00446_166BCB6": {
+    "en": "Piplup",
+    "ru": "Пиплап"
+  },
+  "tbl_pokemon_names_00447_166BCC1": {
+    "en": "Prinplup",
+    "ru": "Принплап"
+  },
+  "tbl_pokemon_names_00448_166BCCC": {
+    "en": "Empoleon",
+    "ru": "Эмполеон"
+  },
+  "tbl_pokemon_names_00449_166BCD7": {
+    "en": "Starly",
+    "ru": "Старли"
+  },
+  "tbl_pokemon_names_00450_166BCE2": {
+    "en": "Staravia",
+    "ru": "Старавия"
+  },
+  "tbl_pokemon_names_00451_166BCED": {
+    "en": "Staraptor",
+    "ru": "Стараптор"
+  },
+  "tbl_pokemon_names_00452_166BCF8": {
+    "en": "Bidoof",
+    "ru": "Бидуф"
+  },
+  "tbl_pokemon_names_00453_166BD03": {
+    "en": "Bibarel",
+    "ru": "Бибарел"
+  },
+  "tbl_pokemon_names_00454_166BD0E": {
+    "en": "Kricketot",
+    "ru": "Крикетот"
+  },
+  "tbl_pokemon_names_00455_166BD19": {
+    "en": "Kricketune",
+    "ru": "Крикетун"
+  },
+  "tbl_pokemon_names_00456_166BD24": {
+    "en": "Shinx",
+    "ru": "Шинкс"
+  },
+  "tbl_pokemon_names_00457_166BD2F": {
+    "en": "Luxio",
+    "ru": "Лаксио"
+  },
+  "tbl_pokemon_names_00458_166BD3A": {
+    "en": "Luxray",
+    "ru": "Лаксрэй"
+  },
+  "tbl_pokemon_names_00459_166BD45": {
+    "en": "Budew",
+    "ru": "Бадью"
+  },
+  "tbl_pokemon_names_00460_166BD50": {
+    "en": "Roserade",
+    "ru": "Розрейд"
+  },
+  "tbl_pokemon_names_00461_166BD5B": {
+    "en": "Cranidos",
+    "ru": "Кранидос"
+  },
+  "tbl_pokemon_names_00462_166BD66": {
+    "en": "Rampardos",
+    "ru": "Рэмпардос"
+  },
+  "tbl_pokemon_names_00463_166BD71": {
+    "en": "Shieldon",
+    "ru": "Шилдон"
+  },
+  "tbl_pokemon_names_00464_166BD7C": {
+    "en": "Bastiodon",
+    "ru": "Бастиодон"
+  },
+  "tbl_pokemon_names_00465_166BD87": {
+    "en": "Burmy",
+    "ru": "Бурми"
+  },
+  "tbl_pokemon_names_00466_166BD92": {
+    "en": "Wormadam",
+    "ru": "Вормадам"
+  },
+  "tbl_pokemon_names_00467_166BD9D": {
+    "en": "Mothim",
+    "ru": "Мотим"
+  },
+  "tbl_pokemon_names_00468_166BDA8": {
+    "en": "Combee",
+    "ru": "Комби"
+  },
+  "tbl_pokemon_names_00469_166BDB3": {
+    "en": "Vespiquen",
+    "ru": "Веспиквен"
+  },
+  "tbl_pokemon_names_00470_166BDBE": {
+    "en": "Pachirisu",
+    "ru": "Пачирису"
+  },
+  "tbl_pokemon_names_00471_166BDC9": {
+    "en": "Buizel",
+    "ru": "Буизел"
+  },
+  "tbl_pokemon_names_00472_166BDD4": {
+    "en": "Floatzel",
+    "ru": "Флоатзель"
+  },
+  "tbl_pokemon_names_00473_166BDDF": {
+    "en": "Cherubi",
+    "ru": "Чераби"
+  },
+  "tbl_pokemon_names_00474_166BDEA": {
+    "en": "Cherrim",
+    "ru": "Черрим"
+  },
+  "tbl_pokemon_names_00475_166BDF5": {
+    "en": "Shellos",
+    "ru": "Шеллос"
+  },
+  "tbl_pokemon_names_00476_166BE00": {
+    "en": "Gastrodon",
+    "ru": "Гастродон"
+  },
+  "tbl_pokemon_names_00477_166BE0B": {
+    "en": "Ambipom",
+    "ru": "Амбипом"
+  },
+  "tbl_pokemon_names_00478_166BE16": {
+    "en": "Drifloon",
+    "ru": "Дрифлун"
+  },
+  "tbl_pokemon_names_00479_166BE21": {
+    "en": "Drifblim",
+    "ru": "Дрифблим"
+  },
+  "tbl_pokemon_names_00480_166BE2C": {
+    "en": "Buneary",
+    "ru": "Бунири"
+  },
+  "tbl_pokemon_names_00481_166BE37": {
+    "en": "Lopunny",
+    "ru": "Лопанни"
+  },
+  "tbl_pokemon_names_00482_166BE42": {
+    "en": "Mismagius",
+    "ru": "Мисмагиус"
+  },
+  "tbl_pokemon_names_00483_166BE4D": {
+    "en": "Honchkrow",
+    "ru": "Хончкроу"
+  },
+  "tbl_pokemon_names_00484_166BE58": {
+    "en": "Glameow",
+    "ru": "Глеймяу"
+  },
+  "tbl_pokemon_names_00485_166BE63": {
+    "en": "Purugly",
+    "ru": "Парагли"
+  },
+  "tbl_pokemon_names_00486_166BE6E": {
+    "en": "Chingling",
+    "ru": "Чинглинг"
+  },
+  "tbl_pokemon_names_00487_166BE79": {
+    "en": "Stunky",
+    "ru": "Станки"
+  },
+  "tbl_pokemon_names_00488_166BE84": {
+    "en": "Skuntank",
+    "ru": "Скантанк"
+  },
+  "tbl_pokemon_names_00489_166BE8F": {
+    "en": "Bronzor",
+    "ru": "Бронзор"
+  },
+  "tbl_pokemon_names_00490_166BE9A": {
+    "en": "Bronzong",
+    "ru": "Бронзонг"
+  },
+  "tbl_pokemon_names_00491_166BEA5": {
+    "en": "Bonsly",
+    "ru": "Бонслай"
+  },
+  "tbl_pokemon_names_00492_166BEB0": {
+    "en": "Mime Jr.",
+    "ru": "Майм-Джун"
+  },
+  "tbl_pokemon_names_00493_166BEBB": {
+    "en": "Happiny",
+    "ru": "Хаппини"
+  },
+  "tbl_pokemon_names_00494_166BEC6": {
+    "en": "Chatot",
+    "ru": "Чатот"
+  },
+  "tbl_pokemon_names_00495_166BED1": {
+    "en": "Spiritomb",
+    "ru": "Спиритум"
+  },
+  "tbl_pokemon_names_00496_166BEDC": {
+    "en": "Gible",
+    "ru": "Гибл"
+  },
+  "tbl_pokemon_names_00497_166BEE7": {
+    "en": "Gabite",
+    "ru": "Габайт"
+  },
+  "tbl_pokemon_names_00498_166BEF2": {
+    "en": "Garchomp",
+    "ru": "Гарчомп"
+  },
+  "tbl_pokemon_names_00499_166BEFD": {
+    "en": "Munchlax",
+    "ru": "Манчлакс"
+  },
+  "tbl_pokemon_names_00500_166BF08": {
+    "en": "Riolu",
+    "ru": "Риолу"
+  },
+  "tbl_pokemon_names_00501_166BF13": {
+    "en": "Lucario",
+    "ru": "Лукарио"
+  },
+  "tbl_pokemon_names_00502_166BF1E": {
+    "en": "Hippopotas",
+    "ru": "Гиппопотас"
+  },
+  "tbl_pokemon_names_00503_166BF29": {
+    "en": "Hippowdon",
+    "ru": "Гипподон"
+  },
+  "tbl_pokemon_names_00504_166BF34": {
+    "en": "Skorupi",
+    "ru": "Скорупи"
+  },
+  "tbl_pokemon_names_00505_166BF3F": {
+    "en": "Drapion",
+    "ru": "Драпион"
+  },
+  "tbl_pokemon_names_00506_166BF4A": {
+    "en": "Croagunk",
+    "ru": "Кроганк"
+  },
+  "tbl_pokemon_names_00507_166BF55": {
+    "en": "Toxicroak",
+    "ru": "Токсикроук"
+  },
+  "tbl_pokemon_names_00508_166BF60": {
+    "en": "Carnivine",
+    "ru": "Карнивайн"
+  },
+  "tbl_pokemon_names_00509_166BF6B": {
+    "en": "Finneon",
+    "ru": "Финнеон"
+  },
+  "tbl_pokemon_names_00510_166BF76": {
+    "en": "Lumineon",
+    "ru": "Люминеон"
+  },
+  "tbl_pokemon_names_00511_166BF81": {
+    "en": "Mantyke",
+    "ru": "Мантайк"
+  },
+  "tbl_pokemon_names_00512_166BF8C": {
+    "en": "Snover",
+    "ru": "Сноувер"
+  },
+  "tbl_pokemon_names_00513_166BF97": {
+    "en": "Abomasnow",
+    "ru": "Абомасноу"
+  },
+  "tbl_pokemon_names_00514_166BFA2": {
+    "en": "Weavile",
+    "ru": "Вивайл"
+  },
+  "tbl_pokemon_names_00515_166BFAD": {
+    "en": "Magnezone",
+    "ru": "Магнезон"
+  },
+  "tbl_pokemon_names_00516_166BFB8": {
+    "en": "Lickilicky",
+    "ru": "Ликилики"
+  },
+  "tbl_pokemon_names_00517_166BFC3": {
+    "en": "Rhyperior",
+    "ru": "Райпериор"
+  },
+  "tbl_pokemon_names_00518_166BFCE": {
+    "en": "Tangrowth",
+    "ru": "Тэнгроут"
+  },
+  "tbl_pokemon_names_00519_166BFD9": {
+    "en": "Electivire",
+    "ru": "Элективайр"
+  },
+  "tbl_pokemon_names_00520_166BFE4": {
+    "en": "Magmortar",
+    "ru": "Магмортар"
+  },
+  "tbl_pokemon_names_00521_166BFEF": {
+    "en": "Togekiss",
+    "ru": "Тогекисс"
+  },
+  "tbl_pokemon_names_00522_166BFFA": {
+    "en": "Yanmega",
+    "ru": "Янмега"
+  },
+  "tbl_pokemon_names_00523_166C005": {
+    "en": "Leafeon",
+    "ru": "Лифеон"
+  },
+  "tbl_pokemon_names_00524_166C010": {
+    "en": "Glaceon",
+    "ru": "Глейсеон"
+  },
+  "tbl_pokemon_names_00525_166C01B": {
+    "en": "Gliscor",
+    "ru": "Глайскор"
+  },
+  "tbl_pokemon_names_00526_166C026": {
+    "en": "Mamoswine",
+    "ru": "Мамосвайн"
+  },
+  "tbl_pokemon_names_00527_166C031": {
+    "en": "Porygon-Z",
+    "ru": "Поригон-З"
+  },
+  "tbl_pokemon_names_00528_166C03C": {
+    "en": "Gallade",
+    "ru": "Галлейд"
+  },
+  "tbl_pokemon_names_00529_166C047": {
+    "en": "Probopass",
+    "ru": "Пробопасс"
+  },
+  "tbl_pokemon_names_00530_166C052": {
+    "en": "Dusknoir",
+    "ru": "Даскнуар"
+  },
+  "tbl_pokemon_names_00531_166C05D": {
+    "en": "Froslass",
+    "ru": "Фросласс"
+  },
+  "tbl_pokemon_names_00532_166C068": {
+    "en": "Rotom",
+    "ru": "Ротом"
+  },
+  "tbl_pokemon_names_00533_166C073": {
+    "en": "Uxie",
+    "ru": "Юкси"
+  },
+  "tbl_pokemon_names_00534_166C07E": {
+    "en": "Mesprit",
+    "ru": "Месприт"
+  },
+  "tbl_pokemon_names_00535_166C089": {
+    "en": "Azelf",
+    "ru": "Азелф"
+  },
+  "tbl_pokemon_names_00536_166C094": {
+    "en": "Dialga",
+    "ru": "Диалга"
+  },
+  "tbl_pokemon_names_00537_166C09F": {
+    "en": "Palkia",
+    "ru": "Палкия"
+  },
+  "tbl_pokemon_names_00538_166C0AA": {
+    "en": "Heatran",
+    "ru": "Хитран"
+  },
+  "tbl_pokemon_names_00539_166C0B5": {
+    "en": "Regigigas",
+    "ru": "Реджигигас"
+  },
+  "tbl_pokemon_names_00540_166C0C0": {
+    "en": "Giratina",
+    "ru": "Гиратина"
+  },
+  "tbl_pokemon_names_00541_166C0CB": {
+    "en": "Cresselia",
+    "ru": "Кресселия"
+  },
+  "tbl_pokemon_names_00542_166C0D6": {
+    "en": "Phione",
+    "ru": "Фиона"
+  },
+  "tbl_pokemon_names_00543_166C0E1": {
+    "en": "Manaphy",
+    "ru": "Манафи"
+  },
+  "tbl_pokemon_names_00544_166C0EC": {
+    "en": "Darkrai",
+    "ru": "Даркрай"
+  },
+  "tbl_pokemon_names_00545_166C0F7": {
+    "en": "Shaymin",
+    "ru": "Шеймин"
+  },
+  "tbl_pokemon_names_00546_166C102": {
+    "en": "Arceus",
+    "ru": "Аркеус"
+  },
+  "tbl_pokemon_names_00547_166C10D": {
+    "en": "Victini",
+    "ru": "Виктини"
+  },
+  "tbl_pokemon_names_00548_166C118": {
+    "en": "Snivy",
+    "ru": "Снайви"
+  },
+  "tbl_pokemon_names_00549_166C123": {
+    "en": "Servine",
+    "ru": "Сервайн"
+  },
+  "tbl_pokemon_names_00550_166C12E": {
+    "en": "Serperior",
+    "ru": "Серпериор"
+  },
+  "tbl_pokemon_names_00551_166C139": {
+    "en": "Tepig",
+    "ru": "Тепиг"
+  },
+  "tbl_pokemon_names_00552_166C144": {
+    "en": "Pignite",
+    "ru": "Пигнайт"
+  },
+  "tbl_pokemon_names_00553_166C14F": {
+    "en": "Emboar",
+    "ru": "Эмбор"
+  },
+  "tbl_pokemon_names_00554_166C15A": {
+    "en": "Oshawott",
+    "ru": "Ошавотт"
+  },
+  "tbl_pokemon_names_00555_166C165": {
+    "en": "Dewott",
+    "ru": "Девотт"
+  },
+  "tbl_pokemon_names_00556_166C170": {
+    "en": "Samurott",
+    "ru": "Самуротт"
+  },
+  "tbl_pokemon_names_00557_166C17B": {
+    "en": "Patrat",
+    "ru": "Патрат"
+  },
+  "tbl_pokemon_names_00558_166C186": {
+    "en": "Watchog",
+    "ru": "Уочхог"
+  },
+  "tbl_pokemon_names_00559_166C191": {
+    "en": "Lillipup",
+    "ru": "Лиллипап"
+  },
+  "tbl_pokemon_names_00560_166C19C": {
+    "en": "Herdier",
+    "ru": "Хардиер"
+  },
+  "tbl_pokemon_names_00561_166C1A7": {
+    "en": "Stoutland",
+    "ru": "Стаутлэнд"
+  },
+  "tbl_pokemon_names_00562_166C1B2": {
+    "en": "Purrloin",
+    "ru": "Пуррлойн"
+  },
+  "tbl_pokemon_names_00563_166C1BD": {
+    "en": "Liepard",
+    "ru": "Лайпард"
+  },
+  "tbl_pokemon_names_00564_166C1C8": {
+    "en": "Pansage",
+    "ru": "Пансейдж"
+  },
+  "tbl_pokemon_names_00565_166C1D3": {
+    "en": "Simisage",
+    "ru": "Симисейдж"
+  },
+  "tbl_pokemon_names_00566_166C1DE": {
+    "en": "Pansear",
+    "ru": "Пансир"
+  },
+  "tbl_pokemon_names_00567_166C1E9": {
+    "en": "Simisear",
+    "ru": "Симисир"
+  },
+  "tbl_pokemon_names_00568_166C1F4": {
+    "en": "Panpour",
+    "ru": "Панпур"
+  },
+  "tbl_pokemon_names_00569_166C1FF": {
+    "en": "Simipour",
+    "ru": "Симипур"
+  },
+  "tbl_pokemon_names_00570_166C20A": {
+    "en": "Munna",
+    "ru": "Мунна"
+  },
+  "tbl_pokemon_names_00571_166C215": {
+    "en": "Musharna",
+    "ru": "Мушарна"
+  },
+  "tbl_pokemon_names_00572_166C220": {
+    "en": "Pidove",
+    "ru": "Пидав"
+  },
+  "tbl_pokemon_names_00573_166C22B": {
+    "en": "Tranquill",
+    "ru": "Транквилл"
+  },
+  "tbl_pokemon_names_00574_166C236": {
+    "en": "Unfezant",
+    "ru": "Унфезант"
+  },
+  "tbl_pokemon_names_00575_166C241": {
+    "en": "Blitzle",
+    "ru": "Блитцл"
+  },
+  "tbl_pokemon_names_00576_166C24C": {
+    "en": "Zebstrika",
+    "ru": "Зебстрика"
+  },
+  "tbl_pokemon_names_00577_166C257": {
+    "en": "Roggenrola",
+    "ru": "Роггенрола"
+  },
+  "tbl_pokemon_names_00578_166C262": {
+    "en": "Boldore",
+    "ru": "Болдор"
+  },
+  "tbl_pokemon_names_00579_166C26D": {
+    "en": "Gigalith",
+    "ru": "Гигалит"
+  },
+  "tbl_pokemon_names_00580_166C278": {
+    "en": "Woobat",
+    "ru": "Вубат"
+  },
+  "tbl_pokemon_names_00581_166C283": {
+    "en": "Swoobat",
+    "ru": "Свубат"
+  },
+  "tbl_pokemon_names_00582_166C28E": {
+    "en": "Drilbur",
+    "ru": "Дрилбур"
+  },
+  "tbl_pokemon_names_00583_166C299": {
+    "en": "Excadrill",
+    "ru": "Экскадрилл"
+  },
+  "tbl_pokemon_names_00584_166C2A4": {
+    "en": "Audino",
+    "ru": "Одино"
+  },
+  "tbl_pokemon_names_00585_166C2AF": {
+    "en": "Timburr",
+    "ru": "Тимбёрр"
+  },
+  "tbl_pokemon_names_00586_166C2BA": {
+    "en": "Gurdurr",
+    "ru": "Гурдурр"
+  },
+  "tbl_pokemon_names_00587_166C2C5": {
+    "en": "Conkeldurr",
+    "ru": "Конкельдур"
+  },
+  "tbl_pokemon_names_00588_166C2D0": {
+    "en": "Tympole",
+    "ru": "Тимпоул"
+  },
+  "tbl_pokemon_names_00589_166C2DB": {
+    "en": "Palpitoad",
+    "ru": "Палпитоуд"
+  },
+  "tbl_pokemon_names_00590_166C2E6": {
+    "en": "Seismitoad",
+    "ru": "Сейсмитоуд"
+  },
+  "tbl_pokemon_names_00591_166C2F1": {
+    "en": "Throh",
+    "ru": "Трох"
+  },
+  "tbl_pokemon_names_00592_166C2FC": {
+    "en": "Sawk",
+    "ru": "Суок"
+  },
+  "tbl_pokemon_names_00593_166C307": {
+    "en": "Sewaddle",
+    "ru": "Севаддл"
+  },
+  "tbl_pokemon_names_00594_166C312": {
+    "en": "Swadloon",
+    "ru": "Свадлун"
+  },
+  "tbl_pokemon_names_00595_166C31D": {
+    "en": "Leavanny",
+    "ru": "Ливанни"
+  },
+  "tbl_pokemon_names_00596_166C328": {
+    "en": "Venipede",
+    "ru": "Венипид"
+  },
+  "tbl_pokemon_names_00597_166C333": {
+    "en": "Whirlipede",
+    "ru": "Вирлипид"
+  },
+  "tbl_pokemon_names_00598_166C33E": {
+    "en": "Scolipede",
+    "ru": "Сколипид"
+  },
+  "tbl_pokemon_names_00599_166C349": {
+    "en": "Cottonee",
+    "ru": "Коттони"
+  },
+  "tbl_pokemon_names_00600_166C354": {
+    "en": "Whimsicott",
+    "ru": "Вимсикотт"
+  },
+  "tbl_pokemon_names_00601_166C35F": {
+    "en": "Petilil",
+    "ru": "Петилил"
+  },
+  "tbl_pokemon_names_00602_166C36A": {
+    "en": "Lilligant",
+    "ru": "Лиллигант"
+  },
+  "tbl_pokemon_names_00603_166C375": {
+    "en": "Basculin",
+    "ru": "Баскулин"
+  },
+  "tbl_pokemon_names_00604_166C380": {
+    "en": "Sandile",
+    "ru": "Сэндайл"
+  },
+  "tbl_pokemon_names_00605_166C38B": {
+    "en": "Krokorok",
+    "ru": "Крокорок"
+  },
+  "tbl_pokemon_names_00606_166C396": {
+    "en": "Krookodile",
+    "ru": "Крукодайл"
+  },
+  "tbl_pokemon_names_00607_166C3A1": {
+    "en": "Darumaka",
+    "ru": "Дарумака"
+  },
+  "tbl_pokemon_names_00608_166C3AC": {
+    "en": "Darmanitan",
+    "ru": "Дарманитан"
+  },
+  "tbl_pokemon_names_00609_166C3B7": {
+    "en": "Maractus",
+    "ru": "Марактус"
+  },
+  "tbl_pokemon_names_00610_166C3C2": {
+    "en": "Dwebble",
+    "ru": "Двеббл"
+  },
+  "tbl_pokemon_names_00611_166C3CD": {
+    "en": "Crustle",
+    "ru": "Крастл"
+  },
+  "tbl_pokemon_names_00612_166C3D8": {
+    "en": "Scraggy",
+    "ru": "Скрэгги"
+  },
+  "tbl_pokemon_names_00613_166C3E3": {
+    "en": "Scrafty",
+    "ru": "Скрафти"
+  },
+  "tbl_pokemon_names_00614_166C3EE": {
+    "en": "Sigilyph",
+    "ru": "Сигилиф"
+  },
+  "tbl_pokemon_names_00615_166C3F9": {
+    "en": "Yamask",
+    "ru": "Ямаск"
+  },
+  "tbl_pokemon_names_00616_166C404": {
+    "en": "Cofagrigus",
+    "ru": "Кофагригус"
+  },
+  "tbl_pokemon_names_00617_166C40F": {
+    "en": "Tirtouga",
+    "ru": "Тиртуга"
+  },
+  "tbl_pokemon_names_00618_166C41A": {
+    "en": "Carracosta",
+    "ru": "Карракоста"
+  },
+  "tbl_pokemon_names_00619_166C425": {
+    "en": "Archen",
+    "ru": "Аркен"
+  },
+  "tbl_pokemon_names_00620_166C430": {
+    "en": "Archeops",
+    "ru": "Аркеопс"
+  },
+  "tbl_pokemon_names_00621_166C43B": {
+    "en": "Trubbish",
+    "ru": "Траббиш"
+  },
+  "tbl_pokemon_names_00622_166C446": {
+    "en": "Garbodor",
+    "ru": "Гарбодор"
+  },
+  "tbl_pokemon_names_00623_166C451": {
+    "en": "Zorua",
+    "ru": "Зоруа"
+  },
+  "tbl_pokemon_names_00624_166C45C": {
+    "en": "Zoroark",
+    "ru": "Зороарк"
+  },
+  "tbl_pokemon_names_00625_166C467": {
+    "en": "Minccino",
+    "ru": "Минччино"
+  },
+  "tbl_pokemon_names_00626_166C472": {
+    "en": "Cinccino",
+    "ru": "Чинччино"
+  },
+  "tbl_pokemon_names_00627_166C47D": {
+    "en": "Gothita",
+    "ru": "Гофита"
+  },
+  "tbl_pokemon_names_00628_166C488": {
+    "en": "Gothorita",
+    "ru": "Гофорита"
+  },
+  "tbl_pokemon_names_00629_166C493": {
+    "en": "Gothitelle",
+    "ru": "Гофителль"
+  },
+  "tbl_pokemon_names_00630_166C49E": {
+    "en": "Solosis",
+    "ru": "Солосис"
+  },
+  "tbl_pokemon_names_00631_166C4A9": {
+    "en": "Duosion",
+    "ru": "Дуожн"
+  },
+  "tbl_pokemon_names_00632_166C4B4": {
+    "en": "Reuniclus",
+    "ru": "Реюниклюс"
+  },
+  "tbl_pokemon_names_00633_166C4BF": {
+    "en": "Ducklett",
+    "ru": "Даклетт"
+  },
+  "tbl_pokemon_names_00634_166C4CA": {
+    "en": "Swanna",
+    "ru": "Суанна"
+  },
+  "tbl_pokemon_names_00635_166C4D5": {
+    "en": "Vanillite",
+    "ru": "Ваниллайт"
+  },
+  "tbl_pokemon_names_00636_166C4E0": {
+    "en": "Vanillish",
+    "ru": "Ваниллиш"
+  },
+  "tbl_pokemon_names_00637_166C4EB": {
+    "en": "Vanilluxe",
+    "ru": "Ваниллюкс"
+  },
+  "tbl_pokemon_names_00638_166C4F6": {
+    "en": "Deerling",
+    "ru": "Дирлинг"
+  },
+  "tbl_pokemon_names_00639_166C501": {
+    "en": "Sawsbuck",
+    "ru": "Сосбак"
+  },
+  "tbl_pokemon_names_00640_166C50C": {
+    "en": "Emolga",
+    "ru": "Эмолга"
+  },
+  "tbl_pokemon_names_00641_166C517": {
+    "en": "Karrablast",
+    "ru": "Каррабласт"
+  },
+  "tbl_pokemon_names_00642_166C522": {
+    "en": "Escavalier",
+    "ru": "Эскавальер"
+  },
+  "tbl_pokemon_names_00643_166C52D": {
+    "en": "Foongus",
+    "ru": "Фунгус"
+  },
+  "tbl_pokemon_names_00644_166C538": {
+    "en": "Amoonguss",
+    "ru": "Амунгус"
+  },
+  "tbl_pokemon_names_00645_166C543": {
+    "en": "Frillish",
+    "ru": "Фриллиш"
+  },
+  "tbl_pokemon_names_00646_166C54E": {
+    "en": "Jellicent",
+    "ru": "Джеллисент"
+  },
+  "tbl_pokemon_names_00647_166C559": {
+    "en": "Alomomola",
+    "ru": "Аломомола"
+  },
+  "tbl_pokemon_names_00648_166C564": {
+    "en": "Joltik",
+    "ru": "Джолтик"
+  },
+  "tbl_pokemon_names_00649_166C56F": {
+    "en": "Galvantula",
+    "ru": "Галвантула"
+  },
+  "tbl_pokemon_names_00650_166C57A": {
+    "en": "Ferroseed",
+    "ru": "Ферросид"
+  },
+  "tbl_pokemon_names_00651_166C585": {
+    "en": "Ferrothorn",
+    "ru": "Ферроторн"
+  },
+  "tbl_pokemon_names_00652_166C590": {
+    "en": "Klink",
+    "ru": "Клинк"
+  },
+  "tbl_pokemon_names_00653_166C59B": {
+    "en": "Klang",
+    "ru": "Кланг"
+  },
+  "tbl_pokemon_names_00654_166C5A6": {
+    "en": "Klinklang",
+    "ru": "Клинкланг"
+  },
+  "tbl_pokemon_names_00655_166C5B1": {
+    "en": "Tynamo",
+    "ru": "Тинамо"
+  },
+  "tbl_pokemon_names_00656_166C5BC": {
+    "en": "Eelektrik",
+    "ru": "Электрик"
+  },
+  "tbl_pokemon_names_00657_166C5C7": {
+    "en": "Eelektross",
+    "ru": "Электросс"
+  },
+  "tbl_pokemon_names_00658_166C5D2": {
+    "en": "Elgyem",
+    "ru": "Элгием"
+  },
+  "tbl_pokemon_names_00659_166C5DD": {
+    "en": "Beheeyem",
+    "ru": "Бехийем"
+  },
+  "tbl_pokemon_names_00660_166C5E8": {
+    "en": "Litwick",
+    "ru": "Литвик"
+  },
+  "tbl_pokemon_names_00661_166C5F3": {
+    "en": "Lampent",
+    "ru": "Лампент"
+  },
+  "tbl_pokemon_names_00662_166C5FE": {
+    "en": "Chandelure",
+    "ru": "Шанделюр"
+  },
+  "tbl_pokemon_names_00663_166C609": {
+    "en": "Axew",
+    "ru": "Эксью"
+  },
+  "tbl_pokemon_names_00664_166C614": {
+    "en": "Fraxure",
+    "ru": "Фрэкшур"
+  },
+  "tbl_pokemon_names_00665_166C61F": {
+    "en": "Haxorus",
+    "ru": "Хаксорус"
+  },
+  "tbl_pokemon_names_00666_166C62A": {
+    "en": "Cubchoo",
+    "ru": "Кабчу"
+  },
+  "tbl_pokemon_names_00667_166C635": {
+    "en": "Beartic",
+    "ru": "Бертик"
+  },
+  "tbl_pokemon_names_00668_166C640": {
+    "en": "Cryogonal",
+    "ru": "Криогонал"
+  },
+  "tbl_pokemon_names_00669_166C64B": {
+    "en": "Shelmet",
+    "ru": "Шелмет"
+  },
+  "tbl_pokemon_names_00670_166C656": {
+    "en": "Accelgor",
+    "ru": "Акселгор"
+  },
+  "tbl_pokemon_names_00671_166C661": {
+    "en": "Stunfisk",
+    "ru": "Станфиск"
+  },
+  "tbl_pokemon_names_00672_166C66C": {
+    "en": "Mienfoo",
+    "ru": "Минфу"
+  },
+  "tbl_pokemon_names_00673_166C677": {
+    "en": "Mienshao",
+    "ru": "Миншао"
+  },
+  "tbl_pokemon_names_00674_166C682": {
+    "en": "Druddigon",
+    "ru": "Драддигон"
+  },
+  "tbl_pokemon_names_00675_166C68D": {
+    "en": "Golett",
+    "ru": "Голетт"
+  },
+  "tbl_pokemon_names_00676_166C698": {
+    "en": "Golurk",
+    "ru": "Голарк"
+  },
+  "tbl_pokemon_names_00677_166C6A3": {
+    "en": "Pawniard",
+    "ru": "Поуниард"
+  },
+  "tbl_pokemon_names_00678_166C6AE": {
+    "en": "Bisharp",
+    "ru": "Бишарп"
+  },
+  "tbl_pokemon_names_00679_166C6B9": {
+    "en": "Bouffalant",
+    "ru": "Буффалант"
+  },
+  "tbl_pokemon_names_00680_166C6C4": {
+    "en": "Rufflet",
+    "ru": "Раффлет"
+  },
+  "tbl_pokemon_names_00681_166C6CF": {
+    "en": "Braviary",
+    "ru": "Бревиари"
+  },
+  "tbl_pokemon_names_00682_166C6DA": {
+    "en": "Vullaby",
+    "ru": "Виллаби"
+  },
+  "tbl_pokemon_names_00683_166C6E5": {
+    "en": "Mandibuzz",
+    "ru": "Мандибазз"
+  },
+  "tbl_pokemon_names_00684_166C6F0": {
+    "en": "Heatmor",
+    "ru": "Хитмор"
+  },
+  "tbl_pokemon_names_00685_166C6FB": {
+    "en": "Durant",
+    "ru": "Дюрант"
+  },
+  "tbl_pokemon_names_00686_166C706": {
+    "en": "Deino",
+    "ru": "Дейно"
+  },
+  "tbl_pokemon_names_00687_166C711": {
+    "en": "Zweilous",
+    "ru": "Цвайлос"
+  },
+  "tbl_pokemon_names_00688_166C71C": {
+    "en": "Hydreigon",
+    "ru": "Хайдрайгон"
+  },
+  "tbl_pokemon_names_00689_166C727": {
+    "en": "Larvesta",
+    "ru": "Ларвеста"
+  },
+  "tbl_pokemon_names_00690_166C732": {
+    "en": "Volcarona",
+    "ru": "Волкарона"
+  },
+  "tbl_pokemon_names_00691_166C73D": {
+    "en": "Cobalion",
+    "ru": "Кобалион"
+  },
+  "tbl_pokemon_names_00692_166C748": {
+    "en": "Terrakion",
+    "ru": "Терракион"
+  },
+  "tbl_pokemon_names_00693_166C753": {
+    "en": "Virizion",
+    "ru": "Вирижион"
+  },
+  "tbl_pokemon_names_00694_166C75E": {
+    "en": "Tornadus",
+    "ru": "Торнадус"
+  },
+  "tbl_pokemon_names_00695_166C769": {
+    "en": "Thundurus",
+    "ru": "Тандурус"
+  },
+  "tbl_pokemon_names_00696_166C774": {
+    "en": "Reshiram",
+    "ru": "Реширам"
+  },
+  "tbl_pokemon_names_00697_166C77F": {
+    "en": "Zekrom",
+    "ru": "Зекром"
+  },
+  "tbl_pokemon_names_00698_166C78A": {
+    "en": "Landorus",
+    "ru": "Ландорус"
+  },
+  "tbl_pokemon_names_00699_166C795": {
+    "en": "Kyurem",
+    "ru": "Курем"
+  },
+  "tbl_pokemon_names_00700_166C7A0": {
+    "en": "Keldeo",
+    "ru": "Кельдио"
+  },
+  "tbl_pokemon_names_00701_166C7AB": {
+    "en": "Meloetta",
+    "ru": "Мелоэтта"
+  },
+  "tbl_pokemon_names_00702_166C7B6": {
+    "en": "Genesect",
+    "ru": "Дженесект"
+  },
+  "tbl_pokemon_names_00703_166C7C1": {
+    "en": "Unfezant",
+    "ru": "Унфезант"
+  },
+  "tbl_pokemon_names_00704_166C7CC": {
+    "en": "Frillish",
+    "ru": "Фриллиш"
+  },
+  "tbl_pokemon_names_00705_166C7D7": {
+    "en": "Jellicent",
+    "ru": "Джеллисент"
+  },
+  "tbl_pokemon_names_00706_166C7E2": {
+    "en": "Warrior",
+    "ru": "Воин"
+  },
+  "tbl_pokemon_names_00707_166C7ED": {
+    "en": "Burmy",
+    "ru": "Бурми"
+  },
+  "tbl_pokemon_names_00708_166C7F8": {
+    "en": "Burmy",
+    "ru": "Бурми"
+  },
+  "tbl_pokemon_names_00709_166C803": {
+    "en": "Wormadam",
+    "ru": "Вормадам"
+  },
+  "tbl_pokemon_names_00710_166C80E": {
+    "en": "Wormadam",
+    "ru": "Вормадам"
+  },
+  "tbl_pokemon_names_00711_166C819": {
+    "en": "Shellos",
+    "ru": "Шеллос"
+  },
+  "tbl_pokemon_names_00712_166C824": {
+    "en": "Gastrodon",
+    "ru": "Гастродон"
+  },
+  "tbl_pokemon_names_00713_166C82F": {
+    "en": "Rotom",
+    "ru": "Ротом"
+  },
+  "tbl_pokemon_names_00714_166C83A": {
+    "en": "Rotom",
+    "ru": "Ротом"
+  },
+  "tbl_pokemon_names_00715_166C845": {
+    "en": "Rotom",
+    "ru": "Ротом"
+  },
+  "tbl_pokemon_names_00716_166C850": {
+    "en": "Rotom",
+    "ru": "Ротом"
+  },
+  "tbl_pokemon_names_00717_166C85B": {
+    "en": "Rotom",
+    "ru": "Ротом"
+  },
+  "tbl_pokemon_names_00718_166C866": {
+    "en": "Giratina",
+    "ru": "Гиратина"
+  },
+  "tbl_pokemon_names_00719_166C871": {
+    "en": "Shaymin",
+    "ru": "Шеймин"
+  },
+  "tbl_pokemon_names_00720_166C87C": {
+    "en": "Arceus",
+    "ru": "Аркеус"
+  },
+  "tbl_pokemon_names_00721_166C887": {
+    "en": "Arceus",
+    "ru": "Аркеус"
+  },
+  "tbl_pokemon_names_00722_166C892": {
+    "en": "Arceus",
+    "ru": "Аркеус"
+  },
+  "tbl_pokemon_names_00723_166C89D": {
+    "en": "Arceus",
+    "ru": "Аркеус"
+  },
+  "tbl_pokemon_names_00724_166C8A8": {
+    "en": "Arceus",
+    "ru": "Аркеус"
+  },
+  "tbl_pokemon_names_00725_166C8B3": {
+    "en": "Arceus",
+    "ru": "Аркеус"
+  },
+  "tbl_pokemon_names_00726_166C8BE": {
+    "en": "Arceus",
+    "ru": "Аркеус"
+  },
+  "tbl_pokemon_names_00727_166C8C9": {
+    "en": "Arceus",
+    "ru": "Аркеус"
+  },
+  "tbl_pokemon_names_00728_166C8D4": {
+    "en": "Arceus",
+    "ru": "Аркеус"
+  },
+  "tbl_pokemon_names_00729_166C8DF": {
+    "en": "Arceus",
+    "ru": "Аркеус"
+  },
+  "tbl_pokemon_names_00730_166C8EA": {
+    "en": "Arceus",
+    "ru": "Аркеус"
+  },
+  "tbl_pokemon_names_00731_166C8F5": {
+    "en": "Arceus",
+    "ru": "Аркеус"
+  },
+  "tbl_pokemon_names_00732_166C900": {
+    "en": "Arceus",
+    "ru": "Аркеус"
+  },
+  "tbl_pokemon_names_00733_166C90B": {
+    "en": "Arceus",
+    "ru": "Аркеус"
+  },
+  "tbl_pokemon_names_00734_166C916": {
+    "en": "Arceus",
+    "ru": "Аркеус"
+  },
+  "tbl_pokemon_names_00735_166C921": {
+    "en": "Arceus",
+    "ru": "Аркеус"
+  },
+  "tbl_pokemon_names_00736_166C92C": {
+    "en": "Basculin",
+    "ru": "Баскулин"
+  },
+  "tbl_pokemon_names_00737_166C937": {
+    "en": "Darmanitan",
+    "ru": "Дарманитан"
+  },
+  "tbl_pokemon_names_00738_166C942": {
+    "en": "Deerling",
+    "ru": "Дирлинг"
+  },
+  "tbl_pokemon_names_00739_166C94D": {
+    "en": "Deerling",
+    "ru": "Дирлинг"
+  },
+  "tbl_pokemon_names_00740_166C958": {
+    "en": "Deerling",
+    "ru": "Дирлинг"
+  },
+  "tbl_pokemon_names_00741_166C963": {
+    "en": "Sawsbuck",
+    "ru": "Сосбак"
+  },
+  "tbl_pokemon_names_00742_166C96E": {
+    "en": "Sawsbuck",
+    "ru": "Сосбак"
+  },
+  "tbl_pokemon_names_00743_166C979": {
+    "en": "Sawsbuck",
+    "ru": "Сосбак"
+  },
+  "tbl_pokemon_names_00744_166C984": {
+    "en": "Hippopotas",
+    "ru": "Гиппопотас"
+  },
+  "tbl_pokemon_names_00745_166C98F": {
+    "en": "Hippowdon",
+    "ru": "Гипподон"
+  },
+  "tbl_pokemon_names_00746_166C99A": {
+    "en": "Meloetta",
+    "ru": "Мелоэтта"
+  },
+  "tbl_pokemon_names_00747_166C9A5": {
+    "en": "Genesect",
+    "ru": "Дженесект"
+  },
+  "tbl_pokemon_names_00748_166C9B0": {
+    "en": "Genesect",
+    "ru": "Дженесект"
+  },
+  "tbl_pokemon_names_00749_166C9BB": {
+    "en": "Genesect",
+    "ru": "Дженесект"
+  },
+  "tbl_pokemon_names_00750_166C9C6": {
+    "en": "Genesect",
+    "ru": "Дженесект"
+  },
+  "tbl_pokemon_names_00751_166C9D1": {
+    "en": "Cherrim",
+    "ru": "Черрим"
+  },
+  "tbl_pokemon_names_00752_166C9DC": {
+    "en": "Kyurem",
+    "ru": "Курем"
+  },
+  "tbl_pokemon_names_00753_166C9E7": {
+    "en": "Kyurem",
+    "ru": "Курем"
+  },
+  "tbl_pokemon_names_00754_166C9F2": {
+    "en": "Tornadus",
+    "ru": "Торнадус"
+  },
+  "tbl_pokemon_names_00755_166C9FD": {
+    "en": "Thundurus",
+    "ru": "Тандурус"
+  },
+  "tbl_pokemon_names_00756_166CA08": {
+    "en": "Landorus",
+    "ru": "Ландорус"
+  },
+  "tbl_pokemon_names_00757_166CA13": {
+    "en": "Keldeo",
+    "ru": "Кельдио"
+  },
+  "tbl_pokemon_names_00758_166CA1E": {
+    "en": "Chespin",
+    "ru": "Чеспин"
+  },
+  "tbl_pokemon_names_00759_166CA29": {
+    "en": "Quilladin",
+    "ru": "Квилладин"
+  },
+  "tbl_pokemon_names_00760_166CA34": {
+    "en": "Chesnaught",
+    "ru": "Чеснот"
+  },
+  "tbl_pokemon_names_00761_166CA3F": {
+    "en": "Fennekin",
+    "ru": "Феннекин"
+  },
+  "tbl_pokemon_names_00762_166CA4A": {
+    "en": "Braixen",
+    "ru": "Брейксен"
+  },
+  "tbl_pokemon_names_00763_166CA55": {
+    "en": "Delphox",
+    "ru": "Делфокс"
+  },
+  "tbl_pokemon_names_00764_166CA60": {
+    "en": "Froakie",
+    "ru": "Фроки"
+  },
+  "tbl_pokemon_names_00765_166CA6B": {
+    "en": "Frogadier",
+    "ru": "Фрогадир"
+  },
+  "tbl_pokemon_names_00766_166CA76": {
+    "en": "Greninja",
+    "ru": "Грениндзя"
+  },
+  "tbl_pokemon_names_00767_166CA81": {
+    "en": "Bunnelby",
+    "ru": "Баннелби"
+  },
+  "tbl_pokemon_names_00768_166CA8C": {
+    "en": "Diggersby",
+    "ru": "Диггерсби"
+  },
+  "tbl_pokemon_names_00769_166CA97": {
+    "en": "Fletchling",
+    "ru": "Флетчлинг"
+  },
+  "tbl_pokemon_names_00770_166CAA2": {
+    "en": "Fletchindr",
+    "ru": "Флетчиндер"
+  },
+  "tbl_pokemon_names_00771_166CAAD": {
+    "en": "Talonflame",
+    "ru": "Талонфлейм"
+  },
+  "tbl_pokemon_names_00772_166CAB8": {
+    "en": "Scatterbug",
+    "ru": "Скаттербаг"
+  },
+  "tbl_pokemon_names_00773_166CAC3": {
+    "en": "Spewpa",
+    "ru": "Спьюпа"
+  },
+  "tbl_pokemon_names_00774_166CACE": {
+    "en": "Vivillon",
+    "ru": "Вивильон"
+  },
+  "tbl_pokemon_names_00775_166CAD9": {
+    "en": "Litleo",
+    "ru": "Литлео"
+  },
+  "tbl_pokemon_names_00776_166CAE4": {
+    "en": "Pyroar",
+    "ru": "Пироар"
+  },
+  "tbl_pokemon_names_00777_166CAEF": {
+    "en": "Flabébé",
+    "ru": "Флабебе"
+  },
+  "tbl_pokemon_names_00778_166CAFA": {
+    "en": "Floette",
+    "ru": "Флоэтт"
+  },
+  "tbl_pokemon_names_00779_166CB05": {
+    "en": "Florges",
+    "ru": "Флоржес"
+  },
+  "tbl_pokemon_names_00780_166CB10": {
+    "en": "Skiddo",
+    "ru": "Скиддо"
+  },
+  "tbl_pokemon_names_00781_166CB1B": {
+    "en": "Gogoat",
+    "ru": "Гогоут"
+  },
+  "tbl_pokemon_names_00782_166CB26": {
+    "en": "Pancham",
+    "ru": "Панчам"
+  },
+  "tbl_pokemon_names_00783_166CB31": {
+    "en": "Pangoro",
+    "ru": "Пангоро"
+  },
+  "tbl_pokemon_names_00784_166CB3C": {
+    "en": "Furfrou",
+    "ru": "Фурфру"
+  },
+  "tbl_pokemon_names_00785_166CB47": {
+    "en": "Espurr",
+    "ru": "Эспурр"
+  },
+  "tbl_pokemon_names_00786_166CB52": {
+    "en": "Meowstic",
+    "ru": "Мяустик"
+  },
+  "tbl_pokemon_names_00787_166CB5D": {
+    "en": "Honedge",
+    "ru": "Хонедж"
+  },
+  "tbl_pokemon_names_00788_166CB68": {
+    "en": "Doublade",
+    "ru": "Дублейд"
+  },
+  "tbl_pokemon_names_00789_166CB73": {
+    "en": "Aegislash",
+    "ru": "Иджислаш"
+  },
+  "tbl_pokemon_names_00790_166CB7E": {
+    "en": "Spritzee",
+    "ru": "Спритци"
+  },
+  "tbl_pokemon_names_00791_166CB89": {
+    "en": "Aromatisse",
+    "ru": "Ароматисс"
+  },
+  "tbl_pokemon_names_00792_166CB94": {
+    "en": "Swirlix",
+    "ru": "Свирликс"
+  },
+  "tbl_pokemon_names_00793_166CB9F": {
+    "en": "Slurpuff",
+    "ru": "Слёрпафф"
+  },
+  "tbl_pokemon_names_00794_166CBAA": {
+    "en": "Inkay",
+    "ru": "Инкей"
+  },
+  "tbl_pokemon_names_00795_166CBB5": {
+    "en": "Malamar",
+    "ru": "Маламар"
+  },
+  "tbl_pokemon_names_00796_166CBC0": {
+    "en": "Binacle",
+    "ru": "Байнакл"
+  },
+  "tbl_pokemon_names_00797_166CBCB": {
+    "en": "Barbaracle",
+    "ru": "Барберакл"
+  },
+  "tbl_pokemon_names_00798_166CBD6": {
+    "en": "Skrelp",
+    "ru": "Скрелп"
+  },
+  "tbl_pokemon_names_00799_166CBE1": {
+    "en": "Dragalge",
+    "ru": "Драгалджи"
+  },
+  "tbl_pokemon_names_00800_166CBEC": {
+    "en": "Clauncher",
+    "ru": "Клаунчер"
+  },
+  "tbl_pokemon_names_00801_166CBF7": {
+    "en": "Clawitzer",
+    "ru": "Кловитцер"
+  },
+  "tbl_pokemon_names_00802_166CC02": {
+    "en": "Helioptile",
+    "ru": "Хелиоптайл"
+  },
+  "tbl_pokemon_names_00803_166CC0D": {
+    "en": "Heliolisk",
+    "ru": "Хелиолиск"
+  },
+  "tbl_pokemon_names_00804_166CC18": {
+    "en": "Tyrunt",
+    "ru": "Тайрант"
+  },
+  "tbl_pokemon_names_00805_166CC23": {
+    "en": "Tyrantrum",
+    "ru": "Тайрантрам"
+  },
+  "tbl_pokemon_names_00806_166CC2E": {
+    "en": "Amaura",
+    "ru": "Амаура"
+  },
+  "tbl_pokemon_names_00807_166CC39": {
+    "en": "Aurorus",
+    "ru": "Аврорус"
+  },
+  "tbl_pokemon_names_00808_166CC44": {
+    "en": "Sylveon",
+    "ru": "Сильвеон"
+  },
+  "tbl_pokemon_names_00809_166CC4F": {
+    "en": "Hawlucha",
+    "ru": "Хавлуча"
+  },
+  "tbl_pokemon_names_00810_166CC5A": {
+    "en": "Dedenne",
+    "ru": "Деденне"
+  },
+  "tbl_pokemon_names_00811_166CC65": {
+    "en": "Carbink",
+    "ru": "Карбинк"
+  },
+  "tbl_pokemon_names_00812_166CC70": {
+    "en": "Goomy",
+    "ru": "Гуми"
+  },
+  "tbl_pokemon_names_00813_166CC7B": {
+    "en": "Sliggoo",
+    "ru": "Слиггу"
+  },
+  "tbl_pokemon_names_00814_166CC86": {
+    "en": "Goodra",
+    "ru": "Гудра"
+  },
+  "tbl_pokemon_names_00815_166CC91": {
+    "en": "Klefki",
+    "ru": "Клефки"
+  },
+  "tbl_pokemon_names_00816_166CC9C": {
+    "en": "Phantump",
+    "ru": "Фантамп"
+  },
+  "tbl_pokemon_names_00817_166CCA7": {
+    "en": "Trevenant",
+    "ru": "Тревенант"
+  },
+  "tbl_pokemon_names_00818_166CCB2": {
+    "en": "Pumpkaboo",
+    "ru": "Пампкабу"
+  },
+  "tbl_pokemon_names_00819_166CCBD": {
+    "en": "Gourgeist",
+    "ru": "Гургайст"
+  },
+  "tbl_pokemon_names_00820_166CCC8": {
+    "en": "Bergmite",
+    "ru": "Бергмайт"
+  },
+  "tbl_pokemon_names_00821_166CCD3": {
+    "en": "Avalugg",
+    "ru": "Авалагг"
+  },
+  "tbl_pokemon_names_00822_166CCDE": {
+    "en": "Noibat",
+    "ru": "Нойбат"
+  },
+  "tbl_pokemon_names_00823_166CCE9": {
+    "en": "Noivern",
+    "ru": "Нойверн"
+  },
+  "tbl_pokemon_names_00824_166CCF4": {
+    "en": "Xerneas",
+    "ru": "Зирнис"
+  },
+  "tbl_pokemon_names_00825_166CCFF": {
+    "en": "Yveltal",
+    "ru": "Ивелтал"
+  },
+  "tbl_pokemon_names_00826_166CD0A": {
+    "en": "Zygarde",
+    "ru": "Зайгард"
+  },
+  "tbl_pokemon_names_00827_166CD15": {
+    "en": "Diancie",
+    "ru": "Дианси"
+  },
+  "tbl_pokemon_names_00828_166CD20": {
+    "en": "Hoopa",
+    "ru": "Хупа"
+  },
+  "tbl_pokemon_names_00829_166CD2B": {
+    "en": "Hoopa",
+    "ru": "Хупа"
+  },
+  "tbl_pokemon_names_00830_166CD36": {
+    "en": "Volcanion",
+    "ru": "Вулканион"
+  },
+  "tbl_pokemon_names_00831_166CD41": {
+    "en": "Pyroar",
+    "ru": "Пироар"
+  },
+  "tbl_pokemon_names_00832_166CD4C": {
+    "en": "Meowstic",
+    "ru": "Мяустик"
+  },
+  "tbl_pokemon_names_00833_166CD57": {
+    "en": "Aegislash",
+    "ru": "Иджислаш"
+  },
+  "tbl_pokemon_names_00834_166CD62": {
+    "en": "Arceus",
+    "ru": "Аркеус"
+  },
+  "tbl_pokemon_names_00835_166CD6D": {
+    "en": "Zygarde",
+    "ru": "Зайгард"
+  },
+  "tbl_pokemon_names_00836_166CD78": {
+    "en": "Zygarde",
+    "ru": "Зайгард"
+  },
+  "tbl_pokemon_names_00837_166CD83": {
+    "en": "Zygarde",
+    "ru": "Зайгард"
+  },
+  "tbl_pokemon_names_00838_166CD8E": {
+    "en": "Zygarde",
+    "ru": "Зайгард"
+  },
+  "tbl_pokemon_names_00839_166CD99": {
+    "en": "Greninja",
+    "ru": "Грениндзя"
+  },
+  "tbl_pokemon_names_00840_166CDA4": {
+    "en": "Flabébé",
+    "ru": "Флабебе"
+  },
+  "tbl_pokemon_names_00841_166CDAF": {
+    "en": "Flabébé",
+    "ru": "Флабебе"
+  },
+  "tbl_pokemon_names_00842_166CDBA": {
+    "en": "Flabébé",
+    "ru": "Флабебе"
+  },
+  "tbl_pokemon_names_00843_166CDC5": {
+    "en": "Flabébé",
+    "ru": "Флабебе"
+  },
+  "tbl_pokemon_names_00844_166CDD0": {
+    "en": "Floette",
+    "ru": "Флоэтт"
+  },
+  "tbl_pokemon_names_00845_166CDDB": {
+    "en": "Floette",
+    "ru": "Флоэтт"
+  },
+  "tbl_pokemon_names_00846_166CDE6": {
+    "en": "Floette",
+    "ru": "Флоэтт"
+  },
+  "tbl_pokemon_names_00847_166CDF1": {
+    "en": "Floette",
+    "ru": "Флоэтт"
+  },
+  "tbl_pokemon_names_00848_166CDFC": {
+    "en": "Floette",
+    "ru": "Флоэтт"
+  },
+  "tbl_pokemon_names_00849_166CE07": {
+    "en": "Florges",
+    "ru": "Флоржес"
+  },
+  "tbl_pokemon_names_00850_166CE12": {
+    "en": "Florges",
+    "ru": "Флоржес"
+  },
+  "tbl_pokemon_names_00851_166CE1D": {
+    "en": "Florges",
+    "ru": "Флоржес"
+  },
+  "tbl_pokemon_names_00852_166CE28": {
+    "en": "Florges",
+    "ru": "Флоржес"
+  },
+  "tbl_pokemon_names_00853_166CE33": {
+    "en": "Pumpkaboo",
+    "ru": "Пампкабу"
+  },
+  "tbl_pokemon_names_00854_166CE3E": {
+    "en": "Pumpkaboo",
+    "ru": "Пампкабу"
+  },
+  "tbl_pokemon_names_00855_166CE49": {
+    "en": "Pumpkaboo",
+    "ru": "Пампкабу"
+  },
+  "tbl_pokemon_names_00856_166CE54": {
+    "en": "Gourgeist",
+    "ru": "Гургайст"
+  },
+  "tbl_pokemon_names_00857_166CE5F": {
+    "en": "Gourgeist",
+    "ru": "Гургайст"
+  },
+  "tbl_pokemon_names_00858_166CE6A": {
+    "en": "Gourgeist",
+    "ru": "Гургайст"
+  },
+  "tbl_pokemon_names_00859_166CE75": {
+    "en": "Furfrou",
+    "ru": "Фурфру"
+  },
+  "tbl_pokemon_names_00860_166CE80": {
+    "en": "Furfrou",
+    "ru": "Фурфру"
+  },
+  "tbl_pokemon_names_00861_166CE8B": {
+    "en": "Furfrou",
+    "ru": "Фурфру"
+  },
+  "tbl_pokemon_names_00862_166CE96": {
+    "en": "Furfrou",
+    "ru": "Фурфру"
+  },
+  "tbl_pokemon_names_00863_166CEA1": {
+    "en": "Furfrou",
+    "ru": "Фурфру"
+  },
+  "tbl_pokemon_names_00864_166CEAC": {
+    "en": "Furfrou",
+    "ru": "Фурфру"
+  },
+  "tbl_pokemon_names_00865_166CEB7": {
+    "en": "Furfrou",
+    "ru": "Фурфру"
+  },
+  "tbl_pokemon_names_00866_166CEC2": {
+    "en": "Furfrou",
+    "ru": "Фурфру"
+  },
+  "tbl_pokemon_names_00867_166CECD": {
+    "en": "Furfrou",
+    "ru": "Фурфру"
+  },
+  "tbl_pokemon_names_00868_166CED8": {
+    "en": "Vivillon",
+    "ru": "Вивильон"
+  },
+  "tbl_pokemon_names_00869_166CEE3": {
+    "en": "Venusaur",
+    "ru": "Венузавр"
+  },
+  "tbl_pokemon_names_00870_166CEEE": {
+    "en": "Charizard",
+    "ru": "Чаризард"
+  },
+  "tbl_pokemon_names_00871_166CEF9": {
+    "en": "Charizard",
+    "ru": "Чаризард"
+  },
+  "tbl_pokemon_names_00872_166CF04": {
+    "en": "Blastoise",
+    "ru": "Бластойз"
+  },
+  "tbl_pokemon_names_00873_166CF0F": {
+    "en": "Beedrill",
+    "ru": "Бидрилл"
+  },
+  "tbl_pokemon_names_00874_166CF1A": {
+    "en": "Pidgeot",
+    "ru": "Пиджеот"
+  },
+  "tbl_pokemon_names_00875_166CF25": {
+    "en": "Alakazam",
+    "ru": "Алаказам"
+  },
+  "tbl_pokemon_names_00876_166CF30": {
+    "en": "Slowbro",
+    "ru": "Слоубро"
+  },
+  "tbl_pokemon_names_00877_166CF3B": {
+    "en": "Gengar",
+    "ru": "Генгар"
+  },
+  "tbl_pokemon_names_00878_166CF46": {
+    "en": "Kangaskhan",
+    "ru": "Кангасхан"
+  },
+  "tbl_pokemon_names_00879_166CF51": {
+    "en": "Pinsir",
+    "ru": "Пинсир"
+  },
+  "tbl_pokemon_names_00880_166CF5C": {
+    "en": "Gyarados",
+    "ru": "Гиарадос"
+  },
+  "tbl_pokemon_names_00881_166CF67": {
+    "en": "Aerodactyl",
+    "ru": "Аэродактил"
+  },
+  "tbl_pokemon_names_00882_166CF72": {
+    "en": "Mewtwo",
+    "ru": "Мьюту"
+  },
+  "tbl_pokemon_names_00883_166CF7D": {
+    "en": "Mewtwo",
+    "ru": "Мьюту"
+  },
+  "tbl_pokemon_names_00884_166CF88": {
+    "en": "Ampharos",
+    "ru": "Амфарос"
+  },
+  "tbl_pokemon_names_00885_166CF93": {
+    "en": "Steelix",
+    "ru": "Стиликс"
+  },
+  "tbl_pokemon_names_00886_166CF9E": {
+    "en": "Scizor",
+    "ru": "Сизор"
+  },
+  "tbl_pokemon_names_00887_166CFA9": {
+    "en": "Heracross",
+    "ru": "Геракросс"
+  },
+  "tbl_pokemon_names_00888_166CFB4": {
+    "en": "Houndoom",
+    "ru": "Хандум"
+  },
+  "tbl_pokemon_names_00889_166CFBF": {
+    "en": "Tyranitar",
+    "ru": "Тиранитар"
+  },
+  "tbl_pokemon_names_00890_166CFCA": {
+    "en": "Sceptile",
+    "ru": "Септайл"
+  },
+  "tbl_pokemon_names_00891_166CFD5": {
+    "en": "Blaziken",
+    "ru": "Блейзикен"
+  },
+  "tbl_pokemon_names_00892_166CFE0": {
+    "en": "Swampert",
+    "ru": "Свамперт"
+  },
+  "tbl_pokemon_names_00893_166CFEB": {
+    "en": "Gardevoir",
+    "ru": "Гардевойр"
+  },
+  "tbl_pokemon_names_00894_166CFF6": {
+    "en": "Sableye",
+    "ru": "Сэйблай"
+  },
+  "tbl_pokemon_names_00895_166D001": {
+    "en": "Mawile",
+    "ru": "Мавайл"
+  },
+  "tbl_pokemon_names_00896_166D00C": {
+    "en": "Aggron",
+    "ru": "Аггрон"
+  },
+  "tbl_pokemon_names_00897_166D017": {
+    "en": "Medicham",
+    "ru": "Медичам"
+  },
+  "tbl_pokemon_names_00898_166D022": {
+    "en": "Manectric",
+    "ru": "Манектрик"
+  },
+  "tbl_pokemon_names_00899_166D02D": {
+    "en": "Sharpedo",
+    "ru": "Шарпедо"
+  },
+  "tbl_pokemon_names_00900_166D038": {
+    "en": "Camerupt",
+    "ru": "Камерапт"
+  },
+  "tbl_pokemon_names_00901_166D043": {
+    "en": "Altaria",
+    "ru": "Алтария"
+  },
+  "tbl_pokemon_names_00902_166D04E": {
+    "en": "Banette",
+    "ru": "Банетт"
+  },
+  "tbl_pokemon_names_00903_166D059": {
+    "en": "Absol",
+    "ru": "Абсол"
+  },
+  "tbl_pokemon_names_00904_166D064": {
+    "en": "Glalie",
+    "ru": "Глейли"
+  },
+  "tbl_pokemon_names_00905_166D06F": {
+    "en": "Salamence",
+    "ru": "Саламенс"
+  },
+  "tbl_pokemon_names_00906_166D07A": {
+    "en": "Metagross",
+    "ru": "Метагросс"
+  },
+  "tbl_pokemon_names_00907_166D085": {
+    "en": "Latias",
+    "ru": "Латиас"
+  },
+  "tbl_pokemon_names_00908_166D090": {
+    "en": "Latios",
+    "ru": "Латиос"
+  },
+  "tbl_pokemon_names_00909_166D09B": {
+    "en": "Groudon",
+    "ru": "Граудон"
+  },
+  "tbl_pokemon_names_00910_166D0A6": {
+    "en": "Kyogre",
+    "ru": "Кайогр"
+  },
+  "tbl_pokemon_names_00911_166D0B1": {
+    "en": "Rayquaza",
+    "ru": "Райкваза"
+  },
+  "tbl_pokemon_names_00912_166D0BC": {
+    "en": "Lopunny",
+    "ru": "Лопанни"
+  },
+  "tbl_pokemon_names_00913_166D0C7": {
+    "en": "Garchomp",
+    "ru": "Гарчомп"
+  },
+  "tbl_pokemon_names_00914_166D0D2": {
+    "en": "Lucario",
+    "ru": "Лукарио"
+  },
+  "tbl_pokemon_names_00915_166D0DD": {
+    "en": "Abomasnow",
+    "ru": "Абомасноу"
+  },
+  "tbl_pokemon_names_00916_166D0E8": {
+    "en": "Gallade",
+    "ru": "Галлейд"
+  },
+  "tbl_pokemon_names_00917_166D0F3": {
+    "en": "Audino",
+    "ru": "Одино"
+  },
+  "tbl_pokemon_names_00918_166D0FE": {
+    "en": "Diancie",
+    "ru": "Дианси"
+  },
+  "tbl_pokemon_names_00919_166D109": {
+    "en": "Dialga",
+    "ru": "Диалга"
+  },
+  "tbl_pokemon_names_00920_166D114": {
+    "en": "Palkia",
+    "ru": "Палкия"
+  },
+  "tbl_pokemon_names_00921_166D11F": {
+    "en": "Vivillon",
+    "ru": "Вивильон"
+  },
+  "tbl_pokemon_names_00922_166D12A": {
+    "en": "Vivillon",
+    "ru": "Вивильон"
+  },
+  "tbl_pokemon_names_00923_166D135": {
+    "en": "Vivillon",
+    "ru": "Вивильон"
+  },
+  "tbl_pokemon_names_00924_166D140": {
+    "en": "Vivillon",
+    "ru": "Вивильон"
+  },
+  "tbl_pokemon_names_00925_166D14B": {
+    "en": "Vivillon",
+    "ru": "Вивильон"
+  },
+  "tbl_pokemon_names_00926_166D156": {
+    "en": "Vivillon",
+    "ru": "Вивильон"
+  },
+  "tbl_pokemon_names_00927_166D161": {
+    "en": "Vivillon",
+    "ru": "Вивильон"
+  },
+  "tbl_pokemon_names_00928_166D16C": {
+    "en": "Vivillon",
+    "ru": "Вивильон"
+  },
+  "tbl_pokemon_names_00929_166D177": {
+    "en": "Vivillon",
+    "ru": "Вивильон"
+  },
+  "tbl_pokemon_names_00930_166D182": {
+    "en": "Vivillon",
+    "ru": "Вивильон"
+  },
+  "tbl_pokemon_names_00931_166D18D": {
+    "en": "Vivillon",
+    "ru": "Вивильон"
+  },
+  "tbl_pokemon_names_00932_166D198": {
+    "en": "Vivillon",
+    "ru": "Вивильон"
+  },
+  "tbl_pokemon_names_00933_166D1A3": {
+    "en": "Vivillon",
+    "ru": "Вивильон"
+  },
+  "tbl_pokemon_names_00934_166D1AE": {
+    "en": "Vivillon",
+    "ru": "Вивильон"
+  },
+  "tbl_pokemon_names_00935_166D1B9": {
+    "en": "Vivillon",
+    "ru": "Вивильон"
+  },
+  "tbl_pokemon_names_00936_166D1C4": {
+    "en": "Vivillon",
+    "ru": "Вивильон"
+  },
+  "tbl_pokemon_names_00937_166D1CF": {
+    "en": "Vivillon",
+    "ru": "Вивильон"
+  },
+  "tbl_pokemon_names_00938_166D1DA": {
+    "en": "Vivillon",
+    "ru": "Вивильон"
+  },
+  "tbl_pokemon_names_00939_166D1E5": {
+    "en": "Rowlet",
+    "ru": "Раулет"
+  },
+  "tbl_pokemon_names_00940_166D1F0": {
+    "en": "Dartrix",
+    "ru": "Дартрикс"
+  },
+  "tbl_pokemon_names_00941_166D1FB": {
+    "en": "Decidueye",
+    "ru": "Десиджуай"
+  },
+  "tbl_pokemon_names_00942_166D206": {
+    "en": "Litten",
+    "ru": "Литтен"
+  },
+  "tbl_pokemon_names_00943_166D211": {
+    "en": "Torracat",
+    "ru": "Торракат"
+  },
+  "tbl_pokemon_names_00944_166D21C": {
+    "en": "Incineroar",
+    "ru": "Инсинероар"
+  },
+  "tbl_pokemon_names_00945_166D227": {
+    "en": "Popplio",
+    "ru": "Попплио"
+  },
+  "tbl_pokemon_names_00946_166D232": {
+    "en": "Brionne",
+    "ru": "Брионн"
+  },
+  "tbl_pokemon_names_00947_166D23D": {
+    "en": "Primarina",
+    "ru": "Примарина"
+  },
+  "tbl_pokemon_names_00948_166D248": {
+    "en": "Pikipek",
+    "ru": "Пикипек"
+  },
+  "tbl_pokemon_names_00949_166D253": {
+    "en": "Trumbeak",
+    "ru": "Трамбик"
+  },
+  "tbl_pokemon_names_00950_166D25E": {
+    "en": "Toucannon",
+    "ru": "Туканнон"
+  },
+  "tbl_pokemon_names_00951_166D269": {
+    "en": "Yungoos",
+    "ru": "Янгус"
+  },
+  "tbl_pokemon_names_00952_166D274": {
+    "en": "Gumshoos",
+    "ru": "Гамшус"
+  },
+  "tbl_pokemon_names_00953_166D27F": {
+    "en": "Grubbin",
+    "ru": "Граббин"
+  },
+  "tbl_pokemon_names_00954_166D28A": {
+    "en": "Charjabug",
+    "ru": "Чарьябаг"
+  },
+  "tbl_pokemon_names_00955_166D295": {
+    "en": "Vikavolt",
+    "ru": "Викаволт"
+  },
+  "tbl_pokemon_names_00956_166D2A0": {
+    "en": "Crabrawler",
+    "ru": "Крабролер"
+  },
+  "tbl_pokemon_names_00957_166D2AB": {
+    "en": "Crabminble",
+    "ru": "Крабминабл"
+  },
+  "tbl_pokemon_names_00958_166D2B6": {
+    "en": "Oricorio",
+    "ru": "Орикорио"
+  },
+  "tbl_pokemon_names_00959_166D2C1": {
+    "en": "Cutiefly",
+    "ru": "Кьютифлай"
+  },
+  "tbl_pokemon_names_00960_166D2CC": {
+    "en": "Ribombee",
+    "ru": "Рибомби"
+  },
+  "tbl_pokemon_names_00961_166D2D7": {
+    "en": "Rockruff",
+    "ru": "Рокрафф"
+  },
+  "tbl_pokemon_names_00962_166D2E2": {
+    "en": "Lycanroc",
+    "ru": "Лайканрок"
+  },
+  "tbl_pokemon_names_00963_166D2ED": {
+    "en": "Wishiwashi",
+    "ru": "Вишиваши"
+  },
+  "tbl_pokemon_names_00964_166D2F8": {
+    "en": "Mareanie",
+    "ru": "Марини"
+  },
+  "tbl_pokemon_names_00965_166D303": {
+    "en": "Toxapex",
+    "ru": "Токсапекс"
+  },
+  "tbl_pokemon_names_00966_166D30E": {
+    "en": "Mudbray",
+    "ru": "Мадбрей"
+  },
+  "tbl_pokemon_names_00967_166D319": {
+    "en": "Mudsdale",
+    "ru": "Мадсдэйл"
+  },
+  "tbl_pokemon_names_00968_166D324": {
+    "en": "Dewpider",
+    "ru": "Дупайдер"
+  },
+  "tbl_pokemon_names_00969_166D32F": {
+    "en": "Araquanid",
+    "ru": "Аракванид"
+  },
+  "tbl_pokemon_names_00970_166D33A": {
+    "en": "Fomantis",
+    "ru": "Фомантис"
+  },
+  "tbl_pokemon_names_00971_166D345": {
+    "en": "Lurantis",
+    "ru": "Лурантис"
+  },
+  "tbl_pokemon_names_00972_166D350": {
+    "en": "Morelull",
+    "ru": "Морилалл"
+  },
+  "tbl_pokemon_names_00973_166D35B": {
+    "en": "Shiinotic",
+    "ru": "Шинатик"
+  },
+  "tbl_pokemon_names_00974_166D366": {
+    "en": "Salandit",
+    "ru": "Саландит"
+  },
+  "tbl_pokemon_names_00975_166D371": {
+    "en": "Salazzle",
+    "ru": "Салаззл"
+  },
+  "tbl_pokemon_names_00976_166D37C": {
+    "en": "Stufful",
+    "ru": "Стаффул"
+  },
+  "tbl_pokemon_names_00977_166D387": {
+    "en": "Bewear",
+    "ru": "Бевеар"
+  },
+  "tbl_pokemon_names_00978_166D392": {
+    "en": "Bounsweet",
+    "ru": "Баунсвит"
+  },
+  "tbl_pokemon_names_00979_166D39D": {
+    "en": "Steenee",
+    "ru": "Стини"
+  },
+  "tbl_pokemon_names_00980_166D3A8": {
+    "en": "Tsareena",
+    "ru": "Царина"
+  },
+  "tbl_pokemon_names_00981_166D3B3": {
+    "en": "Comfey",
+    "ru": "Комфей"
+  },
+  "tbl_pokemon_names_00982_166D3BE": {
+    "en": "Oranguru",
+    "ru": "Орангуру"
+  },
+  "tbl_pokemon_names_00983_166D3C9": {
+    "en": "Passimian",
+    "ru": "Пассимиан"
+  },
+  "tbl_pokemon_names_00984_166D3D4": {
+    "en": "Wimpod",
+    "ru": "Вимпод"
+  },
+  "tbl_pokemon_names_00985_166D3DF": {
+    "en": "Golisopod",
+    "ru": "Голисопод"
+  },
+  "tbl_pokemon_names_00986_166D3EA": {
+    "en": "Sandygast",
+    "ru": "Сэндигаст"
+  },
+  "tbl_pokemon_names_00987_166D3F5": {
+    "en": "Palossand",
+    "ru": "Палоссэнд"
+  },
+  "tbl_pokemon_names_00988_166D400": {
+    "en": "Pyukumuku",
+    "ru": "Пьюкумуку"
+  },
+  "tbl_pokemon_names_00989_166D40B": {
+    "en": "Type: Null",
+    "ru": "Тип: Ноль"
+  },
+  "tbl_pokemon_names_00990_166D416": {
+    "en": "Silvally",
+    "ru": "Силвалли"
+  },
+  "tbl_pokemon_names_00991_166D421": {
+    "en": "Minior",
+    "ru": "Миниор"
+  },
+  "tbl_pokemon_names_00992_166D42C": {
+    "en": "Komala",
+    "ru": "Комала"
+  },
+  "tbl_pokemon_names_00993_166D437": {
+    "en": "Turtonator",
+    "ru": "Тартонэйтр"
+  },
+  "tbl_pokemon_names_00994_166D442": {
+    "en": "Togedemaru",
+    "ru": "Тогедемару"
+  },
+  "tbl_pokemon_names_00995_166D44D": {
+    "en": "Mimikyu",
+    "ru": "Мимикью"
+  },
+  "tbl_pokemon_names_00996_166D458": {
+    "en": "Bruxish",
+    "ru": "Браксиш"
+  },
+  "tbl_pokemon_names_00997_166D463": {
+    "en": "Drampa",
+    "ru": "Дрампа"
+  },
+  "tbl_pokemon_names_00998_166D46E": {
+    "en": "Dhelmise",
+    "ru": "Делмайз"
+  },
+  "tbl_pokemon_names_00999_166D479": {
+    "en": "Jangmo-o",
+    "ru": "Джангмо-о"
+  },
+  "tbl_pokemon_names_01000_166D484": {
+    "en": "Hakamo-o",
+    "ru": "Хакамо-о"
+  },
+  "tbl_pokemon_names_01001_166D48F": {
+    "en": "Kommo-o",
+    "ru": "Коммо-о"
+  },
+  "tbl_pokemon_names_01002_166D49A": {
+    "en": "Tapu Koko",
+    "ru": "Тапу Коко"
+  },
+  "tbl_pokemon_names_01003_166D4A5": {
+    "en": "Tapu Lele",
+    "ru": "Тапу Леле"
+  },
+  "tbl_pokemon_names_01004_166D4B0": {
+    "en": "Tapu Bulu",
+    "ru": "Тапу Булу"
+  },
+  "tbl_pokemon_names_01005_166D4BB": {
+    "en": "Tapu Fini",
+    "ru": "Тапу Фини"
+  },
+  "tbl_pokemon_names_01006_166D4C6": {
+    "en": "Cosmog",
+    "ru": "Космог"
+  },
+  "tbl_pokemon_names_01007_166D4D1": {
+    "en": "Cosmoem",
+    "ru": "Космоем"
+  },
+  "tbl_pokemon_names_01008_166D4DC": {
+    "en": "Solgaleo",
+    "ru": "Солгалео"
+  },
+  "tbl_pokemon_names_01009_166D4E7": {
+    "en": "Lunala",
+    "ru": "Лунала"
+  },
+  "tbl_pokemon_names_01010_166D4F2": {
+    "en": "Nihilego",
+    "ru": "Нигилего"
+  },
+  "tbl_pokemon_names_01011_166D4FD": {
+    "en": "Buzzwole",
+    "ru": "Баззвол"
+  },
+  "tbl_pokemon_names_01012_166D508": {
+    "en": "Pheromosa",
+    "ru": "Феромоса"
+  },
+  "tbl_pokemon_names_01013_166D513": {
+    "en": "Xurkitree",
+    "ru": "Заркитри"
+  },
+  "tbl_pokemon_names_01014_166D51E": {
+    "en": "Celesteela",
+    "ru": "Селестила"
+  },
+  "tbl_pokemon_names_01015_166D529": {
+    "en": "Kartana",
+    "ru": "Картана"
+  },
+  "tbl_pokemon_names_01016_166D534": {
+    "en": "Guzzlord",
+    "ru": "Газзлорд"
+  },
+  "tbl_pokemon_names_01017_166D53F": {
+    "en": "Necrozma",
+    "ru": "Некрозма"
+  },
+  "tbl_pokemon_names_01018_166D54A": {
+    "en": "Magearna",
+    "ru": "Магирна"
+  },
+  "tbl_pokemon_names_01019_166D555": {
+    "en": "Marshadow",
+    "ru": "Маршадоу"
+  },
+  "tbl_pokemon_names_01020_166D560": {
+    "en": "Rattata",
+    "ru": "Раттата"
+  },
+  "tbl_pokemon_names_01021_166D56B": {
+    "en": "Raticate",
+    "ru": "Ратикейт"
+  },
+  "tbl_pokemon_names_01022_166D576": {
+    "en": "Raichu",
+    "ru": "Райчу"
+  },
+  "tbl_pokemon_names_01023_166D581": {
+    "en": "Sandshrew",
+    "ru": "Сэндшрю"
+  },
+  "tbl_pokemon_names_01024_166D58C": {
+    "en": "Sandslash",
+    "ru": "Сэндслэш"
+  },
+  "tbl_pokemon_names_01025_166D597": {
+    "en": "Vulpix",
+    "ru": "Валпикс"
+  },
+  "tbl_pokemon_names_01026_166D5A2": {
+    "en": "Ninetales",
+    "ru": "Найнтэйлс"
+  },
+  "tbl_pokemon_names_01027_166D5AD": {
+    "en": "Diglett",
+    "ru": "Диглетт"
+  },
+  "tbl_pokemon_names_01028_166D5B8": {
+    "en": "Dugtrio",
+    "ru": "Дагтрио"
+  },
+  "tbl_pokemon_names_01029_166D5C3": {
+    "en": "Meowth",
+    "ru": "Мяут"
+  },
+  "tbl_pokemon_names_01030_166D5CE": {
+    "en": "Persian",
+    "ru": "Персиан"
+  },
+  "tbl_pokemon_names_01031_166D5D9": {
+    "en": "Geodude",
+    "ru": "Геодуд"
+  },
+  "tbl_pokemon_names_01032_166D5E4": {
+    "en": "Graveler",
+    "ru": "Гравелер"
+  },
+  "tbl_pokemon_names_01033_166D5EF": {
+    "en": "Golem",
+    "ru": "Голем"
+  },
+  "tbl_pokemon_names_01034_166D5FA": {
+    "en": "Grimer",
+    "ru": "Граймер"
+  },
+  "tbl_pokemon_names_01035_166D605": {
+    "en": "Muk",
+    "ru": "Мак"
+  },
+  "tbl_pokemon_names_01036_166D610": {
+    "en": "Exeggcute",
+    "ru": "Эксегкьют"
+  },
+  "tbl_pokemon_names_01037_166D61B": {
+    "en": "Exeggutor",
+    "ru": "Экзегкьютр"
+  },
+  "tbl_pokemon_names_01038_166D626": {
+    "en": "Cubone",
+    "ru": "Кьюбон"
+  },
+  "tbl_pokemon_names_01039_166D631": {
+    "en": "Marowak",
+    "ru": "Маровак"
+  },
+  "tbl_pokemon_names_01040_166D63C": {
+    "en": "Deoxys",
+    "ru": "Деоксис"
+  },
+  "tbl_pokemon_names_01041_166D647": {
+    "en": "Deoxys",
+    "ru": "Деоксис"
+  },
+  "tbl_pokemon_names_01042_166D652": {
+    "en": "Deoxys",
+    "ru": "Деоксис"
+  },
+  "tbl_pokemon_names_01043_166D65D": {
+    "en": "Oricorio",
+    "ru": "Орикорио"
+  },
+  "tbl_pokemon_names_01044_166D668": {
+    "en": "Oricorio",
+    "ru": "Орикорио"
+  },
+  "tbl_pokemon_names_01045_166D673": {
+    "en": "Oricorio",
+    "ru": "Орикорио"
+  },
+  "tbl_pokemon_names_01046_166D67E": {
+    "en": "Lycanroc",
+    "ru": "Лайканрок"
+  },
+  "tbl_pokemon_names_01047_166D689": {
+    "en": "Wishiwashi",
+    "ru": "Вишиваши"
+  },
+  "tbl_pokemon_names_01048_166D694": {
+    "en": "Silvally",
+    "ru": "Силвалли"
+  },
+  "tbl_pokemon_names_01049_166D69F": {
+    "en": "Silvally",
+    "ru": "Силвалли"
+  },
+  "tbl_pokemon_names_01050_166D6AA": {
+    "en": "Silvally",
+    "ru": "Силвалли"
+  },
+  "tbl_pokemon_names_01051_166D6B5": {
+    "en": "Silvally",
+    "ru": "Силвалли"
+  },
+  "tbl_pokemon_names_01052_166D6C0": {
+    "en": "Silvally",
+    "ru": "Силвалли"
+  },
+  "tbl_pokemon_names_01053_166D6CB": {
+    "en": "Silvally",
+    "ru": "Силвалли"
+  },
+  "tbl_pokemon_names_01054_166D6D6": {
+    "en": "Silvally",
+    "ru": "Силвалли"
+  },
+  "tbl_pokemon_names_01055_166D6E1": {
+    "en": "Silvally",
+    "ru": "Силвалли"
+  },
+  "tbl_pokemon_names_01056_166D6EC": {
+    "en": "Silvally",
+    "ru": "Силвалли"
+  },
+  "tbl_pokemon_names_01057_166D6F7": {
+    "en": "Silvally",
+    "ru": "Силвалли"
+  },
+  "tbl_pokemon_names_01058_166D702": {
+    "en": "Silvally",
+    "ru": "Силвалли"
+  },
+  "tbl_pokemon_names_01059_166D70D": {
+    "en": "Silvally",
+    "ru": "Силвалли"
+  },
+  "tbl_pokemon_names_01060_166D718": {
+    "en": "Silvally",
+    "ru": "Силвалли"
+  },
+  "tbl_pokemon_names_01061_166D723": {
+    "en": "Silvally",
+    "ru": "Силвалли"
+  },
+  "tbl_pokemon_names_01062_166D72E": {
+    "en": "Silvally",
+    "ru": "Силвалли"
+  },
+  "tbl_pokemon_names_01063_166D739": {
+    "en": "Silvally",
+    "ru": "Силвалли"
+  },
+  "tbl_pokemon_names_01064_166D744": {
+    "en": "Silvally",
+    "ru": "Силвалли"
+  },
+  "tbl_pokemon_names_01065_166D74F": {
+    "en": "Minior",
+    "ru": "Миниор"
+  },
+  "tbl_pokemon_names_01066_166D75A": {
+    "en": "Minior",
+    "ru": "Миниор"
+  },
+  "tbl_pokemon_names_01067_166D765": {
+    "en": "Minior",
+    "ru": "Миниор"
+  },
+  "tbl_pokemon_names_01068_166D770": {
+    "en": "Minior",
+    "ru": "Миниор"
+  },
+  "tbl_pokemon_names_01069_166D77B": {
+    "en": "Minior",
+    "ru": "Миниор"
+  },
+  "tbl_pokemon_names_01070_166D786": {
+    "en": "Minior",
+    "ru": "Миниор"
+  },
+  "tbl_pokemon_names_01071_166D791": {
+    "en": "Minior",
+    "ru": "Миниор"
+  },
+  "tbl_pokemon_names_01072_166D79C": {
+    "en": "Mimikyu",
+    "ru": "Мимикью"
+  },
+  "tbl_pokemon_names_01073_166D7A7": {
+    "en": "Magearna",
+    "ru": "Магирна"
+  },
+  "tbl_pokemon_names_01074_166D7B2": {
+    "en": "Poipole",
+    "ru": "Пойпол"
+  },
+  "tbl_pokemon_names_01075_166D7BD": {
+    "en": "Naganadel",
+    "ru": "Наганадел"
+  },
+  "tbl_pokemon_names_01076_166D7C8": {
+    "en": "Stakataka",
+    "ru": "Стакатака"
+  },
+  "tbl_pokemon_names_01077_166D7D3": {
+    "en": "Blacphalon",
+    "ru": "Бласефалон"
+  },
+  "tbl_pokemon_names_01078_166D7DE": {
+    "en": "Zeraora",
+    "ru": "Зераора"
+  },
+  "tbl_pokemon_names_01079_166D7E9": {
+    "en": "Necrozma",
+    "ru": "Некрозма"
+  },
+  "tbl_pokemon_names_01080_166D7F4": {
+    "en": "Necrozma",
+    "ru": "Некрозма"
+  },
+  "tbl_pokemon_names_01081_166D7FF": {
+    "en": "Necrozma",
+    "ru": "Некрозма"
+  },
+  "tbl_pokemon_names_01082_166D80A": {
+    "en": "Lycanroc",
+    "ru": "Лайканрок"
+  },
+  "tbl_pokemon_names_01083_166D815": {
+    "en": "Meltan",
+    "ru": "Мелтан"
+  },
+  "tbl_pokemon_names_01084_166D820": {
+    "en": "Melmetal",
+    "ru": "Мелметал"
+  },
+  "tbl_pokemon_names_01085_166D82B": {
+    "en": "Pikachu",
+    "ru": "Пикачу"
+  },
+  "tbl_pokemon_names_01086_166D836": {
+    "en": "Pikachu",
+    "ru": "Пикачу"
+  },
+  "tbl_pokemon_names_01087_166D841": {
+    "en": "Pikachu",
+    "ru": "Пикачу"
+  },
+  "tbl_pokemon_names_01088_166D84C": {
+    "en": "Pikachu",
+    "ru": "Пикачу"
+  },
+  "tbl_pokemon_names_01089_166D857": {
+    "en": "Pikachu",
+    "ru": "Пикачу"
+  },
+  "tbl_pokemon_names_01090_166D862": {
+    "en": "Pikachu",
+    "ru": "Пикачу"
+  },
+  "tbl_pokemon_names_01091_166D86D": {
+    "en": "Pikachu",
+    "ru": "Пикачу"
+  },
+  "tbl_pokemon_names_01092_166D878": {
+    "en": "Pikachu",
+    "ru": "Пикачу"
+  },
+  "tbl_pokemon_names_01093_166D883": {
+    "en": "Pikachu",
+    "ru": "Пикачу"
+  },
+  "tbl_pokemon_names_01094_166D88E": {
+    "en": "Pikachu",
+    "ru": "Пикачу"
+  },
+  "tbl_pokemon_names_01095_166D899": {
+    "en": "Pikachu",
+    "ru": "Пикачу"
+  },
+  "tbl_pokemon_names_01096_166D8A4": {
+    "en": "Pikachu",
+    "ru": "Пикачу"
+  },
+  "tbl_pokemon_names_01097_166D8AF": {
+    "en": "Pikachu",
+    "ru": "Пикачу"
+  },
+  "tbl_pokemon_names_01098_166D8BA": {
+    "en": "Pikachu",
+    "ru": "Пикачу"
+  },
+  "tbl_pokemon_names_01099_166D8C5": {
+    "en": "Pikachu",
+    "ru": "Пикачу"
+  },
+  "tbl_pokemon_names_01100_166D8D0": {
+    "en": "Pichu",
+    "ru": "Пичу"
+  },
+  "tbl_pokemon_names_01101_166D8DB": {
+    "en": "Xerneas",
+    "ru": "Зирнис"
+  },
+  "tbl_pokemon_names_01102_166D8E6": {
+    "en": "Grookey",
+    "ru": "Груки"
+  },
+  "tbl_pokemon_names_01103_166D8F1": {
+    "en": "Thwackey",
+    "ru": "Тваки"
+  },
+  "tbl_pokemon_names_01104_166D8FC": {
+    "en": "Rillaboom",
+    "ru": "Риллабум"
+  },
+  "tbl_pokemon_names_01105_166D907": {
+    "en": "Scorbunny",
+    "ru": "Скорбанни"
+  },
+  "tbl_pokemon_names_01106_166D912": {
+    "en": "Raboot",
+    "ru": "Рабут"
+  },
+  "tbl_pokemon_names_01107_166D91D": {
+    "en": "Cinderace",
+    "ru": "Синдерэйс"
+  },
+  "tbl_pokemon_names_01108_166D928": {
+    "en": "Sobble",
+    "ru": "Соббл"
+  },
+  "tbl_pokemon_names_01109_166D933": {
+    "en": "Drizzile",
+    "ru": "Дриззайл"
+  },
+  "tbl_pokemon_names_01110_166D93E": {
+    "en": "Inteleon",
+    "ru": "Интелеон"
+  },
+  "tbl_pokemon_names_01111_166D949": {
+    "en": "Skwovet",
+    "ru": "Сквовет"
+  },
+  "tbl_pokemon_names_01112_166D954": {
+    "en": "Greedent",
+    "ru": "Гридент"
+  },
+  "tbl_pokemon_names_01113_166D95F": {
+    "en": "Rookidee",
+    "ru": "Рукиди"
+  },
+  "tbl_pokemon_names_01114_166D96A": {
+    "en": "Corvsquire",
+    "ru": "Корвисквай"
+  },
+  "tbl_pokemon_names_01115_166D975": {
+    "en": "Corvknight",
+    "ru": "Корвинайт"
+  },
+  "tbl_pokemon_names_01116_166D980": {
+    "en": "Blipbug",
+    "ru": "Блипбаг"
+  },
+  "tbl_pokemon_names_01117_166D98B": {
+    "en": "Dottler",
+    "ru": "Доттлер"
+  },
+  "tbl_pokemon_names_01118_166D996": {
+    "en": "Orbeetle",
+    "ru": "Орбитл"
+  },
+  "tbl_pokemon_names_01119_166D9A1": {
+    "en": "Nickit",
+    "ru": "Никит"
+  },
+  "tbl_pokemon_names_01120_166D9AC": {
+    "en": "Thievul",
+    "ru": "Тивул"
+  },
+  "tbl_pokemon_names_01121_166D9B7": {
+    "en": "Gossifleur",
+    "ru": "Госсифлёр"
+  },
+  "tbl_pokemon_names_01122_166D9C2": {
+    "en": "Eldegoss",
+    "ru": "Эльдегосс"
+  },
+  "tbl_pokemon_names_01123_166D9CD": {
+    "en": "Wooloo",
+    "ru": "Вулу"
+  },
+  "tbl_pokemon_names_01124_166D9D8": {
+    "en": "Dubwool",
+    "ru": "Дабвул"
+  },
+  "tbl_pokemon_names_01125_166D9E3": {
+    "en": "Chewtle",
+    "ru": "Чутл"
+  },
+  "tbl_pokemon_names_01126_166D9EE": {
+    "en": "Drednaw",
+    "ru": "Дрэдно"
+  },
+  "tbl_pokemon_names_01127_166D9F9": {
+    "en": "Yamper",
+    "ru": "Ямпер"
+  },
+  "tbl_pokemon_names_01128_166DA04": {
+    "en": "Boltund",
+    "ru": "Болтанд"
+  },
+  "tbl_pokemon_names_01129_166DA0F": {
+    "en": "Rolycoly",
+    "ru": "Роликоли"
+  },
+  "tbl_pokemon_names_01130_166DA1A": {
+    "en": "Carkol",
+    "ru": "Каркол"
+  },
+  "tbl_pokemon_names_01131_166DA25": {
+    "en": "Coalossal",
+    "ru": "Коалоссал"
+  },
+  "tbl_pokemon_names_01132_166DA30": {
+    "en": "Applin",
+    "ru": "Апплин"
+  },
+  "tbl_pokemon_names_01133_166DA3B": {
+    "en": "Flapple",
+    "ru": "Флаппл"
+  },
+  "tbl_pokemon_names_01134_166DA46": {
+    "en": "Appletun",
+    "ru": "Апплтун"
+  },
+  "tbl_pokemon_names_01135_166DA51": {
+    "en": "Silicobra",
+    "ru": "Силикобра"
+  },
+  "tbl_pokemon_names_01136_166DA5C": {
+    "en": "Sandaconda",
+    "ru": "Сандаконда"
+  },
+  "tbl_pokemon_names_01137_166DA67": {
+    "en": "Cramorant",
+    "ru": "Краморант"
+  },
+  "tbl_pokemon_names_01138_166DA72": {
+    "en": "Arrokuda",
+    "ru": "Аррокуда"
+  },
+  "tbl_pokemon_names_01139_166DA7D": {
+    "en": "Baraskewda",
+    "ru": "Барраскюда"
+  },
+  "tbl_pokemon_names_01140_166DA88": {
+    "en": "Toxel",
+    "ru": "Токсел"
+  },
+  "tbl_pokemon_names_01141_166DA93": {
+    "en": "Toxtricity",
+    "ru": "Токстрисит"
+  },
+  "tbl_pokemon_names_01142_166DA9E": {
+    "en": "Sizzlipede",
+    "ru": "Сиззлипед"
+  },
+  "tbl_pokemon_names_01143_166DAA9": {
+    "en": "Centskorch",
+    "ru": "Сентискорч"
+  },
+  "tbl_pokemon_names_01144_166DAB4": {
+    "en": "Clobbopus",
+    "ru": "Клоббопус"
+  },
+  "tbl_pokemon_names_01145_166DABF": {
+    "en": "Grapploct",
+    "ru": "Грапплокт"
+  },
+  "tbl_pokemon_names_01146_166DACA": {
+    "en": "Sinistea",
+    "ru": "Синисти"
+  },
+  "tbl_pokemon_names_01147_166DAD5": {
+    "en": "Poltegeist",
+    "ru": "Полтигейст"
+  },
+  "tbl_pokemon_names_01148_166DAE0": {
+    "en": "Hatenna",
+    "ru": "Хатенна"
+  },
+  "tbl_pokemon_names_01149_166DAEB": {
+    "en": "Hattrem",
+    "ru": "Хаттрем"
+  },
+  "tbl_pokemon_names_01150_166DAF6": {
+    "en": "Hatterene",
+    "ru": "Хаттерин"
+  },
+  "tbl_pokemon_names_01151_166DB01": {
+    "en": "Impidimp",
+    "ru": "Импидимп"
+  },
+  "tbl_pokemon_names_01152_166DB0C": {
+    "en": "Morgrem",
+    "ru": "Моргрем"
+  },
+  "tbl_pokemon_names_01153_166DB17": {
+    "en": "Grimmsnarl",
+    "ru": "Гриммснарл"
+  },
+  "tbl_pokemon_names_01154_166DB22": {
+    "en": "Obstagoon",
+    "ru": "Обстагун"
+  },
+  "tbl_pokemon_names_01155_166DB2D": {
+    "en": "Perrserker",
+    "ru": "Перрсеркер"
+  },
+  "tbl_pokemon_names_01156_166DB38": {
+    "en": "Cursola",
+    "ru": "Курсола"
+  },
+  "tbl_pokemon_names_01157_166DB43": {
+    "en": "Sirfetch’d",
+    "ru": "Сирфетчд"
+  },
+  "tbl_pokemon_names_01158_166DB4E": {
+    "en": "Mr. Rime",
+    "ru": "М-р Райм"
+  },
+  "tbl_pokemon_names_01159_166DB59": {
+    "en": "Runerigus",
+    "ru": "Рунеригус"
+  },
+  "tbl_pokemon_names_01160_166DB64": {
+    "en": "Milcery",
+    "ru": "Милсери"
+  },
+  "tbl_pokemon_names_01161_166DB6F": {
+    "en": "Alcremie",
+    "ru": "Алкреми"
+  },
+  "tbl_pokemon_names_01162_166DB7A": {
+    "en": "Falinks",
+    "ru": "Фалинкс"
+  },
+  "tbl_pokemon_names_01163_166DB85": {
+    "en": "Pincurchin",
+    "ru": "Пинкурчин"
+  },
+  "tbl_pokemon_names_01164_166DB90": {
+    "en": "Snom",
+    "ru": "Сном"
+  },
+  "tbl_pokemon_names_01165_166DB9B": {
+    "en": "Frosmoth",
+    "ru": "Фросмот"
+  },
+  "tbl_pokemon_names_01166_166DBA6": {
+    "en": "Stonjorner",
+    "ru": "Стонжорнер"
+  },
+  "tbl_pokemon_names_01167_166DBB1": {
+    "en": "Eiscue",
+    "ru": "Айскью"
+  },
+  "tbl_pokemon_names_01168_166DBBC": {
+    "en": "Indeedee",
+    "ru": "Индиди"
+  },
+  "tbl_pokemon_names_01169_166DBC7": {
+    "en": "Morpeko",
+    "ru": "Морпеко"
+  },
+  "tbl_pokemon_names_01170_166DBD2": {
+    "en": "Cufant",
+    "ru": "Куфант"
+  },
+  "tbl_pokemon_names_01171_166DBDD": {
+    "en": "Copperajah",
+    "ru": "Коппераджа"
+  },
+  "tbl_pokemon_names_01172_166DBE8": {
+    "en": "Dracozolt",
+    "ru": "Дракозолт"
+  },
+  "tbl_pokemon_names_01173_166DBF3": {
+    "en": "Arctozolt",
+    "ru": "Арктозолт"
+  },
+  "tbl_pokemon_names_01174_166DBFE": {
+    "en": "Dracovish",
+    "ru": "Драковиш"
+  },
+  "tbl_pokemon_names_01175_166DC09": {
+    "en": "Arctovish",
+    "ru": "Арктовиш"
+  },
+  "tbl_pokemon_names_01176_166DC14": {
+    "en": "Duraludon",
+    "ru": "Дюралюдон"
+  },
+  "tbl_pokemon_names_01177_166DC1F": {
+    "en": "Dreepy",
+    "ru": "Дрипи"
+  },
+  "tbl_pokemon_names_01178_166DC2A": {
+    "en": "Drakloak",
+    "ru": "Драклоак"
+  },
+  "tbl_pokemon_names_01179_166DC35": {
+    "en": "Dragapult",
+    "ru": "Драгапульт"
+  },
+  "tbl_pokemon_names_01180_166DC40": {
+    "en": "Zacian",
+    "ru": "Зэйшиан"
+  },
+  "tbl_pokemon_names_01181_166DC4B": {
+    "en": "Zamazenta",
+    "ru": "Земазента"
+  },
+  "tbl_pokemon_names_01182_166DC56": {
+    "en": "Eternatus",
+    "ru": "Этернатус"
+  },
+  "tbl_pokemon_names_01183_166DC61": {
+    "en": "Kubfu",
+    "ru": "Кабфу"
+  },
+  "tbl_pokemon_names_01184_166DC6C": {
+    "en": "Urshifu",
+    "ru": "Уршифу"
+  },
+  "tbl_pokemon_names_01185_166DC77": {
+    "en": "Zarude",
+    "ru": "Заруд"
+  },
+  "tbl_pokemon_names_01186_166DC82": {
+    "en": "Regieleki",
+    "ru": "Реджилеки"
+  },
+  "tbl_pokemon_names_01187_166DC8D": {
+    "en": "Regidrago",
+    "ru": "Реджидраго"
+  },
+  "tbl_pokemon_names_01188_166DC98": {
+    "en": "Glastrier",
+    "ru": "Гластрир"
+  },
+  "tbl_pokemon_names_01189_166DCA3": {
+    "en": "Spectrier",
+    "ru": "Спектрир"
+  },
+  "tbl_pokemon_names_01190_166DCAE": {
+    "en": "Calyrex",
+    "ru": "Калирекс"
+  },
+  "tbl_pokemon_names_01191_166DCB9": {
+    "en": "Cramorant",
+    "ru": "Краморант"
+  },
+  "tbl_pokemon_names_01192_166DCC4": {
+    "en": "Cramorant",
+    "ru": "Краморант"
+  },
+  "tbl_pokemon_names_01193_166DCCF": {
+    "en": "Toxtricity",
+    "ru": "Токстрисит"
+  },
+  "tbl_pokemon_names_01194_166DCDA": {
+    "en": "Sinistea",
+    "ru": "Синисти"
+  },
+  "tbl_pokemon_names_01195_166DCE5": {
+    "en": "Poltegeist",
+    "ru": "Полтигейст"
+  },
+  "tbl_pokemon_names_01196_166DCF0": {
+    "en": "Alcremie",
+    "ru": "Алкреми"
+  },
+  "tbl_pokemon_names_01197_166DCFB": {
+    "en": "Alcremie",
+    "ru": "Алкреми"
+  },
+  "tbl_pokemon_names_01198_166DD06": {
+    "en": "Alcremie",
+    "ru": "Алкреми"
+  },
+  "tbl_pokemon_names_01199_166DD11": {
+    "en": "Alcremie",
+    "ru": "Алкреми"
+  },
+  "tbl_pokemon_names_01200_166DD1C": {
+    "en": "Alcremie",
+    "ru": "Алкреми"
+  },
+  "tbl_pokemon_names_01201_166DD27": {
+    "en": "Alcremie",
+    "ru": "Алкреми"
+  },
+  "tbl_pokemon_names_01202_166DD32": {
+    "en": "Eiscue",
+    "ru": "Айскью"
+  },
+  "tbl_pokemon_names_01203_166DD3D": {
+    "en": "Indeedee",
+    "ru": "Индиди"
+  },
+  "tbl_pokemon_names_01204_166DD48": {
+    "en": "Morpeko",
+    "ru": "Морпеко"
+  },
+  "tbl_pokemon_names_01205_166DD53": {
+    "en": "Zacian",
+    "ru": "Зэйшиан"
+  },
+  "tbl_pokemon_names_01206_166DD5E": {
+    "en": "Zamazenta",
+    "ru": "Земазента"
+  },
+  "tbl_pokemon_names_01207_166DD69": {
+    "en": "Eternatus",
+    "ru": "Этернатус"
+  },
+  "tbl_pokemon_names_01208_166DD74": {
+    "en": "Urshifu",
+    "ru": "Уршифу"
+  },
+  "tbl_pokemon_names_01209_166DD7F": {
+    "en": "Zarude",
+    "ru": "Заруд"
+  },
+  "tbl_pokemon_names_01210_166DD8A": {
+    "en": "Calyrex",
+    "ru": "Калирекс"
+  },
+  "tbl_pokemon_names_01211_166DD95": {
+    "en": "Calyrex",
+    "ru": "Калирекс"
+  },
+  "tbl_pokemon_names_01212_166DDA0": {
+    "en": "Meowth",
+    "ru": "Мяут"
+  },
+  "tbl_pokemon_names_01213_166DDAB": {
+    "en": "Ponyta",
+    "ru": "Понита"
+  },
+  "tbl_pokemon_names_01214_166DDB6": {
+    "en": "Rapidash",
+    "ru": "Рапидаш"
+  },
+  "tbl_pokemon_names_01215_166DDC1": {
+    "en": "Slowpoke",
+    "ru": "Слоупок"
+  },
+  "tbl_pokemon_names_01216_166DDCC": {
+    "en": "Slowbro",
+    "ru": "Слоубро"
+  },
+  "tbl_pokemon_names_01217_166DDD7": {
+    "en": "Farfetch’d",
+    "ru": "Фарфетчд"
+  },
+  "tbl_pokemon_names_01218_166DDE2": {
+    "en": "Koffing",
+    "ru": "Коффинг"
+  },
+  "tbl_pokemon_names_01219_166DDED": {
+    "en": "Weezing",
+    "ru": "Визинг"
+  },
+  "tbl_pokemon_names_01220_166DDF8": {
+    "en": "Mr. Mime",
+    "ru": "М-р Майм"
+  },
+  "tbl_pokemon_names_01221_166DE03": {
+    "en": "Articuno",
+    "ru": "Артикуно"
+  },
+  "tbl_pokemon_names_01222_166DE0E": {
+    "en": "Zapdos",
+    "ru": "Запдос"
+  },
+  "tbl_pokemon_names_01223_166DE19": {
+    "en": "Moltres",
+    "ru": "Молтрес"
+  },
+  "tbl_pokemon_names_01224_166DE24": {
+    "en": "Slowking",
+    "ru": "Слоукинг"
+  },
+  "tbl_pokemon_names_01225_166DE2F": {
+    "en": "Corsola",
+    "ru": "Корсола"
+  },
+  "tbl_pokemon_names_01226_166DE3A": {
+    "en": "Zigzagoon",
+    "ru": "Зигзагун"
+  },
+  "tbl_pokemon_names_01227_166DE45": {
+    "en": "Linoone",
+    "ru": "Лайнун"
+  },
+  "tbl_pokemon_names_01228_166DE50": {
+    "en": "Mime Jr.",
+    "ru": "Майм-Джун"
+  },
+  "tbl_pokemon_names_01229_166DE5B": {
+    "en": "Darumaka",
+    "ru": "Дарумака"
+  },
+  "tbl_pokemon_names_01230_166DE66": {
+    "en": "Darmanitan",
+    "ru": "Дарманитан"
+  },
+  "tbl_pokemon_names_01231_166DE71": {
+    "en": "Darmanitan",
+    "ru": "Дарманитан"
+  },
+  "tbl_pokemon_names_01232_166DE7C": {
+    "en": "Yamask",
+    "ru": "Ямаск"
+  },
+  "tbl_pokemon_names_01233_166DE87": {
+    "en": "Stunfisk",
+    "ru": "Станфиск"
+  },
+  "tbl_pokemon_names_01234_166DE92": {
+    "en": "Growlithe",
+    "ru": "Гроулит"
+  },
+  "tbl_pokemon_names_01235_166DE9D": {
+    "en": "Arcanine",
+    "ru": "Арканайн"
+  },
+  "tbl_pokemon_names_01236_166DEA8": {
+    "en": "Voltorb",
+    "ru": "Волторб"
+  },
+  "tbl_pokemon_names_01237_166DEB3": {
+    "en": "Electrode",
+    "ru": "Электрод"
+  },
+  "tbl_pokemon_names_01238_166DEBE": {
+    "en": "Typhlosion",
+    "ru": "Тайфложн"
+  },
+  "tbl_pokemon_names_01239_166DEC9": {
+    "en": "Qwilfish",
+    "ru": "Квилфиш"
+  },
+  "tbl_pokemon_names_01240_166DED4": {
+    "en": "Sneasel",
+    "ru": "Снизел"
+  },
+  "tbl_pokemon_names_01241_166DEDF": {
+    "en": "Samurott",
+    "ru": "Самуротт"
+  },
+  "tbl_pokemon_names_01242_166DEEA": {
+    "en": "Lilligant",
+    "ru": "Лиллигант"
+  },
+  "tbl_pokemon_names_01243_166DEF5": {
+    "en": "Basculin",
+    "ru": "Баскулин"
+  },
+  "tbl_pokemon_names_01244_166DF00": {
+    "en": "Zorua",
+    "ru": "Зоруа"
+  },
+  "tbl_pokemon_names_01245_166DF0B": {
+    "en": "Zoroark",
+    "ru": "Зороарк"
+  },
+  "tbl_pokemon_names_01246_166DF16": {
+    "en": "Braviary",
+    "ru": "Бревиари"
+  },
+  "tbl_pokemon_names_01247_166DF21": {
+    "en": "Sliggoo",
+    "ru": "Слиггу"
+  },
+  "tbl_pokemon_names_01248_166DF2C": {
+    "en": "Goodra",
+    "ru": "Гудра"
+  },
+  "tbl_pokemon_names_01249_166DF37": {
+    "en": "Avalugg",
+    "ru": "Авалагг"
+  },
+  "tbl_pokemon_names_01250_166DF42": {
+    "en": "Decidueye",
+    "ru": "Десиджуай"
+  },
+  "tbl_pokemon_names_01251_166DF4D": {
+    "en": "Wyrdeer",
+    "ru": "Вирдир"
+  },
+  "tbl_pokemon_names_01252_166DF58": {
+    "en": "Kleavor",
+    "ru": "Кливор"
+  },
+  "tbl_pokemon_names_01253_166DF63": {
+    "en": "Ursaluna",
+    "ru": "Урсалуна"
+  },
+  "tbl_pokemon_names_01254_166DF6E": {
+    "en": "Basculegon",
+    "ru": "Баскулджен"
+  },
+  "tbl_pokemon_names_01255_166DF79": {
+    "en": "Basculegon",
+    "ru": "Баскулджен"
+  },
+  "tbl_pokemon_names_01256_166DF84": {
+    "en": "Sneasler",
+    "ru": "Снизлер"
+  },
+  "tbl_pokemon_names_01257_166DF8F": {
+    "en": "Overqwil",
+    "ru": "Оверквил"
+  },
+  "tbl_pokemon_names_01258_166DF9A": {
+    "en": "Enamorus",
+    "ru": "Энаморус"
+  },
+  "tbl_pokemon_names_01259_166DFA5": {
+    "en": "Enamorus",
+    "ru": "Энаморус"
+  },
+  "tbl_pokemon_names_01260_166DFB0": {
+    "en": "Venusaur",
+    "ru": "Венузавр"
+  },
+  "tbl_pokemon_names_01261_166DFBB": {
+    "en": "Charizard",
+    "ru": "Чаризард"
+  },
+  "tbl_pokemon_names_01262_166DFC6": {
+    "en": "Blastoise",
+    "ru": "Бластойз"
+  },
+  "tbl_pokemon_names_01263_166DFD1": {
+    "en": "Butterfree",
+    "ru": "Баттерфри"
+  },
+  "tbl_pokemon_names_01264_166DFDC": {
+    "en": "Pikachu",
+    "ru": "Пикачу"
+  },
+  "tbl_pokemon_names_01265_166DFE7": {
+    "en": "Meowth",
+    "ru": "Мяут"
+  },
+  "tbl_pokemon_names_01266_166DFF2": {
+    "en": "Machamp",
+    "ru": "Мачамп"
+  },
+  "tbl_pokemon_names_01267_166DFFD": {
+    "en": "Gengar",
+    "ru": "Генгар"
+  },
+  "tbl_pokemon_names_01268_166E008": {
+    "en": "Kingler",
+    "ru": "Кинглер"
+  },
+  "tbl_pokemon_names_01269_166E013": {
+    "en": "Lapras",
+    "ru": "Лапрас"
+  },
+  "tbl_pokemon_names_01270_166E01E": {
+    "en": "Eevee",
+    "ru": "Иви"
+  },
+  "tbl_pokemon_names_01271_166E029": {
+    "en": "Snorlax",
+    "ru": "Снорлакс"
+  },
+  "tbl_pokemon_names_01272_166E034": {
+    "en": "Garbodor",
+    "ru": "Гарбодор"
+  },
+  "tbl_pokemon_names_01273_166E03F": {
+    "en": "Melmetal",
+    "ru": "Мелметал"
+  },
+  "tbl_pokemon_names_01274_166E04A": {
+    "en": "Rillaboom",
+    "ru": "Риллабум"
+  },
+  "tbl_pokemon_names_01275_166E055": {
+    "en": "Cinderace",
+    "ru": "Синдерэйс"
+  },
+  "tbl_pokemon_names_01276_166E060": {
+    "en": "Inteleon",
+    "ru": "Интелеон"
+  },
+  "tbl_pokemon_names_01277_166E06B": {
+    "en": "Corvknight",
+    "ru": "Корвинайт"
+  },
+  "tbl_pokemon_names_01278_166E076": {
+    "en": "Orbeetle",
+    "ru": "Орбитл"
+  },
+  "tbl_pokemon_names_01279_166E081": {
+    "en": "Drednaw",
+    "ru": "Дрэдно"
+  },
+  "tbl_pokemon_names_01280_166E08C": {
+    "en": "Coalossal",
+    "ru": "Коалоссал"
+  },
+  "tbl_pokemon_names_01281_166E097": {
+    "en": "Flapple",
+    "ru": "Флаппл"
+  },
+  "tbl_pokemon_names_01282_166E0A2": {
+    "en": "Appletun",
+    "ru": "Апплтун"
+  },
+  "tbl_pokemon_names_01283_166E0AD": {
+    "en": "Sandaconda",
+    "ru": "Сандаконда"
+  },
+  "tbl_pokemon_names_01284_166E0B8": {
+    "en": "Toxtricity",
+    "ru": "Токстрисит"
+  },
+  "tbl_pokemon_names_01285_166E0C3": {
+    "en": "Toxtricity",
+    "ru": "Токстрисит"
+  },
+  "tbl_pokemon_names_01286_166E0CE": {
+    "en": "Centskorch",
+    "ru": "Сентискорч"
+  },
+  "tbl_pokemon_names_01287_166E0D9": {
+    "en": "Hatterene",
+    "ru": "Хаттерин"
+  },
+  "tbl_pokemon_names_01288_166E0E4": {
+    "en": "Grimmsnarl",
+    "ru": "Гриммснарл"
+  },
+  "tbl_pokemon_names_01289_166E0EF": {
+    "en": "Alcremie",
+    "ru": "Алкреми"
+  },
+  "tbl_pokemon_names_01290_166E0FA": {
+    "en": "Copperajah",
+    "ru": "Коппераджа"
+  },
+  "tbl_pokemon_names_01291_166E105": {
+    "en": "Duraludon",
+    "ru": "Дюралюдон"
+  },
+  "tbl_pokemon_names_01292_166E110": {
+    "en": "Urshifu",
+    "ru": "Уршифу"
+  },
+  "tbl_pokemon_names_01293_166E11B": {
+    "en": "Urshifu",
+    "ru": "Уршифу"
+  }
+}

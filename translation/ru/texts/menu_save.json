@@ -1,0 +1,42 @@
+{
+  "tbl_menu_save_00003_41B60E": {
+    "en": "Player: \\?00",
+    "ru": "Игрок: \\?00"
+  },
+  "tbl_menu_save_00004_41B69E": {
+    "en": "Clear all save data areas?",
+    "ru": "Стереть все сохранения?"
+  },
+  "tbl_menu_save_00005_41B6B9": {
+    "en": "Clearing data\\.\nPlease wait.",
+    "ru": "Очистка данных\\.\nПожалуйста, подожди.",
+    "ru_fixed": "Очистка данных\\.\\nПодожди."
+  },
+  "tbl_menu_save_00006_41B6D5": {
+    "en": "Player",
+    "ru": "Игрок"
+  },
+  "tbl_menu_save_00007_41B6DC": {
+    "en": "Time",
+    "ru": "Время"
+  },
+  "tbl_menu_save_00008_41B6E3": {
+    "en": "Pokédex",
+    "ru": "Покедекс"
+  },
+  "tbl_menu_save_00009_41B6EC": {
+    "en": "Badges",
+    "ru": "Значки"
+  },
+  "tbl_menu_save_00000_1F11DA3": {
+    "en": "Old Save",
+    "ru": "Старое"
+  },
+  "tbl_menu_save_00001_1F11DAC": {
+    "en": "[black]\\CC0303Never",
+    "ru": "[black]\\CC0303 Никогда"
+  },
+  "tbl_menu_save_00002_1F11DB8": {
+    "en": "[black]\\CC0303[buffer1]/[buffer2]/[buffer3] \\\\07:\\\\08 \\\\0A"
+  }
+}

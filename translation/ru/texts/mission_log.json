@@ -1,0 +1,94 @@
+{
+  "tbl_mission_log_00000_1F56040": {
+    "en": " Missions",
+    "ru": " Миссии"
+  },
+  "tbl_mission_log_00001_1F5604A": {
+    "en": " A-Z",
+    "ru": " А-Я"
+  },
+  "tbl_mission_log_00002_1F56055": {
+    "en": "\\btn03Type",
+    "ru": "\\btn03Тип"
+  },
+  "tbl_mission_log_00003_1F5605C": {
+    "en": "Active",
+    "ru": "Активные"
+  },
+  "tbl_mission_log_00004_1F56063": {
+    "en": "Inactive",
+    "ru": "Неактивные"
+  },
+  "tbl_mission_log_00005_1F5606C": {
+    "en": "Reward Available",
+    "ru": "Доступна награда"
+  },
+  "tbl_mission_log_00006_1F5607D": {
+    "en": "Done",
+    "ru": "Готово"
+  },
+  "tbl_mission_log_00007_1F56082": {
+    "en": "Caught",
+    "ru": "Пойман"
+  },
+  "tbl_mission_log_00008_1F56089": {
+    "en": "Found",
+    "ru": "Найден"
+  },
+  "tbl_mission_log_00009_1F5608F": {
+    "en": "Read",
+    "ru": "Прочитано"
+  },
+  "tbl_mission_log_00010_1F56094": {
+    "en": "Close",
+    "ru": "Закрыть"
+  },
+  "tbl_mission_log_00011_1F5609A": {
+    "en": "Back",
+    "ru": "Назад"
+  },
+  "tbl_mission_log_00012_1F5609F": {
+    "en": "All",
+    "ru": "Все"
+  },
+  "tbl_mission_log_00013_1F560A3": {
+    "en": "Completed",
+    "ru": "Завершено"
+  },
+  "tbl_mission_log_00014_1F560B1": {
+    "en": "Location: [buffer1]",
+    "ru": "Место: [buffer1]"
+  },
+  "tbl_mission_log_00015_1F560BE": {
+    "en": "\nRemaining: ",
+    "ru": "Осталось: "
+  },
+  "tbl_mission_log_00016_1F560D2": {
+    "en": "[green]None",
+    "ru": "[green]Нет"
+  },
+  "tbl_mission_log_00017_1F560DA": {
+    "en": "Return to [buffer1] to\nreceive your reward!",
+    "ru": "Вернись к [buffer1]\nза наградой!"
+  },
+  "tbl_mission_log_00018_1F560FF": {
+    "en": "Start for more details.",
+    "ru": "Старт — подробнее."
+  },
+  "tbl_mission_log_00000_1FB003F": {
+    "en": "[red]New Mission:[black]",
+    "ru": "[red]Новая миссия:[black]"
+  },
+  "tbl_mission_log_00001_1FB0052": {
+    "en": "[red]Mission Objective Updated:[black]",
+    "ru": "[red]Цель обновлена:[black]"
+  },
+  "tbl_mission_log_00002_1FB0073": {
+    "en": "[red]Mission Complete:[black]",
+    "ru": "[red]Миссия выполнена:[black]"
+  },
+  "tbl_mission_log_00003_1FB008B": {
+    "en": "[black]Missions Completed: [green][buffer1]",
+    "ru": "[black]Выполнено миссий: [green][buffer1]"
+  }
+}

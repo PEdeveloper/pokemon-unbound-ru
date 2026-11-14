@@ -1,0 +1,38 @@
+{
+  "tbl_move_learning_00000_416DB3": {
+    "en": "[buffer1] learned\n[buffer2]!",
+    "ru": "[buffer1] выучил [buffer2]!"
+  },
+  "tbl_move_learning_00001_416DC2": {
+    "en": "[buffer1] and [buffer2]\nare not compatible.\n\n[buffer2] can’t be\nlearned.[pause]",
+    "ru": "[buffer1] и [buffer2]\nнесовместимы.\n\n[buffer2] нельзя\nвыучить.[pause]"
+  },
+  "tbl_move_learning_00002_416DF7": {
+    "en": "[buffer1] wants to learn the\nmove [buffer2].\n\nHowever, [buffer1] already\nknows four moves.\n\nShould a move be deleted and\nreplaced with [buffer2]?",
+    "ru": "[buffer1] хочет выучить\nприём [buffer2].\n\nНо [buffer1] уже знает\nчетыре приёма.\n\nУдалить приём и заменить\nего на [buffer2]?"
+  },
+  "tbl_move_learning_00003_416E6B": {
+    "en": "Stop trying to teach\n[buffer2]?",
+    "ru": "Прекратить обучение\n[buffer2]?"
+  },
+  "tbl_move_learning_00004_416E84": {
+    "en": "[buffer1] did not learn the\nmove [buffer2].[pause]",
+    "ru": "[buffer1] не выучил\nприём [buffer2].[pause]"
+  },
+  "tbl_move_learning_00005_417431": {
+    "en": "ABLE",
+    "ru": "МОЖЕТ"
+  },
+  "tbl_move_learning_00006_417436": {
+    "en": "NOT ABLE",
+    "ru": "НЕ МОЖЕТ"
+  },
+  "tbl_move_learning_00007_41743F": {
+    "en": "ABLE!",
+    "ru": "МОЖЕТ!"
+  },
+  "tbl_move_learning_00008_417445": {
+    "en": "NOT ABLE!",
+    "ru": "НЕ МОЖЕТ!"
+  }
+}

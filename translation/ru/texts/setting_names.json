@@ -1,0 +1,130 @@
+{
+  "tbl_setting_names_00000_1F4DA71": {
+    "en": "Quick HMs",
+    "ru": "Авто-ПМ"
+  },
+  "tbl_setting_names_00001_1F4DA7B": {
+    "en": "Skip Cutscenes",
+    "ru": "Пропуск сцен"
+  },
+  "tbl_setting_names_00002_1F4DA8A": {
+    "en": "Save Prompts",
+    "ru": "Напоминания"
+  },
+  "tbl_setting_names_00003_1F4DA97": {
+    "en": "Speakers",
+    "ru": "Колонки"
+  },
+  "tbl_setting_names_00004_1F4DAA0": {
+    "en": "L-Button Mode",
+    "ru": "Кнопка Л"
+  },
+  "tbl_setting_names_00005_1F4DAAE": {
+    "en": "R-Button Mode",
+    "ru": "Кнопка Р"
+  },
+  "tbl_setting_names_00006_1F4DABC": {
+    "en": "Sound Effects",
+    "ru": "Эффекты"
+  },
+  "tbl_setting_names_00007_1F4DACA": {
+    "en": "Background Music",
+    "ru": "Фоновая музыка"
+  },
+  "tbl_setting_names_00008_1F4DADB": {
+    "en": "Bike&Surf Music",
+    "ru": "Музыка езды"
+  },
+  "tbl_setting_names_00009_1F4DAEB": {
+    "en": "Overworld Theme",
+    "ru": "Тема мира"
+  },
+  "tbl_setting_names_00010_1F4DAFB": {
+    "en": "Wild Theme",
+    "ru": "Дикие"
+  },
+  "tbl_setting_names_00011_1F4DB06": {
+    "en": "Trainer Theme",
+    "ru": "Тема тренера"
+  },
+  "tbl_setting_names_00012_1F4DB14": {
+    "en": "Battle Effects",
+    "ru": "Эффекты боя"
+  },
+  "tbl_setting_names_00013_1F4DB23": {
+    "en": "Battle Difficulty",
+    "ru": "Сложность боя"
+  },
+  "tbl_setting_names_00014_1F4DB35": {
+    "en": "Exp. Gain",
+    "ru": "Опыт"
+  },
+  "tbl_setting_names_00015_1F4DB3F": {
+    "en": "Item Restrictions",
+    "ru": "Огранич. предм."
+  },
+  "tbl_setting_names_00000_1F4DB51": {
+    "en": "Fast Messages",
+    "ru": "Быстр. текст"
+  },
+  "tbl_setting_names_00001_1F4DB5F": {
+    "en": "Type Icons",
+    "ru": "Иконки"
+  },
+  "tbl_setting_names_00002_1F4DB6A": {
+    "en": "General Options",
+    "ru": "Общие"
+  },
+  "tbl_setting_names_00003_1F4DB7A": {
+    "en": "Audio Options",
+    "ru": "Звук"
+  },
+  "tbl_setting_names_00004_1F4DB88": {
+    "en": "Battle Options",
+    "ru": "Опции боя"
+  },
+  "tbl_setting_names_00005_1F4DB9D": {
+    "en": "Confirm",
+    "ru": "Готово"
+  },
+  "tbl_setting_names_00006_1F4DBB0": {
+    "en": "Auto-Run",
+    "ru": "Автобег"
+  },
+  "tbl_setting_names_00007_1F4DBB9": {
+    "en": "Reg Item 2",
+    "ru": "Предмет 2"
+  },
+  "tbl_setting_names_00008_1F4DBC4": {
+    "en": "Dexnav Scan",
+    "ru": "Скан Декс"
+  },
+  "tbl_setting_names_00009_1F4DBD0": {
+    "en": "Mining Scan",
+    "ru": "Скан шахт"
+  },
+  "tbl_setting_names_00010_1F4DBDC": {
+    "en": "View Party",
+    "ru": "Команда"
+  },
+  "tbl_setting_names_00011_1F4DBE7": {
+    "en": "View Items",
+    "ru": "Предметы"
+  },
+  "tbl_setting_names_00012_1F4DBF2": {
+    "en": "Mission Log",
+    "ru": "Задания"
+  },
+  "tbl_setting_names_00013_1F4DBFE": {
+    "en": "Debug Menu",
+    "ru": "Отладка"
+  },
+  "tbl_setting_names_00014_1F4DC09": {
+    "en": "Puzzle Difficulty",
+    "ru": "Сложн. загадок"
+  },
+  "tbl_setting_names_00015_1F4DC1B": {
+    "en": "Auto Item Sort",
+    "ru": "Сортировка"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "tbl_menu_saving_messages_00000_419F54": {
+    "en": "SAVING\\.\nDON’T TURN OFF THE POWER.",
+    "ru": "СОХРАНЕНИЕ\\.\\nНЕ ВЫКЛЮЧАЙ."
+  },
+  "tbl_menu_saving_messages_00001_41CC42": {
+    "en": "SAVING\\.\nDON’T TURN OFF THE POWER.",
+    "ru": "СОХРАНЕНИЕ\\.\\nНЕ ВЫКЛЮЧАЙ."
+  },
+  "tbl_menu_saving_messages_00002_41CC64": {
+    "en": "Communication standby\\.",
+    "ru": "Ожидание связи\\."
+  },
+  "tbl_menu_saving_messages_00003_41CC7B": {
+    "en": "SAVING...\nDON’T TURN OFF THE POWER.",
+    "ru": "СОХРАНЕНИЕ...\\nНЕ ВЫКЛЮЧАЙ."
+  },
+  "tbl_menu_saving_messages_00000_41ED50": {
+    "en": "Save completed.\nPlease press the A Button.",
+    "ru": "Готово!\\nНажми кнопку А."
+  },
+  "tbl_menu_saving_messages_00001_41ED7B": {
+    "en": "The WONDER CARD was thrown away.",
+    "ru": "ЧУДО-КАРТА была выброшена."
+  }
+}

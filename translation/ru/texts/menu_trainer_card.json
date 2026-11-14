@@ -1,0 +1,135 @@
+{
+  "tbl_menu_trainer_card_00000_419CDA": {
+    "en": "Name: ",
+    "ru": "Имя: "
+  },
+  "tbl_menu_trainer_card_00001_419CE1": {
+    "en": "IDNo.",
+    "ru": "ИД"
+  },
+  "tbl_menu_trainer_card_00002_419CE7": {
+    "en": "Money",
+    "ru": "Деньги",
+    "ru_fixed": "Сумма"
+  },
+  "tbl_menu_trainer_card_00003_419CEF": {
+    "en": "Pokédex",
+    "ru": "Покедекс"
+  },
+  "tbl_menu_trainer_card_00004_419CFD": {
+    "en": "TIME",
+    "ru": "ВРЕМЯ"
+  },
+  "tbl_menu_trainer_card_00005_419D0A": {
+    "en": "’s Trainer Card",
+    "ru": ": карточка тренера"
+  },
+  "tbl_menu_trainer_card_00006_419D1A": {
+    "en": "HALL OF FAME DEBUT  ",
+    "ru": "ДЕБЮТ В ЗАЛЕ СЛАВЫ "
+  },
+  "tbl_menu_trainer_card_00007_419D2F": {
+    "en": "LINK BATTLES",
+    "ru": "БОИ ПО СВЯЗИ"
+  },
+  "tbl_menu_trainer_card_00008_419D3C": {
+    "en": "LINK CABLE BATTLES",
+    "ru": "БОИ ПО КАБЕЛЮ СВЯЗИ"
+  },
+  "tbl_menu_trainer_card_00009_419D4F": {
+    "en": "W:\\CC1330L:",
+    "ru": "П:\\CC1330 П:"
+  },
+  "tbl_menu_trainer_card_00010_419D57": {
+    "en": "Pokémon TRADES",
+    "ru": "ОБМЕНЫ ПОКЕМОНАМИ"
+  },
+  "tbl_menu_trainer_card_00011_419D66": {
+    "en": "UNION TRADES & BATTLES",
+    "ru": "ОБМЕНЫ И БОИ СОЮЗА"
+  },
+  "tbl_menu_trainer_card_00012_419D7D": {
+    "en": "BERRY CRUSH",
+    "ru": "РАЗДАВИТЬ ЯГОДУ"
+  },
+  "tbl_menu_trainer_card_00000_1F81E44": {
+    "en": "Name",
+    "ru": "Имя"
+  },
+  "tbl_menu_trainer_card_00001_1F81E49": {
+    "en": "Birthday",
+    "ru": "День рождения"
+  },
+  "tbl_menu_trainer_card_00002_1F81E52": {
+    "en": "Wallet",
+    "ru": "Кошелёк"
+  },
+  "tbl_menu_trainer_card_00003_1F81E59": {
+    "en": "Pokédex",
+    "ru": "Покедекс"
+  },
+  "tbl_menu_trainer_card_00004_1F81E61": {
+    "en": "Time",
+    "ru": "Время"
+  },
+  "tbl_menu_trainer_card_00005_1F81E66": {
+    "en": "Adventure Started",
+    "ru": "Начало приключения"
+  },
+  "tbl_menu_trainer_card_00006_1F81E78": {
+    "en": "Hall of Fame Debut",
+    "ru": "Дебют в Зале славы"
+  },
+  "tbl_menu_trainer_card_00007_1F81E8B": {
+    "en": "Missions Completed",
+    "ru": "Завершено миссий"
+  },
+  "tbl_menu_trainer_card_00008_1F81E9E": {
+    "en": "Jan. ",
+    "ru": "Янв. "
+  },
+  "tbl_menu_trainer_card_00009_1F81EA4": {
+    "en": "Feb. ",
+    "ru": "Фев. "
+  },
+  "tbl_menu_trainer_card_00010_1F81EAA": {
+    "en": "Mar. ",
+    "ru": "Март "
+  },
+  "tbl_menu_trainer_card_00011_1F81EB0": {
+    "en": "Apr. ",
+    "ru": "Апр. "
+  },
+  "tbl_menu_trainer_card_00012_1F81EB6": {
+    "en": "May ",
+    "ru": "Май "
+  },
+  "tbl_menu_trainer_card_00013_1F81EBB": {
+    "en": "June ",
+    "ru": "Июнь "
+  },
+  "tbl_menu_trainer_card_00014_1F81EC1": {
+    "en": "July ",
+    "ru": "Июль "
+  },
+  "tbl_menu_trainer_card_00015_1F81EC7": {
+    "en": "Aug. ",
+    "ru": "Авг. "
+  },
+  "tbl_menu_trainer_card_00016_1F81ECD": {
+    "en": "Sep. ",
+    "ru": "Сен. "
+  },
+  "tbl_menu_trainer_card_00017_1F81ED3": {
+    "en": "Oct. ",
+    "ru": "Окт. "
+  },
+  "tbl_menu_trainer_card_00018_1F81ED9": {
+    "en": "Nov. ",
+    "ru": "Ноя. "
+  },
+  "tbl_menu_trainer_card_00019_1F81EDF": {
+    "en": "Dec. ",
+    "ru": "Дек. "
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unbound Russian Editing"
+  short_description: "Find, rewrite, lay out, and check Russian strings."
+  default_prompt: "Use $unbound-ru-editing to fix Russian wording in the Pokemon Unbound translation."

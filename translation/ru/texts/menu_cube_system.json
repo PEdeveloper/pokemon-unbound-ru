@@ -1,0 +1,114 @@
+{
+  "tbl_menu_cube_system_00000_A4E047": {
+    "en": "Sort this pocket’s\nitems how?",
+    "ru": "Как отсортировать\nпредметы этом кармане?"
+  },
+  "tbl_menu_cube_system_00001_A4E065": {
+    "en": "Type",
+    "ru": "Тип"
+  },
+  "tbl_menu_cube_system_00002_A4E06A": {
+    "en": "Name",
+    "ru": "Имя"
+  },
+  "tbl_menu_cube_system_00003_A4E06F": {
+    "en": "Most",
+    "ru": "Наибольшее"
+  },
+  "tbl_menu_cube_system_00004_A4E074": {
+    "en": "Least",
+    "ru": "Наименьшее"
+  },
+  "tbl_menu_cube_system_00005_A4E07A": {
+    "en": "Amount",
+    "ru": "Количество"
+  },
+  "tbl_menu_cube_system_00006_A4E081": {
+    "en": "name",
+    "ru": "имя"
+  },
+  "tbl_menu_cube_system_00007_A4E086": {
+    "en": "type",
+    "ru": "тип"
+  },
+  "tbl_menu_cube_system_00008_A4E08B": {
+    "en": "most",
+    "ru": "наибольшее"
+  },
+  "tbl_menu_cube_system_00009_A4E090": {
+    "en": "least",
+    "ru": "наименьшее"
+  },
+  "tbl_menu_cube_system_00010_A4E096": {
+    "en": "amount",
+    "ru": "количество"
+  },
+  "tbl_menu_cube_system_00011_A4E09D": {
+    "en": "Sort items by\n[buffer1]?",
+    "ru": "Отсортировать предметы\nпо [buffer1]?"
+  },
+  "tbl_menu_cube_system_00012_A4E0AF": {
+    "en": "Items sorted by\n[buffer1]!",
+    "ru": "Предметы отсортированы\nпо [buffer1]!"
+  },
+  "tbl_menu_cube_system_00013_A4E0C3": {
+    "en": "No more than one Pokémon\nmay enter.[pause]",
+    "ru": "Войти может не более\nодного покемона.[pause]"
+  },
+  "tbl_menu_cube_system_00014_A4E0E9": {
+    "en": "No more than four Pokémon\nmay enter.[pause]",
+    "ru": "Войти могут не более\nчетырёх покемонов.[pause]"
+  },
+  "tbl_menu_cube_system_00015_A4E110": {
+    "en": "No more than five Pokémon\nmay enter.[pause]",
+    "ru": "Войти могут не более\nпяти покемонов.[pause]"
+  },
+  "tbl_menu_cube_system_00016_A4E137": {
+    "en": "FIRST",
+    "ru": "ПЕРВЫЙ"
+  },
+  "tbl_menu_cube_system_00017_A4E13D": {
+    "en": "SECOND",
+    "ru": "ВТОРОЙ"
+  },
+  "tbl_menu_cube_system_00018_A4E144": {
+    "en": "THIRD",
+    "ru": "ТРЕТИЙ"
+  },
+  "tbl_menu_cube_system_00019_A4E14A": {
+    "en": "FOURTH",
+    "ru": "ЧЕТВЁРТЫЙ"
+  },
+  "tbl_menu_cube_system_00020_A4E151": {
+    "en": "FIFTH",
+    "ru": "ПЯТЫЙ"
+  },
+  "tbl_menu_cube_system_00021_A4E157": {
+    "en": "SIXTH",
+    "ru": "ШЕСТОЙ"
+  },
+  "tbl_menu_cube_system_00022_A4E174": {
+    "en": "Enter a Number",
+    "ru": "Ввести число"
+  },
+  "tbl_menu_cube_system_00023_A4E183": {
+    "en": "Enter a Phrase",
+    "ru": "Ввести фразу"
+  },
+  "tbl_menu_cube_system_00024_A4E192": {
+    "en": "Enter Password",
+    "ru": "Ввести пароль"
+  },
+  "tbl_menu_cube_system_00025_A4E1A1": {
+    "en": "Enter a Species",
+    "ru": "Ввести вид"
+  },
+  "tbl_menu_cube_system_00026_A4E1B1": {
+    "en": "Purchased",
+    "ru": "Куплено"
+  },
+  "tbl_menu_cube_system_00027_A4E1BB": {
+    "en": "Stop zooming!",
+    "ru": "Остановить увеличение!"
+  }
+}

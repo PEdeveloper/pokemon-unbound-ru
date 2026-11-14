@@ -1,0 +1,243 @@
+{
+  "tbl_menu_link_controls_00000_1BC4AC": {
+    "en": "Please wait.\n\\. \\. B Button: Cancel",
+    "ru": "Пожалуйста, подожди.\\n\\. \\. Б: Отмена"
+  },
+  "tbl_menu_link_controls_00001_1BC4CE": {
+    "en": "When all players are ready\\.\nA Button: Confirm\\lB Button: Cancel",
+    "ru": "Когда все игроки будут\nготовы\\. А: Подтвердить Б:\\lОтмена"
+  },
+  "tbl_menu_link_controls_00002_1BC50D": {
+    "en": "Start link with [buffer1] players.\nA Button: Confirm\\lB Button: Cancel",
+    "ru": "Начать связь с\n[buffer1]\\lигроками. А:\n\nПодтвердить Б:\nОтмена"
+  },
+  "tbl_menu_link_controls_00003_1BC54C": {
+    "en": "Awaiting linkup\\.\n\\. \\. B Button: Cancel",
+    "ru": "Ожидание связи\\. \\. \\.\nБ: Отмена"
+  },
+  "tbl_menu_link_controls_00004_418CD9": {
+    "en": "The backup memory is damaged or\nthe game’s battery has run dry.\nThe game can be played, but its\nprogress cannot be saved.\n\\qoPlease press the A Button.\\qc",
+    "ru": "Резервная память повреждена\nили батарейка разрядилась. В\\lигру можно играть, но прогресс\n\nне сохранится. \\qoНажми кнопку\nА.\\qc"
+  },
+  "tbl_menu_link_controls_00005_418E09": {
+    "en": "Save completed.\n\\qoPlease press the A Button.\\qc",
+    "ru": "Готово!\\n\\qoНажми кнопку А.\\qc"
+  },
+  "tbl_menu_link_controls_00006_418E77": {
+    "en": "\\btn0CMove \\btn00OK \\btn01Back",
+    "ru": "\\btn0CДВИГ \\btn00ОК\\btn01НАЗАД"
+  },
+  "tbl_menu_link_controls_00007_418E8D": {
+    "en": "\\btn00Guide",
+    "ru": "\\btn00Гид"
+  },
+  "tbl_menu_link_controls_00008_418E95": {
+    "en": "\\btn00Cancel",
+    "ru": "\\btn00Отмена"
+  },
+  "tbl_menu_link_controls_00009_418E9E": {
+    "en": "\\btn00Cancel",
+    "ru": "\\btn00Отмена"
+  },
+  "tbl_menu_link_controls_00010_418EA7": {
+    "en": "\\btn00Switch",
+    "ru": "\\btn00Заменить"
+  },
+  "tbl_menu_link_controls_00011_418EB0": {
+    "en": "\\btn00OK",
+    "ru": "\\btn00ОК"
+  },
+  "tbl_menu_link_controls_00012_418EB5": {
+    "en": "\\btn0CMove",
+    "ru": "\\btn0CДвигать"
+  },
+  "tbl_menu_link_controls_00013_418EBC": {
+    "en": "\\btn0APick",
+    "ru": "\\btn0AВыбрать"
+  },
+  "tbl_menu_link_controls_00000_41DF4C": {
+    "en": "A Button: Registration Counter",
+    "ru": "А: Стойка регистрации"
+  },
+  "tbl_menu_link_controls_00001_41DF6B": {
+    "en": "A Button: Title Screen",
+    "ru": "А: Титульный экран"
+  },
+  "tbl_menu_link_controls_00002_41DF82": {
+    "en": "[buffer1]P LINK",
+    "ru": "[buffer1]П СВЯЗЬ"
+  },
+  "tbl_menu_link_controls_00003_41DF8B": {
+    "en": "BRONZE",
+    "ru": "БРОНЗА"
+  },
+  "tbl_menu_link_controls_00004_41DF92": {
+    "en": "COPPER",
+    "ru": "МЕДЬ"
+  },
+  "tbl_menu_link_controls_00005_41DF99": {
+    "en": "SILVER",
+    "ru": "СЕРЕБРО"
+  },
+  "tbl_menu_link_controls_00006_41DFA0": {
+    "en": "GOLD",
+    "ru": "ЗОЛОТО"
+  },
+  "tbl_menu_link_controls_00007_41DFA5": {
+    "en": "\\btn00NEXT",
+    "ru": "\\btn00ДАЛЕЕ"
+  },
+  "tbl_menu_link_controls_00008_41DFAC": {
+    "en": "\\btn0APICK \\btn00OK \\btn01END",
+    "ru": "\\btn0AВЫБОР \\btn00ОК \\btn01КОНЕЦ"
+  },
+  "tbl_menu_link_controls_00009_41DFBE": {
+    "en": "\\btn00\\btn01Cancel",
+    "ru": "\\btn00\\btn01Отмена"
+  },
+  "tbl_menu_link_controls_00010_41DFC9": {
+    "en": "\\btn0APICK \\btn00OK \\btn01Cancel",
+    "ru": "\\btn0AВЫБОР \\btn00ОК \\btn01Отмена"
+  },
+  "tbl_menu_link_controls_00011_41DFDE": {
+    "en": "Pokémon",
+    "ru": "Покемон"
+  },
+  "tbl_menu_link_controls_00012_41DFE6": {
+    "en": "Trainer",
+    "ru": "Тренер"
+  },
+  "tbl_menu_link_controls_00013_41DFEE": {
+    "en": "STATUS",
+    "ru": "СТАТУС"
+  },
+  "tbl_menu_link_controls_00014_41DFF5": {
+    "en": "BATTLE",
+    "ru": "БОЙ"
+  },
+  "tbl_menu_link_controls_00015_41DFFC": {
+    "en": "GREETINGS",
+    "ru": "ПРИВЕТСТВИЯ"
+  },
+  "tbl_menu_link_controls_00016_41E006": {
+    "en": "PEOPLE",
+    "ru": "ЛЮДИ"
+  },
+  "tbl_menu_link_controls_00017_41E00D": {
+    "en": "VOICES",
+    "ru": "ГОЛОСА"
+  },
+  "tbl_menu_link_controls_00018_41E014": {
+    "en": "SPEECH",
+    "ru": "РЕЧЬ"
+  },
+  "tbl_menu_link_controls_00019_41E01B": {
+    "en": "ENDINGS",
+    "ru": "КОНЦОВКИ"
+  },
+  "tbl_menu_link_controls_00020_41E023": {
+    "en": "FEELINGS",
+    "ru": "ЧУВСТВА"
+  },
+  "tbl_menu_link_controls_00021_41E02C": {
+    "en": "CONDITIONS",
+    "ru": "СОСТОЯНИЯ"
+  },
+  "tbl_menu_link_controls_00022_41E037": {
+    "en": "ACTIONS",
+    "ru": "ДЕЙСТВИЯ"
+  },
+  "tbl_menu_link_controls_00023_41E03F": {
+    "en": "LIFESTYLE",
+    "ru": "ОБРАЗ ЖИЗНИ"
+  },
+  "tbl_menu_link_controls_00024_41E049": {
+    "en": "HOBBIES",
+    "ru": "ХОББИ"
+  },
+  "tbl_menu_link_controls_00025_41E051": {
+    "en": "TIME",
+    "ru": "ВРЕМЯ"
+  },
+  "tbl_menu_link_controls_00026_41E056": {
+    "en": "MISC.",
+    "ru": "ПРОЧЕЕ"
+  },
+  "tbl_menu_link_controls_00027_41E05C": {
+    "en": "ADJECTIVES",
+    "ru": "ПРИЛАГАТЕЛЬНЫЕ"
+  },
+  "tbl_menu_link_controls_00028_41E067": {
+    "en": "EVENTS",
+    "ru": "СОБЫТИЯ"
+  },
+  "tbl_menu_link_controls_00029_41E06E": {
+    "en": "MOVE 1",
+    "ru": "ПРИЁМ 1"
+  },
+  "tbl_menu_link_controls_00030_41E075": {
+    "en": "MOVE 2",
+    "ru": "ПРИЁМ 2"
+  },
+  "tbl_menu_link_controls_00031_41E07C": {
+    "en": "TRENDY SAYING",
+    "ru": "МОДНАЯ ФРАЗА"
+  },
+  "tbl_menu_link_controls_00032_41E08A": {
+    "en": "Pokémon2",
+    "ru": "Покемон2"
+  },
+  "tbl_menu_link_controls_00033_41E098": {
+    "en": "Lv",
+    "ru": "Ур.",
+    "ru_fixed": "Ур"
+  },
+  "tbl_menu_link_controls_00034_41E0A5": {
+    "en": "Is this trade okay?",
+    "ru": "Обмен в порядке?"
+  },
+  "tbl_menu_link_controls_00035_41E0B9": {
+    "en": "Cancel",
+    "ru": "Отмена"
+  },
+  "tbl_menu_link_controls_00036_41E0C0": {
+    "en": "Choose a Pokémon.",
+    "ru": "Выбери покемона."
+  },
+  "tbl_menu_link_controls_00037_41E0D2": {
+    "en": "Summary",
+    "ru": "Сводка"
+  },
+  "tbl_menu_link_controls_00038_41E0DA": {
+    "en": "Trade",
+    "ru": "Обмен"
+  },
+  "tbl_menu_link_controls_00039_41E0E0": {
+    "en": "Cancel trade?",
+    "ru": "Отменить обмен?"
+  },
+  "tbl_menu_link_controls_00040_41E0EE": {
+    "en": "Press the B Button to exit.",
+    "ru": "Нажми кнопку Б для выхода."
+  },
+  "tbl_menu_link_controls_00041_41E10A": {
+    "en": "Summary",
+    "ru": "Сводка"
+  },
+  "tbl_menu_link_controls_00042_41E112": {
+    "en": "Trade",
+    "ru": "Обмен"
+  },
+  "tbl_menu_link_controls_00043_41E118": {
+    "en": "[black]\\CC0201\\CC0303Communication standby\\.\nPlease wait.",
+    "ru": "[black]\\CC0201\\CC0303 Ожидание связи\\.\nПожалуйста, подожди."
+  },
+  "tbl_menu_link_controls_00000_41E76B": {
+    "en": "Link standby...\n... ... B Button: Cancel",
+    "ru": "Ожидание связи... ...\n... Б: Отмена"
+  },
+  "tbl_menu_link_controls_00001_41E794": {
+    "en": "Communicating\\.",
+    "ru": "Связь\\."
+  }
+}

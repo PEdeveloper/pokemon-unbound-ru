@@ -1,0 +1,98 @@
+{
+  "tbl_menu_common_00000_41617A": {
+    "en": "Player",
+    "ru": "Игрок"
+  },
+  "tbl_menu_common_00001_416181": {
+    "en": "Badges",
+    "ru": "Значки"
+  },
+  "tbl_menu_common_00002_416188": {
+    "en": "Pokédex",
+    "ru": "Покедекс"
+  },
+  "tbl_menu_common_00003_416190": {
+    "en": "Time",
+    "ru": "Время"
+  },
+  "tbl_menu_common_00004_4161A0": {
+    "en": "Use",
+    "ru": "Использовать"
+  },
+  "tbl_menu_common_00005_4161A4": {
+    "en": "Toss",
+    "ru": "Выбросить"
+  },
+  "tbl_menu_common_00006_4161A9": {
+    "en": "Register",
+    "ru": "Зарегистрировать"
+  },
+  "tbl_menu_common_00007_4161B2": {
+    "en": "Give",
+    "ru": "Дать"
+  },
+  "tbl_menu_common_00008_4161BC": {
+    "en": "Walk",
+    "ru": "Идти"
+  },
+  "tbl_menu_common_00009_4161C1": {
+    "en": "Cancel",
+    "ru": "Отмена"
+  },
+  "tbl_menu_common_00010_4161C8": {
+    "en": "Exit",
+    "ru": "Выход"
+  },
+  "tbl_menu_common_00011_4161D4": {
+    "en": "Item",
+    "ru": "Предмет"
+  },
+  "tbl_menu_common_00012_4161D9": {
+    "en": "Mail",
+    "ru": "Письмо"
+  },
+  "tbl_menu_common_00013_4161DE": {
+    "en": "Take",
+    "ru": "Взять"
+  },
+  "tbl_menu_common_00014_4161E3": {
+    "en": "Store",
+    "ru": "Хранить"
+  },
+  "tbl_menu_common_00015_4161E9": {
+    "en": "Check",
+    "ru": "Проверить"
+  },
+  "tbl_menu_common_00016_4161EF": {
+    "en": "None",
+    "ru": "Нет"
+  },
+  "tbl_menu_common_00017_4161F4": {
+    "en": "Open",
+    "ru": "Открыть"
+  },
+  "tbl_menu_common_00018_4161F9": {
+    "en": "Deselect",
+    "ru": "Снять выбор"
+  },
+  "tbl_menu_common_00019_41623D": {
+    "en": "Yes\nNo",
+    "ru": "Да\nНет"
+  },
+  "tbl_menu_common_00020_416244": {
+    "en": "Go back to the\nprevious menu.",
+    "ru": "Вернуться в предыдущее\nменю."
+  },
+  "tbl_menu_common_00021_416262": {
+    "en": "What would you like to do?",
+    "ru": "Чем займёшься?"
+  },
+  "tbl_menu_common_00022_417938": {
+    "en": "YES",
+    "ru": "ДА"
+  },
+  "tbl_menu_common_00023_41793C": {
+    "en": "NO",
+    "ru": "НЕТ"
+  }
+}

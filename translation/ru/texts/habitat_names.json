@@ -1,0 +1,44 @@
+{
+  "tbl_habitat_names_00000_415DF7": {
+    "en": "Grassland Pokémon",
+    "ru": "Луга"
+  },
+  "tbl_habitat_names_00001_415E09": {
+    "en": "Forest Pokémon",
+    "ru": "Лесные покемоны",
+    "ru_fixed": "Лес"
+  },
+  "tbl_habitat_names_00002_415E18": {
+    "en": "Water’s-edge Pokémon",
+    "ru": "Побережье"
+  },
+  "tbl_habitat_names_00003_415E2D": {
+    "en": "Sea Pokémon",
+    "ru": "Морские покемоны",
+    "ru_fixed": "Море"
+  },
+  "tbl_habitat_names_00004_415E39": {
+    "en": "Cave Pokémon",
+    "ru": "Пещерные покемоны",
+    "ru_fixed": "Пещеры"
+  },
+  "tbl_habitat_names_00005_415E46": {
+    "en": "Mountain Pokémon",
+    "ru": "Горы"
+  },
+  "tbl_habitat_names_00006_415E57": {
+    "en": "Rough-terrain Pokémon",
+    "ru": "Покемон пересечённой местности",
+    "ru_fixed": "Бездорожье"
+  },
+  "tbl_habitat_names_00007_415E6D": {
+    "en": "Urban Pokémon",
+    "ru": "Городские покемоны",
+    "ru_fixed": "Город"
+  },
+  "tbl_habitat_names_00008_415E7B": {
+    "en": "Rare Pokémon",
+    "ru": "Редкие покемоны",
+    "ru_fixed": "Редкие"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "tbl_menu_pokemon_summary_00000_419782": {
+    "en": "\\?00 nature.\nMet in a trade.",
+    "ru": "\\?00 натура.\nПолучен при обмене."
+  },
+  "tbl_menu_pokemon_summary_00001_41979D": {
+    "en": "\\?00 nature.\nMet in a trade.",
+    "ru": "\\?00 натура.\nПолучен при обмене."
+  },
+  "tbl_menu_pokemon_summary_00002_4197B8": {
+    "en": "\\?00 nature.\nMet in a fateful encounter when\nat [LV] \\?01.",
+    "ru": "\\?00 натура.\nСудьбоносная встреча:\n[LV] \\?01."
+  },
+  "tbl_menu_pokemon_summary_00003_4197ED": {
+    "en": "\\?00 nature.\nMet in a fateful encounter when\nat [LV] \\?01.",
+    "ru": "\\?00 натура.\nСудьбоносная встреча:\n[LV] \\?01."
+  },
+  "tbl_menu_pokemon_summary_00004_419822": {
+    "en": "\\?00 nature.\nMet in \\?02 at [LV] \\?01.",
+    "ru": "\\?00 натура.\nВстреча: \\?02, [LV] \\?01."
+  },
+  "tbl_menu_pokemon_summary_00005_419841": {
+    "en": "\\?00 nature.\nMet in \\?02 at [LV] \\?01.",
+    "ru": "\\?00 натура.\nВстреча: \\?02, [LV] \\?01."
+  },
+  "tbl_menu_pokemon_summary_00006_419860": {
+    "en": "\\?00 nature.\nApparently met in \\?02\nat [LV] \\?01.",
+    "ru": "\\?00 натура.\nВидимо, встреча: \\?02,\n[LV] \\?01."
+  },
+  "tbl_menu_pokemon_summary_00007_41988A": {
+    "en": "\\?00 nature.\nApparently met in \\?02\nat [LV] \\?01.",
+    "ru": "\\?00 натура.\nВидимо, встреча: \\?02,\n[LV] \\?01."
+  },
+  "tbl_menu_pokemon_summary_00008_4198B4": {
+    "en": "\\?00 nature.\nHatched: \\?02\nat [LV] \\?01.",
+    "ru": "\\?00 натура.\nВылуплен: \\?02,\n[LV] \\?01."
+  },
+  "tbl_menu_pokemon_summary_00009_4198D5": {
+    "en": "\\?00 nature.\nHatched: \\?02\nat [LV] \\?01.",
+    "ru": "\\?00 натура.\nВылуплен: \\?02,\n[LV] \\?01."
+  },
+  "tbl_menu_pokemon_summary_00010_41992F": {
+    "en": "\\?00 nature. Met in a fateful\nencounter (hatched: \\?02\nat [LV] \\?01).",
+    "ru": "\\?00 натура. Судьбоносная\nвстреча (вылуплен: \\?02,\n[LV] \\?01)."
+  },
+  "tbl_menu_pokemon_summary_00011_41996D": {
+    "en": "\\?00 nature. Met in a fateful\nencounter (hatched: \\?02\nat [LV] \\?01).",
+    "ru": "\\?00 натура. Судьбоносная\nвстреча (вылуплен: \\?02,\n[LV] \\?01)."
+  },
+  "tbl_menu_pokemon_summary_00012_4199AB": {
+    "en": "\\?00 nature. Apparently met in\na fateful encounter (hatched:\n\\?02 at [LV] \\?01).",
+    "ru": "\\?00 натура. Видимо,\nсудьбоносная встреча (вылуплен:\n\\?02, [LV] \\?01)."
+  },
+  "tbl_menu_pokemon_summary_00013_4199F4": {
+    "en": "\\?00 nature. Apparently met in\na fateful encounter (hatched:\n\\?02 at [LV] \\?01).",
+    "ru": "\\?00 натура. Видимо,\nсудьбоносная встреча (вылуплен:\n\\?02, [LV] \\?01)."
+  },
+  "tbl_menu_pokemon_summary_00014_419A3D": {
+    "en": "An odd Pokémon Egg found by the\nDay-Care couple.",
+    "ru": "Странное Яйцо покемона,\nнайденное парой из Детского\nсада."
+  },
+  "tbl_menu_pokemon_summary_00015_419A6E": {
+    "en": "An odd Pokémon Egg obtained from\nthe traveling man.",
+    "ru": "Странное Яйцо покемона,\nполученное от путешественника.",
+    "ru_fixed": "Странное яйцо покемона от\nпутешественника."
+  },
+  "tbl_menu_pokemon_summary_00016_419AA2": {
+    "en": "A wondrously peculiar Pokémon Egg\nobtained at a nice place.",
+    "ru": "Удивительное Яйцо покемона,\nполученное в приятном месте."
+  },
+  "tbl_menu_pokemon_summary_00017_419ADE": {
+    "en": "An odd Pokémon Egg obtained from\nan old woman at the SPA.",
+    "ru": "Странное Яйцо покемона,\nполученное от старушки на\nКУРОРТЕ."
+  },
+  "tbl_menu_pokemon_summary_00018_419B18": {
+    "en": "A peculiar Pokémon Egg obtained\nin a trade.",
+    "ru": "Необычное Яйцо покемона,\nполученное при обмене."
+  },
+  "tbl_menu_pokemon_summary_00019_419B44": {
+    "en": "It looks like this\nEgg will take a\nlong time to hatch.",
+    "ru": "Похоже, это Яйцо будет\nвылупляться долго."
+  },
+  "tbl_menu_pokemon_summary_00020_419B7B": {
+    "en": "What will hatch\nfrom this? It will\ntake some time.",
+    "ru": "Что из этого вылупится? Это\nзаймёт время."
+  },
+  "tbl_menu_pokemon_summary_00021_419BAE": {
+    "en": "It occasionally\nmoves. It should\nhatch soon.",
+    "ru": "Оно иногда шевелится. Скоро\nдолжно вылупиться."
+  },
+  "tbl_menu_pokemon_summary_00022_419BDB": {
+    "en": "It’s making sounds.\nIt’s almost ready\nto hatch!",
+    "ru": "Оно издаёт звуки. Почти готово\nвылупиться!"
+  },
+  "tbl_menu_pokemon_summary_00023_419C0B": {
+    "en": "a trade",
+    "ru": "обмен"
+  },
+  "tbl_menu_pokemon_summary_00024_419C13": {
+    "en": "Somewhere",
+    "ru": "где-то"
+  },
+  "tbl_menu_pokemon_summary_00025_419C1D": {
+    "en": "Pokémon Info",
+    "ru": "Данные покемона"
+  },
+  "tbl_menu_pokemon_summary_00026_419C2A": {
+    "en": "Pokémon Skills",
+    "ru": "Навыки покемона"
+  },
+  "tbl_menu_pokemon_summary_00027_419C39": {
+    "en": "Known Moves",
+    "ru": "Известные приёмы"
+  },
+  "tbl_menu_pokemon_summary_00028_419C45": {
+    "en": "No data",
+    "ru": "Нет данных"
+  }
+}

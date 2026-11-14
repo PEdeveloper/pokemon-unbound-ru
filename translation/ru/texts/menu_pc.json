@@ -1,0 +1,353 @@
+{
+  "tbl_menu_pc_00025_417B9F": {
+    "en": "Someone’s PC",
+    "ru": "Чей-то ПК"
+  },
+  "tbl_menu_pc_00026_417BAC": {
+    "en": "Ayla’s PC",
+    "ru": "ПК Эйлы"
+  },
+  "tbl_menu_pc_00027_417BB6": {
+    "en": "[player]’s PC",
+    "ru": "ПК [player]"
+  },
+  "tbl_menu_pc_00028_417BBE": {
+    "en": "Hall of Fame",
+    "ru": "Зал славы"
+  },
+  "tbl_menu_pc_00029_417BCB": {
+    "en": "Log Off",
+    "ru": "Выйти"
+  },
+  "tbl_menu_pc_00030_417BD3": {
+    "en": "Prof. Log’s PC",
+    "ru": "ПК проф. Лога"
+  },
+  "tbl_menu_pc_00000_418208": {
+    "en": "Exit from the Box.",
+    "ru": "Выйти из Ящика."
+  },
+  "tbl_menu_pc_00001_41821B": {
+    "en": "What do you want to do?",
+    "ru": "Что ты хочешь сделать?"
+  },
+  "tbl_menu_pc_00002_418233": {
+    "en": "Please pick a theme.",
+    "ru": "Выбери тему."
+  },
+  "tbl_menu_pc_00003_418248": {
+    "en": "Pick the wallpaper.",
+    "ru": "Выбери обои."
+  },
+  "tbl_menu_pc_00004_41825C": {
+    "en": "\\?00 is selected.",
+    "ru": "\\?00 выбран."
+  },
+  "tbl_menu_pc_00005_41826C": {
+    "en": "Jump to which Box?",
+    "ru": "К какому Ящику перейти?"
+  },
+  "tbl_menu_pc_00006_41827F": {
+    "en": "Deposit in which Box?",
+    "ru": "В какой Ящик положить?"
+  },
+  "tbl_menu_pc_00007_418295": {
+    "en": "\\?00 was deposited.",
+    "ru": "\\?00 был помещён."
+  },
+  "tbl_menu_pc_00008_4182A7": {
+    "en": "The Box is full.",
+    "ru": "Ящик заполнен."
+  },
+  "tbl_menu_pc_00009_4182B8": {
+    "en": "Release this Pokémon?",
+    "ru": "Отпустить этого покемона?"
+  },
+  "tbl_menu_pc_00010_4182CE": {
+    "en": "\\?00 was released.",
+    "ru": "\\?00 был выпущен."
+  },
+  "tbl_menu_pc_00011_4182DF": {
+    "en": "Bye-bye, \\?00!",
+    "ru": "Пока-пока, \\?00!"
+  },
+  "tbl_menu_pc_00012_4182EC": {
+    "en": "Mark your Pokémon.",
+    "ru": "Отметь своих покемонов."
+  },
+  "tbl_menu_pc_00013_4182FF": {
+    "en": "That’s your last Pokémon!",
+    "ru": "Это твой последний покемон!"
+  },
+  "tbl_menu_pc_00014_418319": {
+    "en": "Your party’s full!",
+    "ru": "Твоя команда полна!"
+  },
+  "tbl_menu_pc_00015_41832C": {
+    "en": "You’re holding a Pokémon!",
+    "ru": "Ты держишь покемона!"
+  },
+  "tbl_menu_pc_00016_418346": {
+    "en": "Which one will you take?",
+    "ru": "Кого возьмёшь?"
+  },
+  "tbl_menu_pc_00017_418379": {
+    "en": "Continue Box operations?",
+    "ru": "Продолжить работу с Ящиками?"
+  },
+  "tbl_menu_pc_00018_418392": {
+    "en": "\\?00 came back!",
+    "ru": "\\?00 вернулся!"
+  },
+  "tbl_menu_pc_00019_4183A0": {
+    "en": "Was it worried about you?",
+    "ru": "Он волновался о тебе?"
+  },
+  "tbl_menu_pc_00020_4183BA": {
+    "en": "\\. \\. \\. \\. \\.!"
+  },
+  "tbl_menu_pc_00021_4183C5": {
+    "en": "Please remove the Mail.",
+    "ru": "Сначала забери письмо."
+  },
+  "tbl_menu_pc_00023_4183DD": {
+    "en": "Give to a Pokémon?",
+    "ru": "Дать покемону?"
+  },
+  "tbl_menu_pc_00024_4183F0": {
+    "en": "Placed item in Cube V3.",
+    "ru": "Предмет помещён в Куб В3."
+  },
+  "tbl_menu_pc_00033_418433": {
+    "en": "\\?00 is now held.",
+    "ru": "\\?00 теперь у покемона."
+  },
+  "tbl_menu_pc_00034_418443": {
+    "en": "Changed to \\?00.",
+    "ru": "Изменено на \\?00."
+  },
+  "tbl_menu_pc_00035_418452": {
+    "en": "Mail can’t be stored!",
+    "ru": "Письма нельзя хранить!"
+  },
+  "tbl_menu_pc_00000_418468": {
+    "en": "Cancel",
+    "ru": "Отмена"
+  },
+  "tbl_menu_pc_00001_41846F": {
+    "en": "Store",
+    "ru": "Положить"
+  },
+  "tbl_menu_pc_00002_418475": {
+    "en": "Withdraw",
+    "ru": "Взять"
+  },
+  "tbl_menu_pc_00003_41847E": {
+    "en": "Shift",
+    "ru": "Переместить"
+  },
+  "tbl_menu_pc_00004_418484": {
+    "en": "Move",
+    "ru": "Переместить"
+  },
+  "tbl_menu_pc_00005_418489": {
+    "en": "Place",
+    "ru": "Место"
+  },
+  "tbl_menu_pc_00006_41848F": {
+    "en": "Summary",
+    "ru": "Сводка"
+  },
+  "tbl_menu_pc_00007_418497": {
+    "en": "Release",
+    "ru": "Отпустить"
+  },
+  "tbl_menu_pc_00008_41849F": {
+    "en": "Mark",
+    "ru": "Метка"
+  },
+  "tbl_menu_pc_00009_4184A4": {
+    "en": "Name",
+    "ru": "Имя"
+  },
+  "tbl_menu_pc_00010_4184A9": {
+    "en": "Jump",
+    "ru": "Прыжок"
+  },
+  "tbl_menu_pc_00011_4184AE": {
+    "en": "Wallpaper",
+    "ru": "Обои"
+  },
+  "tbl_menu_pc_00012_4184B8": {
+    "en": "Take",
+    "ru": "Взять"
+  },
+  "tbl_menu_pc_00013_4184BD": {
+    "en": "Give",
+    "ru": "Дать"
+  },
+  "tbl_menu_pc_00014_4184C2": {
+    "en": "Switch",
+    "ru": "Переключить"
+  },
+  "tbl_menu_pc_00015_4184C9": {
+    "en": "Bag",
+    "ru": "Сумка"
+  },
+  "tbl_menu_pc_00016_4184CD": {
+    "en": "Info",
+    "ru": "Инфо"
+  },
+  "tbl_menu_pc_00017_4184D2": {
+    "en": "Scenery 1",
+    "ru": "Пейзаж 1"
+  },
+  "tbl_menu_pc_00018_4184DC": {
+    "en": "Scenery 2",
+    "ru": "Пейзаж 2"
+  },
+  "tbl_menu_pc_00019_4184E6": {
+    "en": "Scenery 3",
+    "ru": "Пейзаж 3"
+  },
+  "tbl_menu_pc_00020_4184F0": {
+    "en": "Etcetera",
+    "ru": "Прочее"
+  },
+  "tbl_menu_pc_00021_4184F9": {
+    "en": "Forest",
+    "ru": "Лес"
+  },
+  "tbl_menu_pc_00022_418500": {
+    "en": "City",
+    "ru": "Город"
+  },
+  "tbl_menu_pc_00023_418505": {
+    "en": "Desert",
+    "ru": "Пустыня"
+  },
+  "tbl_menu_pc_00024_41850C": {
+    "en": "Savanna",
+    "ru": "Саванна"
+  },
+  "tbl_menu_pc_00025_418514": {
+    "en": "Crag",
+    "ru": "Скала"
+  },
+  "tbl_menu_pc_00026_418519": {
+    "en": "Volcano",
+    "ru": "Вулкан"
+  },
+  "tbl_menu_pc_00027_418521": {
+    "en": "Snow",
+    "ru": "Снег"
+  },
+  "tbl_menu_pc_00028_418526": {
+    "en": "Cave",
+    "ru": "Пещера"
+  },
+  "tbl_menu_pc_00029_41852B": {
+    "en": "Beach",
+    "ru": "Пляж"
+  },
+  "tbl_menu_pc_00030_418531": {
+    "en": "Seafloor",
+    "ru": "Морское дно"
+  },
+  "tbl_menu_pc_00031_41853A": {
+    "en": "River",
+    "ru": "Река"
+  },
+  "tbl_menu_pc_00032_418540": {
+    "en": "Sky",
+    "ru": "Небо"
+  },
+  "tbl_menu_pc_00033_418544": {
+    "en": "Stars",
+    "ru": "Звёзды"
+  },
+  "tbl_menu_pc_00034_41854A": {
+    "en": "PokéCenter",
+    "ru": "ПокеЦентр"
+  },
+  "tbl_menu_pc_00035_418555": {
+    "en": "Tiles",
+    "ru": "Плитки"
+  },
+  "tbl_menu_pc_00036_41855B": {
+    "en": "Simple",
+    "ru": "Простой"
+  },
+  "tbl_menu_pc_00037_41856C": {
+    "en": "Withdraw Pokémon",
+    "ru": "Взять покемона"
+  },
+  "tbl_menu_pc_00038_41857D": {
+    "en": "Deposit Pokémon",
+    "ru": "Положить покемона"
+  },
+  "tbl_menu_pc_00039_41858D": {
+    "en": "Move Pokémon",
+    "ru": "Переместить покемона"
+  },
+  "tbl_menu_pc_00040_41859A": {
+    "en": "Move Items",
+    "ru": "Переместить предметы"
+  },
+  "tbl_menu_pc_00041_4185A5": {
+    "en": "See Ya!",
+    "ru": "Увидимся!"
+  },
+  "tbl_menu_pc_00042_4185AD": {
+    "en": "You can withdraw a Pokémon if you\nhave any in a Box.",
+    "ru": "Можно забрать покемона, если он\nесть в Ящике."
+  },
+  "tbl_menu_pc_00043_4185E2": {
+    "en": "You can deposit your party\nPokémon in any Box.",
+    "ru": "Можно положить покемонов из\nкоманды в любой Ящик."
+  },
+  "tbl_menu_pc_00044_418611": {
+    "en": "You can move Pokémon that are\nstored in any Box.",
+    "ru": "Можно перемещать покемонов в\nлюбом Ящике."
+  },
+  "tbl_menu_pc_00045_418642": {
+    "en": "You can move items held by any\nPokémon in a Box or your party.",
+    "ru": "Можно перемещать предметы\nпокемонов в Ящиках и в команде."
+  },
+  "tbl_menu_pc_00046_418681": {
+    "en": "See you later!",
+    "ru": "Увидимся позже!"
+  },
+  "tbl_menu_pc_00047_418690": {
+    "en": "Can’t deposit the last Pokémon!",
+    "ru": "Нельзя положить последнего\nпокемона!"
+  },
+  "tbl_menu_pc_00048_4186B0": {
+    "en": "Can’t take any more Pokémon.",
+    "ru": "Нельзя взять больше покемонов."
+  },
+  "tbl_menu_pc_00049_4186CD": {
+    "en": "Box",
+    "ru": "Ящик "
+  },
+  "tbl_menu_pc_00050_4186D1": {
+    "en": "Combine four words or phrases",
+    "ru": "Соедини четыре слова или фразы"
+  },
+  "tbl_menu_pc_00051_4186EF": {
+    "en": "and make your profile.",
+    "ru": "и создай свой профиль."
+  },
+  "tbl_menu_pc_00052_418706": {
+    "en": "Make a message of six phrases.",
+    "ru": "Сообщение из шести фраз."
+  },
+  "tbl_menu_pc_00032_1F21C0F": {
+    "en": "Put this item in the Cube?",
+    "ru": "Поместить этот предмет в Куб?"
+  },
+  "tbl_menu_pc_00031_1F21C2A": {
+    "en": "The Cube is full.",
+    "ru": "Куб полон."
+  }
+}

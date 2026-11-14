@@ -1,0 +1,725 @@
+{
+  "tbl_menu_list_labels_00000_4178D0": {
+    "en": "LT. SURGE",
+    "ru": "ЛЕЙТ. САРДЖ"
+  },
+  "tbl_menu_list_labels_00001_4178DA": {
+    "en": "KOGA",
+    "ru": "КОГА"
+  },
+  "tbl_menu_list_labels_00002_4178E6": {
+    "en": "Info",
+    "ru": "Инфо"
+  },
+  "tbl_menu_list_labels_00003_4178EB": {
+    "en": "EggS",
+    "ru": "ЯЙЦА"
+  },
+  "tbl_menu_list_labels_00004_4178F0": {
+    "en": "HALL OF FAME",
+    "ru": "ЗАЛ СЛАВЫ"
+  },
+  "tbl_menu_list_labels_00005_4178FD": {
+    "en": "VICTORIES",
+    "ru": "ПОБЕДЫ"
+  },
+  "tbl_menu_list_labels_00006_417907": {
+    "en": "QUIT",
+    "ru": "ВЫХОД"
+  },
+  "tbl_menu_list_labels_00007_41790C": {
+    "en": "PSN",
+    "ru": "ОТРАВА"
+  },
+  "tbl_menu_list_labels_00008_417910": {
+    "en": "PAR",
+    "ru": "ПАРАЛИЧ"
+  },
+  "tbl_menu_list_labels_00009_417914": {
+    "en": "SLP",
+    "ru": "СОН"
+  },
+  "tbl_menu_list_labels_00010_417918": {
+    "en": "BRN",
+    "ru": "ОЖОГ"
+  },
+  "tbl_menu_list_labels_00011_41791C": {
+    "en": "FRZ",
+    "ru": "ЗАМОРОЗКА"
+  },
+  "tbl_menu_list_labels_00012_417920": {
+    "en": "TOXIC",
+    "ru": "ОТРАВЛЕНИЕ",
+    "ru_fixed": "ТОКС."
+  },
+  "tbl_menu_list_labels_00013_417926": {
+    "en": "OK",
+    "ru": "ОК"
+  },
+  "tbl_menu_list_labels_00014_417929": {
+    "en": "QUIT",
+    "ru": "ВЫХОД"
+  },
+  "tbl_menu_list_labels_00015_417944": {
+    "en": "SINGLE BATTLE",
+    "ru": "ОДИНОЧНЫЙ БОЙ"
+  },
+  "tbl_menu_list_labels_00016_417952": {
+    "en": "DOUBLE BATTLE",
+    "ru": "ПАРНЫЙ БОЙ"
+  },
+  "tbl_menu_list_labels_00017_417960": {
+    "en": "MULTI BATTLE",
+    "ru": "МНОЖЕСТВЕННЫЙ БОЙ"
+  },
+  "tbl_menu_list_labels_00018_41796D": {
+    "en": "Make a challenge.",
+    "ru": "Бросить вызов."
+  },
+  "tbl_menu_list_labels_00019_41797F": {
+    "en": "Info",
+    "ru": "Инфо"
+  },
+  "tbl_menu_list_labels_00020_417984": {
+    "en": "FRESH WATER\\CC1357\\CC0600$200",
+    "ru": "СВЕЖАЯ ВОДА\\CC1357\\CC0600200 $"
+  },
+  "tbl_menu_list_labels_00021_41799A": {
+    "en": "SODA POP\\CC1357\\CC0600$300",
+    "ru": "ГАЗИРОВКА\\CC1357\\CC0600300 $"
+  },
+  "tbl_menu_list_labels_00022_4179AD": {
+    "en": "LEMONADE\\CC1357\\CC0600$350",
+    "ru": "ЛИМОНАД\\CC1357\\CC0600350 $"
+  },
+  "tbl_menu_list_labels_00023_4179C0": {
+    "en": "\\CC0600 50 COINS\\CC1345$1,000",
+    "ru": "\\CC0600 50 МОНЕТ\\CC13451 000 $"
+  },
+  "tbl_menu_list_labels_00024_4179D6": {
+    "en": "\\CC0600500 COINS\\CC1340$10,000",
+    "ru": "\\CC0600500 МОНЕТ\\CC134010 000 $"
+  },
+  "tbl_menu_list_labels_00025_4179ED": {
+    "en": "Excellent",
+    "ru": "Отлично"
+  },
+  "tbl_menu_list_labels_00026_4179F7": {
+    "en": "Not so bad",
+    "ru": "Неплохо"
+  },
+  "tbl_menu_list_labels_00027_417A02": {
+    "en": "RED SHARD",
+    "ru": "КРАСНЫЙ ОСКОЛОК"
+  },
+  "tbl_menu_list_labels_00028_417A0C": {
+    "en": "YELLOW SHARD",
+    "ru": "ЖЁЛТЫЙ ОСКОЛОК"
+  },
+  "tbl_menu_list_labels_00029_417A19": {
+    "en": "BLUE SHARD",
+    "ru": "СИНИЙ ОСКОЛОК"
+  },
+  "tbl_menu_list_labels_00030_417A24": {
+    "en": "GREEN SHARD",
+    "ru": "ЗЕЛЁНЫЙ ОСКОЛОК"
+  },
+  "tbl_menu_list_labels_00031_417A37": {
+    "en": "Right",
+    "ru": "Вправо"
+  },
+  "tbl_menu_list_labels_00032_417A3D": {
+    "en": "Left",
+    "ru": "Влево"
+  },
+  "tbl_menu_list_labels_00033_417A42": {
+    "en": "TM13\\CC1348\\CC06004,000 COINS",
+    "ru": "ТМ13\\CC1348\\CC06004 000 МОНЕТ"
+  },
+  "tbl_menu_list_labels_00034_417A58": {
+    "en": "TM23\\CC1348\\CC06003,500 COINS",
+    "ru": "ТМ23\\CC1348\\CC06003 500 МОНЕТ"
+  },
+  "tbl_menu_list_labels_00035_417A6E": {
+    "en": "TM24\\CC1348\\CC06004,000 COINS",
+    "ru": "ТМ24\\CC1348\\CC06004 000 МОНЕТ"
+  },
+  "tbl_menu_list_labels_00036_417A84": {
+    "en": "TM30\\CC1348\\CC06004,500 COINS",
+    "ru": "ТМ30\\CC1348\\CC06004 500 МОНЕТ"
+  },
+  "tbl_menu_list_labels_00037_417A9A": {
+    "en": "TM35\\CC1348\\CC06004,000 COINS",
+    "ru": "ТМ35\\CC1348\\CC06004 000 МОНЕТ"
+  },
+  "tbl_menu_list_labels_00038_417AB0": {
+    "en": "1F",
+    "ru": "1Э"
+  },
+  "tbl_menu_list_labels_00039_417AB3": {
+    "en": "2F",
+    "ru": "2Э"
+  },
+  "tbl_menu_list_labels_00040_417AB6": {
+    "en": "3F",
+    "ru": "3Э"
+  },
+  "tbl_menu_list_labels_00041_417AB9": {
+    "en": "4F",
+    "ru": "4Э"
+  },
+  "tbl_menu_list_labels_00042_417ABC": {
+    "en": "5F",
+    "ru": "5Э"
+  },
+  "tbl_menu_list_labels_00043_417ABF": {
+    "en": "COOL",
+    "ru": "КЛАСС"
+  },
+  "tbl_menu_list_labels_00044_417AC4": {
+    "en": "BEAUTY",
+    "ru": "КРАСОТА"
+  },
+  "tbl_menu_list_labels_00045_417ACB": {
+    "en": "CUTE",
+    "ru": "МИЛОТА"
+  },
+  "tbl_menu_list_labels_00046_417AD0": {
+    "en": "SMART",
+    "ru": "УМ"
+  },
+  "tbl_menu_list_labels_00047_417AD6": {
+    "en": "TOUGH",
+    "ru": "СИЛА"
+  },
+  "tbl_menu_list_labels_00048_417ADC": {
+    "en": "Normal",
+    "ru": "Обычный"
+  },
+  "tbl_menu_list_labels_00049_417AE3": {
+    "en": "Black",
+    "ru": "Чёрный"
+  },
+  "tbl_menu_list_labels_00050_417AE9": {
+    "en": "Pink",
+    "ru": "Розовый"
+  },
+  "tbl_menu_list_labels_00051_417AEE": {
+    "en": "Sepia",
+    "ru": "Сепия"
+  },
+  "tbl_menu_list_labels_00052_417AF4": {
+    "en": "COOL",
+    "ru": "КЛАСС"
+  },
+  "tbl_menu_list_labels_00053_417AF9": {
+    "en": "BEAUTY",
+    "ru": "КРАСОТА"
+  },
+  "tbl_menu_list_labels_00054_417B00": {
+    "en": "CUTE",
+    "ru": "МИЛОТА"
+  },
+  "tbl_menu_list_labels_00055_417B05": {
+    "en": "SMART",
+    "ru": "УМ"
+  },
+  "tbl_menu_list_labels_00056_417B0B": {
+    "en": "TOUGH",
+    "ru": "СИЛА"
+  },
+  "tbl_menu_list_labels_00057_417B11": {
+    "en": "Items",
+    "ru": "Предметы"
+  },
+  "tbl_menu_list_labels_00058_417B17": {
+    "en": "Key Items",
+    "ru": "Ключевые предметы"
+  },
+  "tbl_menu_list_labels_00059_417B21": {
+    "en": "Poké Balls",
+    "ru": "Покеболы"
+  },
+  "tbl_menu_list_labels_00060_417B2C": {
+    "en": "TMs & HMs",
+    "ru": "ТМ и ПМ"
+  },
+  "tbl_menu_list_labels_00061_417B36": {
+    "en": "BERRIES",
+    "ru": "ЯГОДЫ"
+  },
+  "tbl_menu_list_labels_00062_417B3E": {
+    "en": "BOULDERBADGE",
+    "ru": "КАМЕННЫЙ ЗНАЧОК"
+  },
+  "tbl_menu_list_labels_00063_417B4B": {
+    "en": "CASCADEBADGE",
+    "ru": "ВОДОПАДНЫЙ ЗНАЧОК"
+  },
+  "tbl_menu_list_labels_00064_417B58": {
+    "en": "THUNDERBADGE",
+    "ru": "ГРОМОВОЙ ЗНАЧОК"
+  },
+  "tbl_menu_list_labels_00065_417B65": {
+    "en": "RAINBOWBADGE",
+    "ru": "РАДУЖНЫЙ ЗНАЧОК"
+  },
+  "tbl_menu_list_labels_00066_417B72": {
+    "en": "SOULBADGE",
+    "ru": "ЗНАЧОК ДУШИ"
+  },
+  "tbl_menu_list_labels_00067_417B7C": {
+    "en": "MARSHBADGE",
+    "ru": "БОЛОТНЫЙ ЗНАЧОК"
+  },
+  "tbl_menu_list_labels_00068_417B87": {
+    "en": "VOLCANOBADGE",
+    "ru": "ВУЛКАНИЧЕСКИЙ ЗНАЧОК"
+  },
+  "tbl_menu_list_labels_00069_417B94": {
+    "en": "EARTHBADGE",
+    "ru": "ЗЕМЛЯНОЙ ЗНАЧОК"
+  },
+  "tbl_menu_list_labels_00070_417BE2": {
+    "en": "EEVEE",
+    "ru": "ИВИ"
+  },
+  "tbl_menu_list_labels_00071_417BE8": {
+    "en": "FLAREON",
+    "ru": "ФЛАРЕОН"
+  },
+  "tbl_menu_list_labels_00072_417BF0": {
+    "en": "JOLTEON",
+    "ru": "ДЖОЛТЕОН"
+  },
+  "tbl_menu_list_labels_00073_417BF8": {
+    "en": "VAPOREON",
+    "ru": "ВАПОРЕОН"
+  },
+  "tbl_menu_list_labels_00074_417C01": {
+    "en": "Quit looking.",
+    "ru": "Хватит смотреть."
+  },
+  "tbl_menu_list_labels_00075_417C0F": {
+    "en": "Fresh Water",
+    "ru": "Свежая вода"
+  },
+  "tbl_menu_list_labels_00076_417C1B": {
+    "en": "Soda Pop",
+    "ru": "Газировка"
+  },
+  "tbl_menu_list_labels_00077_417C24": {
+    "en": "Lemonade",
+    "ru": "Лимонад"
+  },
+  "tbl_menu_list_labels_00078_417C2D": {
+    "en": "Coins",
+    "ru": "Монеты"
+  },
+  "tbl_menu_list_labels_00079_417C33": {
+    "en": "Bicycle\\CC1349\\CC0600$1,000,000",
+    "ru": "Велосипед\\CC1349\\CC06001 000 000 $"
+  },
+  "tbl_menu_list_labels_00080_417C4B": {
+    "en": "NO THANKS",
+    "ru": "НЕТ, СПАСИБО"
+  },
+  "tbl_menu_list_labels_00081_417C55": {
+    "en": "ABRA\\CC1355\\CC0600 180 COINS",
+    "ru": "АБРА\\CC1355\\CC0600 180 МОНЕТ"
+  },
+  "tbl_menu_list_labels_00082_417C6A": {
+    "en": "CLEFAIRY\\CC1355\\CC0600 500 COINS",
+    "ru": "КЛЕФЭЙРИ\\CC1355\\CC0600 500 МОНЕТ"
+  },
+  "tbl_menu_list_labels_00083_417C83": {
+    "en": "DRATINI\\CC134B\\CC0600 2,800 COINS",
+    "ru": "ДРАТИНИ\\CC134B\\CC0600 2 800 МОНЕТ"
+  },
+  "tbl_menu_list_labels_00084_417C9D": {
+    "en": "SCYTHER\\CC134B\\CC0600 5,500 COINS",
+    "ru": "СКАЙТЕР\\CC134B\\CC0600 5 500 МОНЕТ"
+  },
+  "tbl_menu_list_labels_00085_417CB7": {
+    "en": "PORYGON\\CC134B\\CC0600 9,999 COINS",
+    "ru": "ПОРИГОН\\CC134B\\CC0600 9 999 МОНЕТ"
+  },
+  "tbl_menu_list_labels_00086_417CD1": {
+    "en": "ABRA\\CC1355\\CC0600 120 COINS",
+    "ru": "АБРА\\CC1355\\CC0600 120 МОНЕТ"
+  },
+  "tbl_menu_list_labels_00087_417CE6": {
+    "en": "CLEFAIRY\\CC1355\\CC0600 750 COINS",
+    "ru": "КЛЕФЭЙРИ\\CC1355\\CC0600 750 МОНЕТ"
+  },
+  "tbl_menu_list_labels_00088_417CFF": {
+    "en": "PINSIR\\CC134B\\CC0600 2,500 COINS",
+    "ru": "ПИНСИР\\CC134B\\CC0600 2 500 МОНЕТ"
+  },
+  "tbl_menu_list_labels_00089_417D18": {
+    "en": "DRATINI\\CC134B\\CC0600 4,600 COINS",
+    "ru": "ДРАТИНИ\\CC134B\\CC0600 4 600 МОНЕТ"
+  },
+  "tbl_menu_list_labels_00090_417D32": {
+    "en": "PORYGON\\CC134B\\CC0600 6,500 COINS",
+    "ru": "ПОРИГОН\\CC134B\\CC0600 6 500 МОНЕТ"
+  },
+  "tbl_menu_list_labels_00091_417D4C": {
+    "en": "NO THANKS",
+    "ru": "НЕТ, СПАСИБО"
+  },
+  "tbl_menu_list_labels_00092_417D56": {
+    "en": "HELIX FOSSIL",
+    "ru": "ИСКОПАЕМАЯ СПИРАЛЬ"
+  },
+  "tbl_menu_list_labels_00093_417D63": {
+    "en": "DOME FOSSIL",
+    "ru": "ИСКОПАЕМЫЙ КУПОЛ"
+  },
+  "tbl_menu_list_labels_00094_417D6F": {
+    "en": "OLD AMBER",
+    "ru": "ДРЕВНИЙ ЯНТАРЬ"
+  },
+  "tbl_menu_list_labels_00095_417D79": {
+    "en": "Trade Center",
+    "ru": "Центр обмена"
+  },
+  "tbl_menu_list_labels_00096_417D86": {
+    "en": "Colosseum",
+    "ru": "Колизей"
+  },
+  "tbl_menu_list_labels_00097_417D90": {
+    "en": "Game Link cable",
+    "ru": "Кабель связи"
+  },
+  "tbl_menu_list_labels_00098_417DA0": {
+    "en": "Wireless",
+    "ru": "Беспроводная связь"
+  },
+  "tbl_menu_list_labels_00099_417DA9": {
+    "en": "Items Sector",
+    "ru": "Сектор предметов",
+    "ru_fixed": "Сектор вещей"
+  },
+  "tbl_menu_list_labels_00100_417DB6": {
+    "en": "Key Items Sector",
+    "ru": "Сектор ключевых предметов",
+    "ru_fixed": "Сектор важных"
+  },
+  "tbl_menu_list_labels_00101_417DC7": {
+    "en": "Poké Balls Sector",
+    "ru": "Сектор Покеболов"
+  },
+  "tbl_menu_list_labels_00102_417DD9": {
+    "en": "TM Case",
+    "ru": "Футляр ТМ"
+  },
+  "tbl_menu_list_labels_00103_417DE1": {
+    "en": "Berry Pouch",
+    "ru": "Мешок ягод"
+  },
+  "tbl_menu_list_labels_00104_417DED": {
+    "en": "Other",
+    "ru": "Прочее"
+  },
+  "tbl_menu_list_labels_00105_417DF3": {
+    "en": "ONE ISLAND",
+    "ru": "ПЕРВЫЙ ОСТРОВ"
+  },
+  "tbl_menu_list_labels_00106_417DFE": {
+    "en": "TWO ISLAND",
+    "ru": "ВТОРОЙ ОСТРОВ"
+  },
+  "tbl_menu_list_labels_00107_417E09": {
+    "en": "THREE ISLAND",
+    "ru": "ТРЕТИЙ ОСТРОВ"
+  },
+  "tbl_menu_list_labels_00108_417E16": {
+    "en": "FOUR ISLAND",
+    "ru": "ЧЕТВЁРТЫЙ ОСТРОВ"
+  },
+  "tbl_menu_list_labels_00109_417E22": {
+    "en": "FIVE ISLAND",
+    "ru": "ПЯТЫЙ ОСТРОВ"
+  },
+  "tbl_menu_list_labels_00110_417E2E": {
+    "en": "SIX ISLAND",
+    "ru": "ШЕСТОЙ ОСТРОВ"
+  },
+  "tbl_menu_list_labels_00111_417E39": {
+    "en": "SEVEN ISLAND",
+    "ru": "СЕДЬМОЙ ОСТРОВ"
+  },
+  "tbl_menu_list_labels_00112_417E46": {
+    "en": "VERMILION",
+    "ru": "ВЕРМИЛИОН"
+  },
+  "tbl_menu_list_labels_00113_417E50": {
+    "en": "COLOSSEUM",
+    "ru": "КОЛИЗЕЙ"
+  },
+  "tbl_menu_list_labels_00114_417E5A": {
+    "en": "BERRY CRUSH",
+    "ru": "РАЗДАВИТЬ ЯГОДУ"
+  },
+  "tbl_menu_list_labels_00115_417E72": {
+    "en": "Pokémon JUMP",
+    "ru": "ПРЫЖОК ПОКЕМОНА"
+  },
+  "tbl_menu_list_labels_00116_417E7F": {
+    "en": "DODRIO BERRY-PICKING",
+    "ru": "СБОР ЯГОД ДОДРИО"
+  },
+  "tbl_menu_list_labels_00117_417E94": {
+    "en": "2 TINYMUSHROOMS",
+    "ru": "2 КРОШЕЧНЫХ ГРИБА"
+  },
+  "tbl_menu_list_labels_00118_417EA4": {
+    "en": "1 BIG MUSHROOM",
+    "ru": "1 БОЛЬШОЙ ГРИБ"
+  },
+  "tbl_menu_list_labels_00119_417EB3": {
+    "en": "SEVII ISLANDS",
+    "ru": "ОСТРОВА СЕВИИ"
+  },
+  "tbl_menu_list_labels_00120_417EC1": {
+    "en": "NAVEL ROCK",
+    "ru": "ПУПОЧНАЯ СКАЛА"
+  },
+  "tbl_menu_list_labels_00121_417ECC": {
+    "en": "BIRTH ISLAND",
+    "ru": "ОСТРОВ РОЖДЕНИЯ"
+  },
+  "tbl_menu_list_labels_00122_417ED9": {
+    "en": "MIRACLE SEED\\CC1350\\CC06001,000 COINS",
+    "ru": "ЧУДО-СЕМЯ\\CC1350\\CC06001 000 МОНЕТ"
+  },
+  "tbl_menu_list_labels_00123_417EF7": {
+    "en": "CHARCOAL\\CC1350\\CC06001,000 COINS",
+    "ru": "УГОЛЬ\\CC1350\\CC06001 000 МОНЕТ"
+  },
+  "tbl_menu_list_labels_00124_417F11": {
+    "en": "MYSTIC WATER\\CC1350\\CC06001,000 COINS",
+    "ru": "МИСТИЧ. ВОДА\\CC1350\\CC06001 000 МОНЕТ"
+  },
+  "tbl_menu_list_labels_00125_417F2F": {
+    "en": "YELLOW FLUTE\\CC1350\\CC06001,600 COINS",
+    "ru": "ЖЁЛТАЯ ФЛЕЙТА\\CC1350\\CC06001 600 МОНЕТ"
+  },
+  "tbl_menu_list_labels_00126_417F4D": {
+    "en": "SMOKE BALL\\CC135A\\CC0600800 COINS",
+    "ru": "ДЫМОВОЙ ШАР\\CC135A\\CC0600800 МОНЕТ"
+  },
+  "tbl_menu_list_labels_00127_417F69": {
+    "en": "BECOME LEADER",
+    "ru": "СТАТЬ ЛИДЕРОМ"
+  },
+  "tbl_menu_list_labels_00128_417F77": {
+    "en": "JOIN GROUP",
+    "ru": "ПРИСОЕДИНИТЬСЯ К ГРУППЕ"
+  },
+  "tbl_menu_list_labels_00129_417F82": {
+    "en": "SINGLE",
+    "ru": "ОДИНОЧНЫЙ"
+  },
+  "tbl_menu_list_labels_00130_417F89": {
+    "en": "DOUBLE",
+    "ru": "ПАРНЫЙ"
+  },
+  "tbl_menu_list_labels_00131_417F90": {
+    "en": "KNOCKOUT",
+    "ru": "НОКАУТ"
+  },
+  "tbl_menu_list_labels_00132_417F99": {
+    "en": "MIXED",
+    "ru": "СМЕШАННЫЙ"
+  },
+  "tbl_menu_list_labels_00133_417FBB": {
+    "en": "Big guy",
+    "ru": "Крупный парень"
+  },
+  "tbl_menu_list_labels_00134_417FC3": {
+    "en": "Big girl",
+    "ru": "Крупная девочка"
+  },
+  "tbl_menu_list_labels_00135_417FCC": {
+    "en": "son",
+    "ru": "сын"
+  },
+  "tbl_menu_list_labels_00136_417FD0": {
+    "en": "daughter",
+    "ru": "дочь"
+  },
+  "tbl_menu_list_labels_00137_417FD9": {
+    "en": "BOULDERBADGE",
+    "ru": "КАМЕННЫЙ ЗНАЧОК"
+  },
+  "tbl_menu_list_labels_00138_417FE6": {
+    "en": "CASCADEBADGE",
+    "ru": "ВОДОПАДНЫЙ ЗНАЧОК"
+  },
+  "tbl_menu_list_labels_00139_417FF3": {
+    "en": "THUNDERBADGE",
+    "ru": "ГРОМОВОЙ ЗНАЧОК"
+  },
+  "tbl_menu_list_labels_00140_418000": {
+    "en": "RAINBOWBADGE",
+    "ru": "РАДУЖНЫЙ ЗНАЧОК"
+  },
+  "tbl_menu_list_labels_00141_41800D": {
+    "en": "SOULBADGE",
+    "ru": "ЗНАЧОК ДУШИ"
+  },
+  "tbl_menu_list_labels_00142_418017": {
+    "en": "MARSHBADGE",
+    "ru": "БОЛОТНЫЙ ЗНАЧОК"
+  },
+  "tbl_menu_list_labels_00143_418022": {
+    "en": "VOLCANOBADGE",
+    "ru": "ВУЛКАНИЧЕСКИЙ ЗНАЧОК"
+  },
+  "tbl_menu_list_labels_00144_41802F": {
+    "en": "EARTHBADGE",
+    "ru": "ЗЕМЛЯНОЙ ЗНАЧОК"
+  },
+  "tbl_menu_list_labels_00145_41803A": {
+    "en": "1F",
+    "ru": "1Э"
+  },
+  "tbl_menu_list_labels_00146_41803D": {
+    "en": "2F",
+    "ru": "2Э"
+  },
+  "tbl_menu_list_labels_00147_418040": {
+    "en": "3F",
+    "ru": "3Э"
+  },
+  "tbl_menu_list_labels_00148_418043": {
+    "en": "4F",
+    "ru": "4Э"
+  },
+  "tbl_menu_list_labels_00149_418046": {
+    "en": "5F",
+    "ru": "5Э"
+  },
+  "tbl_menu_list_labels_00150_418049": {
+    "en": "6F",
+    "ru": "6Э"
+  },
+  "tbl_menu_list_labels_00151_41804C": {
+    "en": "7F",
+    "ru": "7Э"
+  },
+  "tbl_menu_list_labels_00152_41804F": {
+    "en": "8F",
+    "ru": "8Э"
+  },
+  "tbl_menu_list_labels_00153_418052": {
+    "en": "9F",
+    "ru": "9Э"
+  },
+  "tbl_menu_list_labels_00154_418055": {
+    "en": "10F",
+    "ru": "10Э"
+  },
+  "tbl_menu_list_labels_00155_418059": {
+    "en": "11F",
+    "ru": "11Э"
+  },
+  "tbl_menu_list_labels_00156_41805D": {
+    "en": "B1F",
+    "ru": "П1"
+  },
+  "tbl_menu_list_labels_00157_418061": {
+    "en": "B2F",
+    "ru": "П2"
+  },
+  "tbl_menu_list_labels_00158_418065": {
+    "en": "B3F",
+    "ru": "П3"
+  },
+  "tbl_menu_list_labels_00159_418069": {
+    "en": "B4F",
+    "ru": "П4"
+  },
+  "tbl_menu_list_labels_00160_41806D": {
+    "en": "ROOFTOP",
+    "ru": "КРЫША"
+  },
+  "tbl_menu_list_labels_00161_418075": {
+    "en": "Now on:",
+    "ru": "Сейчас играет:"
+  },
+  "tbl_menu_list_labels_00162_41807D": {
+    "en": "LINKED GAME PLAY",
+    "ru": "СОВМЕСТНАЯ ИГРА ПО СВЯЗИ"
+  },
+  "tbl_menu_list_labels_00163_41808E": {
+    "en": "DIRECT CORNER",
+    "ru": "ПРЯМОЙ УГОЛ"
+  },
+  "tbl_menu_list_labels_00164_41809C": {
+    "en": "UNION ROOM",
+    "ru": "КОМНАТА СОЮЗА"
+  },
+  "tbl_menu_list_labels_00165_4180A7": {
+    "en": "ENERGYPOWDER\\CC1374\\CC060050",
+    "ru": "ЭНЕРГОПОРОШОК\\CC1374\\CC060050"
+  },
+  "tbl_menu_list_labels_00166_4180BC": {
+    "en": "ENERGY ROOT\\CC1374\\CC060080",
+    "ru": "ЭНЕРГОКОРЕНЬ\\CC1374\\CC060080"
+  },
+  "tbl_menu_list_labels_00167_4180D0": {
+    "en": "HEAL POWDER\\CC1374\\CC060050",
+    "ru": "ЛЕЧЕБНЫЙ ПОРОШОК\\CC1374\\CC060050"
+  },
+  "tbl_menu_list_labels_00168_4180E4": {
+    "en": "REVIVAL HERB\\CC136F\\CC0600300",
+    "ru": "ОЖИВЛЯЮЩАЯ ТРАВА\\CC136F\\CC0600300"
+  },
+  "tbl_menu_list_labels_00169_4180FA": {
+    "en": "PROTEIN\\CC1365\\CC06001,000",
+    "ru": "ПРОТЕИН\\CC1365\\CC06001 000"
+  },
+  "tbl_menu_list_labels_00170_41810D": {
+    "en": "IRON\\CC1365\\CC06001,000",
+    "ru": "ЖЕЛЕЗО\\CC1365\\CC06001 000"
+  },
+  "tbl_menu_list_labels_00171_41811D": {
+    "en": "CARBOS\\CC1365\\CC06001,000",
+    "ru": "КАРБОС\\CC1365\\CC06001 000"
+  },
+  "tbl_menu_list_labels_00172_41812F": {
+    "en": "CALCIUM\\CC1365\\CC06001,000",
+    "ru": "КАЛЬЦИЙ\\CC1365\\CC06001 000"
+  },
+  "tbl_menu_list_labels_00173_418142": {
+    "en": "ZINC\\CC1365\\CC06001,000",
+    "ru": "ЦИНК\\CC1365\\CC06001 000"
+  },
+  "tbl_menu_list_labels_00174_418152": {
+    "en": "HP UP\\CC1365\\CC06001,000",
+    "ru": "ОЗ УП\\CC1365\\CC06001 000"
+  },
+  "tbl_menu_list_labels_00175_418163": {
+    "en": "PP UP\\CC1365\\CC06003,000",
+    "ru": "РР УП\\CC1365\\CC06003 000"
+  },
+  "tbl_menu_list_labels_00176_418174": {
+    "en": "[player]’s BATTLE RESULTS",
+    "ru": "РЕЗУЛЬТАТЫ БОЁВ [player]"
+  },
+  "tbl_menu_list_labels_00177_418188": {
+    "en": "TOTAL RECORD W:[buffer1] L:[buffer2] D:[buffer3]",
+    "ru": "ОБЩИЙ СЧЁТ П:[buffer1] П:[buffer2]\nН:[buffer3]"
+  },
+  "tbl_menu_list_labels_00178_4181A4": {
+    "en": "WIN\\CC1330LOSE\\CC1360DRAW",
+    "ru": "ПОБЕДЫ\\CC1330ПОРАЖ.\\CC1360НИЧЬИ"
+  },
+  "tbl_menu_list_labels_00179_4181C3": {
+    "en": "The FAME CHECKER will be closed.",
+    "ru": "СЛАВА-ЧЕКЕР будет закрыт."
+  }
+}

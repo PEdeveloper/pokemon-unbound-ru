@@ -1,0 +1,30 @@
+{
+  "tbl_trade_messages_00002_4170BC": {
+    "en": "That Pokémon can’t be traded\nnow.",
+    "ru": "Этого покемона сейчас нельзя\nобменять."
+  },
+  "tbl_trade_messages_00005_4170E0": {
+    "en": "An Egg can’t be traded now.",
+    "ru": "Яйцо сейчас нельзя обменять."
+  },
+  "tbl_trade_messages_00004_4170FC": {
+    "en": "The other Trainer’s Pokémon\ncan’t be traded now.",
+    "ru": "Покемона другого тренера\nсейчас нельзя обменять."
+  },
+  "tbl_trade_messages_00006_417130": {
+    "en": "The other Trainer can’t accept\nthat Pokémon now.",
+    "ru": "Другой тренер не может\nсейчас взять этого покемона."
+  },
+  "tbl_trade_messages_00007_417164": {
+    "en": "You can’t trade with that\nTrainer now.",
+    "ru": "Сейчас нельзя обменяться с\nэтим тренером."
+  },
+  "tbl_trade_messages_00000_41718C": {
+    "en": "That isn’t the type of Pokémon\nthat the other Trainer wants.",
+    "ru": "Другому тренеру нужен\nпокемон другого типа."
+  },
+  "tbl_trade_messages_00001_4171CC": {
+    "en": "That isn’t an Egg.",
+    "ru": "Это не Яйцо."
+  }
+}

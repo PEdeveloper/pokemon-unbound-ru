@@ -1,0 +1,97 @@
+{
+  "tbl_menu_pokemon_00000_4171DF": {
+    "en": "Choose a Pokémon.",
+    "ru": "Выбери покемона."
+  },
+  "tbl_menu_pokemon_00003_4171F1": {
+    "en": "Move to where?",
+    "ru": "Переместить куда?"
+  },
+  "tbl_menu_pokemon_00004_417200": {
+    "en": "Teach which Pokémon?",
+    "ru": "Какого покемона обучить?"
+  },
+  "tbl_menu_pokemon_00005_417215": {
+    "en": "Use on which Pokémon?",
+    "ru": "На ком применить?"
+  },
+  "tbl_menu_pokemon_00006_41722B": {
+    "en": "Give to which Pokémon?",
+    "ru": "Дать какому покемону?"
+  },
+  "tbl_menu_pokemon_00021_417242": {
+    "en": "Do what with this \\pk\\mn?",
+    "ru": "Что делать с покемоном?",
+    "ru_fixed": "Что сделать с ним?"
+  },
+  "tbl_menu_pokemon_00007_417258": {
+    "en": "There’s nothing to Cut.",
+    "ru": "Здесь нечего срезать."
+  },
+  "tbl_menu_pokemon_00008_417270": {
+    "en": "No Surfing here!",
+    "ru": "Здесь нельзя плавать!"
+  },
+  "tbl_menu_pokemon_00009_417281": {
+    "en": "You’re already Surfing.",
+    "ru": "Уже на Прибойе."
+  },
+  "tbl_menu_pokemon_00010_417299": {
+    "en": "Can’t use that here.",
+    "ru": "Тут это не сработает."
+  },
+  "tbl_menu_pokemon_00022_4172AE": {
+    "en": "Restore which move?",
+    "ru": "Какой приём восстановить?",
+    "ru_fixed": "Какой приём лечить?"
+  },
+  "tbl_menu_pokemon_00023_4172C2": {
+    "en": "Boost PP of which?",
+    "ru": "Чьё РР увеличить?"
+  },
+  "tbl_menu_pokemon_00024_4172D5": {
+    "en": "Do what with an item?",
+    "ru": "Что сделать с предметом?"
+  },
+  "tbl_menu_pokemon_00013_417301": {
+    "en": "Choose a Pokémon.",
+    "ru": "Выбери покемона."
+  },
+  "tbl_menu_pokemon_00014_417313": {
+    "en": "Not enough HP\\.",
+    "ru": "Недостаточно ОЗ\\."
+  },
+  "tbl_menu_pokemon_00018_417337": {
+    "en": "\\pk\\mn can’t be the same.",
+    "ru": "Покемоны не совпадают.",
+    "ru_fixed": "Покемоны не те."
+  },
+  "tbl_menu_pokemon_00019_41734D": {
+    "en": "No same hold items!",
+    "ru": "Нельзя одинаковые!"
+  },
+  "tbl_menu_pokemon_00025_41737F": {
+    "en": "Do what with the Mail?",
+    "ru": "Что сделать с письмом?"
+  },
+  "tbl_menu_pokemon_00001_417396": {
+    "en": "Choose Pokémon or Cancel.",
+    "ru": "Выбери покемона / Отмена."
+  },
+  "tbl_menu_pokemon_00002_4173B0": {
+    "en": "Choose Pokémon and confirm.",
+    "ru": "Выбери и подтверди."
+  },
+  "tbl_menu_pokemon_00011_4173CC": {
+    "en": "Two Pokémon are needed.",
+    "ru": "Нужны два покемона."
+  },
+  "tbl_menu_pokemon_00012_4173E4": {
+    "en": "Let’s enjoy cycling!",
+    "ru": "Прокатимся с ветерком!"
+  },
+  "tbl_menu_pokemon_00016_A4E15D": {
+    "en": "[buffer1] Pokémon are needed.",
+    "ru": "[buffer1] покемоны необходимы."
+  }
+}

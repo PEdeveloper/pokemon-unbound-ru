@@ -1,0 +1,4012 @@
+{
+  "tbl_move_names_00000_A40A10": {
+    "en": "-"
+  },
+  "tbl_move_names_00001_A40A1D": {
+    "en": "Pound",
+    "ru": "Удар"
+  },
+  "tbl_move_names_00002_A40A2A": {
+    "en": "Karate Chop",
+    "ru": "Карате-удар"
+  },
+  "tbl_move_names_00003_A40A37": {
+    "en": "Double Slap",
+    "ru": "Двойной Шлепок",
+    "ru_fixed": "Двойн. шлеп"
+  },
+  "tbl_move_names_00004_A40A44": {
+    "en": "Comet Punch",
+    "ru": "Удар Кометы"
+  },
+  "tbl_move_names_00005_A40A51": {
+    "en": "Mega Punch",
+    "ru": "Мегаудар"
+  },
+  "tbl_move_names_00006_A40A5E": {
+    "en": "Pay Day",
+    "ru": "Джекпот"
+  },
+  "tbl_move_names_00007_A40A6B": {
+    "en": "Fire Punch",
+    "ru": "Огн. кулак"
+  },
+  "tbl_move_names_00008_A40A78": {
+    "en": "Ice Punch",
+    "ru": "Лед. кулак"
+  },
+  "tbl_move_names_00009_A40A85": {
+    "en": "ThunderPunch",
+    "ru": "Электрокулак"
+  },
+  "tbl_move_names_00010_A40A92": {
+    "en": "Scratch",
+    "ru": "Царапанье"
+  },
+  "tbl_move_names_00011_A40A9F": {
+    "en": "Vise Grip",
+    "ru": "Тиски"
+  },
+  "tbl_move_names_00012_A40AAC": {
+    "en": "Guillotine",
+    "ru": "Гильотина"
+  },
+  "tbl_move_names_00013_A40AB9": {
+    "en": "Razor Wind",
+    "ru": "Бритвенный ветер",
+    "ru_fixed": "Бритв. ветер"
+  },
+  "tbl_move_names_00014_A40AC6": {
+    "en": "Swords Dance",
+    "ru": "Танец мечей"
+  },
+  "tbl_move_names_00015_A40AD3": {
+    "en": "Cut",
+    "ru": "Резак"
+  },
+  "tbl_move_names_00016_A40AE0": {
+    "en": "Gust",
+    "ru": "Порыв ветра"
+  },
+  "tbl_move_names_00017_A40AED": {
+    "en": "Wing Attack",
+    "ru": "Атака крыл."
+  },
+  "tbl_move_names_00018_A40AFA": {
+    "en": "Whirlwind",
+    "ru": "Вихрь"
+  },
+  "tbl_move_names_00019_A40B07": {
+    "en": "Fly",
+    "ru": "Полёт"
+  },
+  "tbl_move_names_00020_A40B14": {
+    "en": "Bind",
+    "ru": "Связывание"
+  },
+  "tbl_move_names_00021_A40B21": {
+    "en": "Slam",
+    "ru": "Шлепок"
+  },
+  "tbl_move_names_00022_A40B2E": {
+    "en": "Vine Whip",
+    "ru": "Плеть"
+  },
+  "tbl_move_names_00023_A40B3B": {
+    "en": "Stomp",
+    "ru": "Топот"
+  },
+  "tbl_move_names_00024_A40B48": {
+    "en": "Double Kick",
+    "ru": "Дв. пинок"
+  },
+  "tbl_move_names_00025_A40B55": {
+    "en": "Mega Kick",
+    "ru": "Мега-удар"
+  },
+  "tbl_move_names_00026_A40B62": {
+    "en": "Jump Kick",
+    "ru": "Прыжок-пинок"
+  },
+  "tbl_move_names_00027_A40B6F": {
+    "en": "Rolling Kick",
+    "ru": "Удар с разв."
+  },
+  "tbl_move_names_00028_A40B7C": {
+    "en": "Sand Attack",
+    "ru": "Песч. атака"
+  },
+  "tbl_move_names_00029_A40B89": {
+    "en": "Headbutt",
+    "ru": "Удар головой"
+  },
+  "tbl_move_names_00030_A40B96": {
+    "en": "Horn Attack",
+    "ru": "Атака рогами"
+  },
+  "tbl_move_names_00031_A40BA3": {
+    "en": "Fury Attack",
+    "ru": "Яростная атака",
+    "ru_fixed": "Ярост. атака"
+  },
+  "tbl_move_names_00032_A40BB0": {
+    "en": "Horn Drill",
+    "ru": "Бой рогом"
+  },
+  "tbl_move_names_00033_A40BBD": {
+    "en": "Tackle",
+    "ru": "Таран"
+  },
+  "tbl_move_names_00034_A40BCA": {
+    "en": "Body Slam",
+    "ru": "Удар телом"
+  },
+  "tbl_move_names_00035_A40BD7": {
+    "en": "Wrap",
+    "ru": "Обхват"
+  },
+  "tbl_move_names_00036_A40BE4": {
+    "en": "Take Down",
+    "ru": "Налёт"
+  },
+  "tbl_move_names_00037_A40BF1": {
+    "en": "Thrash",
+    "ru": "Буйство"
+  },
+  "tbl_move_names_00038_A40BFE": {
+    "en": "Double-Edge",
+    "ru": "Двойное лезвие",
+    "ru_fixed": "Дв. лезвие"
+  },
+  "tbl_move_names_00039_A40C0B": {
+    "en": "Tail Whip",
+    "ru": "Хвост-веер"
+  },
+  "tbl_move_names_00040_A40C18": {
+    "en": "Poison Sting",
+    "ru": "Яд. жало"
+  },
+  "tbl_move_names_00041_A40C25": {
+    "en": "Twineedle",
+    "ru": "Двойная игла"
+  },
+  "tbl_move_names_00042_A40C32": {
+    "en": "Pin Missile",
+    "ru": "Игломет"
+  },
+  "tbl_move_names_00043_A40C3F": {
+    "en": "Leer",
+    "ru": "Косой взгляд"
+  },
+  "tbl_move_names_00044_A40C4C": {
+    "en": "Bite",
+    "ru": "Укус"
+  },
+  "tbl_move_names_00045_A40C59": {
+    "en": "Growl",
+    "ru": "Рычание"
+  },
+  "tbl_move_names_00046_A40C66": {
+    "en": "Roar",
+    "ru": "Рёв"
+  },
+  "tbl_move_names_00047_A40C73": {
+    "en": "Sing",
+    "ru": "Пение"
+  },
+  "tbl_move_names_00048_A40C80": {
+    "en": "Supersonic",
+    "ru": "Суперзвук"
+  },
+  "tbl_move_names_00049_A40C8D": {
+    "en": "Sonic Boom",
+    "ru": "Звуковой взрыв",
+    "ru_fixed": "Звук. удар"
+  },
+  "tbl_move_names_00050_A40C9A": {
+    "en": "Disable",
+    "ru": "Отмена"
+  },
+  "tbl_move_names_00051_A40CA7": {
+    "en": "Acid",
+    "ru": "Кислота"
+  },
+  "tbl_move_names_00052_A40CB4": {
+    "en": "Ember",
+    "ru": "Искра"
+  },
+  "tbl_move_names_00053_A40CC1": {
+    "en": "Flamethrower",
+    "ru": "Огнемёт"
+  },
+  "tbl_move_names_00054_A40CCE": {
+    "en": "Mist",
+    "ru": "Дымка"
+  },
+  "tbl_move_names_00055_A40CDB": {
+    "en": "Water Gun",
+    "ru": "Водомёт"
+  },
+  "tbl_move_names_00056_A40CE8": {
+    "en": "Hydro Pump",
+    "ru": "Гидронасос"
+  },
+  "tbl_move_names_00057_A40CF5": {
+    "en": "Surf",
+    "ru": "Прибой"
+  },
+  "tbl_move_names_00058_A40D02": {
+    "en": "Ice Beam",
+    "ru": "Ледяной луч"
+  },
+  "tbl_move_names_00059_A40D0F": {
+    "en": "Blizzard",
+    "ru": "Метель"
+  },
+  "tbl_move_names_00060_A40D1C": {
+    "en": "Psybeam",
+    "ru": "Психолуч"
+  },
+  "tbl_move_names_00061_A40D29": {
+    "en": "Bubble Beam",
+    "ru": "Луч пузырей"
+  },
+  "tbl_move_names_00062_A40D36": {
+    "en": "Aurora Beam",
+    "ru": "Луч авроры"
+  },
+  "tbl_move_names_00063_A40D43": {
+    "en": "Hyper Beam",
+    "ru": "Гиперлуч"
+  },
+  "tbl_move_names_00064_A40D50": {
+    "en": "Peck",
+    "ru": "Удар клювом"
+  },
+  "tbl_move_names_00065_A40D5D": {
+    "en": "Drill Peck",
+    "ru": "Бур Удар клювом",
+    "ru_fixed": "Бур клювом"
+  },
+  "tbl_move_names_00066_A40D6A": {
+    "en": "Submission",
+    "ru": "Сдача"
+  },
+  "tbl_move_names_00067_A40D77": {
+    "en": "Low Kick",
+    "ru": "Подсечка"
+  },
+  "tbl_move_names_00068_A40D84": {
+    "en": "Counter",
+    "ru": "Контрудар"
+  },
+  "tbl_move_names_00069_A40D91": {
+    "en": "Seismic Toss",
+    "ru": "Сейсмический бросок",
+    "ru_fixed": "Сейс. бросок"
+  },
+  "tbl_move_names_00070_A40D9E": {
+    "en": "Strength",
+    "ru": "Сила"
+  },
+  "tbl_move_names_00071_A40DAB": {
+    "en": "Absorb",
+    "ru": "Поглощение"
+  },
+  "tbl_move_names_00072_A40DB8": {
+    "en": "Mega Drain",
+    "ru": "Мега-дренаж"
+  },
+  "tbl_move_names_00073_A40DC5": {
+    "en": "Leech Seed",
+    "ru": "Семя-паразит"
+  },
+  "tbl_move_names_00074_A40DD2": {
+    "en": "Growth",
+    "ru": "Рост"
+  },
+  "tbl_move_names_00075_A40DDF": {
+    "en": "Razor Leaf",
+    "ru": "Бритволист"
+  },
+  "tbl_move_names_00076_A40DEC": {
+    "en": "Solar Beam",
+    "ru": "Солн. луч"
+  },
+  "tbl_move_names_00077_A40DF9": {
+    "en": "PoisonPowder",
+    "ru": "Ядовитый порошок",
+    "ru_fixed": "Яд. порошок"
+  },
+  "tbl_move_names_00078_A40E06": {
+    "en": "Stun Spore",
+    "ru": "Ошеломляющая спора",
+    "ru_fixed": "Ошел. спора"
+  },
+  "tbl_move_names_00079_A40E13": {
+    "en": "Sleep Powder",
+    "ru": "Сон. порошок"
+  },
+  "tbl_move_names_00080_A40E20": {
+    "en": "Petal Dance",
+    "ru": "Танец лепестков",
+    "ru_fixed": "Танец леп."
+  },
+  "tbl_move_names_00081_A40E2D": {
+    "en": "String Shot",
+    "ru": "Нитяная атака",
+    "ru_fixed": "Нитян. атака"
+  },
+  "tbl_move_names_00082_A40E3A": {
+    "en": "Dragon Rage",
+    "ru": "Ярость дракона",
+    "ru_fixed": "Ярость драк."
+  },
+  "tbl_move_names_00083_A40E47": {
+    "en": "Fire Spin",
+    "ru": "Огненный вихрь",
+    "ru_fixed": "Огн. вихрь"
+  },
+  "tbl_move_names_00084_A40E54": {
+    "en": "ThunderShock",
+    "ru": "Электрошок"
+  },
+  "tbl_move_names_00085_A40E61": {
+    "en": "Thunderbolt",
+    "ru": "Гром. удар"
+  },
+  "tbl_move_names_00086_A40E6E": {
+    "en": "Thunder Wave",
+    "ru": "Волна грома"
+  },
+  "tbl_move_names_00087_A40E7B": {
+    "en": "Thunder",
+    "ru": "Гром"
+  },
+  "tbl_move_names_00088_A40E88": {
+    "en": "Rock Throw",
+    "ru": "Бросок камня"
+  },
+  "tbl_move_names_00089_A40E95": {
+    "en": "Earthquake",
+    "ru": "Землетряс."
+  },
+  "tbl_move_names_00090_A40EA2": {
+    "en": "Fissure",
+    "ru": "Разлом"
+  },
+  "tbl_move_names_00091_A40EAF": {
+    "en": "Dig",
+    "ru": "Копание"
+  },
+  "tbl_move_names_00092_A40EBC": {
+    "en": "Toxic",
+    "ru": "Токсин"
+  },
+  "tbl_move_names_00093_A40EC9": {
+    "en": "Confusion",
+    "ru": "Замешательство",
+    "ru_fixed": "Замешат-во"
+  },
+  "tbl_move_names_00094_A40ED6": {
+    "en": "Psychic",
+    "ru": "Психика"
+  },
+  "tbl_move_names_00095_A40EE3": {
+    "en": "Hypnosis",
+    "ru": "Гипноз"
+  },
+  "tbl_move_names_00096_A40EF0": {
+    "en": "Meditate",
+    "ru": "Медитация"
+  },
+  "tbl_move_names_00097_A40EFD": {
+    "en": "Agility",
+    "ru": "Ловкость"
+  },
+  "tbl_move_names_00098_A40F0A": {
+    "en": "Quick Attack",
+    "ru": "Быстр. атака"
+  },
+  "tbl_move_names_00099_A40F17": {
+    "en": "Rage",
+    "ru": "Ярость"
+  },
+  "tbl_move_names_00100_A40F24": {
+    "en": "Teleport",
+    "ru": "Телепорт"
+  },
+  "tbl_move_names_00101_A40F31": {
+    "en": "Night Shade",
+    "ru": "Ночная тень"
+  },
+  "tbl_move_names_00102_A40F3E": {
+    "en": "Mimic",
+    "ru": "Подражание"
+  },
+  "tbl_move_names_00103_A40F4B": {
+    "en": "Screech",
+    "ru": "Визг"
+  },
+  "tbl_move_names_00104_A40F58": {
+    "en": "Double Team",
+    "ru": "Двойная команда",
+    "ru_fixed": "Дв. команда"
+  },
+  "tbl_move_names_00105_A40F65": {
+    "en": "Recover",
+    "ru": "Восстановление",
+    "ru_fixed": "Восстанов-е"
+  },
+  "tbl_move_names_00106_A40F72": {
+    "en": "Harden",
+    "ru": "Затвердение"
+  },
+  "tbl_move_names_00107_A40F7F": {
+    "en": "Minimize",
+    "ru": "Сокращение"
+  },
+  "tbl_move_names_00108_A40F8C": {
+    "en": "Smokescreen",
+    "ru": "Дым. завеса"
+  },
+  "tbl_move_names_00109_A40F99": {
+    "en": "Confuse Ray",
+    "ru": "Сбивающий луч",
+    "ru_fixed": "Сбив. луч"
+  },
+  "tbl_move_names_00110_A40FA6": {
+    "en": "Withdraw",
+    "ru": "Отступление"
+  },
+  "tbl_move_names_00111_A40FB3": {
+    "en": "Defense Curl",
+    "ru": "Защитный клубок",
+    "ru_fixed": "Защит. клуб."
+  },
+  "tbl_move_names_00112_A40FC0": {
+    "en": "Barrier",
+    "ru": "Барьер"
+  },
+  "tbl_move_names_00113_A40FCD": {
+    "en": "Light Screen",
+    "ru": "Световой экран",
+    "ru_fixed": "Свет. экран"
+  },
+  "tbl_move_names_00114_A40FDA": {
+    "en": "Haze",
+    "ru": "Туман"
+  },
+  "tbl_move_names_00115_A40FE7": {
+    "en": "Reflect",
+    "ru": "Отражение"
+  },
+  "tbl_move_names_00116_A40FF4": {
+    "en": "Focus Energy",
+    "ru": "Концентрация"
+  },
+  "tbl_move_names_00117_A41001": {
+    "en": "Bide",
+    "ru": "Выжидание"
+  },
+  "tbl_move_names_00118_A4100E": {
+    "en": "Metronome",
+    "ru": "Метроном"
+  },
+  "tbl_move_names_00119_A4101B": {
+    "en": "Mirror Move",
+    "ru": "Зеркальное Приём",
+    "ru_fixed": "Зерк. движ."
+  },
+  "tbl_move_names_00120_A41028": {
+    "en": "Selfdestruct",
+    "ru": "Самоуничтожение",
+    "ru_fixed": "Самоуничт-е"
+  },
+  "tbl_move_names_00121_A41035": {
+    "en": "Egg Bomb",
+    "ru": "Бомбардировка Яиц",
+    "ru_fixed": "Бомба из яиц"
+  },
+  "tbl_move_names_00122_A41042": {
+    "en": "Lick",
+    "ru": "Лизака"
+  },
+  "tbl_move_names_00123_A4104F": {
+    "en": "Smog",
+    "ru": "Дым"
+  },
+  "tbl_move_names_00124_A4105C": {
+    "en": "Sludge",
+    "ru": "Слизь"
+  },
+  "tbl_move_names_00125_A41069": {
+    "en": "Bone Club",
+    "ru": "Дубинка из кости",
+    "ru_fixed": "Кост. дубина"
+  },
+  "tbl_move_names_00126_A41076": {
+    "en": "Fire Blast",
+    "ru": "Огн. взрыв"
+  },
+  "tbl_move_names_00127_A41083": {
+    "en": "Waterfall",
+    "ru": "Водопад"
+  },
+  "tbl_move_names_00128_A41090": {
+    "en": "Clamp",
+    "ru": "Сжимание"
+  },
+  "tbl_move_names_00129_A4109D": {
+    "en": "Swift",
+    "ru": "Звёзды"
+  },
+  "tbl_move_names_00130_A410AA": {
+    "en": "Skull Bash",
+    "ru": "Таранный удар черепа",
+    "ru_fixed": "Удар черепа"
+  },
+  "tbl_move_names_00131_A410B7": {
+    "en": "Spike Cannon",
+    "ru": "Пушка шипов"
+  },
+  "tbl_move_names_00132_A410C4": {
+    "en": "Constrict",
+    "ru": "Сжатие"
+  },
+  "tbl_move_names_00133_A410D1": {
+    "en": "Amnesia",
+    "ru": "Амнезия"
+  },
+  "tbl_move_names_00134_A410DE": {
+    "en": "Kinesis",
+    "ru": "Кинезис"
+  },
+  "tbl_move_names_00135_A410EB": {
+    "en": "Soft-Boiled",
+    "ru": "Нежное Варенье",
+    "ru_fixed": "Всмятку"
+  },
+  "tbl_move_names_00136_A410F8": {
+    "en": "Hi Jump Kick",
+    "ru": "Прыжок с разбега",
+    "ru_fixed": "Выс. пинок"
+  },
+  "tbl_move_names_00137_A41105": {
+    "en": "Glare",
+    "ru": "Взор змеи"
+  },
+  "tbl_move_names_00138_A41112": {
+    "en": "Dream Eater",
+    "ru": "Пожиратель Снов",
+    "ru_fixed": "Пожир. снов"
+  },
+  "tbl_move_names_00139_A4111F": {
+    "en": "Poison Gas",
+    "ru": "Ядовитый газ"
+  },
+  "tbl_move_names_00140_A4112C": {
+    "en": "Barrage",
+    "ru": "Шквал"
+  },
+  "tbl_move_names_00141_A41139": {
+    "en": "Leech Life",
+    "ru": "Пиявка"
+  },
+  "tbl_move_names_00142_A41146": {
+    "en": "Lovely Kiss",
+    "ru": "Милый Поцелуй",
+    "ru_fixed": "Мил. поцелуй"
+  },
+  "tbl_move_names_00143_A41153": {
+    "en": "Sky Attack",
+    "ru": "Небесная атака",
+    "ru_fixed": "Небес. атака"
+  },
+  "tbl_move_names_00144_A41160": {
+    "en": "Transform",
+    "ru": "Превращение"
+  },
+  "tbl_move_names_00145_A4116D": {
+    "en": "Bubble",
+    "ru": "Пузырь"
+  },
+  "tbl_move_names_00146_A4117A": {
+    "en": "Dizzy Punch",
+    "ru": "Головокружительный Пинок",
+    "ru_fixed": "Голов. удар"
+  },
+  "tbl_move_names_00147_A41187": {
+    "en": "Spore",
+    "ru": "Спора"
+  },
+  "tbl_move_names_00148_A41194": {
+    "en": "Flash",
+    "ru": "Вспышка"
+  },
+  "tbl_move_names_00149_A411A1": {
+    "en": "Psywave",
+    "ru": "Психоволны"
+  },
+  "tbl_move_names_00150_A411AE": {
+    "en": "Splash",
+    "ru": "Всплеск"
+  },
+  "tbl_move_names_00151_A411BB": {
+    "en": "Acid Armor",
+    "ru": "Кислота Броня",
+    "ru_fixed": "Кисл. броня"
+  },
+  "tbl_move_names_00152_A411C8": {
+    "en": "Crabhammer",
+    "ru": "Крабовый молот",
+    "ru_fixed": "Краб. молот"
+  },
+  "tbl_move_names_00153_A411D5": {
+    "en": "Explosion",
+    "ru": "Взрыв"
+  },
+  "tbl_move_names_00154_A411E2": {
+    "en": "Fury Swipes",
+    "ru": "Когти ярости"
+  },
+  "tbl_move_names_00155_A411EF": {
+    "en": "Bonemerang",
+    "ru": "Костяной бумеранг",
+    "ru_fixed": "Кост. бумер."
+  },
+  "tbl_move_names_00156_A411FC": {
+    "en": "Rest",
+    "ru": "Отдых"
+  },
+  "tbl_move_names_00157_A41209": {
+    "en": "Rock Slide",
+    "ru": "Камнепад"
+  },
+  "tbl_move_names_00158_A41216": {
+    "en": "Hyper Fang",
+    "ru": "Гиперклык"
+  },
+  "tbl_move_names_00159_A41223": {
+    "en": "Sharpen",
+    "ru": "Заточка"
+  },
+  "tbl_move_names_00160_A41230": {
+    "en": "Conversion",
+    "ru": "Конверсия"
+  },
+  "tbl_move_names_00161_A4123D": {
+    "en": "Tri Attack",
+    "ru": "Тройная атака",
+    "ru_fixed": "Тройн. атака"
+  },
+  "tbl_move_names_00162_A4124A": {
+    "en": "Super Fang",
+    "ru": "Суперклык"
+  },
+  "tbl_move_names_00163_A41257": {
+    "en": "Slash",
+    "ru": "Удар сплеча"
+  },
+  "tbl_move_names_00164_A41264": {
+    "en": "Substitute",
+    "ru": "Замена"
+  },
+  "tbl_move_names_00165_A41271": {
+    "en": "Struggle",
+    "ru": "Борьба"
+  },
+  "tbl_move_names_00166_A4127E": {
+    "en": "Sketch",
+    "ru": "Набросок"
+  },
+  "tbl_move_names_00167_A4128B": {
+    "en": "Triple Kick",
+    "ru": "Тройной Пинок",
+    "ru_fixed": "Тройн. пинок"
+  },
+  "tbl_move_names_00168_A41298": {
+    "en": "Thief",
+    "ru": "Воровство"
+  },
+  "tbl_move_names_00169_A412A5": {
+    "en": "Spider Web",
+    "ru": "Паутина"
+  },
+  "tbl_move_names_00170_A412B2": {
+    "en": "Mind Reader",
+    "ru": "Читатель Мыслей",
+    "ru_fixed": "Чит. мыслей"
+  },
+  "tbl_move_names_00171_A412BF": {
+    "en": "Nightmare",
+    "ru": "Кошмар"
+  },
+  "tbl_move_names_00172_A412CC": {
+    "en": "Flame Wheel",
+    "ru": "Колесо Пламени",
+    "ru_fixed": "Огн. колесо"
+  },
+  "tbl_move_names_00173_A412D9": {
+    "en": "Snore",
+    "ru": "Храп"
+  },
+  "tbl_move_names_00174_A412E6": {
+    "en": "Curse",
+    "ru": "Проклятие"
+  },
+  "tbl_move_names_00175_A412F3": {
+    "en": "Flail",
+    "ru": "Колотить"
+  },
+  "tbl_move_names_00176_A41300": {
+    "en": "Conversion 2",
+    "ru": "Преобразование 2",
+    "ru_fixed": "Преобр. 2"
+  },
+  "tbl_move_names_00177_A4130D": {
+    "en": "Aeroblast",
+    "ru": "Аэровзрыв"
+  },
+  "tbl_move_names_00178_A4131A": {
+    "en": "Cotton Spore",
+    "ru": "Хлопковая спора",
+    "ru_fixed": "Хлоп. спора"
+  },
+  "tbl_move_names_00179_A41327": {
+    "en": "Reversal",
+    "ru": "Разворот"
+  },
+  "tbl_move_names_00180_A41334": {
+    "en": "Spite",
+    "ru": "Досада"
+  },
+  "tbl_move_names_00181_A41341": {
+    "en": "Powder Snow",
+    "ru": "Снежная пыль"
+  },
+  "tbl_move_names_00182_A4134E": {
+    "en": "Protect",
+    "ru": "Защита"
+  },
+  "tbl_move_names_00183_A4135B": {
+    "en": "Mach Punch",
+    "ru": "Быстрый удар"
+  },
+  "tbl_move_names_00184_A41368": {
+    "en": "Scary Face",
+    "ru": "Страшная морда",
+    "ru_fixed": "Страш. морда"
+  },
+  "tbl_move_names_00185_A41375": {
+    "en": "Feint Attack",
+    "ru": "Ложная атака"
+  },
+  "tbl_move_names_00186_A41382": {
+    "en": "Sweet Kiss",
+    "ru": "Сладкий поцелуй",
+    "ru_fixed": "Сл. поцелуй"
+  },
+  "tbl_move_names_00187_A4138F": {
+    "en": "Belly Drum",
+    "ru": "Барабан В Животе",
+    "ru_fixed": "Барабан жив."
+  },
+  "tbl_move_names_00188_A4139C": {
+    "en": "Sludge Bomb",
+    "ru": "Бомба слизи"
+  },
+  "tbl_move_names_00189_A413A9": {
+    "en": "Mud-Slap",
+    "ru": "Грязевая Плёвка",
+    "ru_fixed": "Гряз. плевок"
+  },
+  "tbl_move_names_00190_A413B6": {
+    "en": "Octazooka",
+    "ru": "Октазука"
+  },
+  "tbl_move_names_00191_A413C3": {
+    "en": "Spikes",
+    "ru": "Шипы"
+  },
+  "tbl_move_names_00192_A413D0": {
+    "en": "Zap Cannon",
+    "ru": "Электропушка"
+  },
+  "tbl_move_names_00193_A413DD": {
+    "en": "Foresight",
+    "ru": "Прозрение"
+  },
+  "tbl_move_names_00194_A413EA": {
+    "en": "Destiny Bond",
+    "ru": "Связь судьбы"
+  },
+  "tbl_move_names_00195_A413F7": {
+    "en": "Perish Song",
+    "ru": "Песня Вымирания",
+    "ru_fixed": "Песнь гибели"
+  },
+  "tbl_move_names_00196_A41404": {
+    "en": "Icy Wind",
+    "ru": "Ледяной Ветер",
+    "ru_fixed": "Лед. ветер"
+  },
+  "tbl_move_names_00197_A41411": {
+    "en": "Detect",
+    "ru": "Обнаружение"
+  },
+  "tbl_move_names_00198_A4141E": {
+    "en": "Bone Rush",
+    "ru": "Боновый напор",
+    "ru_fixed": "Кост. напор"
+  },
+  "tbl_move_names_00199_A4142B": {
+    "en": "Lock-On",
+    "ru": "Захват цели"
+  },
+  "tbl_move_names_00200_A41438": {
+    "en": "Outrage",
+    "ru": "Гнев"
+  },
+  "tbl_move_names_00201_A41445": {
+    "en": "Sandstorm",
+    "ru": "Песчаная буря",
+    "ru_fixed": "Песч. буря"
+  },
+  "tbl_move_names_00202_A41452": {
+    "en": "Giga Drain",
+    "ru": "Гига-дренаж"
+  },
+  "tbl_move_names_00203_A4145F": {
+    "en": "Endure",
+    "ru": "Выдержка"
+  },
+  "tbl_move_names_00204_A4146C": {
+    "en": "Charm",
+    "ru": "Шарм"
+  },
+  "tbl_move_names_00205_A41479": {
+    "en": "Rollout",
+    "ru": "Кувырок"
+  },
+  "tbl_move_names_00206_A41486": {
+    "en": "False Swipe",
+    "ru": "Ложный Удар"
+  },
+  "tbl_move_names_00207_A41493": {
+    "en": "Swagger",
+    "ru": "Кичливость"
+  },
+  "tbl_move_names_00208_A414A0": {
+    "en": "Milk Drink",
+    "ru": "Молочный Напиток",
+    "ru_fixed": "Питьё молока"
+  },
+  "tbl_move_names_00209_A414AD": {
+    "en": "Spark",
+    "ru": "Искры"
+  },
+  "tbl_move_names_00210_A414BA": {
+    "en": "Fury Cutter",
+    "ru": "Яростный Режущий Удар",
+    "ru_fixed": "Ярост. резак"
+  },
+  "tbl_move_names_00211_A414C7": {
+    "en": "Steel Wing",
+    "ru": "Стальной Крыло",
+    "ru_fixed": "Стал. крыло"
+  },
+  "tbl_move_names_00212_A414D4": {
+    "en": "Mean Look",
+    "ru": "Злой взгляд"
+  },
+  "tbl_move_names_00213_A414E1": {
+    "en": "Attract",
+    "ru": "Притяжение"
+  },
+  "tbl_move_names_00214_A414EE": {
+    "en": "Sleep Talk",
+    "ru": "Говорение Во Сне",
+    "ru_fixed": "Речь во сне"
+  },
+  "tbl_move_names_00215_A414FB": {
+    "en": "Heal Bell",
+    "ru": "Исцеляющий колокол",
+    "ru_fixed": "Исц. колокол"
+  },
+  "tbl_move_names_00216_A41508": {
+    "en": "Return",
+    "ru": "Возврат"
+  },
+  "tbl_move_names_00217_A41515": {
+    "en": "Present",
+    "ru": "Сюрприз"
+  },
+  "tbl_move_names_00218_A41522": {
+    "en": "Frustration",
+    "ru": "Фрустрация"
+  },
+  "tbl_move_names_00219_A4152F": {
+    "en": "Safeguard",
+    "ru": "Безопасность"
+  },
+  "tbl_move_names_00220_A4153C": {
+    "en": "Pain Split",
+    "ru": "Раздел Боли"
+  },
+  "tbl_move_names_00221_A41549": {
+    "en": "Sacred Fire",
+    "ru": "Священный Огонь",
+    "ru_fixed": "Свящ. огонь"
+  },
+  "tbl_move_names_00222_A41556": {
+    "en": "Magnitude",
+    "ru": "Магнитуда"
+  },
+  "tbl_move_names_00223_A41563": {
+    "en": "DynamicPunch",
+    "ru": "Динамический удар",
+    "ru_fixed": "Динам. удар"
+  },
+  "tbl_move_names_00224_A41570": {
+    "en": "Megahorn",
+    "ru": "Мегарог"
+  },
+  "tbl_move_names_00225_A4157D": {
+    "en": "DragonBreath",
+    "ru": "Дыхание дракона",
+    "ru_fixed": "Дых. дракона"
+  },
+  "tbl_move_names_00226_A4158A": {
+    "en": "Baton Pass",
+    "ru": "Передача Батона",
+    "ru_fixed": "Эстафета"
+  },
+  "tbl_move_names_00227_A41597": {
+    "en": "Encore",
+    "ru": "Бис"
+  },
+  "tbl_move_names_00228_A415A4": {
+    "en": "Pursuit",
+    "ru": "Погоня"
+  },
+  "tbl_move_names_00229_A415B1": {
+    "en": "Rapid Spin",
+    "ru": "Быстрый Поворот",
+    "ru_fixed": "Быстр. вращ."
+  },
+  "tbl_move_names_00230_A415BE": {
+    "en": "Sweet Scent",
+    "ru": "Сладкий Запах",
+    "ru_fixed": "Слад. запах"
+  },
+  "tbl_move_names_00231_A415CB": {
+    "en": "Iron Tail",
+    "ru": "Жел. хвост"
+  },
+  "tbl_move_names_00232_A415D8": {
+    "en": "Metal Claw",
+    "ru": "Металлический Коготь",
+    "ru_fixed": "Стал. коготь"
+  },
+  "tbl_move_names_00233_A415E5": {
+    "en": "Vital Throw",
+    "ru": "Жизненный Бросок",
+    "ru_fixed": "Жизн. бросок"
+  },
+  "tbl_move_names_00234_A415F2": {
+    "en": "Morning Sun",
+    "ru": "Утреннее Солнце",
+    "ru_fixed": "Утр. солнце"
+  },
+  "tbl_move_names_00235_A415FF": {
+    "en": "Synthesis",
+    "ru": "Синтез"
+  },
+  "tbl_move_names_00236_A4160C": {
+    "en": "Moonlight",
+    "ru": "Лунный свет"
+  },
+  "tbl_move_names_00237_A41619": {
+    "en": "Hidden Power",
+    "ru": "Скрытая сила"
+  },
+  "tbl_move_names_00238_A41626": {
+    "en": "Cross Chop",
+    "ru": "Перерубание"
+  },
+  "tbl_move_names_00239_A41633": {
+    "en": "Twister",
+    "ru": "Смерч"
+  },
+  "tbl_move_names_00240_A41640": {
+    "en": "Rain Dance",
+    "ru": "Танец Дождя"
+  },
+  "tbl_move_names_00241_A4164D": {
+    "en": "Sunny Day",
+    "ru": "Солнечный день",
+    "ru_fixed": "Солн. день"
+  },
+  "tbl_move_names_00242_A4165A": {
+    "en": "Crunch",
+    "ru": "Хруст"
+  },
+  "tbl_move_names_00243_A41667": {
+    "en": "Mirror Coat",
+    "ru": "Зеркальная Мантия",
+    "ru_fixed": "Зерк. мантия"
+  },
+  "tbl_move_names_00244_A41674": {
+    "en": "Psych Up",
+    "ru": "Психическая Подготовка",
+    "ru_fixed": "Настрой"
+  },
+  "tbl_move_names_00245_A41681": {
+    "en": "ExtremeSpeed",
+    "ru": "Экстремальная скорость",
+    "ru_fixed": "Экстр. скор."
+  },
+  "tbl_move_names_00246_A4168E": {
+    "en": "AncientPower",
+    "ru": "Древняя сила"
+  },
+  "tbl_move_names_00247_A4169B": {
+    "en": "Shadow Ball",
+    "ru": "Шар тьмы"
+  },
+  "tbl_move_names_00248_A416A8": {
+    "en": "Future Sight",
+    "ru": "Взгляд в будущее",
+    "ru_fixed": "Предвидение"
+  },
+  "tbl_move_names_00249_A416B5": {
+    "en": "Rock Smash",
+    "ru": "Скалолом"
+  },
+  "tbl_move_names_00250_A416C2": {
+    "en": "Whirlpool",
+    "ru": "Водоворот"
+  },
+  "tbl_move_names_00251_A416CF": {
+    "en": "Beat Up",
+    "ru": "Избиение"
+  },
+  "tbl_move_names_00252_A416DC": {
+    "en": "Fake Out",
+    "ru": "Обман"
+  },
+  "tbl_move_names_00253_A416E9": {
+    "en": "Uproar",
+    "ru": "Гвалт"
+  },
+  "tbl_move_names_00254_A416F6": {
+    "en": "Stockpile",
+    "ru": "Накопление"
+  },
+  "tbl_move_names_00255_A41703": {
+    "en": "Spit Up",
+    "ru": "Выплёвывание"
+  },
+  "tbl_move_names_00256_A41710": {
+    "en": "Swallow",
+    "ru": "Проглотить"
+  },
+  "tbl_move_names_00257_A4171D": {
+    "en": "Heat Wave",
+    "ru": "Волна жара"
+  },
+  "tbl_move_names_00258_A4172A": {
+    "en": "Hail",
+    "ru": "Град"
+  },
+  "tbl_move_names_00259_A41737": {
+    "en": "Torment",
+    "ru": "Пытка"
+  },
+  "tbl_move_names_00260_A41744": {
+    "en": "Flatter",
+    "ru": "Лесть"
+  },
+  "tbl_move_names_00261_A41751": {
+    "en": "Will-O-Wisp",
+    "ru": "Блужд. огонь"
+  },
+  "tbl_move_names_00262_A4175E": {
+    "en": "Memento",
+    "ru": "Памятька"
+  },
+  "tbl_move_names_00263_A4176B": {
+    "en": "Facade",
+    "ru": "Фасад"
+  },
+  "tbl_move_names_00264_A41778": {
+    "en": "Focus Punch",
+    "ru": "Фокусированный Удар",
+    "ru_fixed": "Фокус. удар"
+  },
+  "tbl_move_names_00265_A41785": {
+    "en": "SmellingSalt",
+    "ru": "Соль для обоняния",
+    "ru_fixed": "Нюхат. соль"
+  },
+  "tbl_move_names_00266_A41792": {
+    "en": "Follow Me",
+    "ru": "За мной"
+  },
+  "tbl_move_names_00267_A4179F": {
+    "en": "Nature Power",
+    "ru": "Сила Природы"
+  },
+  "tbl_move_names_00268_A417AC": {
+    "en": "Charge",
+    "ru": "Заряд"
+  },
+  "tbl_move_names_00269_A417B9": {
+    "en": "Taunt",
+    "ru": "Насмешка"
+  },
+  "tbl_move_names_00270_A417C6": {
+    "en": "Helping Hand",
+    "ru": "Рука помощи"
+  },
+  "tbl_move_names_00271_A417D3": {
+    "en": "Trick",
+    "ru": "Трюк"
+  },
+  "tbl_move_names_00272_A417E0": {
+    "en": "Role Play",
+    "ru": "Ролевая игра"
+  },
+  "tbl_move_names_00273_A417ED": {
+    "en": "Wish",
+    "ru": "Желание"
+  },
+  "tbl_move_names_00274_A417FA": {
+    "en": "Assist",
+    "ru": "Помощь"
+  },
+  "tbl_move_names_00275_A41807": {
+    "en": "Ingrain",
+    "ru": "Корни"
+  },
+  "tbl_move_names_00276_A41814": {
+    "en": "Superpower",
+    "ru": "Суперсила"
+  },
+  "tbl_move_names_00277_A41821": {
+    "en": "Magic Coat",
+    "ru": "Магический Плащ",
+    "ru_fixed": "Маг. плащ"
+  },
+  "tbl_move_names_00278_A4182E": {
+    "en": "Recycle",
+    "ru": "Переработка"
+  },
+  "tbl_move_names_00279_A4183B": {
+    "en": "Revenge",
+    "ru": "Месть"
+  },
+  "tbl_move_names_00280_A41848": {
+    "en": "Brick Break",
+    "ru": "Разрушение Кирпича",
+    "ru_fixed": "Кирпичолом"
+  },
+  "tbl_move_names_00281_A41855": {
+    "en": "Yawn",
+    "ru": "Зевок"
+  },
+  "tbl_move_names_00282_A41862": {
+    "en": "Knock Off",
+    "ru": "Выбивание"
+  },
+  "tbl_move_names_00283_A4186F": {
+    "en": "Endeavor",
+    "ru": "Усердие"
+  },
+  "tbl_move_names_00284_A4187C": {
+    "en": "Eruption",
+    "ru": "Извержение"
+  },
+  "tbl_move_names_00285_A41889": {
+    "en": "Skill Swap",
+    "ru": "Обмен Навыками",
+    "ru_fixed": "Обмен навык."
+  },
+  "tbl_move_names_00286_A41896": {
+    "en": "Imprison",
+    "ru": "Заточение"
+  },
+  "tbl_move_names_00287_A418A3": {
+    "en": "Refresh",
+    "ru": "Освежение"
+  },
+  "tbl_move_names_00288_A418B0": {
+    "en": "Grudge",
+    "ru": "Обида"
+  },
+  "tbl_move_names_00289_A418BD": {
+    "en": "Snatch",
+    "ru": "Перехват"
+  },
+  "tbl_move_names_00290_A418CA": {
+    "en": "Secret Power",
+    "ru": "Секретная Сила",
+    "ru_fixed": "Секрет. сила"
+  },
+  "tbl_move_names_00291_A418D7": {
+    "en": "Dive",
+    "ru": "Нырок"
+  },
+  "tbl_move_names_00292_A418E4": {
+    "en": "Arm Thrust",
+    "ru": "Удар Рукой"
+  },
+  "tbl_move_names_00293_A418F1": {
+    "en": "Camouflage",
+    "ru": "Камуфляж"
+  },
+  "tbl_move_names_00294_A418FE": {
+    "en": "Tail Glow",
+    "ru": "Свет Хвоста"
+  },
+  "tbl_move_names_00295_A4190B": {
+    "en": "Luster Purge",
+    "ru": "Блестящая Очистка",
+    "ru_fixed": "Очищ. блеск"
+  },
+  "tbl_move_names_00296_A41918": {
+    "en": "Mist Ball",
+    "ru": "Шар тумана"
+  },
+  "tbl_move_names_00297_A41925": {
+    "en": "FeatherDance",
+    "ru": "Танец Перьев"
+  },
+  "tbl_move_names_00298_A41932": {
+    "en": "Teeter Dance",
+    "ru": "Пьяный танец"
+  },
+  "tbl_move_names_00299_A4193F": {
+    "en": "Blaze Kick",
+    "ru": "Пламенный Пинок",
+    "ru_fixed": "Огн. пинок"
+  },
+  "tbl_move_names_00300_A4194C": {
+    "en": "Mud Sport",
+    "ru": "Грязевой Спорт",
+    "ru_fixed": "Гряз. спорт"
+  },
+  "tbl_move_names_00301_A41959": {
+    "en": "Ice Ball",
+    "ru": "Ледяной шар"
+  },
+  "tbl_move_names_00302_A41966": {
+    "en": "Needle Arm",
+    "ru": "Игольный Удар",
+    "ru_fixed": "Игольн. удар"
+  },
+  "tbl_move_names_00303_A41973": {
+    "en": "Slack Off",
+    "ru": "Безделье"
+  },
+  "tbl_move_names_00304_A41980": {
+    "en": "Hyper Voice",
+    "ru": "Гиперголос"
+  },
+  "tbl_move_names_00305_A4198D": {
+    "en": "Poison Fang",
+    "ru": "Ядовитый зуб"
+  },
+  "tbl_move_names_00306_A4199A": {
+    "en": "Crush Claw",
+    "ru": "Дробящий Коготь",
+    "ru_fixed": "Дроб. коготь"
+  },
+  "tbl_move_names_00307_A419A7": {
+    "en": "Blast Burn",
+    "ru": "Взрывной Пламень",
+    "ru_fixed": "Взрыв. пламя"
+  },
+  "tbl_move_names_00308_A419B4": {
+    "en": "Hydro Cannon",
+    "ru": "Гидропушка"
+  },
+  "tbl_move_names_00309_A419C1": {
+    "en": "Meteor Mash",
+    "ru": "Метеоритный Молот",
+    "ru_fixed": "Метеор-молот"
+  },
+  "tbl_move_names_00310_A419CE": {
+    "en": "Astonish",
+    "ru": "Изумление"
+  },
+  "tbl_move_names_00311_A419DB": {
+    "en": "Weather Ball",
+    "ru": "Шар стихии"
+  },
+  "tbl_move_names_00312_A419E8": {
+    "en": "Aromatherapy",
+    "ru": "Ароматерапия"
+  },
+  "tbl_move_names_00313_A419F5": {
+    "en": "Fake Tears",
+    "ru": "Фальшивые Слезы",
+    "ru_fixed": "Фальш. слёзы"
+  },
+  "tbl_move_names_00314_A41A02": {
+    "en": "Air Cutter",
+    "ru": "Резак Воздуха",
+    "ru_fixed": "Возд. резак"
+  },
+  "tbl_move_names_00315_A41A0F": {
+    "en": "Overheat",
+    "ru": "Перегрев"
+  },
+  "tbl_move_names_00316_A41A1C": {
+    "en": "Odor Sleuth",
+    "ru": "Следопыт по запаху",
+    "ru_fixed": "Следопыт"
+  },
+  "tbl_move_names_00317_A41A29": {
+    "en": "Rock Tomb",
+    "ru": "Скалистая Могила",
+    "ru_fixed": "Скал. могила"
+  },
+  "tbl_move_names_00318_A41A36": {
+    "en": "Silver Wind",
+    "ru": "Серебряный Ветер",
+    "ru_fixed": "Сереб. ветер"
+  },
+  "tbl_move_names_00319_A41A43": {
+    "en": "Metal Sound",
+    "ru": "Металлический Звук",
+    "ru_fixed": "Метал. звук"
+  },
+  "tbl_move_names_00320_A41A50": {
+    "en": "Grasswhistle",
+    "ru": "Свист Травы"
+  },
+  "tbl_move_names_00321_A41A5D": {
+    "en": "Tickle",
+    "ru": "Щекотка"
+  },
+  "tbl_move_names_00322_A41A6A": {
+    "en": "Cosmic Power",
+    "ru": "Космическая Сила",
+    "ru_fixed": "Космич. сила"
+  },
+  "tbl_move_names_00323_A41A77": {
+    "en": "Water Spout",
+    "ru": "Водный Фонтан",
+    "ru_fixed": "Вод. фонтан"
+  },
+  "tbl_move_names_00324_A41A84": {
+    "en": "Signal Beam",
+    "ru": "Сигнальный Луч",
+    "ru_fixed": "Сигн. луч"
+  },
+  "tbl_move_names_00325_A41A91": {
+    "en": "Shadow Punch",
+    "ru": "Теневой Удар"
+  },
+  "tbl_move_names_00326_A41A9E": {
+    "en": "Extrasensory",
+    "ru": "Экстрасенсорное Восприятие",
+    "ru_fixed": "Сверхчутьё"
+  },
+  "tbl_move_names_00327_A41AAB": {
+    "en": "Sky Uppercut",
+    "ru": "Небесный Апперкот",
+    "ru_fixed": "Апперкот"
+  },
+  "tbl_move_names_00328_A41AB8": {
+    "en": "Sand Tomb",
+    "ru": "Песчаная Могила",
+    "ru_fixed": "Песч. могила"
+  },
+  "tbl_move_names_00329_A41AC5": {
+    "en": "Sheer Cold",
+    "ru": "Абс. ноль"
+  },
+  "tbl_move_names_00330_A41AD2": {
+    "en": "Muddy Water",
+    "ru": "Мутная вода"
+  },
+  "tbl_move_names_00331_A41ADF": {
+    "en": "Bullet Seed",
+    "ru": "Пуля Семян"
+  },
+  "tbl_move_names_00332_A41AEC": {
+    "en": "Aerial Ace",
+    "ru": "Возд. туз"
+  },
+  "tbl_move_names_00333_A41AF9": {
+    "en": "Icicle Spear",
+    "ru": "Ледяная пика"
+  },
+  "tbl_move_names_00334_A41B06": {
+    "en": "Iron Defense",
+    "ru": "Железная Оборона",
+    "ru_fixed": "Жел. оборона"
+  },
+  "tbl_move_names_00335_A41B13": {
+    "en": "Block",
+    "ru": "Блок"
+  },
+  "tbl_move_names_00336_A41B20": {
+    "en": "Howl",
+    "ru": "Вой"
+  },
+  "tbl_move_names_00337_A41B2D": {
+    "en": "Dragon Claw",
+    "ru": "Драк. коготь"
+  },
+  "tbl_move_names_00338_A41B3A": {
+    "en": "Frenzy Plant",
+    "ru": "Ярость леса"
+  },
+  "tbl_move_names_00339_A41B47": {
+    "en": "Bulk Up",
+    "ru": "Накачка"
+  },
+  "tbl_move_names_00340_A41B54": {
+    "en": "Bounce",
+    "ru": "Отскок"
+  },
+  "tbl_move_names_00341_A41B61": {
+    "en": "Mud Shot",
+    "ru": "Грязевой выстрел",
+    "ru_fixed": "Гряз. залп"
+  },
+  "tbl_move_names_00342_A41B6E": {
+    "en": "Poison Tail",
+    "ru": "Ядовитый Хвост",
+    "ru_fixed": "Яд. хвост"
+  },
+  "tbl_move_names_00343_A41B7B": {
+    "en": "Covet",
+    "ru": "Жажда"
+  },
+  "tbl_move_names_00344_A41B88": {
+    "en": "Volt Tackle",
+    "ru": "Вольт-таран"
+  },
+  "tbl_move_names_00345_A41B95": {
+    "en": "Magical Leaf",
+    "ru": "Магический Лист",
+    "ru_fixed": "Маг. лист"
+  },
+  "tbl_move_names_00346_A41BA2": {
+    "en": "Water Sport",
+    "ru": "Водный Спорт"
+  },
+  "tbl_move_names_00347_A41BAF": {
+    "en": "Calm Mind",
+    "ru": "Спокойный Разум",
+    "ru_fixed": "Спок. разум"
+  },
+  "tbl_move_names_00348_A41BBC": {
+    "en": "Leaf Blade",
+    "ru": "Лист-лезвие"
+  },
+  "tbl_move_names_00349_A41BC9": {
+    "en": "Dragon Dance",
+    "ru": "Драконий Танец",
+    "ru_fixed": "Драк. танец"
+  },
+  "tbl_move_names_00350_A41BD6": {
+    "en": "Rock Blast",
+    "ru": "Снаряды из Камня",
+    "ru_fixed": "Камни-снаряд"
+  },
+  "tbl_move_names_00351_A41BE3": {
+    "en": "Shock Wave",
+    "ru": "Волна Шока"
+  },
+  "tbl_move_names_00352_A41BF0": {
+    "en": "Water Pulse",
+    "ru": "Водный имп."
+  },
+  "tbl_move_names_00353_A41BFD": {
+    "en": "Doom Desire",
+    "ru": "Желание Рока"
+  },
+  "tbl_move_names_00354_A41C0A": {
+    "en": "Psycho Boost",
+    "ru": "Психический Рывок",
+    "ru_fixed": "Псих. рывок"
+  },
+  "tbl_move_names_00355_A41C17": {
+    "en": "Leech Fang",
+    "ru": "Клык Пиявки"
+  },
+  "tbl_move_names_00356_A41C24": {
+    "en": "Air Slash",
+    "ru": "Аэроудар"
+  },
+  "tbl_move_names_00357_A41C31": {
+    "en": "Aqua Jet",
+    "ru": "Водная струя"
+  },
+  "tbl_move_names_00358_A41C3E": {
+    "en": "Aqua Tail",
+    "ru": "Аква Хвост"
+  },
+  "tbl_move_names_00359_A41C4B": {
+    "en": "Aura Sphere",
+    "ru": "Ауросфера"
+  },
+  "tbl_move_names_00360_A41C58": {
+    "en": "Avalanche",
+    "ru": "Лавина"
+  },
+  "tbl_move_names_00361_A41C65": {
+    "en": "Brave Bird",
+    "ru": "Храбрая Птица",
+    "ru_fixed": "Храбр. птица"
+  },
+  "tbl_move_names_00362_A41C72": {
+    "en": "Bug Buzz",
+    "ru": "Жужжание"
+  },
+  "tbl_move_names_00363_A41C7F": {
+    "en": "Bullet Punch",
+    "ru": "Удар пули"
+  },
+  "tbl_move_names_00364_A41C8C": {
+    "en": "Charge Beam",
+    "ru": "Зарядный Луч"
+  },
+  "tbl_move_names_00365_A41C99": {
+    "en": "Close Combat",
+    "ru": "Ближний бой"
+  },
+  "tbl_move_names_00366_A41CA6": {
+    "en": "Cross Poison",
+    "ru": "Крестовый Яд"
+  },
+  "tbl_move_names_00367_A41CB3": {
+    "en": "Dark Pulse",
+    "ru": "Тёмный имп."
+  },
+  "tbl_move_names_00368_A41CC0": {
+    "en": "Discharge",
+    "ru": "Разряд"
+  },
+  "tbl_move_names_00369_A41CCD": {
+    "en": "Draco Meteor",
+    "ru": "Драконий Метеор",
+    "ru_fixed": "Драк. метеор"
+  },
+  "tbl_move_names_00370_A41CDA": {
+    "en": "Dragon Pulse",
+    "ru": "Импульс Дракона",
+    "ru_fixed": "Имп. дракона"
+  },
+  "tbl_move_names_00371_A41CE7": {
+    "en": "Drain Punch",
+    "ru": "Высасывающий Удар",
+    "ru_fixed": "Всасыв. удар"
+  },
+  "tbl_move_names_00372_A41CF4": {
+    "en": "Earth Power",
+    "ru": "Сила земли"
+  },
+  "tbl_move_names_00373_A41D01": {
+    "en": "Energy Ball",
+    "ru": "Энергетический Шар",
+    "ru_fixed": "Энерг. шар"
+  },
+  "tbl_move_names_00374_A41D0E": {
+    "en": "Focus Blast",
+    "ru": "Фокусный Удар",
+    "ru_fixed": "Фокусн. удар"
+  },
+  "tbl_move_names_00375_A41D1B": {
+    "en": "Force Palm",
+    "ru": "Удар ладонью"
+  },
+  "tbl_move_names_00376_A41D28": {
+    "en": "Giga Impact",
+    "ru": "Гига-удар"
+  },
+  "tbl_move_names_00377_A41D35": {
+    "en": "Grass Knot",
+    "ru": "Узел Травы"
+  },
+  "tbl_move_names_00378_A41D42": {
+    "en": "Gunk Shot",
+    "ru": "Грязный выстрел",
+    "ru_fixed": "Мусоромёт"
+  },
+  "tbl_move_names_00379_A41D4F": {
+    "en": "Hammer Arm",
+    "ru": "Молотная Рука",
+    "ru_fixed": "Молот-рука"
+  },
+  "tbl_move_names_00380_A41D5C": {
+    "en": "Head Smash",
+    "ru": "Лобовой удар"
+  },
+  "tbl_move_names_00381_A41D69": {
+    "en": "Ice Shard",
+    "ru": "Лед. осколок"
+  },
+  "tbl_move_names_00382_A41D76": {
+    "en": "Iron Head",
+    "ru": "Железная голова",
+    "ru_fixed": "Жел. голова"
+  },
+  "tbl_move_names_00383_A41D83": {
+    "en": "Lava Plume",
+    "ru": "Лавовый Фонтан",
+    "ru_fixed": "Лав. фонтан"
+  },
+  "tbl_move_names_00384_A41D90": {
+    "en": "Magnet Bomb",
+    "ru": "Магнитная Бомба",
+    "ru_fixed": "Магнитобомба"
+  },
+  "tbl_move_names_00385_A41D9D": {
+    "en": "Mud Bomb",
+    "ru": "Грязевая бомба",
+    "ru_fixed": "Гряз. бомба"
+  },
+  "tbl_move_names_00386_A41DAA": {
+    "en": "Nasty Plot",
+    "ru": "Мерзкий Замысел",
+    "ru_fixed": "Козни"
+  },
+  "tbl_move_names_00387_A41DB7": {
+    "en": "Night Slash",
+    "ru": "Ночной удар"
+  },
+  "tbl_move_names_00388_A41DC4": {
+    "en": "Ominous Wind",
+    "ru": "Зловещий Ветер",
+    "ru_fixed": "Злов. ветер"
+  },
+  "tbl_move_names_00389_A41DD1": {
+    "en": "Power Gem",
+    "ru": "Каменный драгоценный камень",
+    "ru_fixed": "Луч самоцв."
+  },
+  "tbl_move_names_00390_A41DDE": {
+    "en": "Power Whip",
+    "ru": "Кнут силы"
+  },
+  "tbl_move_names_00391_A41DEB": {
+    "en": "Psycho Cut",
+    "ru": "Психорезак"
+  },
+  "tbl_move_names_00392_A41DF8": {
+    "en": "Rock Climb",
+    "ru": "Рок Климп"
+  },
+  "tbl_move_names_00393_A41E05": {
+    "en": "Rock Polish",
+    "ru": "Полировка Камня",
+    "ru_fixed": "Полир. камня"
+  },
+  "tbl_move_names_00394_A41E12": {
+    "en": "Rock Wrecker",
+    "ru": "Камнелом"
+  },
+  "tbl_move_names_00395_A41E1F": {
+    "en": "Roost",
+    "ru": "Насест"
+  },
+  "tbl_move_names_00396_A41E2C": {
+    "en": "Seed Bomb",
+    "ru": "Семя-бомба"
+  },
+  "tbl_move_names_00397_A41E39": {
+    "en": "Shadow Claw",
+    "ru": "Коготь тьмы"
+  },
+  "tbl_move_names_00398_A41E46": {
+    "en": "Shadow Sneak",
+    "ru": "Теневой Подход",
+    "ru_fixed": "Удар из тени"
+  },
+  "tbl_move_names_00399_A41E53": {
+    "en": "Vacuum Wave",
+    "ru": "Вакуумная Волна",
+    "ru_fixed": "Вакуум-волна"
+  },
+  "tbl_move_names_00400_A41E60": {
+    "en": "X-Scissor",
+    "ru": "Икс-ножницы"
+  },
+  "tbl_move_names_00401_A41E6D": {
+    "en": "Zen Headbutt",
+    "ru": "Дзен Удар головой",
+    "ru_fixed": "Дзен-удар"
+  },
+  "tbl_move_names_00402_A41E7A": {
+    "en": "Switcheroo",
+    "ru": "Свичеру"
+  },
+  "tbl_move_names_00403_A41E87": {
+    "en": "Drill Run",
+    "ru": "Бурение"
+  },
+  "tbl_move_names_00404_A41E94": {
+    "en": "Bulldoze",
+    "ru": "Бульдозер"
+  },
+  "tbl_move_names_00405_A41EA1": {
+    "en": "Electroweb",
+    "ru": "Электросеть"
+  },
+  "tbl_move_names_00406_A41EAE": {
+    "en": "Flame Charge",
+    "ru": "Пламенный Рывок",
+    "ru_fixed": "Огн. рывок"
+  },
+  "tbl_move_names_00407_A41EBB": {
+    "en": "Frost Breath",
+    "ru": "Морозное Дыхание",
+    "ru_fixed": "Дых. мороза"
+  },
+  "tbl_move_names_00408_A41EC8": {
+    "en": "Heart Stamp",
+    "ru": "Сердечный Штамп",
+    "ru_fixed": "Штамп сердца"
+  },
+  "tbl_move_names_00409_A41ED5": {
+    "en": "Hone Claws",
+    "ru": "Заточка когтей",
+    "ru_fixed": "Острые когти"
+  },
+  "tbl_move_names_00410_A41EE2": {
+    "en": "Horn Leech",
+    "ru": "Роговой вампиризм",
+    "ru_fixed": "Рог. вампир."
+  },
+  "tbl_move_names_00411_A41EEF": {
+    "en": "Coil",
+    "ru": "Свёртывание"
+  },
+  "tbl_move_names_00412_A41EFC": {
+    "en": "Hurricane",
+    "ru": "Ураган"
+  },
+  "tbl_move_names_00413_A41F09": {
+    "en": "Icicle Crash",
+    "ru": "Град сосулек"
+  },
+  "tbl_move_names_00414_A41F16": {
+    "en": "Work Up",
+    "ru": "Разогрев"
+  },
+  "tbl_move_names_00415_A41F23": {
+    "en": "Quiver Dance",
+    "ru": "Дрожащий Танец",
+    "ru_fixed": "Порх. танец"
+  },
+  "tbl_move_names_00416_A41F30": {
+    "en": "Leaf Tornado",
+    "ru": "Листовой Торнадо",
+    "ru_fixed": "Листоворот"
+  },
+  "tbl_move_names_00417_A41F3D": {
+    "en": "Low Sweep",
+    "ru": "Низкий удар"
+  },
+  "tbl_move_names_00418_A41F4A": {
+    "en": "Snarl",
+    "ru": "Ворчание"
+  },
+  "tbl_move_names_00419_A41F57": {
+    "en": "Struggle Bug",
+    "ru": "Борьба Жук"
+  },
+  "tbl_move_names_00420_A41F64": {
+    "en": "Steamroller",
+    "ru": "Каток"
+  },
+  "tbl_move_names_00421_A41F71": {
+    "en": "Storm Throw",
+    "ru": "Бросок бури"
+  },
+  "tbl_move_names_00422_A41F7E": {
+    "en": "Venoshock",
+    "ru": "Веношок"
+  },
+  "tbl_move_names_00423_A41F8B": {
+    "en": "Wild Charge",
+    "ru": "Дикий разряд"
+  },
+  "tbl_move_names_00424_A41F98": {
+    "en": "Poison Jab",
+    "ru": "Ядовитый укол",
+    "ru_fixed": "Ядовит. укол"
+  },
+  "tbl_move_names_00425_A41FA5": {
+    "en": "Acid Spray",
+    "ru": "Кислота Распыление",
+    "ru_fixed": "Кисл. спрей"
+  },
+  "tbl_move_names_00426_A41FB2": {
+    "en": "Fiery Dance",
+    "ru": "Огненный танец",
+    "ru_fixed": "Огнен. танец"
+  },
+  "tbl_move_names_00427_A41FBF": {
+    "en": "Clear Smog",
+    "ru": "Чистый Дым"
+  },
+  "tbl_move_names_00428_A41FCC": {
+    "en": "Leaf Storm",
+    "ru": "Листопад"
+  },
+  "tbl_move_names_00429_A41FD9": {
+    "en": "Stone Edge",
+    "ru": "Каменное остриё",
+    "ru_fixed": "Кам. остриё"
+  },
+  "tbl_move_names_00430_A41FE6": {
+    "en": "Payback",
+    "ru": "Расплата"
+  },
+  "tbl_move_names_00431_A41FF3": {
+    "en": "Fire Fang",
+    "ru": "Огн. клык"
+  },
+  "tbl_move_names_00432_A42000": {
+    "en": "Ice Fang",
+    "ru": "Ледяной клык"
+  },
+  "tbl_move_names_00433_A4200D": {
+    "en": "Thunder Fang",
+    "ru": "Клык грома"
+  },
+  "tbl_move_names_00434_A4201A": {
+    "en": "Flare Blitz",
+    "ru": "Пламенная атака",
+    "ru_fixed": "Пламен. блиц"
+  },
+  "tbl_move_names_00435_A42027": {
+    "en": "Inferno",
+    "ru": "Инферно"
+  },
+  "tbl_move_names_00436_A42034": {
+    "en": "Hex",
+    "ru": "Сглаз"
+  },
+  "tbl_move_names_00437_A42041": {
+    "en": "Dual Chop",
+    "ru": "Двойн. рубка"
+  },
+  "tbl_move_names_00438_A4204E": {
+    "en": "Double Hit",
+    "ru": "Двойной удар"
+  },
+  "tbl_move_names_00439_A4205B": {
+    "en": "Cotton Guard",
+    "ru": "Хлопковая защита",
+    "ru_fixed": "Хлоп. защита"
+  },
+  "tbl_move_names_00440_A42068": {
+    "en": "Acrobatics",
+    "ru": "Акробатика"
+  },
+  "tbl_move_names_00441_A42075": {
+    "en": "Flame Burst",
+    "ru": "Пламенный взрыв",
+    "ru_fixed": "Огн. вспышка"
+  },
+  "tbl_move_names_00442_A42082": {
+    "en": "U-turn",
+    "ru": "У-поворот"
+  },
+  "tbl_move_names_00443_A4208F": {
+    "en": "Volt Switch",
+    "ru": "Вольт-смена"
+  },
+  "tbl_move_names_00444_A4209C": {
+    "en": "Dragon Tail",
+    "ru": "Хвост дракона",
+    "ru_fixed": "Драк. хвост"
+  },
+  "tbl_move_names_00445_A420A9": {
+    "en": "Circle Throw",
+    "ru": "Круговой бросок",
+    "ru_fixed": "Круг. бросок"
+  },
+  "tbl_move_names_00446_A420B6": {
+    "en": "Mirror Shot",
+    "ru": "Зеркальный выстрел",
+    "ru_fixed": "Зерк. залп"
+  },
+  "tbl_move_names_00447_A420C3": {
+    "en": "Wood Hammer",
+    "ru": "Дубовый молот",
+    "ru_fixed": "Дубов. молот"
+  },
+  "tbl_move_names_00448_A420D0": {
+    "en": "Heal Pulse",
+    "ru": "Импульс Исцеления",
+    "ru_fixed": "Имп. исцел."
+  },
+  "tbl_move_names_00449_A420DD": {
+    "en": "Flash Cannon",
+    "ru": "Свет. пушка"
+  },
+  "tbl_move_names_00450_A420EA": {
+    "en": "Bug Bite",
+    "ru": "Укус жука"
+  },
+  "tbl_move_names_00451_A420F7": {
+    "en": "Pluck",
+    "ru": "Клевок"
+  },
+  "tbl_move_names_00452_A42104": {
+    "en": "Shell Smash",
+    "ru": "Разрушение раковины",
+    "ru_fixed": "Слом ракушки"
+  },
+  "tbl_move_names_00453_A42111": {
+    "en": "Rage Powder",
+    "ru": "Пыль Гнева"
+  },
+  "tbl_move_names_00454_A4211E": {
+    "en": "Wake-Up Slap",
+    "ru": "Пробуждающая пощёчина",
+    "ru_fixed": "Побудка"
+  },
+  "tbl_move_names_00455_A4212B": {
+    "en": "Razor Shell",
+    "ru": "Острый Панцирь",
+    "ru_fixed": "Раковина-нож"
+  },
+  "tbl_move_names_00456_A42138": {
+    "en": "Copycat",
+    "ru": "Копирование"
+  },
+  "tbl_move_names_00457_A42145": {
+    "en": "Miracle Eye",
+    "ru": "Чудесный Взгляд",
+    "ru_fixed": "Чудо-взгляд"
+  },
+  "tbl_move_names_00458_A42152": {
+    "en": "Sucker Punch",
+    "ru": "Подлый удар"
+  },
+  "tbl_move_names_00459_A4215F": {
+    "en": "Scald",
+    "ru": "Ошпаривание"
+  },
+  "tbl_move_names_00460_A4216C": {
+    "en": "Brine",
+    "ru": "Рассол"
+  },
+  "tbl_move_names_00461_A42179": {
+    "en": "Fairy Wind",
+    "ru": "Ветер феи"
+  },
+  "tbl_move_names_00462_A42186": {
+    "en": "Doll Eyes",
+    "ru": "Кукольные глаза",
+    "ru_fixed": "Кукол. глаза"
+  },
+  "tbl_move_names_00463_A42193": {
+    "en": "Play Rough",
+    "ru": "Жёсткая игра"
+  },
+  "tbl_move_names_00464_A421A0": {
+    "en": "Moonblast",
+    "ru": "Лунный взрыв"
+  },
+  "tbl_move_names_00465_A421AD": {
+    "en": "Drain Kiss",
+    "ru": "Поцелуй Дренажа",
+    "ru_fixed": "Цел. вампира"
+  },
+  "tbl_move_names_00466_A421BA": {
+    "en": "Dazzle Gleam",
+    "ru": "Ослепительный блеск",
+    "ru_fixed": "Ослеп. блеск"
+  },
+  "tbl_move_names_00467_A421C7": {
+    "en": "Disarm Cry",
+    "ru": "Крик Разоружения",
+    "ru_fixed": "Крик разор."
+  },
+  "tbl_move_names_00468_A421D4": {
+    "en": "Stealth Rock",
+    "ru": "Скрытые камни",
+    "ru_fixed": "Скрыт. камни"
+  },
+  "tbl_move_names_00469_A421E1": {
+    "en": "Toxic Spikes",
+    "ru": "Ядошипы"
+  },
+  "tbl_move_names_00470_A421EE": {
+    "en": "Healing Wish",
+    "ru": "Исцеляющее желание",
+    "ru_fixed": "Исц. желание"
+  },
+  "tbl_move_names_00471_A421FB": {
+    "en": "Lunar Dance",
+    "ru": "Лунный Танец"
+  },
+  "tbl_move_names_00472_A42208": {
+    "en": "Tailwind",
+    "ru": "Попутный ветер",
+    "ru_fixed": "Попут. ветер"
+  },
+  "tbl_move_names_00473_A42215": {
+    "en": "Boomburst",
+    "ru": "Взрывной взрыв",
+    "ru_fixed": "Звук. взрыв"
+  },
+  "tbl_move_names_00474_A42222": {
+    "en": "Incinerate",
+    "ru": "Испепеление"
+  },
+  "tbl_move_names_00475_A4222F": {
+    "en": "Worry Seed",
+    "ru": "Семя Тревоги"
+  },
+  "tbl_move_names_00476_A4223C": {
+    "en": "Gastro Acid",
+    "ru": "Желуд. сок"
+  },
+  "tbl_move_names_00477_A42249": {
+    "en": "Geomancy",
+    "ru": "Геомантия"
+  },
+  "tbl_move_names_00478_A42256": {
+    "en": "Flower Guard",
+    "ru": "Цветочная защита",
+    "ru_fixed": "Цвет. щит"
+  },
+  "tbl_move_names_00479_A42263": {
+    "en": "Rototiller",
+    "ru": "Рототиллер"
+  },
+  "tbl_move_names_00480_A42270": {
+    "en": "Shift Gear",
+    "ru": "Переключение Передачи",
+    "ru_fixed": "Переключение"
+  },
+  "tbl_move_names_00481_A4227D": {
+    "en": "Sticky Web",
+    "ru": "Липкая Паутина",
+    "ru_fixed": "Липкая сеть"
+  },
+  "tbl_move_names_00482_A4228A": {
+    "en": "Stored Power",
+    "ru": "Накопленная сила",
+    "ru_fixed": "Накопл. сила"
+  },
+  "tbl_move_names_00483_A42297": {
+    "en": "Acupressure",
+    "ru": "Акупрессура"
+  },
+  "tbl_move_names_00484_A422A4": {
+    "en": "Punishment",
+    "ru": "Наказание"
+  },
+  "tbl_move_names_00485_A422B1": {
+    "en": "Assurance",
+    "ru": "Подстраховка"
+  },
+  "tbl_move_names_00486_A422BE": {
+    "en": "Dragon Rush",
+    "ru": "Драконий Рывок",
+    "ru_fixed": "Драк. рывок"
+  },
+  "tbl_move_names_00487_A422CB": {
+    "en": "Dark Void",
+    "ru": "Тёмная дыра"
+  },
+  "tbl_move_names_00488_A422D8": {
+    "en": "Feint",
+    "ru": "Финт"
+  },
+  "tbl_move_names_00489_A422E5": {
+    "en": "PhantomForce",
+    "ru": "Призрачная Сила",
+    "ru_fixed": "Фантом. сила"
+  },
+  "tbl_move_names_00490_A422F2": {
+    "en": "Petal Storm",
+    "ru": "Буря Лепестков",
+    "ru_fixed": "Буря лепест."
+  },
+  "tbl_move_names_00491_A422FF": {
+    "en": "Play Nice",
+    "ru": "Игра по-доброму",
+    "ru_fixed": "Играй честно"
+  },
+  "tbl_move_names_00492_A4230C": {
+    "en": "Roar of Time",
+    "ru": "Рёв времени"
+  },
+  "tbl_move_names_00493_A42319": {
+    "en": "Spacial Rend",
+    "ru": "Пространственный Разрыв",
+    "ru_fixed": "Разрыв пр-ва"
+  },
+  "tbl_move_names_00494_A42326": {
+    "en": "Magma Storm",
+    "ru": "Магмовая Буря",
+    "ru_fixed": "Магм. буря"
+  },
+  "tbl_move_names_00495_A42333": {
+    "en": "Final Gambit",
+    "ru": "Окончательный Риск",
+    "ru_fixed": "Фин. гамбит"
+  },
+  "tbl_move_names_00496_A42340": {
+    "en": "Shadow Force",
+    "ru": "Сила Тени"
+  },
+  "tbl_move_names_00497_A4234D": {
+    "en": "Nuzzle",
+    "ru": "Мордочка"
+  },
+  "tbl_move_names_00498_A4235A": {
+    "en": "Retaliate",
+    "ru": "Возмездие"
+  },
+  "tbl_move_names_00499_A42367": {
+    "en": "Metal Bash",
+    "ru": "Металлический Удар",
+    "ru_fixed": "Метал. удар"
+  },
+  "tbl_move_names_00500_A42374": {
+    "en": "Judgment",
+    "ru": "Суд"
+  },
+  "tbl_move_names_00501_A42381": {
+    "en": "Freeze-Dry",
+    "ru": "Заморозка-Сушка",
+    "ru_fixed": "Замороз.-суш"
+  },
+  "tbl_move_names_00502_A4238E": {
+    "en": "Psyshock",
+    "ru": "Психошок"
+  },
+  "tbl_move_names_00503_A4239B": {
+    "en": "Round",
+    "ru": "Хоровод"
+  },
+  "tbl_move_names_00504_A423A8": {
+    "en": "Tail Slap",
+    "ru": "Хвост-шлепок"
+  },
+  "tbl_move_names_00505_A423B5": {
+    "en": "Gear Grind",
+    "ru": "Шестерни"
+  },
+  "tbl_move_names_00506_A423C2": {
+    "en": "Natural Gift",
+    "ru": "Естественный Дар",
+    "ru_fixed": "Природн. дар"
+  },
+  "tbl_move_names_00507_A423CF": {
+    "en": "Chip Away",
+    "ru": "Долбёжка"
+  },
+  "tbl_move_names_00508_A423DC": {
+    "en": "Smack Down",
+    "ru": "Сбивание"
+  },
+  "tbl_move_names_00509_A423E9": {
+    "en": "Space Hole",
+    "ru": "Космическая Дыра",
+    "ru_fixed": "Космич. дыра"
+  },
+  "tbl_move_names_00510_A423F6": {
+    "en": "Gyro Ball",
+    "ru": "Гиро-шар"
+  },
+  "tbl_move_names_00511_A42403": {
+    "en": "Space Fury",
+    "ru": "Космический Гнев",
+    "ru_fixed": "Космич. гнев"
+  },
+  "tbl_move_names_00512_A42410": {
+    "en": "Attack Order",
+    "ru": "Приказ атаки"
+  },
+  "tbl_move_names_00513_A4241D": {
+    "en": "Defend Order",
+    "ru": "Защитный Приказ",
+    "ru_fixed": "Приказ защ."
+  },
+  "tbl_move_names_00514_A4242A": {
+    "en": "Heal Order",
+    "ru": "Ордер Исцеления",
+    "ru_fixed": "Приказ исц."
+  },
+  "tbl_move_names_00515_A42437": {
+    "en": "Captivate",
+    "ru": "Очарование"
+  },
+  "tbl_move_names_00516_A42444": {
+    "en": "Defog",
+    "ru": "Рассеять туман",
+    "ru_fixed": "Сдув тумана"
+  },
+  "tbl_move_names_00517_A42451": {
+    "en": "Origin Pulse",
+    "ru": "Импульс Происхождения",
+    "ru_fixed": "Первоимпульс"
+  },
+  "tbl_move_names_00518_A4245E": {
+    "en": "Cliff Blades",
+    "ru": "Лезвия Утеса"
+  },
+  "tbl_move_names_00519_A4246B": {
+    "en": "Guard Swap",
+    "ru": "Гард Своп"
+  },
+  "tbl_move_names_00520_A42478": {
+    "en": "Steam Pump",
+    "ru": "Паровой Насос",
+    "ru_fixed": "Паров. насос"
+  },
+  "tbl_move_names_00521_A42485": {
+    "en": "Metal Burst",
+    "ru": "Металлический Взрыв",
+    "ru_fixed": "Метал. взрыв"
+  },
+  "tbl_move_names_00522_A42492": {
+    "en": "Me First",
+    "ru": "Сначала я"
+  },
+  "tbl_move_names_00523_A4249F": {
+    "en": "Power Swap",
+    "ru": "Обмен Мощью"
+  },
+  "tbl_move_names_00524_A424AC": {
+    "en": "Power Trick",
+    "ru": "Хитрость Силы",
+    "ru_fixed": "Трюк силы"
+  },
+  "tbl_move_names_00525_A424B9": {
+    "en": "Psycho Shift",
+    "ru": "Психо-Сдвиг"
+  },
+  "tbl_move_names_00526_A424C6": {
+    "en": "Wring Out",
+    "ru": "Выжимание"
+  },
+  "tbl_move_names_00527_A424D3": {
+    "en": "Kings Shield",
+    "ru": "Щит Короля"
+  },
+  "tbl_move_names_00528_A424E0": {
+    "en": "Psystrike",
+    "ru": "Психоналёт"
+  },
+  "tbl_move_names_00529_A424ED": {
+    "en": "Autotomize",
+    "ru": "Автотомизация",
+    "ru_fixed": "Автотомия"
+  },
+  "tbl_move_names_00530_A424FA": {
+    "en": "DiamondStorm",
+    "ru": "Буря Алмазов"
+  },
+  "tbl_move_names_00531_A42507": {
+    "en": "Sludge Wave",
+    "ru": "Волна слизи"
+  },
+  "tbl_move_names_00532_A42514": {
+    "en": "Heavy Slam",
+    "ru": "Тяжелый Удар"
+  },
+  "tbl_move_names_00533_A42521": {
+    "en": "Synchronoise",
+    "ru": "Синхрошум"
+  },
+  "tbl_move_names_00534_A4252E": {
+    "en": "Electro Ball",
+    "ru": "Электрошар"
+  },
+  "tbl_move_names_00535_A4253B": {
+    "en": "Foul Play",
+    "ru": "Грязная игра"
+  },
+  "tbl_move_names_00536_A42548": {
+    "en": "Entrainment",
+    "ru": "Увлечение"
+  },
+  "tbl_move_names_00537_A42555": {
+    "en": "Night Daze",
+    "ru": "Ночная Спутанность",
+    "ru_fixed": "Ночн. дымка"
+  },
+  "tbl_move_names_00538_A42562": {
+    "en": "Echoed Voice",
+    "ru": "Эхолокационный Вой",
+    "ru_fixed": "Эхо-голос"
+  },
+  "tbl_move_names_00539_A4256F": {
+    "en": "Land’s Wrath",
+    "ru": "Гнев Земли"
+  },
+  "tbl_move_names_00540_A4257C": {
+    "en": "OblivionWing",
+    "ru": "Крыло Бездны"
+  },
+  "tbl_move_names_00541_A42589": {
+    "en": "Heart Swap",
+    "ru": "Обмен Сердцами",
+    "ru_fixed": "Обмен сердец"
+  },
+  "tbl_move_names_00542_A42596": {
+    "en": "Crush Grip",
+    "ru": "Душащий Хват"
+  },
+  "tbl_move_names_00543_A425A3": {
+    "en": "Sacred Sword",
+    "ru": "Священный Меч",
+    "ru_fixed": "Священ. меч"
+  },
+  "tbl_move_names_00544_A425B0": {
+    "en": "Heat Crash",
+    "ru": "Тепловой Крах",
+    "ru_fixed": "Теплов. крах"
+  },
+  "tbl_move_names_00545_A425BD": {
+    "en": "Head Charge",
+    "ru": "Натиск Головой",
+    "ru_fixed": "Таран лбом"
+  },
+  "tbl_move_names_00546_A425CA": {
+    "en": "Techno Blast",
+    "ru": "Техновзрыв"
+  },
+  "tbl_move_names_00547_A425D7": {
+    "en": "Relic Song",
+    "ru": "Песнь реликвий",
+    "ru_fixed": "Древн. песнь"
+  },
+  "tbl_move_names_00548_A425E4": {
+    "en": "Secret Sword",
+    "ru": "Тайный меч"
+  },
+  "tbl_move_names_00549_A425F1": {
+    "en": "Glaciate",
+    "ru": "Гляциация"
+  },
+  "tbl_move_names_00550_A425FE": {
+    "en": "Bolt Strike",
+    "ru": "Удар Молнии"
+  },
+  "tbl_move_names_00551_A4260B": {
+    "en": "Blue Flare",
+    "ru": "Синяя Вспышка",
+    "ru_fixed": "Синее пламя"
+  },
+  "tbl_move_names_00552_A42618": {
+    "en": "Freeze Shock",
+    "ru": "Замораживающий удар",
+    "ru_fixed": "Мороз. шок"
+  },
+  "tbl_move_names_00553_A42625": {
+    "en": "Ice Burn",
+    "ru": "Ледяной ожог"
+  },
+  "tbl_move_names_00554_A42632": {
+    "en": "V-create",
+    "ru": "В-творение"
+  },
+  "tbl_move_names_00555_A4263F": {
+    "en": "Fusion Flare",
+    "ru": "Пламя слияния",
+    "ru_fixed": "Слияние огня"
+  },
+  "tbl_move_names_00556_A4264C": {
+    "en": "Fusion Bolt",
+    "ru": "Слияние Молнии",
+    "ru_fixed": "Слияние тока"
+  },
+  "tbl_move_names_00557_A42659": {
+    "en": "Fell Stinger",
+    "ru": "Удар ядового жала",
+    "ru_fixed": "Удар жала"
+  },
+  "tbl_move_names_00558_A42666": {
+    "en": "Noble Roar",
+    "ru": "Благородный Рёв",
+    "ru_fixed": "Благор. рёв"
+  },
+  "tbl_move_names_00559_A42673": {
+    "en": "DragonAscent",
+    "ru": "Восхождение дракона",
+    "ru_fixed": "Драк. взлёт"
+  },
+  "tbl_move_names_00560_A42680": {
+    "en": "Parting Shot",
+    "ru": "Выстрел прощания",
+    "ru_fixed": "Прощ. выпад"
+  },
+  "tbl_move_names_00561_A4268D": {
+    "en": "Topsy-Turvy",
+    "ru": "Верх Тормашками",
+    "ru_fixed": "Вверх дном"
+  },
+  "tbl_move_names_00562_A4269A": {
+    "en": "Core Enforce",
+    "ru": "Ядро силы"
+  },
+  "tbl_move_names_00563_A426A7": {
+    "en": "Chatter",
+    "ru": "Трескотня"
+  },
+  "tbl_move_names_00564_A426B4": {
+    "en": "Confide",
+    "ru": "Секрет"
+  },
+  "tbl_move_names_00565_A426C1": {
+    "en": "Water Star",
+    "ru": "Водная Звезда",
+    "ru_fixed": "Вод. сюрикен"
+  },
+  "tbl_move_names_00566_A426CE": {
+    "en": "Mystic Fire",
+    "ru": "Мистический Огонь",
+    "ru_fixed": "Мист. огонь"
+  },
+  "tbl_move_names_00567_A426DB": {
+    "en": "Spiky Shield",
+    "ru": "Колючий щит"
+  },
+  "tbl_move_names_00568_A426E8": {
+    "en": "EerieImpulse",
+    "ru": "Жуткий импульс",
+    "ru_fixed": "Жуткий имп."
+  },
+  "tbl_move_names_00569_A426F5": {
+    "en": "Hold Back",
+    "ru": "Сдерживание"
+  },
+  "tbl_move_names_00570_A42702": {
+    "en": "Infestation",
+    "ru": "Инфестация"
+  },
+  "tbl_move_names_00571_A4270F": {
+    "en": "Power-Up Hit",
+    "ru": "Удар усиления",
+    "ru_fixed": "Удар усилен."
+  },
+  "tbl_move_names_00572_A4271C": {
+    "en": "1000 Arrows",
+    "ru": "Тысяча стрел"
+  },
+  "tbl_move_names_00573_A42729": {
+    "en": "1000 Waves",
+    "ru": "1000 волн"
+  },
+  "tbl_move_names_00574_A42736": {
+    "en": "Para Charge",
+    "ru": "Паразитный Заряд",
+    "ru_fixed": "Параб. заряд"
+  },
+  "tbl_move_names_00575_A42743": {
+    "en": "Searing Shot",
+    "ru": "Парящий Выстрел",
+    "ru_fixed": "Палящ. залп"
+  },
+  "tbl_move_names_00576_A42750": {
+    "en": "Seed Flare",
+    "ru": "Семенная Вспышка",
+    "ru_fixed": "Взрыв семян"
+  },
+  "tbl_move_names_00577_A4275D": {
+    "en": "Accelerock",
+    "ru": "Ускоренная Скала",
+    "ru_fixed": "Ускор. скала"
+  },
+  "tbl_move_names_00578_A4276A": {
+    "en": "Anchor Shot",
+    "ru": "Якорный Выстрел",
+    "ru_fixed": "Якорн. залп"
+  },
+  "tbl_move_names_00579_A42777": {
+    "en": "Aurora Veil",
+    "ru": "Вуаль авроры"
+  },
+  "tbl_move_names_00580_A42784": {
+    "en": "Baneful Bunk",
+    "ru": "Вредоносная Бочка",
+    "ru_fixed": "Вредн. бочка"
+  },
+  "tbl_move_names_00581_A42791": {
+    "en": "Beak Blast",
+    "ru": "Взрыв Клюва"
+  },
+  "tbl_move_names_00582_A4279E": {
+    "en": "Brutal Swing",
+    "ru": "Безжалостная Дуга",
+    "ru_fixed": "Жесток. дуга"
+  },
+  "tbl_move_names_00583_A427AB": {
+    "en": "Burn Up",
+    "ru": "Догорание"
+  },
+  "tbl_move_names_00584_A427B8": {
+    "en": "Clang Scales",
+    "ru": "Звон Чешуи"
+  },
+  "tbl_move_names_00585_A427C5": {
+    "en": "Dark Lariat",
+    "ru": "Тёмное лассо"
+  },
+  "tbl_move_names_00586_A427D2": {
+    "en": "Draco Hammer",
+    "ru": "Драконий Молот",
+    "ru_fixed": "Драк. молот"
+  },
+  "tbl_move_names_00587_A427DF": {
+    "en": "Fire Lash",
+    "ru": "Пламенный кнут",
+    "ru_fixed": "Огнен. кнут"
+  },
+  "tbl_move_names_00588_A427EC": {
+    "en": "First Press",
+    "ru": "Первый Нажатие",
+    "ru_fixed": "Перв. нажим"
+  },
+  "tbl_move_names_00589_A427F9": {
+    "en": "Fleur Cannon",
+    "ru": "Пушечный Цветок",
+    "ru_fixed": "Цветок-пушка"
+  },
+  "tbl_move_names_00590_A42806": {
+    "en": "Floral Heal",
+    "ru": "Цветочный Исцеление",
+    "ru_fixed": "Цвет. исцел."
+  },
+  "tbl_move_names_00591_A42813": {
+    "en": "Gear Up",
+    "ru": "Перезарядка"
+  },
+  "tbl_move_names_00592_A42820": {
+    "en": "HiHorsepower",
+    "ru": "Высокая Лошадиная Сила",
+    "ru_fixed": "Высок. мощь"
+  },
+  "tbl_move_names_00593_A4282D": {
+    "en": "Ice Hammer",
+    "ru": "Ледяной Молот",
+    "ru_fixed": "Ледян. молот"
+  },
+  "tbl_move_names_00594_A4283A": {
+    "en": "Laser Focus",
+    "ru": "Лазерный Фокус",
+    "ru_fixed": "Лазер. фокус"
+  },
+  "tbl_move_names_00595_A42847": {
+    "en": "Leafage",
+    "ru": "Листва"
+  },
+  "tbl_move_names_00596_A42854": {
+    "en": "Liquidation",
+    "ru": "Ликвидация"
+  },
+  "tbl_move_names_00597_A42861": {
+    "en": "Lunge",
+    "ru": "Выпад"
+  },
+  "tbl_move_names_00598_A4286E": {
+    "en": "Geist Beam",
+    "ru": "Призрачный Луч",
+    "ru_fixed": "Призрач. луч"
+  },
+  "tbl_move_names_00599_A4287B": {
+    "en": "Multi-Attack",
+    "ru": "Мульти-атака"
+  },
+  "tbl_move_names_00600_A42888": {
+    "en": "Nature’s Mad",
+    "ru": "Гнев Природы"
+  },
+  "tbl_move_names_00601_A42895": {
+    "en": "Pollen Puff",
+    "ru": "Пыльцевая Пуф",
+    "ru_fixed": "Ком пыльцы"
+  },
+  "tbl_move_names_00602_A428A2": {
+    "en": "Power Trip",
+    "ru": "Властный рывок",
+    "ru_fixed": "Власт. рывок"
+  },
+  "tbl_move_names_00603_A428AF": {
+    "en": "Prism Laser",
+    "ru": "Призматический Лазер",
+    "ru_fixed": "Призма-лазер"
+  },
+  "tbl_move_names_00604_A428BC": {
+    "en": "Psychic Fang",
+    "ru": "Психоклык"
+  },
+  "tbl_move_names_00605_A428C9": {
+    "en": "Purify",
+    "ru": "Очищение"
+  },
+  "tbl_move_names_00606_A428D6": {
+    "en": "Revel Dance",
+    "ru": "Танец откровения",
+    "ru_fixed": "Танец откр."
+  },
+  "tbl_move_names_00607_A428E3": {
+    "en": "Shadow Bone",
+    "ru": "Теневая кость",
+    "ru_fixed": "Тенев. кость"
+  },
+  "tbl_move_names_00608_A428F0": {
+    "en": "Shell Trap",
+    "ru": "Ракушечная ловушка",
+    "ru_fixed": "Мина-панцирь"
+  },
+  "tbl_move_names_00609_A428FD": {
+    "en": "Shore Up",
+    "ru": "Береговая линия",
+    "ru_fixed": "Укрепление"
+  },
+  "tbl_move_names_00610_A4290A": {
+    "en": "Smart Strike",
+    "ru": "Умный удар"
+  },
+  "tbl_move_names_00611_A42917": {
+    "en": "Solar Blade",
+    "ru": "Солнечный клинок",
+    "ru_fixed": "Солн. клинок"
+  },
+  "tbl_move_names_00612_A42924": {
+    "en": "Sparkle Aria",
+    "ru": "Сверкающая ария",
+    "ru_fixed": "Сверк. ария"
+  },
+  "tbl_move_names_00613_A42931": {
+    "en": "Spect Thief",
+    "ru": "Кража призрака",
+    "ru_fixed": "Кража призр."
+  },
+  "tbl_move_names_00614_A4293E": {
+    "en": "Speed Swap",
+    "ru": "Обмен скоростью",
+    "ru_fixed": "Обмен скор."
+  },
+  "tbl_move_names_00615_A4294B": {
+    "en": "Spirit Lock",
+    "ru": "Духовный замок",
+    "ru_fixed": "Духов. замок"
+  },
+  "tbl_move_names_00616_A42958": {
+    "en": "Spotlight",
+    "ru": "Прожектор"
+  },
+  "tbl_move_names_00617_A42965": {
+    "en": "Bad Tantrum",
+    "ru": "Плохая истерика",
+    "ru_fixed": "Истерика"
+  },
+  "tbl_move_names_00618_A42972": {
+    "en": "Strength Sap",
+    "ru": "Сила Сок"
+  },
+  "tbl_move_names_00619_A4297F": {
+    "en": "Sunsteel Ram",
+    "ru": "Солнечный таран",
+    "ru_fixed": "Солн. таран"
+  },
+  "tbl_move_names_00620_A4298C": {
+    "en": "Teary Look",
+    "ru": "Слёзный взгляд",
+    "ru_fixed": "Слёзный взор"
+  },
+  "tbl_move_names_00621_A42999": {
+    "en": "Throat Chop",
+    "ru": "Удар по горлу",
+    "ru_fixed": "Удар в горло"
+  },
+  "tbl_move_names_00622_A429A6": {
+    "en": "Toxic Thread",
+    "ru": "Яд. нить"
+  },
+  "tbl_move_names_00623_A429B3": {
+    "en": "Trop Kick",
+    "ru": "Тропический пинок",
+    "ru_fixed": "Троп. пинок"
+  },
+  "tbl_move_names_00624_A429C0": {
+    "en": "Zing Zap",
+    "ru": "Электровжик"
+  },
+  "tbl_move_names_00625_A429CD": {
+    "en": "Elec Terrain",
+    "ru": "Электротеррейн",
+    "ru_fixed": "Электр. поле"
+  },
+  "tbl_move_names_00626_A429DA": {
+    "en": "GrassTerrain",
+    "ru": "Травяной террейн",
+    "ru_fixed": "Трав. поле"
+  },
+  "tbl_move_names_00627_A429E7": {
+    "en": "Mist Terrain",
+    "ru": "Туманный террейн",
+    "ru_fixed": "Туман. поле"
+  },
+  "tbl_move_names_00628_A429F4": {
+    "en": "Psyc Terrain",
+    "ru": "Психополе"
+  },
+  "tbl_move_names_00629_A42A01": {
+    "en": "Grass Pledge",
+    "ru": "Травяная клятва",
+    "ru_fixed": "Трав. клятва"
+  },
+  "tbl_move_names_00630_A42A0E": {
+    "en": "Fire Pledge",
+    "ru": "Огненный обет",
+    "ru_fixed": "Огн. клятва"
+  },
+  "tbl_move_names_00631_A42A1B": {
+    "en": "Water Pledge",
+    "ru": "Водное Обещание",
+    "ru_fixed": "Водн. клятва"
+  },
+  "tbl_move_names_00632_A42A28": {
+    "en": "Trick Room",
+    "ru": "Комната трюков",
+    "ru_fixed": "Комн. трюков"
+  },
+  "tbl_move_names_00633_A42A35": {
+    "en": "Magic Room",
+    "ru": "Комната магии",
+    "ru_fixed": "Комн. магии"
+  },
+  "tbl_move_names_00634_A42A42": {
+    "en": "Wonder Room",
+    "ru": "Чудесная Комната",
+    "ru_fixed": "Комн. чудес"
+  },
+  "tbl_move_names_00635_A42A4F": {
+    "en": "Crafty Guard",
+    "ru": "Хитрая Охрана",
+    "ru_fixed": "Хитрый щит"
+  },
+  "tbl_move_names_00636_A42A5C": {
+    "en": "Mat Block",
+    "ru": "Блок маты"
+  },
+  "tbl_move_names_00637_A42A69": {
+    "en": "Quick Guard",
+    "ru": "Быстрая Защита",
+    "ru_fixed": "Быстрозащита"
+  },
+  "tbl_move_names_00638_A42A76": {
+    "en": "Wide Guard",
+    "ru": "Широкая защита",
+    "ru_fixed": "Широкозащита"
+  },
+  "tbl_move_names_00639_A42A83": {
+    "en": "Aqua Ring",
+    "ru": "Кольцо воды"
+  },
+  "tbl_move_names_00640_A42A90": {
+    "en": "Aroma Mist",
+    "ru": "Ароматный туман",
+    "ru_fixed": "Аромотуман"
+  },
+  "tbl_move_names_00641_A42A9D": {
+    "en": "Belch",
+    "ru": "Отрыжка"
+  },
+  "tbl_move_names_00642_A42AAA": {
+    "en": "Bestow",
+    "ru": "Дар"
+  },
+  "tbl_move_names_00643_A42AB7": {
+    "en": "Fling",
+    "ru": "Бросать"
+  },
+  "tbl_move_names_00644_A42AC4": {
+    "en": "Flying Press",
+    "ru": "Нажим С Полета",
+    "ru_fixed": "Полет-пресс"
+  },
+  "tbl_move_names_00645_A42AD1": {
+    "en": "Gravity",
+    "ru": "Гравитация"
+  },
+  "tbl_move_names_00646_A42ADE": {
+    "en": "Guard Split",
+    "ru": "Раздел Защиты",
+    "ru_fixed": "Раздел защ."
+  },
+  "tbl_move_names_00647_A42AEB": {
+    "en": "Heal Block",
+    "ru": "Блокировка Исцеления",
+    "ru_fixed": "Блок исцел."
+  },
+  "tbl_move_names_00648_A42AF8": {
+    "en": "Ion Deluge",
+    "ru": "Ионный Наводнение",
+    "ru_fixed": "Ион. потоп"
+  },
+  "tbl_move_names_00649_A42B05": {
+    "en": "Lucky Chant",
+    "ru": "Удачное Заклинание",
+    "ru_fixed": "Заговор"
+  },
+  "tbl_move_names_00650_A42B12": {
+    "en": "Magnet Rise",
+    "ru": "Магнитный Подъем",
+    "ru_fixed": "Магн. подъём"
+  },
+  "tbl_move_names_00651_A42B1F": {
+    "en": "Magnet Flux",
+    "ru": "Магнитный Поток",
+    "ru_fixed": "Магн. поток"
+  },
+  "tbl_move_names_00652_A42B2C": {
+    "en": "Powder",
+    "ru": "Пыльца"
+  },
+  "tbl_move_names_00653_A42B39": {
+    "en": "Power Split",
+    "ru": "Раздел Силы"
+  },
+  "tbl_move_names_00654_A42B46": {
+    "en": "Reflect Type",
+    "ru": "Отражение Тип",
+    "ru_fixed": "Отраж. типа"
+  },
+  "tbl_move_names_00655_A42B53": {
+    "en": "Simple Beam",
+    "ru": "Простой Луч"
+  },
+  "tbl_move_names_00656_A42B60": {
+    "en": "Soak",
+    "ru": "Потоп"
+  },
+  "tbl_move_names_00657_A42B6D": {
+    "en": "Telekinesis",
+    "ru": "Телекинез"
+  },
+  "tbl_move_names_00658_A42B7A": {
+    "en": "TrickoTreat",
+    "ru": "Хитрость или угощение",
+    "ru_fixed": "Хэллоуин"
+  },
+  "tbl_move_names_00659_A42B87": {
+    "en": "Venom Drench",
+    "ru": "Ядовитое Замачивание",
+    "ru_fixed": "Ядов. полив"
+  },
+  "tbl_move_names_00660_A42B94": {
+    "en": "Woods Curse",
+    "ru": "Проклятие леса",
+    "ru_fixed": "Прокл. леса"
+  },
+  "tbl_move_names_00661_A42BA1": {
+    "en": "Mind Blown",
+    "ru": "Взрыв разума"
+  },
+  "tbl_move_names_00662_A42BAE": {
+    "en": "PhotonGeyser",
+    "ru": "Фотонгейзер"
+  },
+  "tbl_move_names_00663_A42BBB": {
+    "en": "Plasma Fists",
+    "ru": "Плазменные Кулаки",
+    "ru_fixed": "Плазм. кулак"
+  },
+  "tbl_move_names_00664_A42BC8": {
+    "en": "Electrify",
+    "ru": "Электрификация",
+    "ru_fixed": "Электризация"
+  },
+  "tbl_move_names_00665_A42BD5": {
+    "en": "Embargo",
+    "ru": "Эмбарго"
+  },
+  "tbl_move_names_00666_A42BE2": {
+    "en": "Fairy Lock",
+    "ru": "Фейри-Лок"
+  },
+  "tbl_move_names_00667_A42BEF": {
+    "en": "Light o Ruin",
+    "ru": "Свет гибели"
+  },
+  "tbl_move_names_00668_A42BFC": {
+    "en": "Trump Card",
+    "ru": "Козырь"
+  },
+  "tbl_move_names_00669_A42C09": {
+    "en": "After You",
+    "ru": "После тебя"
+  },
+  "tbl_move_names_00670_A42C16": {
+    "en": "Instruct",
+    "ru": "Инструктаж"
+  },
+  "tbl_move_names_00671_A42C23": {
+    "en": "Quash",
+    "ru": "Подавление"
+  },
+  "tbl_move_names_00672_A42C30": {
+    "en": "Happy Hour",
+    "ru": "Счастливый Час",
+    "ru_fixed": "Счастл. час"
+  },
+  "tbl_move_names_00673_A42C3D": {
+    "en": "Double Iron",
+    "ru": "Двойной железный удар",
+    "ru_fixed": "Дв. таран"
+  },
+  "tbl_move_names_00674_A42C4A": {
+    "en": "Last Resort",
+    "ru": "Последний рубеж",
+    "ru_fixed": "Посл. рубеж"
+  },
+  "tbl_move_names_00675_A42C57": {
+    "en": "Sky Drop",
+    "ru": "Небесный бросок",
+    "ru_fixed": "Сброс с неба"
+  },
+  "tbl_move_names_00676_A42C64": {
+    "en": "Celebrate",
+    "ru": "Празднование"
+  },
+  "tbl_move_names_00677_A42C71": {
+    "en": "Hold Hands",
+    "ru": "Держаться за Руки",
+    "ru_fixed": "За руки"
+  },
+  "tbl_move_names_00678_A42C7E": {
+    "en": "DMax Cannon",
+    "ru": "Пушка Дмакс"
+  },
+  "tbl_move_names_00679_A42C8B": {
+    "en": "Snipe Shot",
+    "ru": "Снайперский Выстрел",
+    "ru_fixed": "Снайп. залп"
+  },
+  "tbl_move_names_00680_A42C98": {
+    "en": "Jaw Lock",
+    "ru": "Замок челюстей",
+    "ru_fixed": "Замок пасти"
+  },
+  "tbl_move_names_00681_A42CA5": {
+    "en": "Stuff Cheeks",
+    "ru": "Наполнить Щеки",
+    "ru_fixed": "Набить щёки"
+  },
+  "tbl_move_names_00682_A42CB2": {
+    "en": "No Retreat",
+    "ru": "Нет Отступления",
+    "ru_fixed": "Без отступл."
+  },
+  "tbl_move_names_00683_A42CBF": {
+    "en": "Tar Shot",
+    "ru": "Выстрел дёгтя",
+    "ru_fixed": "Смол. залп"
+  },
+  "tbl_move_names_00684_A42CCC": {
+    "en": "Magic Powder",
+    "ru": "Магический Порошок",
+    "ru_fixed": "Маг. порошок"
+  },
+  "tbl_move_names_00685_A42CD9": {
+    "en": "Dragon Darts",
+    "ru": "Драконьи Дротыки",
+    "ru_fixed": "Драк. дротик"
+  },
+  "tbl_move_names_00686_A42CE6": {
+    "en": "Teatime",
+    "ru": "Чаепитие"
+  },
+  "tbl_move_names_00687_A42CF3": {
+    "en": "Octolock",
+    "ru": "Окто-захват"
+  },
+  "tbl_move_names_00688_A42D00": {
+    "en": "Bolt Beak",
+    "ru": "Клюв-молния"
+  },
+  "tbl_move_names_00689_A42D0D": {
+    "en": "FishiousRend",
+    "ru": "Рыбий Разрыв"
+  },
+  "tbl_move_names_00690_A42D1A": {
+    "en": "Court Change",
+    "ru": "Смена Корта"
+  },
+  "tbl_move_names_00691_A42D27": {
+    "en": "Clang Soul",
+    "ru": "Звонкая душа"
+  },
+  "tbl_move_names_00692_A42D34": {
+    "en": "Body Press",
+    "ru": "Прессинг Тела",
+    "ru_fixed": "Пресс телом"
+  },
+  "tbl_move_names_00693_A42D41": {
+    "en": "Decorate",
+    "ru": "Украшать"
+  },
+  "tbl_move_names_00694_A42D4E": {
+    "en": "Drum Beating",
+    "ru": "Барабанный Бой",
+    "ru_fixed": "Бой барабана"
+  },
+  "tbl_move_names_00695_A42D5B": {
+    "en": "Snap Trap",
+    "ru": "Снаряд-ловушка",
+    "ru_fixed": "Капкан"
+  },
+  "tbl_move_names_00696_A42D68": {
+    "en": "Pyro Ball",
+    "ru": "Огнешар"
+  },
+  "tbl_move_names_00697_A42D75": {
+    "en": "Giant Blade",
+    "ru": "Гигантский клинок",
+    "ru_fixed": "Гиг. клинок"
+  },
+  "tbl_move_names_00698_A42D82": {
+    "en": "Giant Bash",
+    "ru": "Гигантский Удар",
+    "ru_fixed": "Гигант. удар"
+  },
+  "tbl_move_names_00699_A42D8F": {
+    "en": "Aura Wheel",
+    "ru": "Колесо ауры"
+  },
+  "tbl_move_names_00700_A42D9C": {
+    "en": "Break Swipe",
+    "ru": "Разрушительный взмах",
+    "ru_fixed": "Разр. взмах"
+  },
+  "tbl_move_names_00701_A42DA9": {
+    "en": "Branch Poke",
+    "ru": "Тычок веткой"
+  },
+  "tbl_move_names_00702_A42DB6": {
+    "en": "Overdrive",
+    "ru": "Перегрузка"
+  },
+  "tbl_move_names_00703_A42DC3": {
+    "en": "Apple Acid",
+    "ru": "Яблоко Кислота",
+    "ru_fixed": "Ябл. кислота"
+  },
+  "tbl_move_names_00704_A42DD0": {
+    "en": "Grav Apple",
+    "ru": "Гравитационное Яблоко",
+    "ru_fixed": "Грав. яблоко"
+  },
+  "tbl_move_names_00705_A42DDD": {
+    "en": "Spirit Break",
+    "ru": "Слом Духа"
+  },
+  "tbl_move_names_00706_A42DEA": {
+    "en": "Weird Steam",
+    "ru": "Странный Пар"
+  },
+  "tbl_move_names_00707_A42DF7": {
+    "en": "Life Dew",
+    "ru": "Жизненная роса",
+    "ru_fixed": "Жизн. роса"
+  },
+  "tbl_move_names_00708_A42E04": {
+    "en": "Obstruct",
+    "ru": "Препятствие"
+  },
+  "tbl_move_names_00709_A42E11": {
+    "en": "False Yield",
+    "ru": "Ложная Сдача"
+  },
+  "tbl_move_names_00710_A42E1E": {
+    "en": "Meteor Rush",
+    "ru": "Метеорный Рывок",
+    "ru_fixed": "Метеор-рывок"
+  },
+  "tbl_move_names_00711_A42E2B": {
+    "en": "Eternabeam",
+    "ru": "Этернальный Луч",
+    "ru_fixed": "Этернал-луч"
+  },
+  "tbl_move_names_00712_A42E38": {
+    "en": "Steel Beam",
+    "ru": "Стальной луч"
+  },
+  "tbl_move_names_00713_A42E45": {
+    "en": "Expand Force",
+    "ru": "Расширенная Сила",
+    "ru_fixed": "Расшир. сила"
+  },
+  "tbl_move_names_00714_A42E52": {
+    "en": "Steel Roller",
+    "ru": "Стальной Каток",
+    "ru_fixed": "Стал. каток"
+  },
+  "tbl_move_names_00715_A42E5F": {
+    "en": "Scale Shot",
+    "ru": "Выстрел Чешуи",
+    "ru_fixed": "Залп чешуёй"
+  },
+  "tbl_move_names_00716_A42E6C": {
+    "en": "Meteor Beam",
+    "ru": "Метеорный Луч",
+    "ru_fixed": "Метеор. луч"
+  },
+  "tbl_move_names_00717_A42E79": {
+    "en": "ShellSideArm",
+    "ru": "Залп Ракушки"
+  },
+  "tbl_move_names_00718_A42E86": {
+    "en": "MistyExplode",
+    "ru": "Взрыв Тумана"
+  },
+  "tbl_move_names_00719_A42E93": {
+    "en": "Grassy Glide",
+    "ru": "Скольжение"
+  },
+  "tbl_move_names_00720_A42EA0": {
+    "en": "Rising Volt",
+    "ru": "Восходящий Волт",
+    "ru_fixed": "Подъём тока"
+  },
+  "tbl_move_names_00721_A42EAD": {
+    "en": "TerrainPulse",
+    "ru": "Импульс Поля"
+  },
+  "tbl_move_names_00722_A42EBA": {
+    "en": "SkitterSmack",
+    "ru": "Юркий удар"
+  },
+  "tbl_move_names_00723_A42EC7": {
+    "en": "Jealous Burn",
+    "ru": "Злая зависть"
+  },
+  "tbl_move_names_00724_A42ED4": {
+    "en": "Lash Out",
+    "ru": "Взрыв гнева"
+  },
+  "tbl_move_names_00725_A42EE1": {
+    "en": "Poltergeist",
+    "ru": "Полтергейст"
+  },
+  "tbl_move_names_00726_A42EEE": {
+    "en": "Corrode Gas",
+    "ru": "Коррозионный Газ",
+    "ru_fixed": "Корроз. газ"
+  },
+  "tbl_move_names_00727_A42EFB": {
+    "en": "Coaching",
+    "ru": "Тренировка"
+  },
+  "tbl_move_names_00728_A42F08": {
+    "en": "Flip Turn",
+    "ru": "Переворот"
+  },
+  "tbl_move_names_00729_A42F15": {
+    "en": "Triple Axel",
+    "ru": "Тройной Аксель",
+    "ru_fixed": "Трой. аксель"
+  },
+  "tbl_move_names_00730_A42F22": {
+    "en": "DualWingbeat",
+    "ru": "Двойн. взмах"
+  },
+  "tbl_move_names_00731_A42F2F": {
+    "en": "Scorch Sands",
+    "ru": "Жгучий песок"
+  },
+  "tbl_move_names_00732_A42F3C": {
+    "en": "Jungle Heal",
+    "ru": "Джунглевое Исцеление",
+    "ru_fixed": "Целеб. лес"
+  },
+  "tbl_move_names_00733_A42F49": {
+    "en": "Wicked Blow",
+    "ru": "Злобный удар"
+  },
+  "tbl_move_names_00734_A42F56": {
+    "en": "SurgeStrikes",
+    "ru": "Удары Прилива",
+    "ru_fixed": "Удары прил."
+  },
+  "tbl_move_names_00735_A42F63": {
+    "en": "Freeze Glare",
+    "ru": "Ледящий Взгляд",
+    "ru_fixed": "Лед. взгляд"
+  },
+  "tbl_move_names_00736_A42F70": {
+    "en": "Thunder Kick",
+    "ru": "Гром Пинок"
+  },
+  "tbl_move_names_00737_A42F7D": {
+    "en": "Fiery Wrath",
+    "ru": "Огненный Гнев",
+    "ru_fixed": "Огнен. гнев"
+  },
+  "tbl_move_names_00738_A42F8A": {
+    "en": "Eerie Spell",
+    "ru": "Жуткое Заклинание",
+    "ru_fixed": "Жуткие чары"
+  },
+  "tbl_move_names_00739_A42F97": {
+    "en": "Thunder Cage",
+    "ru": "Клетка грома"
+  },
+  "tbl_move_names_00740_A42FA4": {
+    "en": "DragonEnergy",
+    "ru": "Драконская Энергия",
+    "ru_fixed": "Мощь дракона"
+  },
+  "tbl_move_names_00741_A42FB1": {
+    "en": "Astral Storm",
+    "ru": "Астральная Буря",
+    "ru_fixed": "Астрал. буря"
+  },
+  "tbl_move_names_00742_A42FBE": {
+    "en": "GlacialLance",
+    "ru": "Ледян. копьё"
+  },
+  "tbl_move_names_00743_A42FCB": {
+    "en": "Dire Claw",
+    "ru": "Смертоносный Коготь",
+    "ru_fixed": "Рок. коготь"
+  },
+  "tbl_move_names_00744_A42FD8": {
+    "en": "PsyshieldRam",
+    "ru": "Психический Таран",
+    "ru_fixed": "Псих. таран"
+  },
+  "tbl_move_names_00745_A42FE5": {
+    "en": "Power Shift",
+    "ru": "Смена Мощи"
+  },
+  "tbl_move_names_00746_A42FF2": {
+    "en": "Stone Axe",
+    "ru": "Каменный Топор",
+    "ru_fixed": "Камен. топор"
+  },
+  "tbl_move_names_00747_A42FFF": {
+    "en": "Mystic Power",
+    "ru": "Мистическая Сила",
+    "ru_fixed": "Мистич. сила"
+  },
+  "tbl_move_names_00748_A4300C": {
+    "en": "Raging Fury",
+    "ru": "Яростная Ярость",
+    "ru_fixed": "Бешенство"
+  },
+  "tbl_move_names_00749_A43019": {
+    "en": "Wave Crash",
+    "ru": "Удар волны"
+  },
+  "tbl_move_names_00750_A43026": {
+    "en": "Chloroblast",
+    "ru": "Хлоробласт"
+  },
+  "tbl_move_names_00751_A43033": {
+    "en": "MountainGale",
+    "ru": "Горный Ветер"
+  },
+  "tbl_move_names_00752_A43040": {
+    "en": "VictoryDance",
+    "ru": "Танец Победы"
+  },
+  "tbl_move_names_00753_A4304D": {
+    "en": "HeadlongRush",
+    "ru": "Напролом"
+  },
+  "tbl_move_names_00754_A4305A": {
+    "en": "Barb Barrage",
+    "ru": "Барб-ОгневойДождь",
+    "ru_fixed": "Шип. залп"
+  },
+  "tbl_move_names_00755_A43067": {
+    "en": "Esper Wing",
+    "ru": "Крыло Эспера"
+  },
+  "tbl_move_names_00756_A43074": {
+    "en": "BitterMalice",
+    "ru": "Лютая Злоба"
+  },
+  "tbl_move_names_00757_A43081": {
+    "en": "Shelter",
+    "ru": "Укрытие"
+  },
+  "tbl_move_names_00758_A4308E": {
+    "en": "TripleArrows",
+    "ru": "ТройныеСтрелы",
+    "ru_fixed": "Три стрелы"
+  },
+  "tbl_move_names_00759_A4309B": {
+    "en": "InfernalRage",
+    "ru": "Адский парад"
+  },
+  "tbl_move_names_00760_A430A8": {
+    "en": "Endless Edge",
+    "ru": "БесконечныйКрай",
+    "ru_fixed": "Вечн. лезвие"
+  },
+  "tbl_move_names_00761_A430B5": {
+    "en": "BleakiceWind",
+    "ru": "ВетерБледногоЛьда",
+    "ru_fixed": "Мрачн. вихрь"
+  },
+  "tbl_move_names_00762_A430C2": {
+    "en": "WildboltWind",
+    "ru": "Буря молний"
+  },
+  "tbl_move_names_00763_A430CF": {
+    "en": "SandsearWind",
+    "ru": "Песчаный Ветер",
+    "ru_fixed": "Знойная буря"
+  },
+  "tbl_move_names_00764_A430DC": {
+    "en": "Spring Wind",
+    "ru": "Весенний Ветер",
+    "ru_fixed": "Весен. ветер"
+  },
+  "tbl_move_names_00765_A430E9": {
+    "en": "Lunar Bless",
+    "ru": "Лунное Благословение",
+    "ru_fixed": "Лунный дар"
+  },
+  "tbl_move_names_00766_A430F6": {
+    "en": "Take Heart",
+    "ru": "Возьми Сердце",
+    "ru_fixed": "Ободрение"
+  },
+  "tbl_move_names_00767_A43103": {
+    "en": "Z-Move 1",
+    "ru": "Зет-приём 1"
+  },
+  "tbl_move_names_00768_A43110": {
+    "en": "Z-Move 2",
+    "ru": "Зет-приём 2"
+  },
+  "tbl_move_names_00769_A4311D": {
+    "en": "Z-Move 3",
+    "ru": "Зет-приём 3"
+  },
+  "tbl_move_names_00770_A4312A": {
+    "en": "Z-Move 4",
+    "ru": "Зет-приём 4"
+  },
+  "tbl_move_names_00771_A43137": {
+    "en": "Z-Move 5",
+    "ru": "Зет-приём 5"
+  },
+  "tbl_move_names_00772_A43144": {
+    "en": "Z-Move 6",
+    "ru": "Зет-приём 6"
+  },
+  "tbl_move_names_00773_A43151": {
+    "en": "Z-Move 7",
+    "ru": "Зет-приём 7"
+  },
+  "tbl_move_names_00774_A4315E": {
+    "en": "Z-Move 8",
+    "ru": "Зет-приём 8"
+  },
+  "tbl_move_names_00775_A4316B": {
+    "en": "Z-Move 9",
+    "ru": "Зет-приём 9"
+  },
+  "tbl_move_names_00776_A43178": {
+    "en": "Z-Move 10",
+    "ru": "Зет-приём 10"
+  },
+  "tbl_move_names_00777_A43185": {
+    "en": "Z-Move 11",
+    "ru": "Зет-приём 11"
+  },
+  "tbl_move_names_00778_A43192": {
+    "en": "Z-Move 12",
+    "ru": "Зет-приём 12"
+  },
+  "tbl_move_names_00779_A4319F": {
+    "en": "Z-Move 13",
+    "ru": "Зет-приём 13"
+  },
+  "tbl_move_names_00780_A431AC": {
+    "en": "Z-Move 14",
+    "ru": "Зет-приём 14"
+  },
+  "tbl_move_names_00781_A431B9": {
+    "en": "Z-Move 15",
+    "ru": "Зет-приём 15"
+  },
+  "tbl_move_names_00782_A431C6": {
+    "en": "Z-Move 16",
+    "ru": "Зет-приём 16"
+  },
+  "tbl_move_names_00783_A431D3": {
+    "en": "Z-Move 17",
+    "ru": "Зет-приём 17"
+  },
+  "tbl_move_names_00784_A431E0": {
+    "en": "Z-Move 18",
+    "ru": "Зет-приём 18"
+  },
+  "tbl_move_names_00785_A431ED": {
+    "en": "Z-Move 19",
+    "ru": "Зет-приём 19"
+  },
+  "tbl_move_names_00786_A431FA": {
+    "en": "Z-Move 20",
+    "ru": "Зет-приём 20"
+  },
+  "tbl_move_names_00787_A43207": {
+    "en": "Z-Move 21",
+    "ru": "Зет-приём 21"
+  },
+  "tbl_move_names_00788_A43214": {
+    "en": "Z-Move 22",
+    "ru": "Зет-приём 22"
+  },
+  "tbl_move_names_00789_A43221": {
+    "en": "Z-Move 23",
+    "ru": "Зет-приём 23"
+  },
+  "tbl_move_names_00790_A4322E": {
+    "en": "Z-Move 24",
+    "ru": "Зет-приём 24"
+  },
+  "tbl_move_names_00791_A4323B": {
+    "en": "Z-Move 25",
+    "ru": "Зет-приём 25"
+  },
+  "tbl_move_names_00792_A43248": {
+    "en": "Z-Move 26",
+    "ru": "Зет-приём 26"
+  },
+  "tbl_move_names_00793_A43255": {
+    "en": "Z-Move 27",
+    "ru": "Зет-приём 27"
+  },
+  "tbl_move_names_00794_A43262": {
+    "en": "Z-Move 28",
+    "ru": "Зет-приём 28"
+  },
+  "tbl_move_names_00795_A4326F": {
+    "en": "Z-Move 29",
+    "ru": "Зет-приём 29"
+  },
+  "tbl_move_names_00796_A4327C": {
+    "en": "Z-Move 30",
+    "ru": "Зет-приём 30"
+  },
+  "tbl_move_names_00797_A43289": {
+    "en": "Z-Move 31",
+    "ru": "Зет-приём 31"
+  },
+  "tbl_move_names_00798_A43296": {
+    "en": "Z-Move 32",
+    "ru": "Зет-приём 32"
+  },
+  "tbl_move_names_00799_A432A3": {
+    "en": "Z-Move 33",
+    "ru": "Зет-приём 33"
+  },
+  "tbl_move_names_00800_A432B0": {
+    "en": "Z-Move 34",
+    "ru": "Зет-приём 34"
+  },
+  "tbl_move_names_00801_A432BD": {
+    "en": "Z-Move 35",
+    "ru": "Зет-приём 35"
+  },
+  "tbl_move_names_00802_A432CA": {
+    "en": "Z-Move 36",
+    "ru": "Зет-приём 36"
+  },
+  "tbl_move_names_00803_A432D7": {
+    "en": "Z-Move 37",
+    "ru": "Зет-приём 37"
+  },
+  "tbl_move_names_00804_A432E4": {
+    "en": "Z-Move 38",
+    "ru": "Зет-приём 38"
+  },
+  "tbl_move_names_00805_A432F1": {
+    "en": "Z-Move 39",
+    "ru": "Зет-приём 39"
+  },
+  "tbl_move_names_00806_A432FE": {
+    "en": "Z-Move 40",
+    "ru": "Зет-приём 40"
+  },
+  "tbl_move_names_00807_A4330B": {
+    "en": "Z-Move 41",
+    "ru": "Зет-приём 41"
+  },
+  "tbl_move_names_00808_A43318": {
+    "en": "Z-Move 42",
+    "ru": "Зет-приём 42"
+  },
+  "tbl_move_names_00809_A43325": {
+    "en": "Z-Move 43",
+    "ru": "Зет-приём 43"
+  },
+  "tbl_move_names_00810_A43332": {
+    "en": "Z-Move 44",
+    "ru": "Зет-приём 44"
+  },
+  "tbl_move_names_00811_A4333F": {
+    "en": "Z-Move 45",
+    "ru": "Зет-приём 45"
+  },
+  "tbl_move_names_00812_A4334C": {
+    "en": "Z-Move 46",
+    "ru": "Зет-приём 46"
+  },
+  "tbl_move_names_00813_A43359": {
+    "en": "Z-Move 47",
+    "ru": "Зет-приём 47"
+  },
+  "tbl_move_names_00814_A43366": {
+    "en": "Z-Move 48",
+    "ru": "Зет-приём 48"
+  },
+  "tbl_move_names_00815_A43373": {
+    "en": "Z-Move 49",
+    "ru": "Зет-приём 49"
+  },
+  "tbl_move_names_00816_A43380": {
+    "en": "Z-Move 50",
+    "ru": "Зет-приём 50"
+  },
+  "tbl_move_names_00817_A4338D": {
+    "en": "Z-Move 51",
+    "ru": "Зет-приём 51"
+  },
+  "tbl_move_names_00818_A4339A": {
+    "en": "Z-Move 52",
+    "ru": "Зет-приём 52"
+  },
+  "tbl_move_names_00819_A433A7": {
+    "en": "Z-Move 53",
+    "ru": "Зет-приём 53"
+  },
+  "tbl_move_names_00820_A433B4": {
+    "en": "Guard",
+    "ru": "Оборона"
+  },
+  "tbl_move_names_00821_A433C1": {
+    "en": "Strike",
+    "ru": "Натиск"
+  },
+  "tbl_move_names_00822_A433CE": {
+    "en": "Strike",
+    "ru": "Натиск"
+  },
+  "tbl_move_names_00823_A433DB": {
+    "en": "Knuckle",
+    "ru": "Костяшка"
+  },
+  "tbl_move_names_00824_A433E8": {
+    "en": "Knuckle",
+    "ru": "Костяшка"
+  },
+  "tbl_move_names_00825_A433F5": {
+    "en": "Airstream",
+    "ru": "Воздушный поток",
+    "ru_fixed": "Возд. поток"
+  },
+  "tbl_move_names_00826_A43402": {
+    "en": "Airstream",
+    "ru": "Воздушный поток",
+    "ru_fixed": "Возд. поток"
+  },
+  "tbl_move_names_00827_A4340F": {
+    "en": "Ooze",
+    "ru": "Отрава"
+  },
+  "tbl_move_names_00828_A4341C": {
+    "en": "Ooze",
+    "ru": "Отрава"
+  },
+  "tbl_move_names_00829_A43429": {
+    "en": "Quake",
+    "ru": "Землетрясение",
+    "ru_fixed": "Сотрясение"
+  },
+  "tbl_move_names_00830_A43436": {
+    "en": "Quake",
+    "ru": "Землетрясение",
+    "ru_fixed": "Сотрясение"
+  },
+  "tbl_move_names_00831_A43443": {
+    "en": "Rockfall",
+    "ru": "Обвал"
+  },
+  "tbl_move_names_00832_A43450": {
+    "en": "Rockfall",
+    "ru": "Обвал"
+  },
+  "tbl_move_names_00833_A4345D": {
+    "en": "Flutterby",
+    "ru": "Порхание"
+  },
+  "tbl_move_names_00834_A4346A": {
+    "en": "Flutterby",
+    "ru": "Порхание"
+  },
+  "tbl_move_names_00835_A43477": {
+    "en": "Phantasm",
+    "ru": "Фантазм"
+  },
+  "tbl_move_names_00836_A43484": {
+    "en": "Phantasm",
+    "ru": "Фантом"
+  },
+  "tbl_move_names_00837_A43491": {
+    "en": "Steelspike",
+    "ru": "Стальной шип"
+  },
+  "tbl_move_names_00838_A4349E": {
+    "en": "Steelspike",
+    "ru": "Стальной шип"
+  },
+  "tbl_move_names_00839_A434AB": {
+    "en": "Flare",
+    "ru": "Пламя"
+  },
+  "tbl_move_names_00840_A434B8": {
+    "en": "Flare",
+    "ru": "Пламя"
+  },
+  "tbl_move_names_00841_A434C5": {
+    "en": "Geyser",
+    "ru": "Гейзер"
+  },
+  "tbl_move_names_00842_A434D2": {
+    "en": "Geyser",
+    "ru": "Гейзер"
+  },
+  "tbl_move_names_00843_A434DF": {
+    "en": "Overgrowth",
+    "ru": "Буйный рост"
+  },
+  "tbl_move_names_00844_A434EC": {
+    "en": "Overgrowth",
+    "ru": "Буйный Рост"
+  },
+  "tbl_move_names_00845_A434F9": {
+    "en": "Lightning",
+    "ru": "Молния"
+  },
+  "tbl_move_names_00846_A43506": {
+    "en": "Lightning",
+    "ru": "Молния"
+  },
+  "tbl_move_names_00847_A43513": {
+    "en": "Mindstorm",
+    "ru": "Ментальная буря",
+    "ru_fixed": "Ментал. буря"
+  },
+  "tbl_move_names_00848_A43520": {
+    "en": "Mindstorm",
+    "ru": "Ментальная буря",
+    "ru_fixed": "Ментал. буря"
+  },
+  "tbl_move_names_00849_A4352D": {
+    "en": "Hailstorm",
+    "ru": "Градобой"
+  },
+  "tbl_move_names_00850_A4353A": {
+    "en": "Hailstorm",
+    "ru": "Градобой"
+  },
+  "tbl_move_names_00851_A43547": {
+    "en": "Wyrmwind",
+    "ru": "Вихрь дракона",
+    "ru_fixed": "Драк. вихрь"
+  },
+  "tbl_move_names_00852_A43554": {
+    "en": "Wyrmwind",
+    "ru": "Вихрь дракона",
+    "ru_fixed": "Драк. вихрь"
+  },
+  "tbl_move_names_00853_A43561": {
+    "en": "Darkness",
+    "ru": "Тьма"
+  },
+  "tbl_move_names_00854_A4356E": {
+    "en": "Darkness",
+    "ru": "Тьма"
+  },
+  "tbl_move_names_00855_A4357B": {
+    "en": "Starfall",
+    "ru": "Звездопад"
+  },
+  "tbl_move_names_00856_A43588": {
+    "en": "Starfall",
+    "ru": "Звездопад"
+  },
+  "tbl_move_names_00857_A43595": {
+    "en": "Vine Lash",
+    "ru": "Хлыст из лоз"
+  },
+  "tbl_move_names_00858_A435A2": {
+    "en": "Vine Lash",
+    "ru": "Хлыст из лоз"
+  },
+  "tbl_move_names_00859_A435AF": {
+    "en": "Wildfire",
+    "ru": "Лесной пожар"
+  },
+  "tbl_move_names_00860_A435BC": {
+    "en": "Wildfire",
+    "ru": "Лесной пожар"
+  },
+  "tbl_move_names_00861_A435C9": {
+    "en": "Cannonade",
+    "ru": "Канонада"
+  },
+  "tbl_move_names_00862_A435D6": {
+    "en": "Cannonade",
+    "ru": "Канонада"
+  },
+  "tbl_move_names_00863_A435E3": {
+    "en": "Befuddle",
+    "ru": "Озадачить"
+  },
+  "tbl_move_names_00864_A435F0": {
+    "en": "Befuddle",
+    "ru": "Озадачить"
+  },
+  "tbl_move_names_00865_A435FD": {
+    "en": "Voltcrash",
+    "ru": "Вольт-краш"
+  },
+  "tbl_move_names_00866_A4360A": {
+    "en": "Voltcrash",
+    "ru": "Вольт-краш"
+  },
+  "tbl_move_names_00867_A43617": {
+    "en": "Goldrush",
+    "ru": "Золотая лихорадка",
+    "ru_fixed": "Жажда золота"
+  },
+  "tbl_move_names_00868_A43624": {
+    "en": "Goldrush",
+    "ru": "Золотая лихорадка",
+    "ru_fixed": "Жажда золота"
+  },
+  "tbl_move_names_00869_A43631": {
+    "en": "Chistrike",
+    "ru": "Удар ци"
+  },
+  "tbl_move_names_00870_A4363E": {
+    "en": "Chistrike",
+    "ru": "Удар ци"
+  },
+  "tbl_move_names_00871_A4364B": {
+    "en": "Terror",
+    "ru": "Ужас"
+  },
+  "tbl_move_names_00872_A43658": {
+    "en": "Terror",
+    "ru": "Ужас"
+  },
+  "tbl_move_names_00873_A43665": {
+    "en": "Foamburst",
+    "ru": "Пенный взрыв"
+  },
+  "tbl_move_names_00874_A43672": {
+    "en": "Foamburst",
+    "ru": "Пенный взрыв"
+  },
+  "tbl_move_names_00875_A4367F": {
+    "en": "Resonance",
+    "ru": "Резонанс"
+  },
+  "tbl_move_names_00876_A4368C": {
+    "en": "Resonance",
+    "ru": "Резонанс"
+  },
+  "tbl_move_names_00877_A43699": {
+    "en": "Cuddle",
+    "ru": "Объятие"
+  },
+  "tbl_move_names_00878_A436A6": {
+    "en": "Cuddle",
+    "ru": "Объятие"
+  },
+  "tbl_move_names_00879_A436B3": {
+    "en": "Replenish",
+    "ru": "Восполнение"
+  },
+  "tbl_move_names_00880_A436C0": {
+    "en": "Replenish",
+    "ru": "Восполнение"
+  },
+  "tbl_move_names_00881_A436CD": {
+    "en": "Malodor",
+    "ru": "Зловоние"
+  },
+  "tbl_move_names_00882_A436DA": {
+    "en": "Malodor",
+    "ru": "Зловоние"
+  },
+  "tbl_move_names_00883_A436E7": {
+    "en": "Meltdown",
+    "ru": "Расплавление"
+  },
+  "tbl_move_names_00884_A436F4": {
+    "en": "Meltdown",
+    "ru": "Расплавление"
+  },
+  "tbl_move_names_00885_A43701": {
+    "en": "Drum Solo",
+    "ru": "Барабанное соло",
+    "ru_fixed": "Бараб. соло"
+  },
+  "tbl_move_names_00886_A4370E": {
+    "en": "Drum Solo",
+    "ru": "Барабанное соло",
+    "ru_fixed": "Бараб. соло"
+  },
+  "tbl_move_names_00887_A4371B": {
+    "en": "Fireball",
+    "ru": "Огненный шар"
+  },
+  "tbl_move_names_00888_A43728": {
+    "en": "Fireball",
+    "ru": "Огненный шар"
+  },
+  "tbl_move_names_00889_A43735": {
+    "en": "Hydrosnipe",
+    "ru": "Гидроснайп"
+  },
+  "tbl_move_names_00890_A43742": {
+    "en": "Hydrosnipe",
+    "ru": "Гидроснайп"
+  },
+  "tbl_move_names_00891_A4374F": {
+    "en": "Windrage",
+    "ru": "Ветроярость"
+  },
+  "tbl_move_names_00892_A4375C": {
+    "en": "Windrage",
+    "ru": "Ветроярость"
+  },
+  "tbl_move_names_00893_A43769": {
+    "en": "Gravitas",
+    "ru": "Гравитас"
+  },
+  "tbl_move_names_00894_A43776": {
+    "en": "Gravitas",
+    "ru": "Гравитас"
+  },
+  "tbl_move_names_00895_A43783": {
+    "en": "Stonesurge",
+    "ru": "Каменный вал"
+  },
+  "tbl_move_names_00896_A43790": {
+    "en": "Stonesurge",
+    "ru": "Каменный вал"
+  },
+  "tbl_move_names_00897_A4379D": {
+    "en": "Volcalith",
+    "ru": "Вулкалит"
+  },
+  "tbl_move_names_00898_A437AA": {
+    "en": "Volcalith",
+    "ru": "Вулкалит"
+  },
+  "tbl_move_names_00899_A437B7": {
+    "en": "Tartness",
+    "ru": "Терпкость"
+  },
+  "tbl_move_names_00900_A437C4": {
+    "en": "Tartness",
+    "ru": "Терпкость"
+  },
+  "tbl_move_names_00901_A437D1": {
+    "en": "Sweetness",
+    "ru": "Сладость"
+  },
+  "tbl_move_names_00902_A437DE": {
+    "en": "Sweetness",
+    "ru": "Сладость"
+  },
+  "tbl_move_names_00903_A437EB": {
+    "en": "Sandblast",
+    "ru": "Песчаный Взрыв",
+    "ru_fixed": "Песч. взрыв"
+  },
+  "tbl_move_names_00904_A437F8": {
+    "en": "Sandblast",
+    "ru": "Песчаный Взрыв",
+    "ru_fixed": "Песч. взрыв"
+  },
+  "tbl_move_names_00905_A43805": {
+    "en": "Stunshock",
+    "ru": "Шок-Паралич"
+  },
+  "tbl_move_names_00906_A43812": {
+    "en": "Stunshock",
+    "ru": "Шок-Паралич"
+  },
+  "tbl_move_names_00907_A4381F": {
+    "en": "Centiferno",
+    "ru": "Центиферно"
+  },
+  "tbl_move_names_00908_A4382C": {
+    "en": "Centiferno",
+    "ru": "Центиферно"
+  },
+  "tbl_move_names_00909_A43839": {
+    "en": "Smite",
+    "ru": "Кара"
+  },
+  "tbl_move_names_00910_A43846": {
+    "en": "Smite",
+    "ru": "Кара"
+  },
+  "tbl_move_names_00911_A43853": {
+    "en": "Snooze",
+    "ru": "Дремота"
+  },
+  "tbl_move_names_00912_A43860": {
+    "en": "Snooze",
+    "ru": "Дремота"
+  },
+  "tbl_move_names_00913_A4386D": {
+    "en": "Finale",
+    "ru": "Финал"
+  },
+  "tbl_move_names_00914_A4387A": {
+    "en": "Finale",
+    "ru": "Финал"
+  },
+  "tbl_move_names_00915_A43887": {
+    "en": "Steelsurge",
+    "ru": "Стальной вал"
+  },
+  "tbl_move_names_00916_A43894": {
+    "en": "Steelsurge",
+    "ru": "Стальной Прилив",
+    "ru_fixed": "Стальной вал"
+  },
+  "tbl_move_names_00917_A438A1": {
+    "en": "Depletion",
+    "ru": "Истощение"
+  },
+  "tbl_move_names_00918_A438AE": {
+    "en": "Depletion",
+    "ru": "Истощение"
+  },
+  "tbl_move_names_00919_A438BB": {
+    "en": "One Blow",
+    "ru": "Один удар"
+  },
+  "tbl_move_names_00920_A438C8": {
+    "en": "One Blow",
+    "ru": "Один удар"
+  },
+  "tbl_move_names_00921_A438D5": {
+    "en": "Rapid Flow",
+    "ru": "Быстрый Поток",
+    "ru_fixed": "Быстр. поток"
+  },
+  "tbl_move_names_00922_A438E2": {
+    "en": "Rapid Flow",
+    "ru": "Быстрый Поток",
+    "ru_fixed": "Быстр. поток"
+  }
+}

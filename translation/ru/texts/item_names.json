@@ -1,0 +1,3159 @@
+{
+  "tbl_item_names_00000_876200": {
+    "en": "????????",
+    "ru": "?????????"
+  },
+  "tbl_item_names_00001_87622C": {
+    "en": "Master Ball",
+    "ru": "Мастербол"
+  },
+  "tbl_item_names_00002_876258": {
+    "en": "Ultra Ball",
+    "ru": "Ультрабол"
+  },
+  "tbl_item_names_00003_876284": {
+    "en": "Great Ball",
+    "ru": "Супербол"
+  },
+  "tbl_item_names_00004_8762B0": {
+    "en": "Poké Ball",
+    "ru": "Покебол"
+  },
+  "tbl_item_names_00005_8762DC": {
+    "en": "Safari Ball",
+    "ru": "Шар сафари"
+  },
+  "tbl_item_names_00006_876308": {
+    "en": "Net Ball",
+    "ru": "Сетчатый шар"
+  },
+  "tbl_item_names_00007_876334": {
+    "en": "Dive Ball",
+    "ru": "Подводный шар",
+    "ru_fixed": "Ныряющий шар"
+  },
+  "tbl_item_names_00008_876360": {
+    "en": "Nest Ball",
+    "ru": "Шар-гнездо"
+  },
+  "tbl_item_names_00009_87638C": {
+    "en": "Repeat Ball",
+    "ru": "Повтор. шар"
+  },
+  "tbl_item_names_00010_8763B8": {
+    "en": "Timer Ball",
+    "ru": "Таймер. шар"
+  },
+  "tbl_item_names_00011_8763E4": {
+    "en": "Luxury Ball",
+    "ru": "Роскошный шар",
+    "ru_fixed": "Роскошн. шар"
+  },
+  "tbl_item_names_00012_876410": {
+    "en": "Premier Ball",
+    "ru": "Премьербол"
+  },
+  "tbl_item_names_00013_87643C": {
+    "en": "Potion",
+    "ru": "Зелье"
+  },
+  "tbl_item_names_00014_876468": {
+    "en": "Antidote",
+    "ru": "Противоядие"
+  },
+  "tbl_item_names_00015_876494": {
+    "en": "Burn Heal",
+    "ru": "Антиожог"
+  },
+  "tbl_item_names_00016_8764C0": {
+    "en": "Ice Heal",
+    "ru": "Антизаморозка",
+    "ru_fixed": "Разморозка"
+  },
+  "tbl_item_names_00017_8764EC": {
+    "en": "Awakening",
+    "ru": "Пробуждение"
+  },
+  "tbl_item_names_00018_876518": {
+    "en": "Parlyz Heal",
+    "ru": "Средство от паралича",
+    "ru_fixed": "От паралича"
+  },
+  "tbl_item_names_00019_876544": {
+    "en": "Full Restore",
+    "ru": "Полное восстановление",
+    "ru_fixed": "Полн. восст."
+  },
+  "tbl_item_names_00020_876570": {
+    "en": "Max Potion",
+    "ru": "Максизелье"
+  },
+  "tbl_item_names_00021_87659C": {
+    "en": "Hyper Potion",
+    "ru": "Гиперзелье"
+  },
+  "tbl_item_names_00022_8765C8": {
+    "en": "Super Potion",
+    "ru": "Суперзелье"
+  },
+  "tbl_item_names_00023_8765F4": {
+    "en": "Full Heal",
+    "ru": "Полное исцеление",
+    "ru_fixed": "Панацея"
+  },
+  "tbl_item_names_00024_876620": {
+    "en": "Revive",
+    "ru": "Оживление"
+  },
+  "tbl_item_names_00025_87664C": {
+    "en": "Max Revive",
+    "ru": "Полное оживление",
+    "ru_fixed": "Макс. оживл."
+  },
+  "tbl_item_names_00026_876678": {
+    "en": "Fresh Water",
+    "ru": "Свежая вода"
+  },
+  "tbl_item_names_00027_8766A4": {
+    "en": "Soda Pop",
+    "ru": "Газировка"
+  },
+  "tbl_item_names_00028_8766D0": {
+    "en": "Lemonade",
+    "ru": "Лимонад"
+  },
+  "tbl_item_names_00029_8766FC": {
+    "en": "Moomoo Milk",
+    "ru": "Молоко Муму"
+  },
+  "tbl_item_names_00030_876728": {
+    "en": "EnergyPowder",
+    "ru": "Порошок Энергии",
+    "ru_fixed": "Энергопудра"
+  },
+  "tbl_item_names_00031_876754": {
+    "en": "Energy Root",
+    "ru": "Энергетический корень",
+    "ru_fixed": "Энергокорень"
+  },
+  "tbl_item_names_00032_876780": {
+    "en": "Heal Powder",
+    "ru": "Лечебный порошок",
+    "ru_fixed": "Целеб. пудра"
+  },
+  "tbl_item_names_00033_8767AC": {
+    "en": "Revival Herb",
+    "ru": "Травяной Средство Восстановления",
+    "ru_fixed": "Трава жизни"
+  },
+  "tbl_item_names_00034_8767D8": {
+    "en": "Ether",
+    "ru": "Эфир"
+  },
+  "tbl_item_names_00035_876804": {
+    "en": "Max Ether",
+    "ru": "Максиэфир"
+  },
+  "tbl_item_names_00036_876830": {
+    "en": "Elixir",
+    "ru": "Эликсир"
+  },
+  "tbl_item_names_00037_87685C": {
+    "en": "Max Elixir",
+    "ru": "Максиэликсир"
+  },
+  "tbl_item_names_00038_876888": {
+    "en": "Lava Cookie",
+    "ru": "Лавовое печенье",
+    "ru_fixed": "Лав. печенье"
+  },
+  "tbl_item_names_00039_8768B4": {
+    "en": "Blue Flute",
+    "ru": "Синяя Флейта"
+  },
+  "tbl_item_names_00040_8768E0": {
+    "en": "Yellow Flute",
+    "ru": "Жёлтая Флейта",
+    "ru_fixed": "Жёлт. флейта"
+  },
+  "tbl_item_names_00041_87690C": {
+    "en": "Red Flute",
+    "ru": "Красная Флейта",
+    "ru_fixed": "Кр. флейта"
+  },
+  "tbl_item_names_00042_876938": {
+    "en": "Black Flute",
+    "ru": "Чёрная флейта",
+    "ru_fixed": "Чёрн. флейта"
+  },
+  "tbl_item_names_00043_876964": {
+    "en": "White Flute",
+    "ru": "Белая флейта"
+  },
+  "tbl_item_names_00044_876990": {
+    "en": "Berry Juice",
+    "ru": "Ягодный сок"
+  },
+  "tbl_item_names_00045_8769BC": {
+    "en": "Sacred Ash",
+    "ru": "Свящ. зола"
+  },
+  "tbl_item_names_00046_8769E8": {
+    "en": "Sea Salt",
+    "ru": "Морская Соль"
+  },
+  "tbl_item_names_00047_876A14": {
+    "en": "Sea Shell",
+    "ru": "Морская Ракушка",
+    "ru_fixed": "Ракушка"
+  },
+  "tbl_item_names_00048_876A40": {
+    "en": "Red Shard",
+    "ru": "Красный Осколок",
+    "ru_fixed": "Кр. осколок"
+  },
+  "tbl_item_names_00049_876A6C": {
+    "en": "Blue Shard",
+    "ru": "Синий Осколок",
+    "ru_fixed": "Син. осколок"
+  },
+  "tbl_item_names_00050_876A98": {
+    "en": "Yellow Shard",
+    "ru": "Жёлтый Осколок",
+    "ru_fixed": "Жёл. осколок"
+  },
+  "tbl_item_names_00051_876AC4": {
+    "en": "Green Shard",
+    "ru": "Зелёный осколок",
+    "ru_fixed": "Зел. осколок"
+  },
+  "tbl_item_names_00052_876AF0": {
+    "en": "Park Ball",
+    "ru": "Парковый шар"
+  },
+  "tbl_item_names_00053_876B1C": {
+    "en": "Cherish Ball",
+    "ru": "Особый шар"
+  },
+  "tbl_item_names_00054_876B48": {
+    "en": ""
+  },
+  "tbl_item_names_00055_876B74": {
+    "en": "Life Orb",
+    "ru": "Жизненный Шар",
+    "ru_fixed": "Жизнен. шар"
+  },
+  "tbl_item_names_00056_876BA0": {
+    "en": "Toxic Orb",
+    "ru": "Токсичный Шар",
+    "ru_fixed": "Токсичн. шар"
+  },
+  "tbl_item_names_00057_876BCC": {
+    "en": "Flame Orb",
+    "ru": "Пламенный Шар",
+    "ru_fixed": "Пламен. шар"
+  },
+  "tbl_item_names_00058_876BF8": {
+    "en": "Black Sludge",
+    "ru": "Чёрный Ил"
+  },
+  "tbl_item_names_00059_876C24": {
+    "en": "Max Powder",
+    "ru": "Пудра Макс"
+  },
+  "tbl_item_names_00060_876C50": {
+    "en": "Dusk Ball",
+    "ru": "Сумеречный шар",
+    "ru_fixed": "Сумереч. шар"
+  },
+  "tbl_item_names_00061_876C7C": {
+    "en": "Heal Ball",
+    "ru": "Лечебный шар"
+  },
+  "tbl_item_names_00062_876CA8": {
+    "en": "Quick Ball",
+    "ru": "Быстрый шар"
+  },
+  "tbl_item_names_00063_876CD4": {
+    "en": "HP Up",
+    "ru": "Повышение ОЗ"
+  },
+  "tbl_item_names_00064_876D00": {
+    "en": "Protein",
+    "ru": "Протеин"
+  },
+  "tbl_item_names_00065_876D2C": {
+    "en": "Iron",
+    "ru": "Железо"
+  },
+  "tbl_item_names_00066_876D58": {
+    "en": "Carbos",
+    "ru": "Карбос"
+  },
+  "tbl_item_names_00067_876D84": {
+    "en": "Calcium",
+    "ru": "Кальций"
+  },
+  "tbl_item_names_00068_876DB0": {
+    "en": "Rare Candy",
+    "ru": "Редкая конфета",
+    "ru_fixed": "Ред. конфета"
+  },
+  "tbl_item_names_00069_876DDC": {
+    "en": "PP Up",
+    "ru": "Повыш. РР"
+  },
+  "tbl_item_names_00070_876E08": {
+    "en": "Zinc",
+    "ru": "Цинк"
+  },
+  "tbl_item_names_00071_876E34": {
+    "en": "PP Max",
+    "ru": "Макс. РР"
+  },
+  "tbl_item_names_00072_876E60": {
+    "en": "Honey",
+    "ru": "Мёд"
+  },
+  "tbl_item_names_00073_876E8C": {
+    "en": "Guard Spec.",
+    "ru": "Гард Спец"
+  },
+  "tbl_item_names_00074_876EB8": {
+    "en": "Dire Hit",
+    "ru": "Прямое Попадание",
+    "ru_fixed": "Крит. удар"
+  },
+  "tbl_item_names_00075_876EE4": {
+    "en": "X Attack",
+    "ru": "X Атака"
+  },
+  "tbl_item_names_00076_876F10": {
+    "en": "X Defense",
+    "ru": "X Защита"
+  },
+  "tbl_item_names_00077_876F3C": {
+    "en": "X Speed",
+    "ru": "X Скорость"
+  },
+  "tbl_item_names_00078_876F68": {
+    "en": "X Accuracy",
+    "ru": "X Точность"
+  },
+  "tbl_item_names_00079_876F94": {
+    "en": "X Sp. Atk",
+    "ru": "X Спец. атака",
+    "ru_fixed": "X Сп. атака"
+  },
+  "tbl_item_names_00080_876FC0": {
+    "en": "Poké Doll",
+    "ru": "Поке-Кукла"
+  },
+  "tbl_item_names_00081_876FEC": {
+    "en": "Fluffy Tail",
+    "ru": "Пушистый хвост",
+    "ru_fixed": "Пуш. хвост"
+  },
+  "tbl_item_names_00082_877018": {
+    "en": "X Sp. Def",
+    "ru": "X Сп. защита"
+  },
+  "tbl_item_names_00083_877044": {
+    "en": "Super Repel",
+    "ru": "Суперрепеллент",
+    "ru_fixed": "Суперрепел."
+  },
+  "tbl_item_names_00084_877070": {
+    "en": "Max Repel",
+    "ru": "Максирепеллент",
+    "ru_fixed": "Максрепел."
+  },
+  "tbl_item_names_00085_87709C": {
+    "en": "Escape Rope",
+    "ru": "Верёвка для побега",
+    "ru_fixed": "Канат побега"
+  },
+  "tbl_item_names_00086_8770C8": {
+    "en": "Repel",
+    "ru": "Репеллент"
+  },
+  "tbl_item_names_00087_8770F4": {
+    "en": ""
+  },
+  "tbl_item_names_00089_87714C": {
+    "en": "Dream Mist",
+    "ru": "Туман Снов"
+  },
+  "tbl_item_names_00090_877178": {
+    "en": "Light Clay",
+    "ru": "Свет. глина"
+  },
+  "tbl_item_names_00091_8771A4": {
+    "en": "Link Stone",
+    "ru": "Камень Связи"
+  },
+  "tbl_item_names_00092_8771D0": {
+    "en": "Magma Stone",
+    "ru": "Магмовый Камень",
+    "ru_fixed": "Магм. камень"
+  },
+  "tbl_item_names_00093_8771FC": {
+    "en": "Sun Stone",
+    "ru": "Солнечный Камень",
+    "ru_fixed": "Солн. камень"
+  },
+  "tbl_item_names_00094_877228": {
+    "en": "Moon Stone",
+    "ru": "Лунный камень",
+    "ru_fixed": "Лунн. камень"
+  },
+  "tbl_item_names_00095_877254": {
+    "en": "Fire Stone",
+    "ru": "Огненный Камень",
+    "ru_fixed": "Огн. камень"
+  },
+  "tbl_item_names_00096_877280": {
+    "en": "Thunderstone",
+    "ru": "Камень Грома"
+  },
+  "tbl_item_names_00097_8772AC": {
+    "en": "Water Stone",
+    "ru": "Водный Камень",
+    "ru_fixed": "Вод. камень"
+  },
+  "tbl_item_names_00098_8772D8": {
+    "en": "Leaf Stone",
+    "ru": "Лиственный Камень",
+    "ru_fixed": "Лист. камень"
+  },
+  "tbl_item_names_00099_877304": {
+    "en": "Dusk Stone",
+    "ru": "Камень Сумерек",
+    "ru_fixed": "Сум. камень"
+  },
+  "tbl_item_names_00100_877330": {
+    "en": "Dawn Stone",
+    "ru": "Камень Зари"
+  },
+  "tbl_item_names_00101_87735C": {
+    "en": "Shiny Stone",
+    "ru": "Блестящий камень",
+    "ru_fixed": "Сиян. камень"
+  },
+  "tbl_item_names_00102_877388": {
+    "en": "Oval Stone",
+    "ru": "Овальный Камень",
+    "ru_fixed": "Овал. камень"
+  },
+  "tbl_item_names_00103_8773B4": {
+    "en": "TinyMushroom",
+    "ru": "Маленький Гриб",
+    "ru_fixed": "Грибочек"
+  },
+  "tbl_item_names_00104_8773E0": {
+    "en": "Big Mushroom",
+    "ru": "Большой гриб"
+  },
+  "tbl_item_names_00105_87740C": {
+    "en": "Ice Stone",
+    "ru": "Ледяной Камень",
+    "ru_fixed": "Камень льда"
+  },
+  "tbl_item_names_00106_877438": {
+    "en": "Pearl",
+    "ru": "Жемчуг"
+  },
+  "tbl_item_names_00107_877464": {
+    "en": "Big Pearl",
+    "ru": "Большая Жемчужина",
+    "ru_fixed": "Бол. жемчуг"
+  },
+  "tbl_item_names_00108_877490": {
+    "en": "Stardust",
+    "ru": "Звёздная пыль",
+    "ru_fixed": "Звёзд. пыль"
+  },
+  "tbl_item_names_00109_8774BC": {
+    "en": "Star Piece",
+    "ru": "Осколок звезды",
+    "ru_fixed": "Оск. звезды"
+  },
+  "tbl_item_names_00110_8774E8": {
+    "en": "Nugget",
+    "ru": "Самородок"
+  },
+  "tbl_item_names_00111_877514": {
+    "en": "Heart Scale",
+    "ru": "Сердечная Чешуя",
+    "ru_fixed": "Чешуя-сердце"
+  },
+  "tbl_item_names_00112_877540": {
+    "en": "Protector",
+    "ru": "Защитник"
+  },
+  "tbl_item_names_00113_87756C": {
+    "en": "Magmarizer",
+    "ru": "Магмарайзер"
+  },
+  "tbl_item_names_00114_877598": {
+    "en": "Rare Bone",
+    "ru": "Редкая кость"
+  },
+  "tbl_item_names_00115_8775C4": {
+    "en": "Prism Scale",
+    "ru": "Призматическая Чешуя",
+    "ru_fixed": "Призм. чешуя"
+  },
+  "tbl_item_names_00116_8775F0": {
+    "en": "Sachet",
+    "ru": "Саше"
+  },
+  "tbl_item_names_00117_87761C": {
+    "en": "Whip Dream",
+    "ru": "Сладк. мечта"
+  },
+  "tbl_item_names_00118_877648": {
+    "en": "Enigma Berry",
+    "ru": "Ягода Энигма"
+  },
+  "tbl_item_names_00119_877674": {
+    "en": "Mega Cuff",
+    "ru": "Мега-манжета"
+  },
+  "tbl_item_names_00120_8776A0": {
+    "en": "Mega Tiara",
+    "ru": "Мега Тиара"
+  },
+  "tbl_item_names_00121_8776CC": {
+    "en": "Orange Mail",
+    "ru": "Апельсиновая Почта",
+    "ru_fixed": "Оранж. почта"
+  },
+  "tbl_item_names_00122_8776F8": {
+    "en": "Harbor Mail",
+    "ru": "Гаванская Почта",
+    "ru_fixed": "Почта гавани"
+  },
+  "tbl_item_names_00123_877724": {
+    "en": "Glitter Mail",
+    "ru": "Блестящая почта",
+    "ru_fixed": "Блест. почта"
+  },
+  "tbl_item_names_00124_877750": {
+    "en": "Mech Mail",
+    "ru": "Механическая почта",
+    "ru_fixed": "Мех. почта"
+  },
+  "tbl_item_names_00125_87777C": {
+    "en": "Wood Mail",
+    "ru": "Деревянная почта",
+    "ru_fixed": "Дерев. почта"
+  },
+  "tbl_item_names_00126_8777A8": {
+    "en": "Wave Mail",
+    "ru": "Волновая почта",
+    "ru_fixed": "Волн. почта"
+  },
+  "tbl_item_names_00127_8777D4": {
+    "en": "Bead Mail",
+    "ru": "Бусинная почта",
+    "ru_fixed": "Бусин. почта"
+  },
+  "tbl_item_names_00128_877800": {
+    "en": "Shadow Mail",
+    "ru": "Теневая Почта",
+    "ru_fixed": "Тенев. почта"
+  },
+  "tbl_item_names_00129_87782C": {
+    "en": "Tropic Mail",
+    "ru": "Тропическая Почта",
+    "ru_fixed": "Троп. почта"
+  },
+  "tbl_item_names_00130_877858": {
+    "en": "Dream Mail",
+    "ru": "Почта Мечты"
+  },
+  "tbl_item_names_00131_877884": {
+    "en": "Fab Mail",
+    "ru": "Модная Почта"
+  },
+  "tbl_item_names_00132_8778B0": {
+    "en": "Retro Mail",
+    "ru": "Ретро-Почта"
+  },
+  "tbl_item_names_00133_8778DC": {
+    "en": "Cheri Berry",
+    "ru": "Ягода Чери"
+  },
+  "tbl_item_names_00134_877908": {
+    "en": "Chesto Berry",
+    "ru": "Ягода Често"
+  },
+  "tbl_item_names_00135_877934": {
+    "en": "Pecha Berry",
+    "ru": "Ягода Печа"
+  },
+  "tbl_item_names_00136_877960": {
+    "en": "Rawst Berry",
+    "ru": "Ягода Роуст"
+  },
+  "tbl_item_names_00137_87798C": {
+    "en": "Aspear Berry",
+    "ru": "Ягода Аспер"
+  },
+  "tbl_item_names_00138_8779B8": {
+    "en": "Leppa Berry",
+    "ru": "Ягода Леппа"
+  },
+  "tbl_item_names_00139_8779E4": {
+    "en": "Oran Berry",
+    "ru": "Ягода Оран"
+  },
+  "tbl_item_names_00140_877A10": {
+    "en": "Persim Berry",
+    "ru": "Ягода Персим"
+  },
+  "tbl_item_names_00141_877A3C": {
+    "en": "Lum Berry",
+    "ru": "Ягода Люм"
+  },
+  "tbl_item_names_00142_877A68": {
+    "en": "Sitrus Berry",
+    "ru": "Ягода Ситрус"
+  },
+  "tbl_item_names_00143_877A94": {
+    "en": "Figy Berry",
+    "ru": "Ягода Фиги"
+  },
+  "tbl_item_names_00144_877AC0": {
+    "en": "Wiki Berry",
+    "ru": "Ягода Вики"
+  },
+  "tbl_item_names_00145_877AEC": {
+    "en": "Mago Berry",
+    "ru": "Ягода Маго"
+  },
+  "tbl_item_names_00146_877B18": {
+    "en": "Aguav Berry",
+    "ru": "Ягода Агуав"
+  },
+  "tbl_item_names_00147_877B44": {
+    "en": "Iapapa Berry",
+    "ru": "Ягода Иапапа"
+  },
+  "tbl_item_names_00148_877B70": {
+    "en": "Razz Berry",
+    "ru": "Ягода Разз"
+  },
+  "tbl_item_names_00149_877B9C": {
+    "en": "Bluk Berry",
+    "ru": "Ягода Блук"
+  },
+  "tbl_item_names_00150_877BC8": {
+    "en": "Nanab Berry",
+    "ru": "Ягода Нанаб"
+  },
+  "tbl_item_names_00151_877BF4": {
+    "en": "Wepear Berry",
+    "ru": "Ягода Вепер"
+  },
+  "tbl_item_names_00152_877C20": {
+    "en": "Pinap Berry",
+    "ru": "Ягода Пинап"
+  },
+  "tbl_item_names_00153_877C4C": {
+    "en": "Pomeg Berry",
+    "ru": "Ягода Помег"
+  },
+  "tbl_item_names_00154_877C78": {
+    "en": "Kelpsy Berry",
+    "ru": "Ягода Кельпси",
+    "ru_fixed": "Яг. Кельпси"
+  },
+  "tbl_item_names_00155_877CA4": {
+    "en": "Qualot Berry",
+    "ru": "Ягода Квалот"
+  },
+  "tbl_item_names_00156_877CD0": {
+    "en": "Hondew Berry",
+    "ru": "Ягода Хондев"
+  },
+  "tbl_item_names_00157_877CFC": {
+    "en": "Grepa Berry",
+    "ru": "Ягода Грепа"
+  },
+  "tbl_item_names_00158_877D28": {
+    "en": "Tamato Berry",
+    "ru": "Ягода Тамато"
+  },
+  "tbl_item_names_00159_877D54": {
+    "en": "Cornn Berry",
+    "ru": "Ягода Корнн"
+  },
+  "tbl_item_names_00160_877D80": {
+    "en": "Magost Berry",
+    "ru": "Ягода Магост"
+  },
+  "tbl_item_names_00161_877DAC": {
+    "en": "Rabuta Berry",
+    "ru": "Ягода Рабута"
+  },
+  "tbl_item_names_00162_877DD8": {
+    "en": "Nomel Berry",
+    "ru": "Ягода Номел"
+  },
+  "tbl_item_names_00163_877E04": {
+    "en": "Spelon Berry",
+    "ru": "Ягода Спелон"
+  },
+  "tbl_item_names_00164_877E30": {
+    "en": "Pamtre Berry",
+    "ru": "Ягода Памтре"
+  },
+  "tbl_item_names_00165_877E5C": {
+    "en": "Watmel Berry",
+    "ru": "Ягода Ватмел"
+  },
+  "tbl_item_names_00166_877E88": {
+    "en": "Durin Berry",
+    "ru": "Ягода Дурин"
+  },
+  "tbl_item_names_00167_877EB4": {
+    "en": "Belue Berry",
+    "ru": "Ягода Белуэ"
+  },
+  "tbl_item_names_00168_877EE0": {
+    "en": "Liechi Berry",
+    "ru": "Ягода Лиэчи"
+  },
+  "tbl_item_names_00169_877F0C": {
+    "en": "Ganlon Berry",
+    "ru": "Ягода Ганлон"
+  },
+  "tbl_item_names_00170_877F38": {
+    "en": "Salac Berry",
+    "ru": "Ягода Салак"
+  },
+  "tbl_item_names_00171_877F64": {
+    "en": "Petaya Berry",
+    "ru": "Ягода Петая"
+  },
+  "tbl_item_names_00172_877F90": {
+    "en": "Apicot Berry",
+    "ru": "Ягода Апикот"
+  },
+  "tbl_item_names_00173_877FBC": {
+    "en": "Lansat Berry",
+    "ru": "Ягода Лансат"
+  },
+  "tbl_item_names_00174_877FE8": {
+    "en": "Starf Berry",
+    "ru": "Звездная Ягода",
+    "ru_fixed": "Ягода Старф"
+  },
+  "tbl_item_names_00175_878014": {
+    "en": ""
+  },
+  "tbl_item_names_00176_878040": {
+    "en": "Choice Band",
+    "ru": "Повязка Выбора",
+    "ru_fixed": "Повязка выб."
+  },
+  "tbl_item_names_00177_87806C": {
+    "en": "Choice Specs",
+    "ru": "Очки выбора"
+  },
+  "tbl_item_names_00178_878098": {
+    "en": "Choice Scarf",
+    "ru": "Шарф выбора"
+  },
+  "tbl_item_names_00180_8780F0": {
+    "en": "White Herb",
+    "ru": "Белый Травяной Средство",
+    "ru_fixed": "Белая трава"
+  },
+  "tbl_item_names_00181_87811C": {
+    "en": "Macho Brace",
+    "ru": "Браслет Мачо"
+  },
+  "tbl_item_names_00182_878148": {
+    "en": "Exp. Share",
+    "ru": "Общая доля"
+  },
+  "tbl_item_names_00183_878174": {
+    "en": "Quick Claw",
+    "ru": "Быстрый коготь",
+    "ru_fixed": "Быстрокоготь"
+  },
+  "tbl_item_names_00184_8781A0": {
+    "en": "Soothe Bell",
+    "ru": "Успокаивающий Колокольчик",
+    "ru_fixed": "Колок. покоя"
+  },
+  "tbl_item_names_00185_8781CC": {
+    "en": "Mental Herb",
+    "ru": "Травяной Успокоитель",
+    "ru_fixed": "Мент. трава"
+  },
+  "tbl_item_names_00186_8781F8": {
+    "en": ""
+  },
+  "tbl_item_names_00187_878224": {
+    "en": "King’s Rock",
+    "ru": "Король Камень",
+    "ru_fixed": "Царь-камень"
+  },
+  "tbl_item_names_00189_87827C": {
+    "en": "Amulet Coin",
+    "ru": "Амулет-монета",
+    "ru_fixed": "Амулет монет"
+  },
+  "tbl_item_names_00190_8782A8": {
+    "en": "Cleanse Tag",
+    "ru": "Талисман Очищения",
+    "ru_fixed": "Оберег"
+  },
+  "tbl_item_names_00191_8782D4": {
+    "en": "Soul Dew",
+    "ru": "Роса души"
+  },
+  "tbl_item_names_00194_878358": {
+    "en": "Smoke Ball",
+    "ru": "Дымовой шар"
+  },
+  "tbl_item_names_00195_878384": {
+    "en": "Everstone",
+    "ru": "Вечнокамень"
+  },
+  "tbl_item_names_00196_8783B0": {
+    "en": "Focus Band",
+    "ru": "Фокус-Браслет",
+    "ru_fixed": "Фокус-лента"
+  },
+  "tbl_item_names_00197_8783DC": {
+    "en": "Lucky Egg",
+    "ru": "Счастливое Яйцо",
+    "ru_fixed": "Счастл. яйцо"
+  },
+  "tbl_item_names_00198_878408": {
+    "en": "Scope Lens",
+    "ru": "Прицельная Линза",
+    "ru_fixed": "Приц. линза"
+  },
+  "tbl_item_names_00199_878434": {
+    "en": "Metal Coat",
+    "ru": "Металлический Плащ",
+    "ru_fixed": "Метал. плащ"
+  },
+  "tbl_item_names_00200_878460": {
+    "en": "Leftovers",
+    "ru": "Остатки"
+  },
+  "tbl_item_names_00201_87848C": {
+    "en": "Dragon Scale",
+    "ru": "Драконья чешуя",
+    "ru_fixed": "Драк. чешуя"
+  },
+  "tbl_item_names_00202_8784B8": {
+    "en": "Light Ball",
+    "ru": "Световой шар"
+  },
+  "tbl_item_names_00203_8784E4": {
+    "en": "Soft Sand",
+    "ru": "Мягкий песок"
+  },
+  "tbl_item_names_00204_878510": {
+    "en": "Hard Stone",
+    "ru": "Твердый Камень",
+    "ru_fixed": "Твердокамень"
+  },
+  "tbl_item_names_00205_87853C": {
+    "en": "Miracle Seed",
+    "ru": "Чудесное семя",
+    "ru_fixed": "Чудесн. семя"
+  },
+  "tbl_item_names_00207_878594": {
+    "en": "Black Belt",
+    "ru": "Чёрный пояс"
+  },
+  "tbl_item_names_00208_8785C0": {
+    "en": "Magnet",
+    "ru": "Магнит"
+  },
+  "tbl_item_names_00209_8785EC": {
+    "en": "Mystic Water",
+    "ru": "Мистическая вода",
+    "ru_fixed": "Мистич. вода"
+  },
+  "tbl_item_names_00210_878618": {
+    "en": "Sharp Beak",
+    "ru": "Острый Клюв"
+  },
+  "tbl_item_names_00211_878644": {
+    "en": "Poison Barb",
+    "ru": "Ядовитый Шип"
+  },
+  "tbl_item_names_00213_87869C": {
+    "en": "Spell Tag",
+    "ru": "Закладка заклинания",
+    "ru_fixed": "Метка чар"
+  },
+  "tbl_item_names_00215_8786F4": {
+    "en": "Charcoal",
+    "ru": "Уголь"
+  },
+  "tbl_item_names_00216_878720": {
+    "en": "Dragon Fang",
+    "ru": "Клык Дракона"
+  },
+  "tbl_item_names_00217_87874C": {
+    "en": "Silk Scarf",
+    "ru": "Шелковый Платок",
+    "ru_fixed": "Шёлков. шарф"
+  },
+  "tbl_item_names_00218_878778": {
+    "en": "Up-Grade",
+    "ru": "Апгрейд"
+  },
+  "tbl_item_names_00219_8787A4": {
+    "en": "Shell Bell",
+    "ru": "Раковина-Колокольчик",
+    "ru_fixed": "Звон-ракушка"
+  },
+  "tbl_item_names_00220_8787D0": {
+    "en": "Sea Incense",
+    "ru": "Морской Копал",
+    "ru_fixed": "Аромат моря"
+  },
+  "tbl_item_names_00221_8787FC": {
+    "en": "Lax Incense",
+    "ru": "Ленивый Копал",
+    "ru_fixed": "Аромат лени"
+  },
+  "tbl_item_names_00222_878828": {
+    "en": "Lucky Punch",
+    "ru": "Счастливый Удар",
+    "ru_fixed": "Счастл. удар"
+  },
+  "tbl_item_names_00223_878854": {
+    "en": "Metal Powder",
+    "ru": "Металлический порошок",
+    "ru_fixed": "Метал. пудра"
+  },
+  "tbl_item_names_00224_878880": {
+    "en": "Thick Club",
+    "ru": "Толстый Дубина",
+    "ru_fixed": "Тяж. дубина"
+  },
+  "tbl_item_names_00225_8788AC": {
+    "en": "Leek",
+    "ru": "Лук-порей"
+  },
+  "tbl_item_names_00226_8788D8": {
+    "en": "Rocky Helmet",
+    "ru": "Крепкий шлем"
+  },
+  "tbl_item_names_00227_878904": {
+    "en": "Weak Policy",
+    "ru": "Слабая Политика",
+    "ru_fixed": "Страховка"
+  },
+  "tbl_item_names_00228_878930": {
+    "en": "Pearl String",
+    "ru": "Жемчужная нить",
+    "ru_fixed": "Нить жемчуга"
+  },
+  "tbl_item_names_00229_87895C": {
+    "en": "Big Nugget",
+    "ru": "Большой самородок",
+    "ru_fixed": "Самородище"
+  },
+  "tbl_item_names_00230_878988": {
+    "en": "Razor Claw",
+    "ru": "Острый Коготь",
+    "ru_fixed": "Острокоготь"
+  },
+  "tbl_item_names_00231_8789B4": {
+    "en": "Razor Fang",
+    "ru": "Острый Клык"
+  },
+  "tbl_item_names_00232_8789E0": {
+    "en": "Reaper Cloth",
+    "ru": "Плащ жнеца"
+  },
+  "tbl_item_names_00233_878A0C": {
+    "en": "Dubious Disc",
+    "ru": "Подозрительный диск",
+    "ru_fixed": "Сомнит. диск"
+  },
+  "tbl_item_names_00234_878A38": {
+    "en": "Electirizer",
+    "ru": "Электризатор"
+  },
+  "tbl_item_names_00235_878A64": {
+    "en": "Expert Belt",
+    "ru": "Пояс Эксперта",
+    "ru_fixed": "Пояс мастера"
+  },
+  "tbl_item_names_00236_878A90": {
+    "en": "Power Herb",
+    "ru": "Мощная Трава"
+  },
+  "tbl_item_names_00237_878ABC": {
+    "en": "Wide Lens",
+    "ru": "Широкоугольный объектив",
+    "ru_fixed": "Широк. линза"
+  },
+  "tbl_item_names_00238_878AE8": {
+    "en": "Zoom Lens",
+    "ru": "Телескопический объектив",
+    "ru_fixed": "Зум-объектив"
+  },
+  "tbl_item_names_00239_878B14": {
+    "en": "Destiny Knot",
+    "ru": "Узел Судьбы"
+  },
+  "tbl_item_names_00240_878B40": {
+    "en": "Smooth Rock",
+    "ru": "Гладкий Камень",
+    "ru_fixed": "Глад. камень"
+  },
+  "tbl_item_names_00241_878B6C": {
+    "en": "Damp Rock",
+    "ru": "Влажный камень",
+    "ru_fixed": "Влаж. камень"
+  },
+  "tbl_item_names_00242_878B98": {
+    "en": "Heat Rock",
+    "ru": "Камень жара"
+  },
+  "tbl_item_names_00243_878BC4": {
+    "en": "Icy Rock",
+    "ru": "Ледяной Камень",
+    "ru_fixed": "Лёд. глыба"
+  },
+  "tbl_item_names_00244_878BF0": {
+    "en": "Power Bracer",
+    "ru": "Рукав Силы"
+  },
+  "tbl_item_names_00245_878C1C": {
+    "en": "Power Belt",
+    "ru": "Пояс силы"
+  },
+  "tbl_item_names_00246_878C48": {
+    "en": "Power Lens",
+    "ru": "Линза Силы"
+  },
+  "tbl_item_names_00247_878C74": {
+    "en": "Power Band",
+    "ru": "Повязка силы"
+  },
+  "tbl_item_names_00248_878CA0": {
+    "en": "Power Anklet",
+    "ru": "Накладка Силы",
+    "ru_fixed": "Браслет силы"
+  },
+  "tbl_item_names_00249_878CCC": {
+    "en": "Power Weight",
+    "ru": "Груз силы"
+  },
+  "tbl_item_names_00250_878CF8": {
+    "en": "Big Root",
+    "ru": "Большой Корень",
+    "ru_fixed": "Бол. корень"
+  },
+  "tbl_item_names_00251_878D24": {
+    "en": "Odd Keystone",
+    "ru": "Необычный Ключ",
+    "ru_fixed": "Странн. ключ"
+  },
+  "tbl_item_names_00252_878D50": {
+    "en": "Luck Incense",
+    "ru": "Аромат удачи"
+  },
+  "tbl_item_names_00253_878D7C": {
+    "en": "Full Incense",
+    "ru": "Тяж. аромат"
+  },
+  "tbl_item_names_00254_878DA8": {
+    "en": "Odd Incense",
+    "ru": "Странное благовоние",
+    "ru_fixed": "Аромат чуда"
+  },
+  "tbl_item_names_00255_878DD4": {
+    "en": "Pure Incense",
+    "ru": "Чист. аромат"
+  },
+  "tbl_item_names_00256_878E00": {
+    "en": "Rock Incense",
+    "ru": "Скальные благовония",
+    "ru_fixed": "Аромат скал"
+  },
+  "tbl_item_names_00257_878E2C": {
+    "en": "Rose Incense",
+    "ru": "Благовония Розы",
+    "ru_fixed": "Аромат розы"
+  },
+  "tbl_item_names_00258_878E58": {
+    "en": "Wave Incense",
+    "ru": "Волна благовоний",
+    "ru_fixed": "Аромат волн"
+  },
+  "tbl_item_names_00259_878E84": {
+    "en": "Mach Bike",
+    "ru": "Велосипед Мэч",
+    "ru_fixed": "Велосип. Мэч"
+  },
+  "tbl_item_names_00260_878EB0": {
+    "en": "Coin Case",
+    "ru": "Коробка с монетами",
+    "ru_fixed": "Кошель монет"
+  },
+  "tbl_item_names_00262_878F08": {
+    "en": "Old Rod",
+    "ru": "Старая удочка",
+    "ru_fixed": "Стар. удочка"
+  },
+  "tbl_item_names_00263_878F34": {
+    "en": "Good Rod",
+    "ru": "Хорошая удочка",
+    "ru_fixed": "Хор. удочка"
+  },
+  "tbl_item_names_00264_878F60": {
+    "en": "Super Rod",
+    "ru": "Супер-удочка"
+  },
+  "tbl_item_names_00265_878F8C": {
+    "en": "SS. Ticket",
+    "ru": "Билет СС."
+  },
+  "tbl_item_names_00266_878FB8": {
+    "en": "Grubby Hanky",
+    "ru": "Грязный Платок",
+    "ru_fixed": "Гр. платок"
+  },
+  "tbl_item_names_00267_878FE4": {
+    "en": "Uniform",
+    "ru": "Форма"
+  },
+  "tbl_item_names_00268_879010": {
+    "en": "Dynamax Band",
+    "ru": "Повязка Динамакса",
+    "ru_fixed": "Дин. браслет"
+  },
+  "tbl_item_names_00270_879068": {
+    "en": "Fashion Case",
+    "ru": "Модный чемодан",
+    "ru_fixed": "Модн. кейс"
+  },
+  "tbl_item_names_00271_879094": {
+    "en": "Basement Key",
+    "ru": "Ключ от подвала",
+    "ru_fixed": "Ключ подвала"
+  },
+  "tbl_item_names_00273_8790EC": {
+    "en": "Poké Ball",
+    "ru": "Покебол"
+  },
+  "tbl_item_names_00274_879118": {
+    "en": "Letter",
+    "ru": "Письмо"
+  },
+  "tbl_item_names_00275_879144": {
+    "en": "Eon Ticket",
+    "ru": "Билет Эон"
+  },
+  "tbl_item_names_00276_879170": {
+    "en": "Red Orb",
+    "ru": "Красный шар"
+  },
+  "tbl_item_names_00277_87919C": {
+    "en": "Blue Orb",
+    "ru": "Синий шар"
+  },
+  "tbl_item_names_00278_8791C8": {
+    "en": "Stat Scanner",
+    "ru": "Сканер Характеристик",
+    "ru_fixed": "Сканер стат."
+  },
+  "tbl_item_names_00279_8791F4": {
+    "en": "Go-Goggles",
+    "ru": "Го-Очки"
+  },
+  "tbl_item_names_00280_879220": {
+    "en": "Meteorite",
+    "ru": "Метеорит"
+  },
+  "tbl_item_names_00281_87924C": {
+    "en": "Barrier Key",
+    "ru": "Ключ Барьера"
+  },
+  "tbl_item_names_00282_879278": {
+    "en": "Key Card: 2",
+    "ru": "Ключ-карта: 2",
+    "ru_fixed": "Ключ-карта 2"
+  },
+  "tbl_item_names_00283_8792A4": {
+    "en": "Key Card: 3",
+    "ru": "Ключ-карта: 3",
+    "ru_fixed": "Ключ-карта 3"
+  },
+  "tbl_item_names_00284_8792D0": {
+    "en": "Rm. 6 Key",
+    "ru": "Ключ от комнаты 6",
+    "ru_fixed": "Ключ комн. 6"
+  },
+  "tbl_item_names_00285_8792FC": {
+    "en": "Storage Key",
+    "ru": "Ключ от склада",
+    "ru_fixed": "Ключ склада"
+  },
+  "tbl_item_names_00286_879328": {
+    "en": "Root Fossil",
+    "ru": "Окаменелость корня",
+    "ru_fixed": "Окам. корня"
+  },
+  "tbl_item_names_00287_879354": {
+    "en": "Claw Fossil",
+    "ru": "Окаменелость когтя",
+    "ru_fixed": "Окам. когтя"
+  },
+  "tbl_item_names_00288_879380": {
+    "en": "Devon Scope",
+    "ru": "Скоп Девон"
+  },
+  "tbl_item_names_00289_8793AC": {
+    "en": "TM01",
+    "ru": "ТМ01"
+  },
+  "tbl_item_names_00290_8793D8": {
+    "en": "TM02",
+    "ru": "ТМ02"
+  },
+  "tbl_item_names_00291_879404": {
+    "en": "TM03",
+    "ru": "ТМ03"
+  },
+  "tbl_item_names_00292_879430": {
+    "en": "TM04",
+    "ru": "ТМ04"
+  },
+  "tbl_item_names_00293_87945C": {
+    "en": "TM05",
+    "ru": "ТМ05"
+  },
+  "tbl_item_names_00294_879488": {
+    "en": "TM06",
+    "ru": "ТМ06"
+  },
+  "tbl_item_names_00295_8794B4": {
+    "en": "TM07",
+    "ru": "ТМ07"
+  },
+  "tbl_item_names_00296_8794E0": {
+    "en": "TM08",
+    "ru": "ТМ08"
+  },
+  "tbl_item_names_00297_87950C": {
+    "en": "TM09",
+    "ru": "ТМ09"
+  },
+  "tbl_item_names_00298_879538": {
+    "en": "TM10",
+    "ru": "ТМ10"
+  },
+  "tbl_item_names_00299_879564": {
+    "en": "TM11",
+    "ru": "ТМ11"
+  },
+  "tbl_item_names_00300_879590": {
+    "en": "TM12",
+    "ru": "ТМ12"
+  },
+  "tbl_item_names_00301_8795BC": {
+    "en": "TM13",
+    "ru": "ТМ13"
+  },
+  "tbl_item_names_00302_8795E8": {
+    "en": "TM14",
+    "ru": "ТМ14"
+  },
+  "tbl_item_names_00303_879614": {
+    "en": "TM15",
+    "ru": "ТМ15"
+  },
+  "tbl_item_names_00304_879640": {
+    "en": "TM16",
+    "ru": "ТМ16"
+  },
+  "tbl_item_names_00305_87966C": {
+    "en": "TM17",
+    "ru": "ТМ17"
+  },
+  "tbl_item_names_00306_879698": {
+    "en": "TM18",
+    "ru": "ТМ18"
+  },
+  "tbl_item_names_00307_8796C4": {
+    "en": "TM19",
+    "ru": "ТМ19"
+  },
+  "tbl_item_names_00308_8796F0": {
+    "en": "TM20",
+    "ru": "ТМ20"
+  },
+  "tbl_item_names_00309_87971C": {
+    "en": "TM21",
+    "ru": "ТМ21"
+  },
+  "tbl_item_names_00310_879748": {
+    "en": "TM22",
+    "ru": "ТМ22"
+  },
+  "tbl_item_names_00311_879774": {
+    "en": "TM23",
+    "ru": "ТМ23"
+  },
+  "tbl_item_names_00312_8797A0": {
+    "en": "TM24",
+    "ru": "ТМ24"
+  },
+  "tbl_item_names_00313_8797CC": {
+    "en": "TM25",
+    "ru": "ТМ25"
+  },
+  "tbl_item_names_00314_8797F8": {
+    "en": "TM26",
+    "ru": "ТМ26"
+  },
+  "tbl_item_names_00315_879824": {
+    "en": "TM27",
+    "ru": "ТМ27"
+  },
+  "tbl_item_names_00316_879850": {
+    "en": "TM28",
+    "ru": "ТМ28"
+  },
+  "tbl_item_names_00317_87987C": {
+    "en": "TM29",
+    "ru": "ТМ29"
+  },
+  "tbl_item_names_00318_8798A8": {
+    "en": "TM30",
+    "ru": "ТМ30"
+  },
+  "tbl_item_names_00319_8798D4": {
+    "en": "TM31",
+    "ru": "ТМ31"
+  },
+  "tbl_item_names_00320_879900": {
+    "en": "TM32",
+    "ru": "ТМ32"
+  },
+  "tbl_item_names_00321_87992C": {
+    "en": "TM33",
+    "ru": "ТМ33"
+  },
+  "tbl_item_names_00322_879958": {
+    "en": "TM34",
+    "ru": "ТМ34"
+  },
+  "tbl_item_names_00323_879984": {
+    "en": "TM35",
+    "ru": "ТМ35"
+  },
+  "tbl_item_names_00324_8799B0": {
+    "en": "TM36",
+    "ru": "ТМ36"
+  },
+  "tbl_item_names_00325_8799DC": {
+    "en": "TM37",
+    "ru": "ТМ37"
+  },
+  "tbl_item_names_00326_879A08": {
+    "en": "TM38",
+    "ru": "ТМ38"
+  },
+  "tbl_item_names_00327_879A34": {
+    "en": "TM39",
+    "ru": "ТМ39"
+  },
+  "tbl_item_names_00328_879A60": {
+    "en": "TM40",
+    "ru": "ТМ40"
+  },
+  "tbl_item_names_00329_879A8C": {
+    "en": "TM41",
+    "ru": "ТМ41"
+  },
+  "tbl_item_names_00330_879AB8": {
+    "en": "TM42",
+    "ru": "ТМ42"
+  },
+  "tbl_item_names_00331_879AE4": {
+    "en": "TM43",
+    "ru": "ТМ43"
+  },
+  "tbl_item_names_00332_879B10": {
+    "en": "TM44",
+    "ru": "ТМ44"
+  },
+  "tbl_item_names_00333_879B3C": {
+    "en": "TM45",
+    "ru": "ТМ45"
+  },
+  "tbl_item_names_00334_879B68": {
+    "en": "TM46",
+    "ru": "ТМ46"
+  },
+  "tbl_item_names_00335_879B94": {
+    "en": "TM47",
+    "ru": "ТМ47"
+  },
+  "tbl_item_names_00336_879BC0": {
+    "en": "TM48",
+    "ru": "ТМ48"
+  },
+  "tbl_item_names_00337_879BEC": {
+    "en": "TM49",
+    "ru": "ТМ49"
+  },
+  "tbl_item_names_00338_879C18": {
+    "en": "TM50",
+    "ru": "ТМ50"
+  },
+  "tbl_item_names_00339_879C44": {
+    "en": "TM51",
+    "ru": "ТМ51"
+  },
+  "tbl_item_names_00340_879C70": {
+    "en": "TM52",
+    "ru": "ТМ52"
+  },
+  "tbl_item_names_00341_879C9C": {
+    "en": "TM53",
+    "ru": "ТМ53"
+  },
+  "tbl_item_names_00342_879CC8": {
+    "en": "TM54",
+    "ru": "ТМ54"
+  },
+  "tbl_item_names_00343_879CF4": {
+    "en": "TM55",
+    "ru": "ТМ55"
+  },
+  "tbl_item_names_00344_879D20": {
+    "en": "TM56",
+    "ru": "ТМ56"
+  },
+  "tbl_item_names_00345_879D4C": {
+    "en": "TM57",
+    "ru": "ТМ57"
+  },
+  "tbl_item_names_00346_879D78": {
+    "en": "TM58",
+    "ru": "ТМ58"
+  },
+  "tbl_item_names_00347_879DA4": {
+    "en": "????????????"
+  },
+  "tbl_item_names_00348_879DD0": {
+    "en": "Costume Box",
+    "ru": "Коробка Костюмов",
+    "ru_fixed": "Гардероб"
+  },
+  "tbl_item_names_00349_879DFC": {
+    "en": "Parcel",
+    "ru": "Посылка"
+  },
+  "tbl_item_names_00350_879E28": {
+    "en": "Jade Orb",
+    "ru": "Нефритовая Сфера",
+    "ru_fixed": "Нефр. сфера"
+  },
+  "tbl_item_names_00351_879E54": {
+    "en": "Grimy Socks",
+    "ru": "Грязные носки",
+    "ru_fixed": "Грязн. носки"
+  },
+  "tbl_item_names_00352_879E80": {
+    "en": "Package",
+    "ru": "Пакет"
+  },
+  "tbl_item_names_00353_879EAC": {
+    "en": "Mega Ring",
+    "ru": "Мега-Кольцо"
+  },
+  "tbl_item_names_00354_879ED8": {
+    "en": "Old Amber",
+    "ru": "Древний Янтарь",
+    "ru_fixed": "Стар. янтарь"
+  },
+  "tbl_item_names_00355_879F04": {
+    "en": "Key Card: 1",
+    "ru": "Ключ-карта: 1",
+    "ru_fixed": "Ключ-карта 1"
+  },
+  "tbl_item_names_00356_879F30": {
+    "en": "Time Turner",
+    "ru": "Поворот Времени",
+    "ru_fixed": "Хроноворот"
+  },
+  "tbl_item_names_00357_879F5C": {
+    "en": "Helix Fossil",
+    "ru": "Спиральная окаменелость",
+    "ru_fixed": "Окам. витка"
+  },
+  "tbl_item_names_00358_879F88": {
+    "en": "Dome Fossil",
+    "ru": "Окаменелость купола",
+    "ru_fixed": "Окам. купол"
+  },
+  "tbl_item_names_00359_879FB4": {
+    "en": "Baby Monitor",
+    "ru": "Радионяня"
+  },
+  "tbl_item_names_00360_879FE0": {
+    "en": "Motorcycle",
+    "ru": "Мотоцикл"
+  },
+  "tbl_item_names_00361_87A00C": {
+    "en": "Town Map",
+    "ru": "Карта города"
+  },
+  "tbl_item_names_00362_87A038": {
+    "en": "VS Seeker",
+    "ru": "Искатель поединков",
+    "ru_fixed": "Искат. поед."
+  },
+  "tbl_item_names_00364_87A090": {
+    "en": "TM Case",
+    "ru": "Кейс для ТМ"
+  },
+  "tbl_item_names_00365_87A0BC": {
+    "en": "Berry Pouch",
+    "ru": "Сумочка для ягод",
+    "ru_fixed": "Сумка ягод"
+  },
+  "tbl_item_names_00366_87A0E8": {
+    "en": "ADM",
+    "ru": "АДМ"
+  },
+  "tbl_item_names_00367_87A114": {
+    "en": "Notebook",
+    "ru": "Блокнот"
+  },
+  "tbl_item_names_00368_87A140": {
+    "en": "Porta-PC",
+    "ru": "Порта-ПК"
+  },
+  "tbl_item_names_00372_87A1F0": {
+    "en": "Powder Jar",
+    "ru": "Банка с Порошком",
+    "ru_fixed": "Банка пудры"
+  },
+  "tbl_item_names_00373_87A21C": {
+    "en": "Lunar Wing",
+    "ru": "Лунное крыло"
+  },
+  "tbl_item_names_00374_87A248": {
+    "en": "Member Card",
+    "ru": "Карта участника",
+    "ru_fixed": "Карта члена"
+  },
+  "tbl_item_names_00375_87A274": {
+    "en": "TM59",
+    "ru": "ТМ59"
+  },
+  "tbl_item_names_00376_87A2A0": {
+    "en": "TM60",
+    "ru": "ТМ60"
+  },
+  "tbl_item_names_00377_87A2CC": {
+    "en": "TM61",
+    "ru": "ТМ61"
+  },
+  "tbl_item_names_00378_87A2F8": {
+    "en": "TM62",
+    "ru": "ТМ62"
+  },
+  "tbl_item_names_00379_87A324": {
+    "en": "TM63",
+    "ru": "ТМ63"
+  },
+  "tbl_item_names_00380_87A350": {
+    "en": "TM64",
+    "ru": "ТМ64"
+  },
+  "tbl_item_names_00381_87A37C": {
+    "en": "TM65",
+    "ru": "ТМ65"
+  },
+  "tbl_item_names_00382_87A3A8": {
+    "en": "TM66",
+    "ru": "ТМ66"
+  },
+  "tbl_item_names_00383_87A3D4": {
+    "en": "TM67",
+    "ru": "ТМ67"
+  },
+  "tbl_item_names_00384_87A400": {
+    "en": "TM68",
+    "ru": "ТМ68"
+  },
+  "tbl_item_names_00385_87A42C": {
+    "en": "TM69",
+    "ru": "ТМ69"
+  },
+  "tbl_item_names_00386_87A458": {
+    "en": "TM70",
+    "ru": "ТМ70"
+  },
+  "tbl_item_names_00387_87A484": {
+    "en": "TM71",
+    "ru": "ТМ71"
+  },
+  "tbl_item_names_00388_87A4B0": {
+    "en": "TM72",
+    "ru": "ТМ72"
+  },
+  "tbl_item_names_00389_87A4DC": {
+    "en": "TM73",
+    "ru": "ТМ73"
+  },
+  "tbl_item_names_00390_87A508": {
+    "en": "TM74",
+    "ru": "ТМ74"
+  },
+  "tbl_item_names_00391_87A534": {
+    "en": "TM75",
+    "ru": "ТМ75"
+  },
+  "tbl_item_names_00392_87A560": {
+    "en": "TM76",
+    "ru": "ТМ76"
+  },
+  "tbl_item_names_00393_87A58C": {
+    "en": "TM77",
+    "ru": "ТМ77"
+  },
+  "tbl_item_names_00394_87A5B8": {
+    "en": "TM78",
+    "ru": "ТМ78"
+  },
+  "tbl_item_names_00395_87A5E4": {
+    "en": "TM79",
+    "ru": "ТМ79"
+  },
+  "tbl_item_names_00396_87A610": {
+    "en": "TM80",
+    "ru": "ТМ80"
+  },
+  "tbl_item_names_00397_87A63C": {
+    "en": "TM81",
+    "ru": "ТМ81"
+  },
+  "tbl_item_names_00398_87A668": {
+    "en": "TM82",
+    "ru": "ТМ82"
+  },
+  "tbl_item_names_00399_87A694": {
+    "en": "TM83",
+    "ru": "ТМ83"
+  },
+  "tbl_item_names_00400_87A6C0": {
+    "en": "TM84",
+    "ru": "ТМ84"
+  },
+  "tbl_item_names_00401_87A6EC": {
+    "en": "TM85",
+    "ru": "ТМ85"
+  },
+  "tbl_item_names_00402_87A718": {
+    "en": "TM86",
+    "ru": "ТМ86"
+  },
+  "tbl_item_names_00403_87A744": {
+    "en": "TM87",
+    "ru": "ТМ87"
+  },
+  "tbl_item_names_00404_87A770": {
+    "en": "TM88",
+    "ru": "ТМ88"
+  },
+  "tbl_item_names_00405_87A79C": {
+    "en": "TM89",
+    "ru": "ТМ89"
+  },
+  "tbl_item_names_00406_87A7C8": {
+    "en": "TM90",
+    "ru": "ТМ90"
+  },
+  "tbl_item_names_00407_87A7F4": {
+    "en": "TM91",
+    "ru": "ТМ91"
+  },
+  "tbl_item_names_00408_87A820": {
+    "en": "TM92",
+    "ru": "ТМ92"
+  },
+  "tbl_item_names_00409_87A84C": {
+    "en": "TM93",
+    "ru": "ТМ93"
+  },
+  "tbl_item_names_00410_87A878": {
+    "en": "TM94",
+    "ru": "ТМ94"
+  },
+  "tbl_item_names_00411_87A8A4": {
+    "en": "TM95",
+    "ru": "ТМ95"
+  },
+  "tbl_item_names_00412_87A8D0": {
+    "en": "TM96",
+    "ru": "ТМ96"
+  },
+  "tbl_item_names_00413_87A8FC": {
+    "en": "TM97",
+    "ru": "ТМ97"
+  },
+  "tbl_item_names_00414_87A928": {
+    "en": "TM98",
+    "ru": "ТМ98"
+  },
+  "tbl_item_names_00415_87A954": {
+    "en": "TM99",
+    "ru": "ТМ99"
+  },
+  "tbl_item_names_00416_87A980": {
+    "en": "TM100",
+    "ru": "ТМ100"
+  },
+  "tbl_item_names_00417_87A9AC": {
+    "en": "TM101",
+    "ru": "ТМ101"
+  },
+  "tbl_item_names_00418_87A9D8": {
+    "en": "TM102",
+    "ru": "ТМ102"
+  },
+  "tbl_item_names_00419_87AA04": {
+    "en": "TM103",
+    "ru": "ТМ103"
+  },
+  "tbl_item_names_00420_87AA30": {
+    "en": "TM104",
+    "ru": "ТМ104"
+  },
+  "tbl_item_names_00421_87AA5C": {
+    "en": "TM105",
+    "ru": "ТМ105"
+  },
+  "tbl_item_names_00422_87AA88": {
+    "en": "TM106",
+    "ru": "ТМ106"
+  },
+  "tbl_item_names_00423_87AAB4": {
+    "en": "TM107",
+    "ru": "ТМ107"
+  },
+  "tbl_item_names_00424_87AAE0": {
+    "en": "TM108",
+    "ru": "ТМ108"
+  },
+  "tbl_item_names_00425_87AB0C": {
+    "en": "TM109",
+    "ru": "ТМ109"
+  },
+  "tbl_item_names_00426_87AB38": {
+    "en": "TM110",
+    "ru": "ТМ110"
+  },
+  "tbl_item_names_00427_87AB64": {
+    "en": "TM111",
+    "ru": "ТМ111"
+  },
+  "tbl_item_names_00428_87AB90": {
+    "en": "TM112",
+    "ru": "ТМ112"
+  },
+  "tbl_item_names_00429_87ABBC": {
+    "en": "TM113",
+    "ru": "ТМ113"
+  },
+  "tbl_item_names_00430_87ABE8": {
+    "en": "TM114",
+    "ru": "ТМ114"
+  },
+  "tbl_item_names_00431_87AC14": {
+    "en": "TM115",
+    "ru": "ТМ115"
+  },
+  "tbl_item_names_00432_87AC40": {
+    "en": "TM116",
+    "ru": "ТМ116"
+  },
+  "tbl_item_names_00433_87AC6C": {
+    "en": "TM117",
+    "ru": "ТМ117"
+  },
+  "tbl_item_names_00434_87AC98": {
+    "en": "TM118",
+    "ru": "ТМ118"
+  },
+  "tbl_item_names_00435_87ACC4": {
+    "en": "TM119",
+    "ru": "ТМ119"
+  },
+  "tbl_item_names_00436_87ACF0": {
+    "en": "TM120",
+    "ru": "ТМ120"
+  },
+  "tbl_item_names_00437_87AD1C": {
+    "en": "HM01",
+    "ru": "ПМ01"
+  },
+  "tbl_item_names_00438_87AD48": {
+    "en": "HM02",
+    "ru": "ПМ02"
+  },
+  "tbl_item_names_00439_87AD74": {
+    "en": "HM03",
+    "ru": "ПМ03"
+  },
+  "tbl_item_names_00440_87ADA0": {
+    "en": "HM04",
+    "ru": "ПМ04"
+  },
+  "tbl_item_names_00441_87ADCC": {
+    "en": "HM05",
+    "ru": "ПМ05"
+  },
+  "tbl_item_names_00442_87ADF8": {
+    "en": "HM06",
+    "ru": "ПМ06"
+  },
+  "tbl_item_names_00443_87AE24": {
+    "en": "HM07",
+    "ru": "ПМ07"
+  },
+  "tbl_item_names_00444_87AE50": {
+    "en": "HM08",
+    "ru": "ПМ08"
+  },
+  "tbl_item_names_00445_87AE7C": {
+    "en": "Necrozium Z",
+    "ru": "Некрозиум З"
+  },
+  "tbl_item_names_00446_87AEA8": {
+    "en": "Venusaurite",
+    "ru": "Венузаврит"
+  },
+  "tbl_item_names_00447_87AED4": {
+    "en": "Charizite X",
+    "ru": "Чаризардит X"
+  },
+  "tbl_item_names_00448_87AF00": {
+    "en": "Charizite Y",
+    "ru": "Чаризардит Y"
+  },
+  "tbl_item_names_00449_87AF2C": {
+    "en": "Blastoisite",
+    "ru": "Бластоизит"
+  },
+  "tbl_item_names_00450_87AF58": {
+    "en": "Beedrillite",
+    "ru": "Бидриллит"
+  },
+  "tbl_item_names_00451_87AF84": {
+    "en": "Pidgeotite",
+    "ru": "Пиджотит"
+  },
+  "tbl_item_names_00452_87AFB0": {
+    "en": "Alakazite",
+    "ru": "Алаказит"
+  },
+  "tbl_item_names_00453_87AFDC": {
+    "en": "Slowbronite",
+    "ru": "Слоубронит"
+  },
+  "tbl_item_names_00454_87B008": {
+    "en": "Gengarite",
+    "ru": "Генгарит"
+  },
+  "tbl_item_names_00455_87B034": {
+    "en": "Kangaskhite",
+    "ru": "Кангасханит"
+  },
+  "tbl_item_names_00456_87B060": {
+    "en": "Pinsirite",
+    "ru": "Пинсирит"
+  },
+  "tbl_item_names_00457_87B08C": {
+    "en": "Gyaradosite",
+    "ru": "Гярадосит"
+  },
+  "tbl_item_names_00458_87B0B8": {
+    "en": "Aerodactite",
+    "ru": "Аэродактилит"
+  },
+  "tbl_item_names_00459_87B0E4": {
+    "en": "Mewtwonite X",
+    "ru": "Мьютунит X"
+  },
+  "tbl_item_names_00460_87B110": {
+    "en": "Mewtwonite Y",
+    "ru": "Мьютунит Y"
+  },
+  "tbl_item_names_00461_87B13C": {
+    "en": "Ampharosite",
+    "ru": "Амфаросит"
+  },
+  "tbl_item_names_00462_87B168": {
+    "en": "Steelixite",
+    "ru": "Стиликсит"
+  },
+  "tbl_item_names_00463_87B194": {
+    "en": "Scizorite",
+    "ru": "Сцизорит"
+  },
+  "tbl_item_names_00464_87B1C0": {
+    "en": "Heracronite",
+    "ru": "Херакронит"
+  },
+  "tbl_item_names_00465_87B1EC": {
+    "en": "Houndoomite",
+    "ru": "Хаундумит"
+  },
+  "tbl_item_names_00466_87B218": {
+    "en": "Tyranitarite",
+    "ru": "Тиранитарит"
+  },
+  "tbl_item_names_00467_87B244": {
+    "en": "Sceptilite",
+    "ru": "Септилит"
+  },
+  "tbl_item_names_00468_87B270": {
+    "en": "Blazikenite",
+    "ru": "Блазикенит"
+  },
+  "tbl_item_names_00469_87B29C": {
+    "en": "Swampertite",
+    "ru": "Свампертит"
+  },
+  "tbl_item_names_00470_87B2C8": {
+    "en": "Gardevoirite",
+    "ru": "Гардевойрит"
+  },
+  "tbl_item_names_00471_87B2F4": {
+    "en": "Sablenite",
+    "ru": "Сабленит"
+  },
+  "tbl_item_names_00472_87B320": {
+    "en": "Mawilite",
+    "ru": "Мавилит"
+  },
+  "tbl_item_names_00473_87B34C": {
+    "en": "Aggronite",
+    "ru": "Аггронит"
+  },
+  "tbl_item_names_00474_87B378": {
+    "en": "Medichamite",
+    "ru": "Медичамит"
+  },
+  "tbl_item_names_00475_87B3A4": {
+    "en": "Manectite",
+    "ru": "Манектит"
+  },
+  "tbl_item_names_00476_87B3D0": {
+    "en": "Sharpedonite",
+    "ru": "Шарпедонит"
+  },
+  "tbl_item_names_00477_87B3FC": {
+    "en": "Cameruptite",
+    "ru": "Камеруптит"
+  },
+  "tbl_item_names_00478_87B428": {
+    "en": "Altarianite",
+    "ru": "Алтарианит"
+  },
+  "tbl_item_names_00479_87B454": {
+    "en": "Banettite",
+    "ru": "Банеттит"
+  },
+  "tbl_item_names_00480_87B480": {
+    "en": "Absolite",
+    "ru": "Абсолит"
+  },
+  "tbl_item_names_00481_87B4AC": {
+    "en": "Glalitite",
+    "ru": "Глалитит"
+  },
+  "tbl_item_names_00482_87B4D8": {
+    "en": "Salamencite",
+    "ru": "Саламенсит"
+  },
+  "tbl_item_names_00483_87B504": {
+    "en": "Metagrossite",
+    "ru": "Метагроссит"
+  },
+  "tbl_item_names_00484_87B530": {
+    "en": "Latiasite",
+    "ru": "Латиасит"
+  },
+  "tbl_item_names_00485_87B55C": {
+    "en": "Latiosite",
+    "ru": "Латиосит"
+  },
+  "tbl_item_names_00486_87B588": {
+    "en": "Lopunnite",
+    "ru": "Лопуннит"
+  },
+  "tbl_item_names_00487_87B5B4": {
+    "en": "Garchompite",
+    "ru": "Гархомпит"
+  },
+  "tbl_item_names_00488_87B5E0": {
+    "en": "Lucarionite",
+    "ru": "Лукарионит"
+  },
+  "tbl_item_names_00489_87B60C": {
+    "en": "Abomasite",
+    "ru": "Абомасит"
+  },
+  "tbl_item_names_00490_87B638": {
+    "en": "Galladite",
+    "ru": "Галлейдит"
+  },
+  "tbl_item_names_00491_87B664": {
+    "en": "Audinite",
+    "ru": "Одинит"
+  },
+  "tbl_item_names_00492_87B690": {
+    "en": "Diancite",
+    "ru": "Диансит"
+  },
+  "tbl_item_names_00494_87B6E8": {
+    "en": "Assault Vest",
+    "ru": "Нарукавник-амулет",
+    "ru_fixed": "Бронежилет"
+  },
+  "tbl_item_names_00495_87B714": {
+    "en": "Eviolite",
+    "ru": "Эвиолит"
+  },
+  "tbl_item_names_00496_87B740": {
+    "en": "Fist Plate",
+    "ru": "Пластина кулака",
+    "ru_fixed": "Пл. кулака"
+  },
+  "tbl_item_names_00497_87B76C": {
+    "en": "Sky Plate",
+    "ru": "Пл. неба"
+  },
+  "tbl_item_names_00498_87B798": {
+    "en": "Toxic Plate",
+    "ru": "Пластинка Токсина",
+    "ru_fixed": "Пл. токсина"
+  },
+  "tbl_item_names_00499_87B7C4": {
+    "en": "Earth Plate",
+    "ru": "Земляная пластина",
+    "ru_fixed": "Пл. земли"
+  },
+  "tbl_item_names_00500_87B7F0": {
+    "en": "Stone Plate",
+    "ru": "Каменная пластина",
+    "ru_fixed": "Пл. камня"
+  },
+  "tbl_item_names_00501_87B81C": {
+    "en": "Insect Plate",
+    "ru": "Насекомая пластина",
+    "ru_fixed": "Пл. жука"
+  },
+  "tbl_item_names_00502_87B848": {
+    "en": "Spooky Plate",
+    "ru": "Жуткая пластина",
+    "ru_fixed": "Пл. жути"
+  },
+  "tbl_item_names_00503_87B874": {
+    "en": "Iron Plate",
+    "ru": "Железная пластина",
+    "ru_fixed": "Пл. железа"
+  },
+  "tbl_item_names_00504_87B8A0": {
+    "en": "Flame Plate",
+    "ru": "Пластина Пламени",
+    "ru_fixed": "Пл. пламени"
+  },
+  "tbl_item_names_00505_87B8CC": {
+    "en": "Splash Plate",
+    "ru": "Пластинка Брызг",
+    "ru_fixed": "Пл. брызг"
+  },
+  "tbl_item_names_00506_87B8F8": {
+    "en": "Meadow Plate",
+    "ru": "Луговая пластина",
+    "ru_fixed": "Пл. луга"
+  },
+  "tbl_item_names_00507_87B924": {
+    "en": "Zap Plate",
+    "ru": "Пл. молний"
+  },
+  "tbl_item_names_00508_87B950": {
+    "en": "Mind Plate",
+    "ru": "Пластина разума",
+    "ru_fixed": "Пл. разума"
+  },
+  "tbl_item_names_00509_87B97C": {
+    "en": "Icicle Plate",
+    "ru": "Ледяная пластина",
+    "ru_fixed": "Пл. сосулек"
+  },
+  "tbl_item_names_00510_87B9A8": {
+    "en": "Draco Plate",
+    "ru": "Пластина Дракона",
+    "ru_fixed": "Пл. дракона"
+  },
+  "tbl_item_names_00511_87B9D4": {
+    "en": "Dread Plate",
+    "ru": "Пластина Ужаса",
+    "ru_fixed": "Пл. ужаса"
+  },
+  "tbl_item_names_00512_87BA00": {
+    "en": "Pixie Plate",
+    "ru": "Пластина Пикси",
+    "ru_fixed": "Пл. фей"
+  },
+  "tbl_item_names_00513_87BA2C": {
+    "en": "Comet Shard",
+    "ru": "Осколок кометы",
+    "ru_fixed": "Оск. кометы"
+  },
+  "tbl_item_names_00515_87BA84": {
+    "en": "Big Malasada",
+    "ru": "Большая маласада",
+    "ru_fixed": "Маласадища"
+  },
+  "tbl_item_names_00516_87BAB0": {
+    "en": "Casteliacone",
+    "ru": "Кастелиакон"
+  },
+  "tbl_item_names_00517_87BADC": {
+    "en": "Lumiose Gale",
+    "ru": "Вихрь Люмиоз"
+  },
+  "tbl_item_names_00518_87BB08": {
+    "en": "Ragecandybar",
+    "ru": "Батон Ярости"
+  },
+  "tbl_item_names_00520_87BB60": {
+    "en": "Old Gateau",
+    "ru": "Старый гато"
+  },
+  "tbl_item_names_00521_87BB8C": {
+    "en": "Skull Fossil",
+    "ru": "Окаменелость черепа",
+    "ru_fixed": "Окам. черепа"
+  },
+  "tbl_item_names_00522_87BBB8": {
+    "en": "Armor Fossil",
+    "ru": "Окаменелость брони",
+    "ru_fixed": "Окам. брони"
+  },
+  "tbl_item_names_00523_87BBE4": {
+    "en": "Cover Fossil",
+    "ru": "Окаменелость панциря",
+    "ru_fixed": "Окам. щита"
+  },
+  "tbl_item_names_00524_87BC10": {
+    "en": "Plume Fossil",
+    "ru": "Окаменелость пера",
+    "ru_fixed": "Окам. пера"
+  },
+  "tbl_item_names_00525_87BC3C": {
+    "en": "Jaw Fossil",
+    "ru": "Челюстная окаменелость",
+    "ru_fixed": "Окам. пасти"
+  },
+  "tbl_item_names_00526_87BC68": {
+    "en": "Sail Fossil",
+    "ru": "Парусной Окаменелость",
+    "ru_fixed": "Окам. паруса"
+  },
+  "tbl_item_names_00527_87BC94": {
+    "en": "Mega Earing",
+    "ru": "Мега сережка"
+  },
+  "tbl_item_names_00528_87BCC0": {
+    "en": "Mega Charm",
+    "ru": "Мега-амулет"
+  },
+  "tbl_item_names_00530_87BD18": {
+    "en": "Mega Anklet",
+    "ru": "Мега накладная",
+    "ru_fixed": "Мегаанклет"
+  },
+  "tbl_item_names_00531_87BD44": {
+    "en": "Mega Pendant",
+    "ru": "Мега-Кулон"
+  },
+  "tbl_item_names_00532_87BD70": {
+    "en": "Adamant Orb",
+    "ru": "Адамантова сфера",
+    "ru_fixed": "Адам. сфера"
+  },
+  "tbl_item_names_00533_87BD9C": {
+    "en": "Lustrous Orb",
+    "ru": "Благородный Орб",
+    "ru_fixed": "Блеск. сфера"
+  },
+  "tbl_item_names_00534_87BDC8": {
+    "en": "Griseous Orb",
+    "ru": "Орб Грисеуса"
+  },
+  "tbl_item_names_00535_87BDF4": {
+    "en": "Gracidea",
+    "ru": "Грасидия"
+  },
+  "tbl_item_names_00536_87BE20": {
+    "en": "DNA Splicers",
+    "ru": "Клин днк"
+  },
+  "tbl_item_names_00537_87BE4C": {
+    "en": "Reveal Glass",
+    "ru": "Стекло Раскрытия",
+    "ru_fixed": "Зерк. истины"
+  },
+  "tbl_item_names_00539_87BEA4": {
+    "en": "Occa Berry",
+    "ru": "Ягода Окка"
+  },
+  "tbl_item_names_00540_87BED0": {
+    "en": "Passho Berry",
+    "ru": "Ягода Пассо"
+  },
+  "tbl_item_names_00541_87BEFC": {
+    "en": "Wacan Berry",
+    "ru": "Ягода Вакан"
+  },
+  "tbl_item_names_00542_87BF28": {
+    "en": "Rindo Berry",
+    "ru": "Ягода Риндо"
+  },
+  "tbl_item_names_00543_87BF54": {
+    "en": "Yache Berry",
+    "ru": "Ячменный ягод",
+    "ru_fixed": "Ягода Яче"
+  },
+  "tbl_item_names_00544_87BF80": {
+    "en": "Chople Berry",
+    "ru": "Ягода Чопль"
+  },
+  "tbl_item_names_00545_87BFAC": {
+    "en": "Kebia Berry",
+    "ru": "Ягода Кебия"
+  },
+  "tbl_item_names_00546_87BFD8": {
+    "en": "Shuca Berry",
+    "ru": "Ягода Шука"
+  },
+  "tbl_item_names_00547_87C004": {
+    "en": "Coba Berry",
+    "ru": "Ягода Коба"
+  },
+  "tbl_item_names_00548_87C030": {
+    "en": "Payapa Berry",
+    "ru": "Ягода Пайяпа"
+  },
+  "tbl_item_names_00549_87C05C": {
+    "en": "Tanga Berry",
+    "ru": "Ягода Танга"
+  },
+  "tbl_item_names_00550_87C088": {
+    "en": "Charti Berry",
+    "ru": "Ягода Чарти"
+  },
+  "tbl_item_names_00551_87C0B4": {
+    "en": "Kasib Berry",
+    "ru": "Ягода Касиб"
+  },
+  "tbl_item_names_00552_87C0E0": {
+    "en": "Haban Berry",
+    "ru": "Ягода Хабан"
+  },
+  "tbl_item_names_00553_87C10C": {
+    "en": "Colbur Berry",
+    "ru": "Ягода Колбур"
+  },
+  "tbl_item_names_00554_87C138": {
+    "en": "Babiri Berry",
+    "ru": "Ягода Бабири"
+  },
+  "tbl_item_names_00555_87C164": {
+    "en": "Chilan Berry",
+    "ru": "Ягода Чилан"
+  },
+  "tbl_item_names_00556_87C190": {
+    "en": "Micle Berry",
+    "ru": "Ягода Микль"
+  },
+  "tbl_item_names_00557_87C1BC": {
+    "en": "Custap Berry",
+    "ru": "Ягода Кустап"
+  },
+  "tbl_item_names_00558_87C1E8": {
+    "en": "Jaboca Berry",
+    "ru": "Ягода Джабока",
+    "ru_fixed": "Яг. Джабока"
+  },
+  "tbl_item_names_00559_87C214": {
+    "en": "Rowap Berry",
+    "ru": "Ягода Роуап"
+  },
+  "tbl_item_names_00560_87C240": {
+    "en": "Roseli Berry",
+    "ru": "Ягода Розели"
+  },
+  "tbl_item_names_00561_87C26C": {
+    "en": "Kee Berry",
+    "ru": "Ягода Ки"
+  },
+  "tbl_item_names_00562_87C298": {
+    "en": "Marang Berry",
+    "ru": "Ягода Маранг"
+  },
+  "tbl_item_names_00563_87C2C4": {
+    "en": "Absorb Bulb",
+    "ru": "Бульб поглощения",
+    "ru_fixed": "Луковица"
+  },
+  "tbl_item_names_00564_87C2F0": {
+    "en": "Air Balloon",
+    "ru": "Воздушный шар",
+    "ru_fixed": "Воздушн. шар"
+  },
+  "tbl_item_names_00565_87C31C": {
+    "en": "Adrenal Orb",
+    "ru": "Адреналиновая Сфера",
+    "ru_fixed": "Сфера адрен."
+  },
+  "tbl_item_names_00566_87C348": {
+    "en": "Binding Band",
+    "ru": "Связывающая лента",
+    "ru_fixed": "Связ. лента"
+  },
+  "tbl_item_names_00567_87C374": {
+    "en": "Cell Battery",
+    "ru": "Элемент Питания",
+    "ru_fixed": "Батарейка"
+  },
+  "tbl_item_names_00568_87C3A0": {
+    "en": "Eject Button",
+    "ru": "Кнопка Выброса",
+    "ru_fixed": "Кнопка выбр."
+  },
+  "tbl_item_names_00569_87C3CC": {
+    "en": "Float Stone",
+    "ru": "Камень Левитации",
+    "ru_fixed": "Пемза"
+  },
+  "tbl_item_names_00570_87C3F8": {
+    "en": "Focus Sash",
+    "ru": "Фокусирующий шарф",
+    "ru_fixed": "Фокус-шарф"
+  },
+  "tbl_item_names_00571_87C424": {
+    "en": "Grip Claw",
+    "ru": "Цепкий коготь",
+    "ru_fixed": "Цепк. коготь"
+  },
+  "tbl_item_names_00572_87C450": {
+    "en": "Iron Ball",
+    "ru": "Железный шар"
+  },
+  "tbl_item_names_00573_87C47C": {
+    "en": "Lagging Tail",
+    "ru": "Задерживающий Хвост",
+    "ru_fixed": "Ленив. хвост"
+  },
+  "tbl_item_names_00575_87C4D4": {
+    "en": "Quick Powder",
+    "ru": "Быстрая Пудра",
+    "ru_fixed": "Быстр. пудра"
+  },
+  "tbl_item_names_00576_87C500": {
+    "en": "Metronome",
+    "ru": "Метроном"
+  },
+  "tbl_item_names_00577_87C52C": {
+    "en": "Muscle Band",
+    "ru": "Мускульная Лента",
+    "ru_fixed": "Мышеч. лента"
+  },
+  "tbl_item_names_00578_87C558": {
+    "en": "Protect Pads",
+    "ru": "Защитные Подушки",
+    "ru_fixed": "Налокотники"
+  },
+  "tbl_item_names_00579_87C584": {
+    "en": "Red Card",
+    "ru": "Красная карта",
+    "ru_fixed": "Красн. карта"
+  },
+  "tbl_item_names_00580_87C5B0": {
+    "en": "Ring Target",
+    "ru": "Кольцевая Мишень",
+    "ru_fixed": "Мишень"
+  },
+  "tbl_item_names_00581_87C5DC": {
+    "en": "Shed Shell",
+    "ru": "Отбрасываемая раковина",
+    "ru_fixed": "Сбр. панцирь"
+  },
+  "tbl_item_names_00582_87C608": {
+    "en": "Snowball",
+    "ru": "Снежок"
+  },
+  "tbl_item_names_00583_87C634": {
+    "en": "Sticky Barb",
+    "ru": "Липкий Шип"
+  },
+  "tbl_item_names_00584_87C660": {
+    "en": "Terrain Ext.",
+    "ru": "Территориальное Расширение",
+    "ru_fixed": "Расшир. поля"
+  },
+  "tbl_item_names_00585_87C68C": {
+    "en": "Wise Glasses",
+    "ru": "Мудрые Очки"
+  },
+  "tbl_item_names_00587_87C6E4": {
+    "en": "Grassy Seed",
+    "ru": "Травяное Семя",
+    "ru_fixed": "Травян. семя"
+  },
+  "tbl_item_names_00588_87C710": {
+    "en": "Misty Seed",
+    "ru": "Туманный семя",
+    "ru_fixed": "Туман. семя"
+  },
+  "tbl_item_names_00589_87C73C": {
+    "en": "Psychic Seed",
+    "ru": "Психическая Семя",
+    "ru_fixed": "Психич. семя"
+  },
+  "tbl_item_names_00590_87C768": {
+    "en": "Normal Gem",
+    "ru": "Обычный самоцвет",
+    "ru_fixed": "Самоц. норм."
+  },
+  "tbl_item_names_00591_87C794": {
+    "en": "Fighting Gem",
+    "ru": "Боевой самоцвет",
+    "ru_fixed": "Самоц. боя"
+  },
+  "tbl_item_names_00592_87C7C0": {
+    "en": "Flying Gem",
+    "ru": "Летающий самоцвет",
+    "ru_fixed": "Самоц. неба"
+  },
+  "tbl_item_names_00593_87C7EC": {
+    "en": "Poison Gem",
+    "ru": "Ядовитый самоцвет",
+    "ru_fixed": "Самоц. яда"
+  },
+  "tbl_item_names_00594_87C818": {
+    "en": "Ground Gem",
+    "ru": "Земляной самоцвет",
+    "ru_fixed": "Самоц. земли"
+  },
+  "tbl_item_names_00595_87C844": {
+    "en": "Rock Gem",
+    "ru": "Каменный самоцвет",
+    "ru_fixed": "Самоц. камня"
+  },
+  "tbl_item_names_00596_87C870": {
+    "en": "Bug Gem",
+    "ru": "Жучий самоцвет",
+    "ru_fixed": "Самоц. жука"
+  },
+  "tbl_item_names_00597_87C89C": {
+    "en": "Ghost Gem",
+    "ru": "Призрак Самоцвет",
+    "ru_fixed": "Самоц. духа"
+  },
+  "tbl_item_names_00598_87C8C8": {
+    "en": "Steel Gem",
+    "ru": "Сталь Самоцвет",
+    "ru_fixed": "Самоц. стали"
+  },
+  "tbl_item_names_00599_87C8F4": {
+    "en": "Fire Gem",
+    "ru": "Огненный самоцвет",
+    "ru_fixed": "Самоц. огня"
+  },
+  "tbl_item_names_00600_87C920": {
+    "en": "Water Gem",
+    "ru": "Вода Самоцвет",
+    "ru_fixed": "Самоц. воды"
+  },
+  "tbl_item_names_00601_87C94C": {
+    "en": "Grass Gem",
+    "ru": "Трава Самоцвет",
+    "ru_fixed": "Самоц. травы"
+  },
+  "tbl_item_names_00602_87C978": {
+    "en": "Electric Gem",
+    "ru": "Электрический самоцвет",
+    "ru_fixed": "Самоц. тока"
+  },
+  "tbl_item_names_00603_87C9A4": {
+    "en": "Psychic Gem",
+    "ru": "Психическая Гемма",
+    "ru_fixed": "Самоц. психо"
+  },
+  "tbl_item_names_00604_87C9D0": {
+    "en": "Ice Gem",
+    "ru": "Ледяной самоцвет",
+    "ru_fixed": "Самоц. льда"
+  },
+  "tbl_item_names_00605_87C9FC": {
+    "en": "Dragon Gem",
+    "ru": "Драконий самоцвет",
+    "ru_fixed": "Самоц. драк."
+  },
+  "tbl_item_names_00606_87CA28": {
+    "en": "Dark Gem",
+    "ru": "Тёмный самоцвет",
+    "ru_fixed": "Самоц. тьмы"
+  },
+  "tbl_item_names_00607_87CA54": {
+    "en": "Fairy Gem",
+    "ru": "Самоц. фей"
+  },
+  "tbl_item_names_00609_87CAAC": {
+    "en": "Health Wing",
+    "ru": "Крыло Здоровья",
+    "ru_fixed": "Крыло здор."
+  },
+  "tbl_item_names_00610_87CAD8": {
+    "en": "Muscle Wing",
+    "ru": "Мускульное Крыло",
+    "ru_fixed": "Крыло мышц"
+  },
+  "tbl_item_names_00611_87CB04": {
+    "en": "Resist Wing",
+    "ru": "Крыло Сопротивления",
+    "ru_fixed": "Крыло защиты"
+  },
+  "tbl_item_names_00612_87CB30": {
+    "en": "Genius Wing",
+    "ru": "Гениальное Крыло",
+    "ru_fixed": "Крыло гения"
+  },
+  "tbl_item_names_00613_87CB5C": {
+    "en": "Clever Wing",
+    "ru": "Крыло ума"
+  },
+  "tbl_item_names_00614_87CB88": {
+    "en": "Swift Wing",
+    "ru": "Быстрое крыло",
+    "ru_fixed": "Крыло скор."
+  },
+  "tbl_item_names_00615_87CBB4": {
+    "en": "Pretty Wing",
+    "ru": "Красивое Крыло",
+    "ru_fixed": "Крыло красы"
+  },
+  "tbl_item_names_00616_87CBE0": {
+    "en": "Bottle Cap",
+    "ru": "Колпачок от бутылки",
+    "ru_fixed": "Крышка"
+  },
+  "tbl_item_names_00618_87CC38": {
+    "en": "Red Nectar",
+    "ru": "Красный нектар",
+    "ru_fixed": "Алый нектар"
+  },
+  "tbl_item_names_00620_87CC90": {
+    "en": "Pink Nectar",
+    "ru": "Розовый Нектар",
+    "ru_fixed": "Роз. нектар"
+  },
+  "tbl_item_names_00621_87CCBC": {
+    "en": "Purp Nectar",
+    "ru": "Пурпурный Нектар",
+    "ru_fixed": "Пурп. нектар"
+  },
+  "tbl_item_names_00622_87CCE8": {
+    "en": "Fast Ball",
+    "ru": "Шустрый шар"
+  },
+  "tbl_item_names_00623_87CD14": {
+    "en": "Level Ball",
+    "ru": "Шар уровня"
+  },
+  "tbl_item_names_00624_87CD40": {
+    "en": "Lure Ball",
+    "ru": "Шар-приманка"
+  },
+  "tbl_item_names_00625_87CD6C": {
+    "en": "Heavy Ball",
+    "ru": "Тяжёлый шар"
+  },
+  "tbl_item_names_00626_87CD98": {
+    "en": "Love Ball",
+    "ru": "Шар любви"
+  },
+  "tbl_item_names_00627_87CDC4": {
+    "en": "Friend Ball",
+    "ru": "Шар дружбы"
+  },
+  "tbl_item_names_00628_87CDF0": {
+    "en": "Moon Ball",
+    "ru": "Лунный шар"
+  },
+  "tbl_item_names_00629_87CE1C": {
+    "en": "Sport Ball",
+    "ru": "Спортивный мяч",
+    "ru_fixed": "Спорт. шар"
+  },
+  "tbl_item_names_00630_87CE48": {
+    "en": "Beast Ball",
+    "ru": "Шар зверя"
+  },
+  "tbl_item_names_00631_87CE74": {
+    "en": "Dream Ball",
+    "ru": "Сонный шар"
+  },
+  "tbl_item_names_00632_87CEA0": {
+    "en": "Oval Charm",
+    "ru": "Овальный талисман",
+    "ru_fixed": "Овал-амулет"
+  },
+  "tbl_item_names_00633_87CECC": {
+    "en": "Shiny Charm",
+    "ru": "Ожерелье Света",
+    "ru_fixed": "Блеск-амулет"
+  },
+  "tbl_item_names_00634_87CEF8": {
+    "en": "Burn Drive",
+    "ru": "Огненный диск",
+    "ru_fixed": "Огн. диск"
+  },
+  "tbl_item_names_00635_87CF24": {
+    "en": "Douse Drive",
+    "ru": "Водн. диск"
+  },
+  "tbl_item_names_00636_87CF50": {
+    "en": "Shock Drive",
+    "ru": "Шоковый Драйв",
+    "ru_fixed": "Шоковый диск"
+  },
+  "tbl_item_names_00637_87CF7C": {
+    "en": "Chill Drive",
+    "ru": "Холодный Драйв",
+    "ru_fixed": "Хол. диск"
+  },
+  "tbl_item_names_00638_87CFA8": {
+    "en": "Fist Memory",
+    "ru": "Память Кулака",
+    "ru_fixed": "Память боя"
+  },
+  "tbl_item_names_00639_87CFD4": {
+    "en": "Sky Memory",
+    "ru": "Небесная память",
+    "ru_fixed": "Память неба"
+  },
+  "tbl_item_names_00640_87D000": {
+    "en": "Toxic Memory",
+    "ru": "Память Токсина",
+    "ru_fixed": "Память яда"
+  },
+  "tbl_item_names_00641_87D02C": {
+    "en": "Earth Memory",
+    "ru": "Память земли"
+  },
+  "tbl_item_names_00642_87D058": {
+    "en": "Rock Memory",
+    "ru": "Память камня"
+  },
+  "tbl_item_names_00643_87D084": {
+    "en": "Bug Memory",
+    "ru": "Память жука"
+  },
+  "tbl_item_names_00644_87D0B0": {
+    "en": "Ghost Memory",
+    "ru": "Память Призрака",
+    "ru_fixed": "Память духа"
+  },
+  "tbl_item_names_00645_87D0DC": {
+    "en": "Steel Memory",
+    "ru": "Память стали"
+  },
+  "tbl_item_names_00646_87D108": {
+    "en": "Fire Memory",
+    "ru": "Память огня"
+  },
+  "tbl_item_names_00647_87D134": {
+    "en": "Water Memory",
+    "ru": "Память воды"
+  },
+  "tbl_item_names_00648_87D160": {
+    "en": "Grass Memory",
+    "ru": "Память травы"
+  },
+  "tbl_item_names_00649_87D18C": {
+    "en": "Zap Memory",
+    "ru": "Электрическая память",
+    "ru_fixed": "Память тока"
+  },
+  "tbl_item_names_00650_87D1B8": {
+    "en": "Psych Memory",
+    "ru": "Память психо"
+  },
+  "tbl_item_names_00651_87D1E4": {
+    "en": "Ice Memory",
+    "ru": "Ледяная память",
+    "ru_fixed": "Память льда"
+  },
+  "tbl_item_names_00652_87D210": {
+    "en": "Draco Memory",
+    "ru": "Память Дракона",
+    "ru_fixed": "Память драк."
+  },
+  "tbl_item_names_00653_87D23C": {
+    "en": "Dark Memory",
+    "ru": "Тёмная Память",
+    "ru_fixed": "Память тьмы"
+  },
+  "tbl_item_names_00654_87D268": {
+    "en": "Fairy Memory",
+    "ru": "Память фей"
+  },
+  "tbl_item_names_00655_87D294": {
+    "en": "Rainbow Wing",
+    "ru": "Радужное крыло",
+    "ru_fixed": "Радуж. крыло"
+  },
+  "tbl_item_names_00656_87D2C0": {
+    "en": "Silver Wing",
+    "ru": "Серебряное Крыло",
+    "ru_fixed": "Сереб. крыло"
+  },
+  "tbl_item_names_00657_87D2EC": {
+    "en": "N-Solarizer",
+    "ru": "Н-Соляризер"
+  },
+  "tbl_item_names_00658_87D318": {
+    "en": "N-Lunarizer",
+    "ru": "Н-Лунаризер"
+  },
+  "tbl_item_names_00659_87D344": {
+    "en": "Sun Flute",
+    "ru": "Солнечная флейта",
+    "ru_fixed": "Солн. флейта"
+  },
+  "tbl_item_names_00660_87D370": {
+    "en": "Moon Flute",
+    "ru": "Лунная Флейта",
+    "ru_fixed": "Лунн. флейта"
+  },
+  "tbl_item_names_00661_87D39C": {
+    "en": "Light Stone",
+    "ru": "Светлый Камень",
+    "ru_fixed": "Камень света"
+  },
+  "tbl_item_names_00662_87D3C8": {
+    "en": "Dark Stone",
+    "ru": "Тёмный Камень",
+    "ru_fixed": "Камень тьмы"
+  },
+  "tbl_item_names_00663_87D3F4": {
+    "en": "Relic Copper",
+    "ru": "Медь реликвии",
+    "ru_fixed": "Древняя медь"
+  },
+  "tbl_item_names_00664_87D420": {
+    "en": "Relic Silver",
+    "ru": "Серебро реликвии",
+    "ru_fixed": "Древнее сер."
+  },
+  "tbl_item_names_00665_87D44C": {
+    "en": "Relic Gold",
+    "ru": "Реликвийное Золото",
+    "ru_fixed": "Древ. золото"
+  },
+  "tbl_item_names_00666_87D478": {
+    "en": "Relic Vase",
+    "ru": "Реликвийный Вазон",
+    "ru_fixed": "Древняя ваза"
+  },
+  "tbl_item_names_00667_87D4A4": {
+    "en": "Relic Band",
+    "ru": "Реликвийная Браслетка",
+    "ru_fixed": "Древн. лента"
+  },
+  "tbl_item_names_00668_87D4D0": {
+    "en": "Relic Statue",
+    "ru": "Статуя реликвии",
+    "ru_fixed": "Древ. статуя"
+  },
+  "tbl_item_names_00669_87D4FC": {
+    "en": "Relic Crown",
+    "ru": "Реликвийная Корона",
+    "ru_fixed": "Древ. корона"
+  },
+  "tbl_item_names_00670_87D528": {
+    "en": "Normalium Z",
+    "ru": "Нормалиум З"
+  },
+  "tbl_item_names_00671_87D554": {
+    "en": "Fightinium Z",
+    "ru": "Файтиниум З"
+  },
+  "tbl_item_names_00672_87D580": {
+    "en": "Flyinium Z",
+    "ru": "Флайиниум З"
+  },
+  "tbl_item_names_00673_87D5AC": {
+    "en": "Poisonium Z",
+    "ru": "Пойсониум З"
+  },
+  "tbl_item_names_00674_87D5D8": {
+    "en": "Groundium Z",
+    "ru": "Граундиум З"
+  },
+  "tbl_item_names_00675_87D604": {
+    "en": "Rockium Z",
+    "ru": "Рокиум З"
+  },
+  "tbl_item_names_00676_87D630": {
+    "en": "Buginium Z",
+    "ru": "Багиниум З"
+  },
+  "tbl_item_names_00677_87D65C": {
+    "en": "Ghostium Z",
+    "ru": "Гостиум З"
+  },
+  "tbl_item_names_00678_87D688": {
+    "en": "Steelium Z",
+    "ru": "Стилиум З"
+  },
+  "tbl_item_names_00679_87D6B4": {
+    "en": "Firium Z",
+    "ru": "Файриум З"
+  },
+  "tbl_item_names_00680_87D6E0": {
+    "en": "Waterium Z",
+    "ru": "Уотериум З"
+  },
+  "tbl_item_names_00681_87D70C": {
+    "en": "Grassium Z",
+    "ru": "Грассиум З"
+  },
+  "tbl_item_names_00682_87D738": {
+    "en": "Electrium Z",
+    "ru": "Электриум З"
+  },
+  "tbl_item_names_00683_87D764": {
+    "en": "Psychium Z",
+    "ru": "Психиум З"
+  },
+  "tbl_item_names_00684_87D790": {
+    "en": "Icium Z",
+    "ru": "Айсиум З"
+  },
+  "tbl_item_names_00685_87D7BC": {
+    "en": "Dragonium Z",
+    "ru": "Драгониум З"
+  },
+  "tbl_item_names_00686_87D7E8": {
+    "en": "Darkinium Z",
+    "ru": "Даркиниум З"
+  },
+  "tbl_item_names_00687_87D814": {
+    "en": "Fairium Z",
+    "ru": "Фейриум З"
+  },
+  "tbl_item_names_00688_87D840": {
+    "en": "Alorichium Z",
+    "ru": "Алорайчиум З"
+  },
+  "tbl_item_names_00689_87D86C": {
+    "en": "Decidium Z",
+    "ru": "Десидиум З"
+  },
+  "tbl_item_names_00690_87D898": {
+    "en": "Eevium Z",
+    "ru": "Ивиум З"
+  },
+  "tbl_item_names_00691_87D8C4": {
+    "en": "Incinium Z",
+    "ru": "Инсиниум З"
+  },
+  "tbl_item_names_00692_87D8F0": {
+    "en": "Kommonium Z",
+    "ru": "Коммониум З"
+  },
+  "tbl_item_names_00693_87D91C": {
+    "en": "Lunalium Z",
+    "ru": "Луналиум З"
+  },
+  "tbl_item_names_00694_87D948": {
+    "en": "Lycanium Z",
+    "ru": "Лайканиум З"
+  },
+  "tbl_item_names_00695_87D974": {
+    "en": "Marshadium Z",
+    "ru": "Маршадиум З"
+  },
+  "tbl_item_names_00696_87D9A0": {
+    "en": "Mewnium Z",
+    "ru": "Мьюниум З"
+  },
+  "tbl_item_names_00697_87D9CC": {
+    "en": "Mimikium Z",
+    "ru": "Мимикиум З"
+  },
+  "tbl_item_names_00698_87D9F8": {
+    "en": "Pikanium Z",
+    "ru": "Пиканиум З"
+  },
+  "tbl_item_names_00699_87DA24": {
+    "en": "Pikasunium Z",
+    "ru": "Пикашуниум З"
+  },
+  "tbl_item_names_00700_87DA50": {
+    "en": "Primarium Z",
+    "ru": "Примариум З"
+  },
+  "tbl_item_names_00701_87DA7C": {
+    "en": "Snorlium Z",
+    "ru": "Снорлиум З"
+  },
+  "tbl_item_names_00702_87DAA8": {
+    "en": "Solganium Z",
+    "ru": "Солганиум З"
+  },
+  "tbl_item_names_00703_87DAD4": {
+    "en": "Tapunium Z",
+    "ru": "Тапуниум З"
+  },
+  "tbl_item_names_00704_87DB00": {
+    "en": "Eject Pack",
+    "ru": "Пакет выкидывания",
+    "ru_fixed": "Пакет выбр."
+  },
+  "tbl_item_names_00705_87DB2C": {
+    "en": "Room Service",
+    "ru": "Комнатное Обслуживание",
+    "ru_fixed": "Обслуживание"
+  },
+  "tbl_item_names_00707_87DB84": {
+    "en": "Heavy Boots",
+    "ru": "Тяжелые Ботинки",
+    "ru_fixed": "Тяж. ботинки"
+  },
+  "tbl_item_names_00709_87DBDC": {
+    "en": "Throat Spray",
+    "ru": "Спрей для Горла",
+    "ru_fixed": "Горл. спрей"
+  },
+  "tbl_item_names_00712_87DC60": {
+    "en": "Sweet Apple",
+    "ru": "Сладкое Яблоко",
+    "ru_fixed": "Слад. яблоко"
+  },
+  "tbl_item_names_00713_87DC8C": {
+    "en": "Tart Apple",
+    "ru": "Тартовое яблоко",
+    "ru_fixed": "Терп. яблоко"
+  },
+  "tbl_item_names_00714_87DCB8": {
+    "en": "Cracked Pot",
+    "ru": "Треснувший Горшок",
+    "ru_fixed": "Трещ. горшок"
+  },
+  "tbl_item_names_00715_87DCE4": {
+    "en": "Chipped Pot",
+    "ru": "Трещеный Горшок",
+    "ru_fixed": "Скол. горшок"
+  },
+  "tbl_item_names_00717_87DD3C": {
+    "en": "Berry Sweet",
+    "ru": "Ягодный Десерт",
+    "ru_fixed": "Ягод. десерт"
+  },
+  "tbl_item_names_00718_87DD68": {
+    "en": "Love Sweet",
+    "ru": "Сладкий любовный",
+    "ru_fixed": "Десерт любви"
+  },
+  "tbl_item_names_00719_87DD94": {
+    "en": "Clover Sweet",
+    "ru": "Клеверный Сладкий",
+    "ru_fixed": "Клев. десерт"
+  },
+  "tbl_item_names_00720_87DDC0": {
+    "en": "Flower Sweet",
+    "ru": "Цветочный Сладкий",
+    "ru_fixed": "Цвет. десерт"
+  },
+  "tbl_item_names_00721_87DDEC": {
+    "en": "Ribbon Sweet",
+    "ru": "Ленточный Сладкий",
+    "ru_fixed": "Лент. десерт"
+  },
+  "tbl_item_names_00722_87DE18": {
+    "en": "Star Sweet",
+    "ru": "Звездный сладкий",
+    "ru_fixed": "Десерт звёзд"
+  },
+  "tbl_item_names_00725_87DE9C": {
+    "en": "Reins of Uni",
+    "ru": "Удила Юни"
+  },
+  "tbl_item_names_00727_87DEF4": {
+    "en": "Peat Block",
+    "ru": "Торфяной блок",
+    "ru_fixed": "Торф. блок"
+  },
+  "tbl_item_names_00728_87DF20": {
+    "en": "Hisui Rock",
+    "ru": "Скала Хисуи"
+  },
+  "tbl_item_names_00179_EB90EA": {
+    "en": "Bright Powder",
+    "ru": "Яркий порошок"
+  },
+  "tbl_item_names_00188_EB90F8": {
+    "en": "Silver Powder",
+    "ru": "Серебр. пудра"
+  },
+  "tbl_item_names_00192_EB9106": {
+    "en": "Deep Sea Tooth",
+    "ru": "Зуб глубин"
+  },
+  "tbl_item_names_00193_EB9115": {
+    "en": "Deep Sea Scale",
+    "ru": "Чешуя глубин"
+  },
+  "tbl_item_names_00206_EB9124": {
+    "en": "Black Glasses",
+    "ru": "Чёрные очки"
+  },
+  "tbl_item_names_00212_EB9132": {
+    "en": "Never-Melt Ice",
+    "ru": "Негающий лёд"
+  },
+  "tbl_item_names_00214_EB9141": {
+    "en": "Twisted Spoon",
+    "ru": "Кривая ложка"
+  },
+  "tbl_item_names_00617_EB914F": {
+    "en": "Gold Bottle Cap",
+    "ru": "Золотая крышка"
+  },
+  "tbl_item_names_00493_EB9170": {
+    "en": "Safety Goggles",
+    "ru": "Защитные очки"
+  },
+  "tbl_item_names_00514_EB917F": {
+    "en": "Balm Mushroom",
+    "ru": "Целебный гриб"
+  },
+  "tbl_item_names_00519_EB918D": {
+    "en": "Shalour Sable",
+    "ru": "Шалур. сабле"
+  },
+  "tbl_item_names_00538_EB919B": {
+    "en": "Prison Bottle",
+    "ru": "Бутыль тюрьмы"
+  },
+  "tbl_item_names_00574_EB91C6": {
+    "en": "Luminous Moss",
+    "ru": "Светящ. мох"
+  },
+  "tbl_item_names_00586_EB91E5": {
+    "en": "Electric Seed",
+    "ru": "Электросемя"
+  },
+  "tbl_item_names_00619_EB91F3": {
+    "en": "Ylw Nectar",
+    "ru": "Ж. нектар"
+  },
+  "tbl_item_names_00529_EB920E": {
+    "en": "Mega Bracelet",
+    "ru": "Мегабраслет"
+  },
+  "tbl_item_names_00272_EB921C": {
+    "en": "Frontier Card",
+    "ru": "Карта Фронт."
+  },
+  "tbl_item_names_00088_EB922A": {
+    "en": "Wishing Piece",
+    "ru": "Осколок жел."
+  },
+  "tbl_item_names_00706_EB9238": {
+    "en": "Blunder Policy",
+    "ru": "Полис промаха"
+  },
+  "tbl_item_names_00708_EB9247": {
+    "en": "Utility Parasol",
+    "ru": "Полезный зонт"
+  },
+  "tbl_item_names_00710_EB9257": {
+    "en": "Rusted Sword",
+    "ru": "Ржавый меч"
+  },
+  "tbl_item_names_00711_EB9264": {
+    "en": "Rusted Shield",
+    "ru": "Ржавый щит"
+  },
+  "tbl_item_names_00716_EB9272": {
+    "en": "Strawberry Sweet",
+    "ru": "Клубн. сладость"
+  },
+  "tbl_item_names_00723_EB9283": {
+    "en": "Galarica Cuff",
+    "ru": "Галар-браслет"
+  },
+  "tbl_item_names_00724_EB9291": {
+    "en": "Galarica Wreath",
+    "ru": "Галарский венок"
+  },
+  "tbl_item_names_00726_EB92A1": {
+    "en": "Black Augurite",
+    "ru": "Авгурит"
+  },
+  "tbl_item_names_00261_EB92B0": {
+    "en": "Dowsing Machine",
+    "ru": "Лозоход"
+  },
+  "tbl_item_names_00363_EB92C0": {
+    "en": "Oddish Leaves",
+    "ru": "Листья Оддиша"
+  },
+  "tbl_item_names_00371_EB92CE": {
+    "en": "Catching Charm",
+    "ru": "Амулет ловли"
+  },
+  "tbl_item_names_00608_EB92DD": {
+    "en": "Ability Capsule",
+    "ru": "Капсула спос."
+  },
+  "tbl_item_names_00370_EB92ED": {
+    "en": "Glimmer Ticket",
+    "ru": "Билет мерцан."
+  },
+  "tbl_item_names_00269_EB92FC": {
+    "en": "Braille Converter",
+    "ru": "Конвертер Брайля"
+  },
+  "tbl_item_names_00369_EB930E": {
+    "en": "Trainer Catalogue",
+    "ru": "Каталог Тренеров"
+  }
+}
