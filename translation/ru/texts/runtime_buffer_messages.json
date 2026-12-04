@@ -1,0 +1,274 @@
+{
+  "scr_41658C": {
+    "en": "[player] used the\n[buffer2].[pause]",
+    "ru": "[player] использует предмет\n[buffer2].[pause]"
+  },
+  "scr_416A1E": {
+    "en": "[buffer1] can’t be switched\nout![pause]",
+    "ru": "[buffer1] не может выйти из боя![pause]"
+  },
+  "scr_416A55": {
+    "en": "[buffer1] has already been\nselected.[pause]",
+    "ru": "Покемон [buffer1] уже выбран.[pause]"
+  },
+  "scr_416A75": {
+    "en": "[buffer1] has no energy\nleft to battle![pause]",
+    "ru": "У покемона [buffer1] нет сил для\nбоя![pause]"
+  },
+  "scr_416C8F": {
+    "en": "[buffer1] isn’t holding\nanything.[pause]",
+    "ru": "У покемона [buffer1] нет предмета.[pause]"
+  },
+  "scr_416F10": {
+    "en": "[buffer1] already knows\n[buffer2].[pause]",
+    "ru": "[buffer1] уже знает [buffer2].[pause]"
+  },
+  "scr_416F8C": {
+    "en": "[buffer1] woke up.[pause]",
+    "ru": "[buffer1] просыпается.[pause]"
+  },
+  "scr_416FED": {
+    "en": "[buffer1] became healthy.[pause]",
+    "ru": "[buffer1] выздоравливает.[pause]"
+  },
+  "scr_417052": {
+    "en": "[buffer1] snapped out of its\nconfusion.[pause]",
+    "ru": "Замешательство покемона [buffer1]\nпрошло.[pause]"
+  },
+  "scr_417075": {
+    "en": "[buffer1] got over its\ninfatuation.[pause]",
+    "ru": "Влюблённость покемона [buffer1]\nпрошла.[pause]"
+  },
+  "scr_41A16F": {
+    "en": "[player] switched the Pokémon\n[buffer1] with [buffer2].",
+    "ru": "[player] меняет покемона\n[buffer1] на [buffer2]."
+  },
+  "scr_41A210": {
+    "en": "[player] used the\n[buffer1].",
+    "ru": "[player] использует предмет\n[buffer1]."
+  },
+  "scr_41A255": {
+    "en": "[buffer1] learned the move\n[buffer2] from a TM.",
+    "ru": "[buffer1] учит атаку [buffer2] с\nпомощью ТМ."
+  },
+  "scr_41A277": {
+    "en": "[buffer1] learned the move\n[buffer2] from a TM and forgot\nthe move [buffer3].",
+    "ru": "[buffer1] забывает атаку [buffer3]\nи учит атаку [buffer2] с помощью\nТМ."
+  },
+  "scr_41A3DA": {
+    "en": "[player] withdrew the item [buffer1]\nfrom the PC.",
+    "ru": "[player] забирает предмет\n[buffer1] из ПК."
+  },
+  "scr_41A8E0": {
+    "en": "[buffer1] shared its HP using the move\nSOFTBOILED.",
+    "ru": "[buffer1] делится ОЗ с помощью\nСофтбоя."
+  },
+  "scr_41A90C": {
+    "en": "[buffer1] shared its HP using the move\nMILK DRINK.",
+    "ru": "[buffer1] делится ОЗ с помощью\nМолочного напитка."
+  },
+  "scr_41A938": {
+    "en": "[buffer1] securely learned the move\n[buffer2] using an HM.",
+    "ru": "[buffer1] учит атаку [buffer2] с\nпомощью ПМ."
+  },
+  "scr_41A965": {
+    "en": "[buffer1] securely learned the move\n[buffer2] using an HM and forgot\nthe move [buffer3].",
+    "ru": "[buffer1] забывает атаку [buffer3]\nи учит атаку [buffer2] с помощью\nПМ."
+  },
+  "scr_41AB8E": {
+    "en": "[player] made [buffer1] hold the item\n[buffer2].",
+    "ru": "[player] даёт покемону [buffer1]\nпредмет [buffer2]."
+  },
+  "scr_41ABAB": {
+    "en": "[buffer1] used the Hidden Move\nCUT here.",
+    "ru": "[buffer1] использует здесь скрытую\nатаку Разрез."
+  },
+  "scr_41ABCD": {
+    "en": "[buffer1] used the Hidden Move\nFLY and flew to [buffer2].",
+    "ru": "[buffer1] использует скрытую атаку\nПолёт и летит к [buffer2]."
+  },
+  "scr_41ABF9": {
+    "en": "[buffer1] used the Hidden Move\nSURF and rode the waves.",
+    "ru": "[buffer1] использует скрытую атаку\nПрибой и скользит по волнам."
+  },
+  "scr_41AC2A": {
+    "en": "[buffer1] used the Hidden Move\nSTRENGTH here.",
+    "ru": "[buffer1] использует здесь скрытую\nатаку Сила."
+  },
+  "scr_41AC51": {
+    "en": "[buffer1] used the Hidden Move\nFLASH and illuminated a pitch-black\ncave.",
+    "ru": "[buffer1] освещает тёмную пещеру\nскрытой атакой Вспышка."
+  },
+  "scr_41AC93": {
+    "en": "[buffer1] used the Hidden Move\nROCK SMASH here.",
+    "ru": "[buffer1] использует здесь скрытую\nатаку Камнедробление."
+  },
+  "scr_41ACBC": {
+    "en": "[buffer1] used the Hidden Move\nWATERFALL to scale a raging torrent.",
+    "ru": "[buffer1] взбирается по потоку с\nпомощью скрытой атаки Водопад."
+  },
+  "scr_41AD1D": {
+    "en": "[buffer1] used DIG to escape from\n[buffer2].",
+    "ru": "[buffer1] использует Подкоп, чтобы\nвыбраться из [buffer2]."
+  },
+  "scr_41AD3C": {
+    "en": "[buffer1] used SWEET SCENT to attract\nwild Pokémon.",
+    "ru": "[buffer1] приманивает диких\nпокемонов Сладким ароматом."
+  },
+  "scr_41AD69": {
+    "en": "[buffer1] used TELEPORT, transporting\nthe party to [buffer2]’s\n[buffer3].",
+    "ru": "[buffer1] переносит команду\nТелепортом. Место: [buffer3],\n[buffer2]."
+  },
+  "scr_41AD9E": {
+    "en": "[player] left [buffer1]’s\n[buffer2] for the next\ndestination.",
+    "ru": "[player] покидает [buffer2] у\n[buffer1] и отправляется дальше."
+  },
+  "scr_41ADFF": {
+    "en": "[player] rested comfortably at home.",
+    "ru": "[player] отдыхает дома."
+  },
+  "scr_41AE1E": {
+    "en": "[player] left PROF. OAK’s Pokémon\nRESearch LAB.",
+    "ru": "[player] покидает лабораторию\nпокемонов профессора Оука."
+  },
+  "scr_41AEA7": {
+    "en": "[player] had a great time with Pokémon\nin the SAFARI ZONE.",
+    "ru": "[player] отлично проводит время с\nпокемонами в Зоне Сафари."
+  },
+  "scr_41AFA6": {
+    "en": "[player] used an ESCAPE ROPE to get\nout from [buffer2].",
+    "ru": "[player] выбирается из [buffer2]\nс помощью Верёвки."
+  },
+  "scr_41B005": {
+    "en": "[player] departed from\n[buffer2] and made way\nto the next destination.",
+    "ru": "[player] покидает [buffer2] и\nотправляется дальше."
+  },
+  "scr_41B554": {
+    "en": "[player] scurried to a Pokémon Center,\nprotecting the exhausted and fainted\nPokémon from further harm\\.\n\n",
+    "ru": "[player] спешит в Покецентр,\nчтобы уберечь измотанных и\nпотерявших сознание покемонов\\."
+  },
+  "scr_41B5B6": {
+    "en": "[player] scurried back home, protecting\nthe exhausted and fainted Pokémon from\nfurther harm\\.\n\n",
+    "ru": "[player] спешит домой, чтобы\nуберечь измотанных и потерявших\nсознание покемонов\\."
+  },
+  "scr_41B6FD": {
+    "en": "[buffer1] hatched from the Egg!",
+    "ru": "Из Яйца вылупляется [buffer1]!"
+  },
+  "scr_41E1E9": {
+    "en": "[buffer2] will be\nsent to [buffer1].",
+    "ru": "[buffer2] отправится к [buffer1]."
+  },
+  "scr_41E20D": {
+    "en": "[buffer1] sent over [buffer3].",
+    "ru": "Покемон [buffer3] прибывает от [buffer1]."
+  },
+  "scr_41E405": {
+    "en": "[buffer1] learned\n[buffer2].",
+    "ru": "[buffer1] учит атаку [buffer2]."
+  },
+  "scr_41E4C0": {
+    "en": "[buffer1] forgot [buffer3].\n\nAnd\\.\n\n[buffer1]\nlearned [buffer2].",
+    "ru": "[buffer1] забывает атаку\n[buffer3]. А затем\\. [buffer1] учит\n\nатаку [buffer2]."
+  },
+  "scr_4574A0": {
+    "en": "[buffer2] contacted you for\n[buffer1]. Accept?",
+    "ru": "Предложение от [buffer2]. Тема:\n[buffer1]. Принять?"
+  },
+  "scr_4574C4": {
+    "en": "[buffer2] contacted you.\nWill you share [buffer1]?",
+    "ru": "Запрос от [buffer2]. Поделиться\n[buffer1]?"
+  },
+  "scr_4574EC": {
+    "en": "[buffer2] contacted you.\nAdd to the members?",
+    "ru": "Запрос от [buffer2]. Добавить в\nгруппу?"
+  },
+  "scr_4576AC": {
+    "en": "[buffer1] sent back an \\qoOK\\qc!",
+    "ru": "Ответ от [buffer1]: \\qoДа\\qc!"
+  },
+  "scr_4576EC": {
+    "en": "[buffer1] replied, \\qoNo\\.\\qc\n\n",
+    "ru": "Ответ от [buffer1]: \\qoНет\\.\\qc"
+  },
+  "scr_457824": {
+    "en": "[buffer1] replied, \\qoNo\\.\\qc",
+    "ru": "Ответ от [buffer1]: \\qoНет\\.\\qc"
+  },
+  "scr_457BB0": {
+    "en": "[buffer1] has contacted you.\\CC083C",
+    "ru": "Запрос от [buffer1].\\CC083C"
+  },
+  "scr_458A98": {
+    "en": "[buffer1] checked the\nTRADING BOARD.\n\n",
+    "ru": "[buffer1] смотрит доску обмена."
+  },
+  "scr_459250": {
+    "en": "[buffer1] has been asked to register\nyou as a member. Please wait.",
+    "ru": "Запрос на вступление отправлен\n[buffer1]. Подожди немного."
+  },
+  "scr_7649D7": {
+    "en": "[player] scurried to the nearest healer,\nprotecting the exhausted and fainted\nPokémon from further harm\\.\n\n",
+    "ru": "[player] спешит к целителю,\nчтобы помочь покемонам без сил\\."
+  },
+  "scr_8835B0": {
+    "en": "[buffer1] survived the poisoning.\nThe poison faded away!\n\n",
+    "ru": "[buffer1] переживает отравление.\nДействие яда прошло!"
+  },
+  "scr_8C9A4C": {
+    "en": "[buffer1] adores you!\n\nIts base [buffer2] fell!",
+    "ru": "[buffer1] тебя обожает!\n\nБазовый параметр [buffer2] снижен!"
+  },
+  "scr_A43C0B": {
+    "en": "[buffer1] got away!",
+    "ru": "[buffer1] ускользает!"
+  },
+  "scr_A43C18": {
+    "en": "[buffer1] got away!\nTry moving more slowly.",
+    "ru": "[buffer1] ускользает! Попробуй\nдвигаться медленнее."
+  },
+  "scr_A43CAC": {
+    "en": "[buffer1] cannot be found here.",
+    "ru": "Здесь [buffer1] не водится."
+  },
+  "scr_A43CEB": {
+    "en": "[buffer1] couldn’t be found nearby.\nTry looking in a different area!",
+    "ru": "[buffer1] поблизости нет. Попробуй\nпоискать в другом месте!"
+  },
+  "scr_A4D56C": {
+    "en": "[player] used the\n[buffer2].\n\nThe chance of encountering strong\nwild Pokémon in this area increased.[pause]",
+    "ru": "[player] использует [buffer2].\nВероятность встретить здесь\n\nсильных диких покемонов выросла.[pause]"
+  },
+  "scr_A4D5C5": {
+    "en": "[player] used the\n[buffer2].\n\nThe chance of encountering weak\nwild Pokémon in this area increased.[pause]",
+    "ru": "[player] использует [buffer2].\nВероятность встретить здесь\n\nслабых диких покемонов выросла.[pause]"
+  },
+  "scr_A4D8A4": {
+    "en": "[player] scurried to the nearest healer,\nprotecting the exhausted and fainted\nPokémon from further harm\\.\n\n",
+    "ru": "[player] спешит к целителю,\nчтобы помочь покемонам без сил\\."
+  },
+  "scr_A4E240": {
+    "en": "[buffer1] became more friendly.\nHowever, its base [buffer2] fell![pause]",
+    "ru": "[buffer1] теперь дружелюбнее.\nБазовый [buffer2] снижен![pause]"
+  },
+  "scr_A4E276": {
+    "en": "[buffer1] adores you!\nIts base [buffer2] fell![pause]",
+    "ru": "[buffer1] тебя обожает! Базовый\nпараметр [buffer2] снизился![pause]"
+  },
+  "scr_A4E299": {
+    "en": "[buffer1] became more friendly.\nIts base [buffer2] can’t go lower.[pause]",
+    "ru": "[buffer1] теперь дружелюбнее.\nБазовый [buffer2] уже на минимуме.[pause]"
+  },
+  "scr_A4E2D0": {
+    "en": "[buffer1] changed Forme![pause]",
+    "ru": "[buffer1] меняет форму![pause]"
+  },
+  "scr_A4E406": {
+    "en": "[buffer1] can now Gigantamax![pause]",
+    "ru": "[buffer1] теперь может гигантамакситься![pause]"
+  },
+  "scr_A4E41F": {
+    "en": "[buffer1] can no longer Gigantamax.[pause]",
+    "ru": "[buffer1] больше не может гигантамакситься.[pause]"
+  }
+}

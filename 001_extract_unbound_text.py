@@ -1028,7 +1028,9 @@ def no_relocation_pointer_sources(pointer_sources: list[int]) -> bool:
 
 
 def pointer_text_category(rom: bytes, target: int, pointer_sources: list[int]) -> str:
-    if any(is_battle_string_loader_operand(rom, source) for source in pointer_sources):
+    if any(RUNTIME_BUFFER_TEXT_SOURCES.get(source) == target
+           or is_battle_string_loader_operand(rom, source)
+           for source in pointer_sources):
         # Battle text, like the CFRU strings the aligned scan already finds.
         return "pointer_texts"
     if target in MISSION_DESCRIPTION_TEXT_ADDRESSES:
@@ -1571,9 +1573,96 @@ def insert_merged_range(
     ranges[index:last] = [(start, end)]
 
 
+# Proven word-aligned references to standalone messages that begin with an
+# expanded variable. The aligned text heuristic deliberately rejects many
+# lowercase starts after stripping the variable, to avoid mid-string hits.
+RUNTIME_BUFFER_TEXT_SOURCES = {
+    0xA1A90: 0x41658C,
+    0x127CA8: 0x416A1E,
+    0x127BD4: 0x416A55,
+    0x127B38: 0x416A75,
+    0x123CBC: 0x416C8F,
+    0xA016E8: 0x416C8F,
+    0x125C08: 0x416F10,
+    0x9A34B0: 0x416F10,
+    0x1ED551C: 0x416F10,
+    0x1250EC: 0x416F8C,
+    0x125164: 0x416FED,
+    0x12513C: 0x417052,
+    0x125150: 0x417075,
+    0x113F7C: 0x41A16F,
+    0x114070: 0x41A210,
+    0x114148: 0x41A255,
+    0x114114: 0x41A277,
+    0x114D14: 0x41A3DA,
+    0x456C48: 0x41A8E0,
+    0x456C44: 0x41A90C,
+    0x114130: 0x41A938,
+    0x114100: 0x41A965,
+    0x114228: 0x41AB8E,
+    0x456C24: 0x41ABAB,
+    0x456C28: 0x41ABCD,
+    0x456C30: 0x41ABF9,
+    0x456C2C: 0x41AC2A,
+    0x456C20: 0x41AC51,
+    0x456C34: 0x41AC93,
+    0x456C38: 0x41ACBC,
+    0x456C40: 0x41AD1D,
+    0x456C4C: 0x41AD3C,
+    0x456C3C: 0x41AD69,
+    0x456BC0: 0x41AD9E,
+    0x456BC8: 0x41ADFF,
+    0x456BCC: 0x41AE1E,
+    0x456BD4: 0x41AEA7,
+    0x114030: 0x41AFA6,
+    0x456BE0: 0x41B005,
+    0x7F53C: 0x41B554,
+    0x88345C: 0x41B554,
+    0x1EC2244: 0x41B554,
+    0x7F578: 0x41B5B6,
+    0x883460: 0x41B5B6,
+    0x9FFF8C: 0x41B5B6,
+    0x1EC2274: 0x41B5B6,
+    0x474E0: 0x41B6FD,
+    0x514B0: 0x41E1E9,
+    0x528A0: 0x41E1E9,
+    0x52158: 0x41E20D,
+    0x535B4: 0x41E20D,
+    0xE4AD8: 0x41E405,
+    0xE4E88: 0x41E4C0,
+    0x1162BC: 0x4574A0,
+    0x1162CC: 0x4574C4,
+    0x1162DC: 0x4574EC,
+    0x116430: 0x4576AC,
+    0x1181E8: 0x4576AC,
+    0x45776C: 0x4576EC,
+    0x457850: 0x457824,
+    0x457BD0: 0x457BB0,
+    0x119638: 0x458A98,
+    0x1163AC: 0x459250,
+    0x883454: 0x7649D7,
+    0xA05E4: 0x8835B0,
+    0x8C99D0: 0x8C9A4C,
+    0x9D594C: 0xA43C0B,
+    0x9D5958: 0xA43C18,
+    0x9D58E8: 0xA43CAC,
+    0x9D5944: 0xA43CEB,
+    0xA1B3C: 0xA4D56C,
+    0xA1AEC: 0xA4D5C5,
+    0x9FFF94: 0xA4D8A4,
+    0xA01FC0: 0xA4E240,
+    0xA01FE4: 0xA4E276,
+    0xA01FE8: 0xA4E299,
+    0xA03E54: 0xA4E2D0,
+    0xA01D04: 0xA4E406,
+    0xA01D08: 0xA4E41F,
+}
+
+
 def is_text_pointer_source(rom: bytes, source: int, target: int) -> bool:
     return (
-        is_script_text_pointer_source(rom, source)
+        RUNTIME_BUFFER_TEXT_SOURCES.get(source) == target
+        or is_script_text_pointer_source(rom, source)
         or is_additional_text_pointer_source(source, target)
         or is_structured_text_pointer_source(source, target)
         or is_mission_name_pointer_source(rom, source)

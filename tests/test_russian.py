@@ -131,6 +131,15 @@ def test_russian_glyphs_only_cover_letter_slots():
         assert byte != 0x00  # space
 
 
+def test_special_thanks_nickname_uses_the_reserved_glyphs():
+    from patches.ru.translation_credit import LATIN_GLYPHS, _encode_names, _special_thanks_name
+
+    assert _special_thanks_name() == bytes.fromhex("F975 F95B F968 F96C F96C F976")
+    text = Charmap("en").encode("é-7{FE}B")
+    assert _encode_names(text) == bytes.fromhex("F974 AE A8 FE F95B FF")
+    assert len(set(LATIN_GLYPHS.values())) == 53
+
+
 def test_naming_keyboard_exposes_alphabet_in_order():
     from patches.ru.naming import LOWER_PAGE, SYMBOL_PAGE, UPPER_PAGE
 

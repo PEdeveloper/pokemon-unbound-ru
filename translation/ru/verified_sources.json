@@ -52,5 +52,8 @@
 {"entry": "scr_1F911A0", "source": "0x1FB2D28", "why": "table of format-description pointers (0x9F90xxx..0x9F91xxx)"},
 {"entry": "scr_1F8F621", "source": "0x1FB2FA0", "why": "weather-name table {pointer, pointer, ...}"},
 {"entry": "scr_1F8F630", "source": "0x1FB2FA4", "why": "weather-name table {pointer, pointer, ...}"},
-{"entry": "scr_1F77ACF", "source": "0x1FB6ADC", "why": "NPC line table {u16, u16, pointer, pointer}"}
+{"entry": "scr_1F77ACF", "source": "0x1FB6ADC", "why": "NPC line table {u16, u16, pointer, pointer}"},
+{"entry": "scr_4576EC", "source": "0x45776C", "why": "Union Room reply table at 0x457754, indexed word load at 0x116C7C."},
+{"entry": "scr_457824", "source": "0x457850", "why": "Union Room reply table at 0x457838, indexed word load at 0x118230."},
+{"entry": "scr_457BB0", "source": "0x457BD0", "why": "Union Room inquiry table at 0x457BCC, indexed word load at 0x119146 before StringExpandPlaceholders."}
 ]

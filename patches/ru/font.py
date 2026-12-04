@@ -19,11 +19,13 @@ from lib.cyrillic_font import (
     GLYPH_SIZE,
     WIDTH_TABLE_SIZE,
     _encode_byte,
+    encode_glyph,
 )
 from lib.gen3_font import NORMAL_GLYPH_WIDTHS, NORMAL_GLYPH_WIDTHS_RU
 from lib.pcs_text import RU_CHAR_TO_BYTE, RU_LOWER, RU_UPPER
 from lib.ru_glyphs import RU_GLYPHS, RU_WIDTHS
 from patches.ru import _small_glyphs as small_art
+from patches.ru.translation_credit import CLOSE_BRACKET_GLYPH, LATIN_GLYPHS, OPEN_BRACKET_GLYPH
 
 # The Latin small atlas is followed by the Japanese small atlas before the
 # shared Latin width table. 0x1EDF00 is the Japanese atlas, not the Latin one;
@@ -33,6 +35,20 @@ SMALL_GLYPH_BASE = 0x1EAF00
 SMALL_GLYPH_SIZE = 0x20
 SMALL_WIDTH_BASE = 0x1EEF00
 SMALL_WIDTH_TABLE_SIZE = 256
+
+# The credits name printer uses the normal face. Its unused extended slots
+# can hold the original Latin letters alongside the regular Cyrillic glyphs.
+CREDITS_FONT = FONT_OFFSETS[1]
+CREDITS_BRACKET_ADVANCE = 7
+CREDITS_BRACKET = (
+    "######",
+    "#....#",
+    "#.####",
+    "#.#...",
+    "#.#...",
+    "#.#...",
+    "###...",
+)
 
 # sFontSmallLatinGlyphWidths from the clean Unbound ROM. It is kept as a
 # tuple (rather than read from the input ROM) so applying the patch validates
@@ -92,6 +108,31 @@ def _small_width_table() -> bytes:
     return bytes(widths)
 
 
+def _credits_bracket(rows: tuple[str, ...]) -> bytes:
+    cell = [[0] * 16 for _ in range(16)]
+    ink = [(x, y) for y, row in enumerate(rows, start=3) for x, pixel in enumerate(row) if pixel == "#"]
+    for x, y in ink:
+        cell[y + 1][x + 1] = 2
+    for x, y in ink:
+        cell[y][x] = 1
+    return encode_glyph(cell)
+
+
+def _credits_glyphs(rom: bytearray) -> dict[int, tuple[bytes, int]]:
+    glyph_base, width_base = CREDITS_FONT
+    glyphs = {
+        OPEN_BRACKET_GLYPH: (_credits_bracket(CREDITS_BRACKET), CREDITS_BRACKET_ADVANCE),
+        CLOSE_BRACKET_GLYPH: (
+            _credits_bracket(tuple(row[::-1] for row in reversed(CREDITS_BRACKET))),
+            CREDITS_BRACKET_ADVANCE,
+        ),
+    }
+    for byte, glyph in LATIN_GLYPHS.items():
+        start = glyph_base + byte * GLYPH_SIZE
+        glyphs[glyph] = (bytes(rom[start : start + GLYPH_SIZE]), rom[width_base + byte])
+    return glyphs
+
+
 def apply(context):
     """Write Cyrillic glyphs and widths to every relevant font family."""
     expected_widths = _expected_width_table()
@@ -99,6 +140,12 @@ def apply(context):
     small_expected_widths = bytes(SMALL_LATIN_WIDTHS)
     small_width_blob = _small_width_table()
     small_glyphs = _small_glyphs()
+    credits_glyphs = _credits_glyphs(context.rom)
+    for glyph in credits_glyphs:
+        glyph_base, width_base = CREDITS_FONT
+        start = glyph_base + glyph * GLYPH_SIZE
+        if any(context.rom[start : start + GLYPH_SIZE]) or context.rom[width_base + glyph] != 6:
+            raise ValueError(f"Russian font patch: credits glyph slot 0x{glyph:X} is occupied")
 
     writes = 0
     offsets = []
@@ -115,6 +162,11 @@ def apply(context):
                 start = glyph_base + byte * GLYPH_SIZE
                 context.rom[start : start + GLYPH_SIZE] = glyph
             context.rom[width_base : width_base + WIDTH_TABLE_SIZE] = width_blob
+            if (glyph_base, width_base) == CREDITS_FONT:
+                for byte, (glyph, advance) in credits_glyphs.items():
+                    start = glyph_base + byte * GLYPH_SIZE
+                    context.rom[start : start + GLYPH_SIZE] = glyph
+                    context.rom[width_base + byte] = advance
         writes += len(RU_GLYPHS) + 1
         offsets.append(f"0x{glyph_base:X}+0x{width_base:X}")
 
@@ -136,8 +188,9 @@ def apply(context):
 
     return {
         "kind": "cyrillic_font",
-        "writes": writes + len(small_glyphs) + 1,
+        "writes": writes + len(small_glyphs) + 1 + 2 * len(credits_glyphs),
         "glyphs": len(RU_GLYPHS),
+        "credits_glyphs": len(credits_glyphs),
         "small_glyphs": len(small_glyphs),
         "advances": len(RU_WIDTHS),
         "small_advances": len(small_glyphs),

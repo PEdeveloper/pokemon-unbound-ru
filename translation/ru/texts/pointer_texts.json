@@ -9839,7 +9839,7 @@
   },
   "scr_A43AE4": {
     "en": "The [buffer2] must be acquired\nbefore searching for [buffer1].[pause]",
-    "ru": "Прежде чем искать [buffer2], нужно\nзаполучить [buffer1].[pause]"
+    "ru": "Поиск: [buffer1]. Сначала получи\n[buffer2].[pause]"
   },
   "scr_A43B17": {
     "en": "That Pokémon can’t be searched yet![pause]",

@@ -95,6 +95,23 @@ def rows(text):
     return text.replace("\\l", "\n").replace("\\p", "\n").split("\n")
 
 
+def test_dexnav_variable_messages_are_translated(shown):
+    expected_sources = {
+        "scr_A43C0B": "0x9D594C",
+        "scr_A43C18": "0x9D5958",
+        "scr_A43CAC": "0x9D58E8",
+        "scr_A43CEB": "0x9D5944",
+    }
+    for entry_id, source in expected_sources.items():
+        entry, russian = shown[entry_id]
+        assert entry["pointer_sources"] == [source]
+        assert re.search(r"[А-Яа-яЁё]", russian)
+        assert semantic_token_counts(russian) == {"[buffer1]": 1}
+    assert shown["scr_A43CAC"][1] == "Здесь [buffer1] не водится."
+    _, required_item = shown["scr_A43AE4"]
+    assert required_item.index("[buffer1]") < required_item.index("[buffer2]")
+
+
 def test_texts_agree_with_entries(translation):
     assert translation.problems() == []
 
